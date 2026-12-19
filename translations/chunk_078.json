@@ -1,0 +1,1766 @@
+[
+  {
+    "key": "K16814",
+    "speaker": "Decision",
+    "scene": "B604_Decisions",
+    "en": "The first outlaws have made their way into Kingsbridge.",
+    "ko": "첫 무법자들이 킹스브리지에 들어왔다."
+  },
+  {
+    "key": "K16815",
+    "speaker": "Decision",
+    "scene": "B604_Decisions",
+    "en": "Your former novice Brother Marcus was one of the outlaws.",
+    "ko": "예전에 수련 수사였던 마커스 수사가 무법자 중에 있었다."
+  },
+  {
+    "key": "K16816",
+    "speaker": "Decision",
+    "scene": "B604_Decisions",
+    "en": "You have a chance to take back Earlscastle and to fulfill your oath!",
+    "ko": "얼스캐슬을 되찾고 맹세를 지킬 기회가 생겼다!"
+  },
+  {
+    "key": "K16817",
+    "speaker": "Decision",
+    "scene": "B604_Decisions",
+    "en": "You found the leader of the outlaws!",
+    "ko": "무법자 우두머리를 찾았다!"
+  },
+  {
+    "key": "K16818",
+    "speaker": "Decision",
+    "scene": "B604_Decisions",
+    "en": "You made no promises regarding the safety of the outlaws, if they chose to attack.",
+    "ko": "무법자들이 공격하기로 해도 그들의 안전은 아무것도 약속하지 않았다."
+  },
+  {
+    "key": "K16819",
+    "speaker": "Decision",
+    "scene": "B604_Decisions",
+    "en": "The outlaws agreed to fight for you!",
+    "ko": "무법자들이 함께 싸우기로 했다!"
+  },
+  {
+    "key": "K16820",
+    "speaker": "Decision",
+    "scene": "B604_Decisions",
+    "en": "You promised the outlaws that if they chose to attack, no one would die.",
+    "ko": "무법자들이 공격하더라도 아무도 죽지 않을 거라고 약속했다."
+  },
+  {
+    "key": "K16821",
+    "speaker": "Decision",
+    "scene": "B604_Decisions",
+    "en": "You failed to raise an army and will have to stop William alone!",
+    "ko": "군대를 모으지 못해 혼자서 윌리엄을 막아야 한다!"
+  },
+  {
+    "key": "K16822",
+    "speaker": "Thought",
+    "scene": "B604_Thoughts",
+    "en": "smoke smells savoury",
+    "ko": "연기에서 고소한 냄새가 나"
+  },
+  {
+    "key": "K16823",
+    "speaker": "Thought",
+    "scene": "B604_Thoughts",
+    "en": "scent has gone into the walls",
+    "ko": "냄새가 벽에 배었네"
+  },
+  {
+    "key": "K16824",
+    "speaker": "Thought",
+    "scene": "B604_Thoughts",
+    "en": "heavy air",
+    "ko": "공기가 무거워"
+  },
+  {
+    "key": "K16825",
+    "speaker": "Thought",
+    "scene": "B604_Thoughts",
+    "en": "horse meat",
+    "ko": "말고기"
+  },
+  {
+    "key": "K16826",
+    "speaker": "Thought",
+    "scene": "B604_Thoughts",
+    "en": "so this is where it came from",
+    "ko": "여기서 나온 거였구나"
+  },
+  {
+    "key": "K16827",
+    "speaker": "Thought",
+    "scene": "B604_Thoughts",
+    "en": "second floor is entirely filled with smoke",
+    "ko": "이층이 온통 연기로 가득해"
+  },
+  {
+    "key": "K16828",
+    "speaker": "Thought",
+    "scene": "B604_Thoughts",
+    "en": "might be storing more meat up there",
+    "ko": "위에 고기를 더 쌓아 뒀을지도"
+  },
+  {
+    "key": "K16829",
+    "speaker": "Thought",
+    "scene": "B604_Thoughts",
+    "en": "enough plates for a big family",
+    "ko": "대가족이 쓸 만큼 접시가 많네"
+  },
+  {
+    "key": "K16830",
+    "speaker": "Thought",
+    "scene": "B604_Thoughts",
+    "en": "more like a home than an inn",
+    "ko": "여관이라기보다 가정집 같아"
+  },
+  {
+    "key": "K16831",
+    "speaker": "Thought",
+    "scene": "B604_Thoughts",
+    "en": "related by blood or by fate?",
+    "ko": "피로 이어진 걸까, 운명으로 엮인 걸까?"
+  },
+  {
+    "key": "K16832",
+    "speaker": "Thought",
+    "scene": "B604_Thoughts",
+    "en": "wasn't he here the other day?",
+    "ko": "요전에도 여기 있지 않았나?"
+  },
+  {
+    "key": "K16833",
+    "speaker": "Thought",
+    "scene": "B604_Thoughts",
+    "en": "I wonder if he is an outlaw",
+    "ko": "무법자인지도 몰라"
+  },
+  {
+    "key": "K16834",
+    "speaker": "Thought",
+    "scene": "B604_Thoughts",
+    "en": "everyone seems rugged nowadays",
+    "ko": "요즘은 다들 거칠어 보여"
+  },
+  {
+    "key": "K16835",
+    "speaker": "Thought",
+    "scene": "B604_Thoughts",
+    "en": "as calm as the other night",
+    "ko": "그날 밤처럼 차분하네"
+  },
+  {
+    "key": "K16836",
+    "speaker": "Thought",
+    "scene": "B604_Thoughts",
+    "en": "seems to have no worry in the world",
+    "ko": "세상 걱정 하나 없어 보여"
+  },
+  {
+    "key": "K16837",
+    "speaker": "Thought",
+    "scene": "B604_Thoughts",
+    "en": "she's got plenty of food here",
+    "ko": "여기 먹을 게 넉넉하네"
+  },
+  {
+    "key": "K16838",
+    "speaker": "Thought",
+    "scene": "B604_Thoughts",
+    "en": "they're resting",
+    "ko": "쉬고 있네"
+  },
+  {
+    "key": "K16839",
+    "speaker": "Thought",
+    "scene": "B604_Thoughts",
+    "en": "or lurking",
+    "ko": "아니면 숨어서 노리고 있거나"
+  },
+  {
+    "key": "K16840",
+    "speaker": "Thought",
+    "scene": "B604_Thoughts",
+    "en": "don't seem to trust us",
+    "ko": "우리를 못 믿는 눈치야"
+  },
+  {
+    "key": "K16841",
+    "speaker": "Thought",
+    "scene": "B604_Thoughts",
+    "en": "asked me to talk",
+    "ko": "나더러 얘기해 보라고 했지"
+  },
+  {
+    "key": "K16842",
+    "speaker": "Thought",
+    "scene": "B604_Thoughts",
+    "en": "lusts for war",
+    "ko": "전쟁에 굶주렸어"
+  },
+  {
+    "key": "K16843",
+    "speaker": "Thought",
+    "scene": "B604_Thoughts",
+    "en": "excited to recruit more",
+    "ko": "사람을 더 모을 생각에 들떴네"
+  },
+  {
+    "key": "K16844",
+    "speaker": "Thought",
+    "scene": "B604_Thoughts",
+    "en": "misses the war",
+    "ko": "전쟁을 그리워해"
+  },
+  {
+    "key": "K16845",
+    "speaker": "Clue/Note",
+    "scene": "B605_Clues",
+    "en": "I need to find Elizabeth before the outlaws attack.",
+    "ko": "무법자들이 공격하기 전에 엘리자베스를 찾아야 해."
+  },
+  {
+    "key": "K16846",
+    "speaker": "Clue/Note",
+    "scene": "B605_Clues",
+    "en": "Talking to Regan Hamleigh is the only chance we have left.",
+    "ko": "리건 햄리와 이야기하는 게 우리에게 남은 유일한 기회야."
+  },
+  {
+    "key": "K16847",
+    "speaker": "Clue/Note",
+    "scene": "B605_Clues",
+    "en": "Was Father really such a cruel earl?",
+    "ko": "아버지가 정말 그렇게 잔인한 백작이었을까?"
+  },
+  {
+    "key": "K16848",
+    "speaker": "Clue/Note",
+    "scene": "B605_Clues",
+    "en": "Elizabeth seems to trust Walter. Was I wrong about him?",
+    "ko": "엘리자베스는 월터를 믿는 것 같아. 내가 그 사람을 잘못 봤나?"
+  },
+  {
+    "key": "K16849",
+    "speaker": "Choice",
+    "scene": "B605_D1",
+    "en": "”You're the sheriff. You should know everyone.”",
+    "ko": "“주 장관이시잖아요. 모르는 사람이 없으실 텐데요.”"
+  },
+  {
+    "key": "K16850",
+    "speaker": "Choice",
+    "scene": "B605_D1",
+    "en": "”I've never seen you before.”",
+    "ko": "“처음 뵙는 분인데요.”"
+  },
+  {
+    "key": "K16851",
+    "speaker": "Choice",
+    "scene": "B605_D1",
+    "en": "”Leave her! Take me instead!”",
+    "ko": "“그 애는 놔줘요! 대신 나를 데려가요!”"
+  },
+  {
+    "key": "K16852",
+    "speaker": "Choice",
+    "scene": "B605_D2",
+    "en": "(Approach the knights)",
+    "ko": "(기사들에게 다가간다)"
+  },
+  {
+    "key": "K16853",
+    "speaker": "Choice",
+    "scene": "B605_D2",
+    "en": "(Listen in on conversation)",
+    "ko": "(대화를 엿듣는다)"
+  },
+  {
+    "key": "K16854",
+    "speaker": "Choice",
+    "scene": "B605_D2",
+    "en": "(Keep on listening)",
+    "ko": "(계속 엿듣는다)"
+  },
+  {
+    "key": "K16855",
+    "speaker": "Choice",
+    "scene": "B605_D2",
+    "en": "”How can you fight for the Hamleighs?”",
+    "ko": "“어떻게 햄리 집안을 위해 싸울 수 있죠?”"
+  },
+  {
+    "key": "K16856",
+    "speaker": "Choice",
+    "scene": "B605_D2",
+    "en": "”My father was a good earl!”",
+    "ko": "“우리 아버지는 좋은 백작이었어요!”"
+  },
+  {
+    "key": "K16857",
+    "speaker": "Choice",
+    "scene": "B605_D2",
+    "en": "”Was my father really that bad?”",
+    "ko": "“우리 아버지가 정말 그렇게 나빴나요?”"
+  },
+  {
+    "key": "K16858",
+    "speaker": "Choice",
+    "scene": "B605_D2",
+    "en": "”I am looking for Lady Elizabeth Hamleigh.”",
+    "ko": "“엘리자베스 햄리 부인을 찾고 있어요.”"
+  },
+  {
+    "key": "K16859",
+    "speaker": "Choice",
+    "scene": "B605_D2",
+    "en": "”I'm here to talk to Lady Regan Hamleigh.”",
+    "ko": "“리건 햄리 부인과 이야기하러 왔어요.”"
+  },
+  {
+    "key": "K16860",
+    "speaker": "Choice",
+    "scene": "B605_D3",
+    "en": "\"I am here because of you.\"",
+    "ko": "“너 때문에 온 거야.”"
+  },
+  {
+    "key": "K16861",
+    "speaker": "Choice",
+    "scene": "B605_D3",
+    "en": "”Among other things, I came for you.”",
+    "ko": "“다른 일도 있지만, 너를 데리러 왔어.”"
+  },
+  {
+    "key": "K16862",
+    "speaker": "Choice",
+    "scene": "B605_D3",
+    "en": "\"I need to speak to Regan Hamleigh.\"",
+    "ko": "“리건 햄리와 이야기해야 해.”"
+  },
+  {
+    "key": "K16863",
+    "speaker": "Choice",
+    "scene": "B605_D3",
+    "en": "”Are you all right?”",
+    "ko": "“괜찮니?”"
+  },
+  {
+    "key": "K16864",
+    "speaker": "Choice",
+    "scene": "B605_D3",
+    "en": "\"You could help with my business.\"",
+    "ko": "“내 일을 도와줄 수 있어.”"
+  },
+  {
+    "key": "K16865",
+    "speaker": "Choice",
+    "scene": "B605_D3",
+    "en": "\"That is up to you.\"",
+    "ko": "“그건 네가 정할 일이야.”"
+  },
+  {
+    "key": "K16866",
+    "speaker": "Choice",
+    "scene": "B605_D3",
+    "en": "\"Can you take me to Lady Hamleigh?\"",
+    "ko": "“햄리 부인한테 데려다줄 수 있니?”"
+  },
+  {
+    "key": "K16867",
+    "speaker": "Choice",
+    "scene": "B605_D3",
+    "en": "\"Run to Kingsbridge. They will help you.\"",
+    "ko": "“킹스브리지로 도망쳐. 거기 사람들이 도와줄 거야.”"
+  },
+  {
+    "key": "K16868",
+    "speaker": "Choice",
+    "scene": "B605_D3",
+    "en": "\"I will talk to Walter then.\"",
+    "ko": "“그럼 월터와 얘기해 볼게.”"
+  },
+  {
+    "key": "K16869",
+    "speaker": "Choice",
+    "scene": "B605_D3",
+    "en": "\"Disguise yourself and run.\"",
+    "ko": "“변장하고 도망쳐.”"
+  },
+  {
+    "key": "K16870",
+    "speaker": "Choice",
+    "scene": "B605_D3",
+    "en": "\"Yes, people will die.\"",
+    "ko": "“그래, 사람들이 죽을 거야.”"
+  },
+  {
+    "key": "K16871",
+    "speaker": "Choice",
+    "scene": "B605_D3",
+    "en": "(Avoid a direct answer)",
+    "ko": "(확답을 피한다)"
+  },
+  {
+    "key": "K16872",
+    "speaker": "Choice",
+    "scene": "B605_D3",
+    "en": "\"What do you care about Regan Hamleigh?\"",
+    "ko": "“리건 햄리가 너랑 무슨 상관이야?”"
+  },
+  {
+    "key": "K16873",
+    "speaker": "Choice",
+    "scene": "B605_D3",
+    "en": "\"I can try, but I can't promise.\"",
+    "ko": "“해 볼 순 있지만 약속은 못 해.”"
+  },
+  {
+    "key": "K16874",
+    "speaker": "Choice",
+    "scene": "B605_D3",
+    "en": "\"I will, if you promise to leave right now!\"",
+    "ko": "“그럴게. 대신 지금 당장 떠나겠다고 약속해!”"
+  },
+  {
+    "key": "K16875",
+    "speaker": "Choice",
+    "scene": "B605_D4",
+    "en": "(Threaten Walter)",
+    "ko": "(월터를 협박한다)"
+  },
+  {
+    "key": "K16876",
+    "speaker": "Choice",
+    "scene": "B605_D4",
+    "en": "”Elizabeth told me you would help.”",
+    "ko": "“엘리자베스가 네가 도와줄 거라고 했어.”"
+  },
+  {
+    "key": "K16877",
+    "speaker": "Choice",
+    "scene": "B605_D4",
+    "en": "”Take me to Lady Hamleigh.”",
+    "ko": "“햄리 부인한테 데려가.”"
+  },
+  {
+    "key": "K16878",
+    "speaker": "Choice",
+    "scene": "B605_D4",
+    "en": "”You WILL die.”",
+    "ko": "“넌 반드시 죽어.”"
+  },
+  {
+    "key": "K16879",
+    "speaker": "Choice",
+    "scene": "B605_D4",
+    "en": "”I would be a better ruler than my father.”",
+    "ko": "“전 아버지보다 나은 통치자가 될 거예요.”"
+  },
+  {
+    "key": "K16880",
+    "speaker": "Choice",
+    "scene": "B605_D4",
+    "en": "”Tell your guard to stand down.”",
+    "ko": "“경비병에게 물러서라고 하세요.”"
+  },
+  {
+    "key": "K16881",
+    "speaker": "Choice",
+    "scene": "B605_D4",
+    "en": "”Have a heart.”",
+    "ko": "“인정을 베푸세요.”"
+  },
+  {
+    "key": "K16882",
+    "speaker": "Choice",
+    "scene": "B605_D4",
+    "en": "”Please, it doesn't have to end in bloodshed.”",
+    "ko": "“제발요, 꼭 피를 봐야 끝나는 건 아니에요.”"
+  },
+  {
+    "key": "K16883",
+    "speaker": "Choice",
+    "scene": "B605_D4",
+    "en": "”I will do better than William Hamleigh.”",
+    "ko": "“윌리엄 햄리보다는 잘할 거예요.”"
+  },
+  {
+    "key": "K16884",
+    "speaker": "Choice",
+    "scene": "B605_D4",
+    "en": "”I will make sure Elizabeth is safe.”",
+    "ko": "“엘리자베스는 꼭 무사하게 할게요.”"
+  },
+  {
+    "key": "K16885",
+    "speaker": "Choice",
+    "scene": "B605_D4",
+    "en": "”Let me end William Hamleigh's reign.”",
+    "ko": "“윌리엄 햄리의 통치를 끝내게 해 주세요.”"
+  },
+  {
+    "key": "K16886",
+    "speaker": "Choice",
+    "scene": "B605_D4",
+    "en": "(Say nothing and leave)",
+    "ko": "(아무 말 없이 떠난다)"
+  },
+  {
+    "key": "K16887",
+    "speaker": "Choice",
+    "scene": "B605_D5",
+    "en": "(Demand more respect)",
+    "ko": "(더 정중하게 대하라고 요구한다)"
+  },
+  {
+    "key": "K16888",
+    "speaker": "Choice",
+    "scene": "B605_D5",
+    "en": "(Apologise for intruding)",
+    "ko": "(불쑥 찾아온 것을 사과한다)"
+  },
+  {
+    "key": "K16889",
+    "speaker": "Choice",
+    "scene": "B605_D5",
+    "en": "(Show pity)",
+    "ko": "(동정을 보인다)"
+  },
+  {
+    "key": "K16890",
+    "speaker": "Choice",
+    "scene": "B605_D5",
+    "en": "(Explain yourself)",
+    "ko": "(사정을 설명한다)"
+  },
+  {
+    "key": "K16891",
+    "speaker": "Choice",
+    "scene": "B605_D5",
+    "en": "”The people of Shiring will rise up.”",
+    "ko": "“샤이어링 사람들이 들고일어날 거예요.”"
+  },
+  {
+    "key": "K16892",
+    "speaker": "Choice",
+    "scene": "B605_D5",
+    "en": "(Appeal to her conscience)",
+    "ko": "(그녀의 양심에 호소한다)"
+  },
+  {
+    "key": "K16893",
+    "speaker": "Choice",
+    "scene": "B605_D5",
+    "en": "”I promised Elizabeth I would save you.”",
+    "ko": "“엘리자베스에게 당신을 구하겠다고 약속했어요.”"
+  },
+  {
+    "key": "K16894",
+    "speaker": "Choice",
+    "scene": "B605_D5",
+    "en": "”If you don't listen, people will die.”",
+    "ko": "“듣지 않으면 사람들이 죽어요.”"
+  },
+  {
+    "key": "K16895",
+    "speaker": "Choice",
+    "scene": "B605_D5",
+    "en": "”Prior Philip told you about my father?”",
+    "ko": "“필립 수도원장님이 우리 아버지 얘기를 했나요?”"
+  },
+  {
+    "key": "K16896",
+    "speaker": "Choice",
+    "scene": "B605_D5",
+    "en": "”Why do you care about Elizabeth so much?”",
+    "ko": "“엘리자베스를 왜 그렇게 아끼죠?”"
+  },
+  {
+    "key": "K16897",
+    "speaker": "Choice",
+    "scene": "B605_D5",
+    "en": "”You can't punish me for denying William.”",
+    "ko": "“윌리엄을 거절했다고 저를 벌할 순 없어요.”"
+  },
+  {
+    "key": "K16898",
+    "speaker": "Choice",
+    "scene": "B605_D5",
+    "en": "”If you don't listen, things will get worse.”",
+    "ko": "“듣지 않으면 일이 더 나빠질 거예요.”"
+  },
+  {
+    "key": "K16899",
+    "speaker": "Choice",
+    "scene": "B605_D6",
+    "en": "”I killed him.”",
+    "ko": "“제가 죽였어요.”"
+  },
+  {
+    "key": "K16900",
+    "speaker": "Choice",
+    "scene": "B605_D6",
+    "en": "”Elizabeth killed him.”",
+    "ko": "“엘리자베스가 죽였어요.”"
+  },
+  {
+    "key": "K16901",
+    "speaker": "Choice",
+    "scene": "B605_D6",
+    "en": "”He killed himself.”",
+    "ko": "“스스로 목숨을 끊었어요.”"
+  },
+  {
+    "key": "K16902",
+    "speaker": "Choice",
+    "scene": "B605_D6",
+    "en": "”You too will be held responsible.”",
+    "ko": "“당신들도 책임을 지게 될 거요.”"
+  },
+  {
+    "key": "K16903",
+    "speaker": "Choice",
+    "scene": "B605_D6",
+    "en": "”You will help the people of Shiring recuperate.”",
+    "ko": "“샤이어링 사람들이 다시 일어서도록 도와야 하오.”"
+  },
+  {
+    "key": "K16904",
+    "speaker": "Choice",
+    "scene": "B605_D6",
+    "en": "”You will be free to leave.”",
+    "ko": "“자유롭게 떠나도 좋소.”"
+  },
+  {
+    "key": "K16905",
+    "speaker": "Choice",
+    "scene": "B605_D6",
+    "en": "”You will serve us.”",
+    "ko": "“우리를 섬기시오.”"
+  },
+  {
+    "key": "K16906",
+    "speaker": "Choice",
+    "scene": "B605_D6",
+    "en": "”It's the only way to pacify William's men.”",
+    "ko": "“윌리엄의 부하들을 진정시킬 방법은 그것뿐이야.”"
+  },
+  {
+    "key": "K16907",
+    "speaker": "Choice",
+    "scene": "B605_D6",
+    "en": "”In the end the king will decide their fate.”",
+    "ko": "“결국 그들의 운명은 왕께서 정하실 거야.”"
+  },
+  {
+    "key": "K16908",
+    "speaker": "Choice",
+    "scene": "B605_D6",
+    "en": "”We need to forgive if we want to start anew.”",
+    "ko": "“새로 시작하려면 용서해야 해.”"
+  },
+  {
+    "key": "K16909",
+    "speaker": "Choice",
+    "scene": "B605_D6",
+    "en": "”It's their last chance of redemption.”",
+    "ko": "“그들이 속죄할 마지막 기회야.”"
+  },
+  {
+    "key": "K16910",
+    "speaker": "Choice",
+    "scene": "B605_D6",
+    "en": "”We need them to rebuild Shiring.”",
+    "ko": "“샤이어링을 다시 세우려면 그들이 필요해.”"
+  },
+  {
+    "key": "K16911",
+    "speaker": "Choice",
+    "scene": "B605_D6",
+    "en": "”I can't just let them get away.”",
+    "ko": "“그냥 놓아줄 수는 없어.”"
+  },
+  {
+    "key": "K16912",
+    "speaker": "Choice",
+    "scene": "B605_D6",
+    "en": "”We need to do justice to the people.”",
+    "ko": "“백성들에게 정의를 보여야 해.”"
+  },
+  {
+    "key": "K16913",
+    "speaker": "Choice",
+    "scene": "B605_D6",
+    "en": "”You're right. I changed my mind.”",
+    "ko": "“네 말이 맞아. 생각을 바꿀게.”"
+  },
+  {
+    "key": "K16914",
+    "speaker": "Choice",
+    "scene": "B605_D6",
+    "en": "(Stick to what you said earlier)",
+    "ko": "(앞서 한 말을 고수한다)"
+  },
+  {
+    "key": "K16915",
+    "speaker": "Choice",
+    "scene": "B605_D6",
+    "en": "”Make me your advisor.”",
+    "ko": "“나를 네 조언자로 삼아 줘.”"
+  },
+  {
+    "key": "K16916",
+    "speaker": "Choice",
+    "scene": "B605_D6",
+    "en": "”You thankless fool!”",
+    "ko": "“이 배은망덕한 바보야!”"
+  },
+  {
+    "key": "K16917",
+    "speaker": "Choice",
+    "scene": "B605_D6",
+    "en": "”Suit yourself.”",
+    "ko": "“마음대로 해.”"
+  },
+  {
+    "key": "K16918",
+    "speaker": "Choice",
+    "scene": "B605_D6",
+    "en": "”Understood.”",
+    "ko": "“알았어.”"
+  },
+  {
+    "key": "K16919",
+    "speaker": "Choice",
+    "scene": "B605_D6",
+    "en": "”Thank you, brother.”",
+    "ko": "“고마워, 동생아.”"
+  },
+  {
+    "key": "K16920",
+    "speaker": "Choice",
+    "scene": "B605_D6",
+    "en": "”Maybe you don't need me anymore.”",
+    "ko": "“이제 내가 필요 없는지도 모르겠네.”"
+  },
+  {
+    "key": "K16921",
+    "speaker": "Choice",
+    "scene": "B605_D6",
+    "en": "”We shall rule together.”",
+    "ko": "“우리 함께 다스리자.”"
+  },
+  {
+    "key": "K16922",
+    "speaker": "Decision",
+    "scene": "B605_Decisions",
+    "en": "You snuck into Earlscastle with no one to support you.",
+    "ko": "아무 지원 없이 얼스캐슬에 몰래 들어갔다."
+  },
+  {
+    "key": "K16923",
+    "speaker": "Decision",
+    "scene": "B605_Decisions",
+    "en": "You snuck into Earlscastle with an army of outlaws supporting you.",
+    "ko": "무법자 군대의 지원을 받으며 얼스캐슬에 몰래 들어갔다."
+  },
+  {
+    "key": "K16924",
+    "speaker": "Decision",
+    "scene": "B605_Decisions",
+    "en": "You didn't confront your father's former knights.",
+    "ko": "아버지의 옛 기사들에게 따지지 않았다."
+  },
+  {
+    "key": "K16925",
+    "speaker": "Decision",
+    "scene": "B605_Decisions",
+    "en": "You talked to two former knights of your father.",
+    "ko": "아버지의 옛 기사 두 명과 이야기했다."
+  },
+  {
+    "key": "K16926",
+    "speaker": "Decision",
+    "scene": "B605_Decisions",
+    "en": "Elizabeth did not leave Earlscastle and stayed with you to the end.",
+    "ko": "엘리자베스는 얼스캐슬을 떠나지 않고 끝까지 곁에 남았다."
+  },
+  {
+    "key": "K16927",
+    "speaker": "Decision",
+    "scene": "B605_Decisions",
+    "en": "You told Elizabeth to leave Earlscastle.",
+    "ko": "엘리자베스에게 얼스캐슬을 떠나라고 했다."
+  },
+  {
+    "key": "K16928",
+    "speaker": "Decision",
+    "scene": "B605_Decisions",
+    "en": "You decided to put William's men to justice.",
+    "ko": "윌리엄의 부하들을 법의 심판에 맡기기로 했다."
+  },
+  {
+    "key": "K16929",
+    "speaker": "Decision",
+    "scene": "B605_Decisions",
+    "en": "Richard made you the true earl of Shiring.",
+    "ko": "리처드 덕분에 샤이어링의 진정한 백작이 되었다."
+  },
+  {
+    "key": "K16930",
+    "speaker": "Decision",
+    "scene": "B605_Decisions",
+    "en": "You ordered William's men to help rebuild Shiring.",
+    "ko": "윌리엄의 부하들에게 샤이어링 재건을 도우라고 명했다."
+  },
+  {
+    "key": "K16931",
+    "speaker": "Decision",
+    "scene": "B605_Decisions",
+    "en": "You sent William's soldiers away as free men.",
+    "ko": "윌리엄의 병사들을 자유인으로 풀어 보냈다."
+  },
+  {
+    "key": "K16932",
+    "speaker": "Decision",
+    "scene": "B605_Decisions",
+    "en": "You urged William's men to work for you now.",
+    "ko": "윌리엄의 부하들에게 이제 내 밑에서 일하라고 권했다."
+  },
+  {
+    "key": "K16933",
+    "speaker": "Decision",
+    "scene": "B605_Decisions",
+    "en": "Walter sent his soldiers away as free men.",
+    "ko": "월터가 자기 병사들을 자유인으로 풀어 보냈다."
+  },
+  {
+    "key": "K16934",
+    "speaker": "Decision",
+    "scene": "B605_Decisions",
+    "en": "Richard urged William's men to work for him now.",
+    "ko": "리처드가 윌리엄의 부하들에게 이제 자기 밑에서 일하라고 권했다."
+  },
+  {
+    "key": "K16935",
+    "speaker": "Decision",
+    "scene": "B605_Decisions",
+    "en": "You let Richard be the new earl of Shiring.",
+    "ko": "리처드가 샤이어링의 새 백작이 되게 했다."
+  },
+  {
+    "key": "K16936",
+    "speaker": "Decision",
+    "scene": "B605_Decisions",
+    "en": "You and Richard will rule Shiring side by side.",
+    "ko": "리처드와 나란히 샤이어링을 다스리게 되었다."
+  },
+  {
+    "key": "K16937",
+    "speaker": "Decision",
+    "scene": "B605_Decisions",
+    "en": "Richard made himself earl of Shiring, ignoring your own claims.",
+    "ko": "리처드가 당신의 권리를 무시하고 스스로 샤이어링 백작이 되었다."
+  },
+  {
+    "key": "K16938",
+    "speaker": "",
+    "scene": "B605_findelizabeth",
+    "en": "Find and rescue Elizabeth.",
+    "ko": "엘리자베스를 찾아 구한다."
+  },
+  {
+    "key": "K16939",
+    "speaker": "",
+    "scene": "B605_findregan",
+    "en": "Talk to Regan Hamleigh.",
+    "ko": "리건 햄리와 이야기한다."
+  },
+  {
+    "key": "K16940",
+    "speaker": "Item",
+    "scene": "B605_i001_doc_earlscastle",
+    "en": "Earlscastle 1154 –<br/><br/>Originally, the father of earl Bartholomew ordered to build a castle a few miles outside the market town of Shiring, which was meant to serve as the seat of the town's earl. That area, including a small village, the surroundings and the building itself, is now known as Earlscastle. The castle had mainly served as living quarters for the earl's family, but its defenses have rarely been used. After Earlscastle had been violently seized by the Hamleighs, all other inhabitants were driven from the estate. Nowadays, Earlscastle is a name to be feared. Ever since the cathedral of Shiring was finished, William Hamleigh has become more disgruntled. Some believe he lost his faith and only lives to satisfy his own greed and hunger by stealing from starving peasants.<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/><br/>",
+    "ko": "얼스캐슬 1154년 –<br/><br/>원래 바살러뮤 백작의 아버지가 시장 도시 샤이어링에서 몇 마일 떨어진 곳에 성을 짓게 했는데, 그 도시 백작의 거처로 쓰기 위해서였다. 작은 마을과 주변 일대, 성 건물을 아우르는 그 지역을 지금은 얼스캐슬이라 부른다. 성은 주로 백작 가족의 거처로 쓰였고, 방어 시설을 쓸 일은 드물었다. 햄리 가문이 얼스캐슬을 무력으로 빼앗은 뒤 다른 주민들은 모두 영지에서 쫓겨났다. 오늘날 얼스캐슬은 두려움의 대상이 된 이름이다. 샤이어링 대성당이 완공된 뒤로 윌리엄 햄리는 더욱 불만에 차 있다. 그가 신앙을 잃고, 굶주린 농민들의 것을 빼앗아 제 탐욕과 허기를 채우려고만 산다고 믿는 사람도 있다.<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/><br/>"
+  },
+  {
+    "key": "K16941",
+    "speaker": "Item",
+    "scene": "B605_i002_doc_reinstatement1",
+    "en": "Reinstatement of Aliena of Shiring–<br/><br/>King Henry II, by the counsel of all his barons and for the fulfillment of the Treaty of Wallingford, has decreed that Shiring, and each township, shall return to the owners from before the former lord King Stephen's stewardship. Within the term fixed for its sovereignty, those to be in succession by blood of former Earl Bartholomew of Shiring shall claim the title. Therefore, Aliena of Shiring is to be announced Countess of Shiring in an official inauguration, until her son becomes of age.<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/><br/>",
+    "ko": "샤이어링의 알리에나 복권–<br/><br/>헨리 2세 국왕은 모든 영주의 조언에 따라, 월링퍼드 조약을 이행하고자 샤이어링과 그 모든 마을을 선왕 스티븐의 통치 이전 주인에게 돌려주도록 명하였다. 정해진 통치 기간 안에 옛 샤이어링 백작 바살러뮤의 혈통을 잇는 자가 작위를 계승한다. 이에 따라 샤이어링의 알리에나는 공식 즉위식을 거쳐, 아들이 성년이 될 때까지 샤이어링 백작 부인으로 선포된다.<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/><br/>"
+  },
+  {
+    "key": "K16942",
+    "speaker": "Item",
+    "scene": "B605_i003_doc_reinstatement2",
+    "en": "Reinstatement of Richard of Shiring–<br/><br/>King Henry II, by the counsel of all his barons and for the fulfillment of the Treaty of Wallingford, has decreed that Shiring, and each township, shall return to the owners from before the former lord King Stephen's times. Within the term fixed for its sovereignty, those to be in succession by blood of former Earl Bartholomew of Shiring shall claim the title. Richard of Shiring, therefore, is to be announced earl in an official ordeal of inauguration.<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/><br/><br/>",
+    "ko": "샤이어링의 리처드 복권–<br/><br/>헨리 2세 국왕은 모든 영주의 조언에 따라, 월링퍼드 조약을 이행하고자 샤이어링과 그 모든 마을을 선왕 스티븐 시대 이전의 주인에게 돌려주도록 명하였다. 정해진 통치 기간 안에 옛 샤이어링 백작 바살러뮤의 혈통을 잇는 자가 작위를 계승한다. 이에 따라 샤이어링의 리처드는 공식 즉위 의식을 거쳐 백작으로 선포된다.<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/><br/><br/>"
+  },
+  {
+    "key": "K16943",
+    "speaker": "Item",
+    "scene": "B605_Items",
+    "en": "Father's dagger. It's time to fulfill my oath.",
+    "ko": "아버지의 단검. 맹세를 지킬 때가 왔어."
+  },
+  {
+    "key": "K16944",
+    "speaker": "Item",
+    "scene": "B605_Items",
+    "en": "Elizabeth returned my dagger to me. She won't fight. I will.",
+    "ko": "엘리자베스가 단검을 돌려줬어. 그 애는 싸우지 않아. 내가 싸울 거야."
+  },
+  {
+    "key": "K16945",
+    "speaker": "Item",
+    "scene": "B605_Items",
+    "en": "A small and dry apple.",
+    "ko": "작고 바싹 마른 사과."
+  },
+  {
+    "key": "K16946",
+    "speaker": "Item",
+    "scene": "B605_Items",
+    "en": "Reinstatement of Aliena of Shiring",
+    "ko": "샤이어링의 알리에나 복권"
+  },
+  {
+    "key": "K16947",
+    "speaker": "Item",
+    "scene": "B605_Items",
+    "en": "Reinstatement of Richard of Shiring",
+    "ko": "샤이어링의 리처드 복권"
+  },
+  {
+    "key": "K16948",
+    "speaker": "",
+    "scene": "B605_makedeal",
+    "en": "Make a deal with Regan Hamleigh.",
+    "ko": "리건 햄리와 협상한다."
+  },
+  {
+    "key": "K16949",
+    "speaker": "",
+    "scene": "B605_sheriffeustace",
+    "en": "Get past Sheriff Eustace.",
+    "ko": "유스터스 주 장관을 통과한다."
+  },
+  {
+    "key": "K16950",
+    "speaker": "Thought",
+    "scene": "B605_Thoughts",
+    "en": "horrendous",
+    "ko": "끔찍해"
+  },
+  {
+    "key": "K16951",
+    "speaker": "Thought",
+    "scene": "B605_Thoughts",
+    "en": "I don't want to look closely",
+    "ko": "자세히 보고 싶지 않아"
+  },
+  {
+    "key": "K16952",
+    "speaker": "Thought",
+    "scene": "B605_Thoughts",
+    "en": "they will pay for this",
+    "ko": "이 대가를 치르게 될 거야"
+  },
+  {
+    "key": "K16953",
+    "speaker": "Thought",
+    "scene": "B605_Thoughts",
+    "en": "they look familiar",
+    "ko": "낯이 익은데"
+  },
+  {
+    "key": "K16954",
+    "speaker": "Thought",
+    "scene": "B605_Thoughts",
+    "en": "traitors",
+    "ko": "배신자들"
+  },
+  {
+    "key": "K16955",
+    "speaker": "Thought",
+    "scene": "B605_Thoughts",
+    "en": "they demand more than they need",
+    "ko": "필요한 것보다 더 많이 거둬 가"
+  },
+  {
+    "key": "K16956",
+    "speaker": "Thought",
+    "scene": "B605_Thoughts",
+    "en": "while the people are starving",
+    "ko": "백성들은 굶주리는데"
+  },
+  {
+    "key": "K16957",
+    "speaker": "Thought",
+    "scene": "B605_Thoughts",
+    "en": "shouldn't go back there",
+    "ko": "거기로 돌아가면 안 돼"
+  },
+  {
+    "key": "K16958",
+    "speaker": "Thought",
+    "scene": "B605_Thoughts",
+    "en": "they might still recognise me",
+    "ko": "아직 날 알아볼지도 몰라"
+  },
+  {
+    "key": "K16959",
+    "speaker": "Thought",
+    "scene": "B605_Thoughts",
+    "en": "it was hard to come here",
+    "ko": "여기 오기가 쉽지 않았어"
+  },
+  {
+    "key": "K16960",
+    "speaker": "Thought",
+    "scene": "B605_Thoughts",
+    "en": "can't leave now",
+    "ko": "이제 와서 떠날 순 없어"
+  },
+  {
+    "key": "K16961",
+    "speaker": "Thought",
+    "scene": "B605_Thoughts",
+    "en": "brought them from Kingsbridge",
+    "ko": "킹스브리지에서 가져온 거야"
+  },
+  {
+    "key": "K16962",
+    "speaker": "Thought",
+    "scene": "B605_Thoughts",
+    "en": "hope they choke on it",
+    "ko": "먹다가 목에나 걸려라"
+  },
+  {
+    "key": "K16963",
+    "speaker": "Thought",
+    "scene": "B605_Thoughts",
+    "en": "Richard and I used to play here",
+    "ko": "리처드랑 여기서 놀곤 했는데"
+  },
+  {
+    "key": "K16964",
+    "speaker": "Thought",
+    "scene": "B605_Thoughts",
+    "en": "they are bleeding the land dry",
+    "ko": "땅의 피를 말리고 있어"
+  },
+  {
+    "key": "K16965",
+    "speaker": "Thought",
+    "scene": "B605_Thoughts",
+    "en": "if this goes on the famine will never end",
+    "ko": "이대로 가면 기근은 끝나지 않을 거야"
+  },
+  {
+    "key": "K16966",
+    "speaker": "Thought",
+    "scene": "B605_Thoughts",
+    "en": "I never expected much of this man",
+    "ko": "이 사람한테 큰 기대는 안 했지만"
+  },
+  {
+    "key": "K16967",
+    "speaker": "Thought",
+    "scene": "B605_Thoughts",
+    "en": "and yet seeing him here still disappoints me",
+    "ko": "그래도 여기서 보니 실망스러워"
+  },
+  {
+    "key": "K16968",
+    "speaker": "Thought",
+    "scene": "B605_Thoughts",
+    "en": "she looks so scared",
+    "ko": "몹시 겁에 질려 보여"
+  },
+  {
+    "key": "K16969",
+    "speaker": "Thought",
+    "scene": "B605_Thoughts",
+    "en": "she's drawing all the attention toward her",
+    "ko": "모든 시선을 자기한테 끌고 있어"
+  },
+  {
+    "key": "K16970",
+    "speaker": "Thought",
+    "scene": "B605_Thoughts",
+    "en": "she refused to enter the castle until I was inside",
+    "ko": "내가 들어갈 때까지 성에 들어가지 않겠다고 버텼어"
+  },
+  {
+    "key": "K16971",
+    "speaker": "Thought",
+    "scene": "B605_Thoughts",
+    "en": "maybe she was waiting for a young face to shield her",
+    "ko": "자기를 가려 줄 젊은 얼굴을 기다렸는지도 몰라"
+  },
+  {
+    "key": "K16972",
+    "speaker": "Thought",
+    "scene": "B605_Thoughts",
+    "en": "the man they call Ugly Gervase",
+    "ko": "추남 저비스라고 불리는 자야"
+  },
+  {
+    "key": "K16973",
+    "speaker": "Thought",
+    "scene": "B605_Thoughts",
+    "en": "heard he skinned a family of millers in Cowford",
+    "ko": "카우퍼드에서 방앗간 집 식구들 가죽을 벗겼다던데"
+  },
+  {
+    "key": "K16974",
+    "speaker": "Thought",
+    "scene": "B605_Thoughts",
+    "en": "no one wants me to go there",
+    "ko": "다들 내가 거기 가는 걸 원치 않아"
+  },
+  {
+    "key": "K16975",
+    "speaker": "Thought",
+    "scene": "B605_Thoughts",
+    "en": "eat what is fed to them",
+    "ko": "주는 대로 먹는구나"
+  },
+  {
+    "key": "K16976",
+    "speaker": "Thought",
+    "scene": "B605_Thoughts",
+    "en": "can barely look",
+    "ko": "차마 못 보겠어"
+  },
+  {
+    "key": "K16977",
+    "speaker": "Thought",
+    "scene": "B605_Thoughts",
+    "en": "neither them nor me",
+    "ko": "그들도, 나도"
+  },
+  {
+    "key": "K16978",
+    "speaker": "Thought",
+    "scene": "B605_Thoughts",
+    "en": "but it's the only right thing to do",
+    "ko": "그래도 그게 유일하게 옳은 일이야"
+  },
+  {
+    "key": "K16979",
+    "speaker": "Thought",
+    "scene": "B605_Thoughts",
+    "en": "William's first henchman and instructor",
+    "ko": "윌리엄의 첫째가는 심복이자 스승"
+  },
+  {
+    "key": "K16980",
+    "speaker": "Thought",
+    "scene": "B605_Thoughts",
+    "en": "he too has grown old",
+    "ko": "그도 늙었구나"
+  },
+  {
+    "key": "K16981",
+    "speaker": "Thought",
+    "scene": "B605_Thoughts",
+    "en": "should keep my distance",
+    "ko": "거리를 둬야겠어"
+  },
+  {
+    "key": "K16982",
+    "speaker": "Thought",
+    "scene": "B605_Thoughts",
+    "en": "he might recognise me",
+    "ko": "날 알아볼지도 몰라"
+  },
+  {
+    "key": "K16983",
+    "speaker": "Thought",
+    "scene": "B605_Thoughts",
+    "en": "even more tired than last time",
+    "ko": "지난번보다 더 지쳐 보여"
+  },
+  {
+    "key": "K16984",
+    "speaker": "",
+    "scene": "B605_williamsmen",
+    "en": "Talk to William's men.",
+    "ko": "윌리엄의 부하들과 이야기한다."
+  },
+  {
+    "key": "K16985",
+    "speaker": "",
+    "scene": "B605_winwalter",
+    "en": "Win Walter's support.",
+    "ko": "월터의 지지를 얻는다."
+  },
+  {
+    "key": "K16986",
+    "speaker": "Henry",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "Do you have a witness?",
+    "ko": "증인이 있소?"
+  },
+  {
+    "key": "K16987",
+    "speaker": "Aliena",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "Father Remigius. Prior of Shiring.",
+    "ko": "레미기우스 신부님입니다. 샤이어링의 수도원장이시죠."
+  },
+  {
+    "key": "K16988",
+    "speaker": "Waleran",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "Where is Timothy?",
+    "ko": "티머시는 어디 있지?"
+  },
+  {
+    "key": "K16989",
+    "speaker": "Remigius",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "What they told you is true.",
+    "ko": "그분들 말씀은 사실입니다."
+  },
+  {
+    "key": "K16990",
+    "speaker": "Remigius",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "Bishop Waleran wanted the jongleur Jack Shareburg dead.",
+    "ko": "월러런 주교는 유랑 예인 잭 셰어버그가 죽기를 바랐습니다."
+  },
+  {
+    "key": "K16991",
+    "speaker": "Remigius",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "He ordered our Prior James to frame him. And so he did.",
+    "ko": "그래서 제임스 수도원장님께 그를 모함하라 명했고, 수도원장님은 그대로 따랐습니다."
+  },
+  {
+    "key": "K16992",
+    "speaker": "Waleran",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "This is a lie.",
+    "ko": "거짓말이오."
+  },
+  {
+    "key": "K16993",
+    "speaker": "Remigius",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "James lost his mind because of what he did for you!",
+    "ko": "제임스 수도원장님은 당신을 위해 한 짓 때문에 정신을 놓으셨습니다!"
+  },
+  {
+    "key": "K16994",
+    "speaker": "Remigius",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "He was about to tell everyone the truth.",
+    "ko": "모두에게 진실을 털어놓으려던 참이었죠."
+  },
+  {
+    "key": "K16995",
+    "speaker": "Remigius",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "And then you ordered me to kill him!",
+    "ko": "그러자 당신은 저더러 그분을 죽이라고 했습니다!"
+  },
+  {
+    "key": "K16996",
+    "speaker": "Waleran",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "Nonsense!",
+    "ko": "헛소리!"
+  },
+  {
+    "key": "K16997",
+    "speaker": "Aliena",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "Let him speak.",
+    "ko": "말하게 두십시오."
+  },
+  {
+    "key": "K16998",
+    "speaker": "Remigius",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "I couldn't do it. I hid him. But he died in the fire.",
+    "ko": "차마 그럴 수 없었습니다. 그분을 숨겼죠. 하지만 화재로 돌아가셨습니다."
+  },
+  {
+    "key": "K16999",
+    "speaker": "Remigius",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "Jack saw him. It was him.",
+    "ko": "잭이 그분을 봤습니다. 그분이 맞았습니다."
+  },
+  {
+    "key": "K17000",
+    "speaker": "Remigius",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "I found the bones after the fire. And I buried them.",
+    "ko": "화재 뒤에 유골을 찾아 묻어 드렸습니다."
+  },
+  {
+    "key": "K17001",
+    "speaker": "Waleran",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "You should put an end to this, Henry.",
+    "ko": "이쯤에서 끝내시오, 헨리."
+  },
+  {
+    "key": "K17002",
+    "speaker": "Waleran",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "You really should.",
+    "ko": "정말 그래야 할 거요."
+  },
+  {
+    "key": "K17003",
+    "speaker": "Henry",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "Why would I?",
+    "ko": "내가 왜 그래야 하오?"
+  },
+  {
+    "key": "K17004",
+    "speaker": "Waleran",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "You should stop this for your own sake! You knew about all this!",
+    "ko": "당신 자신을 위해서라도 멈추시오! 당신도 다 알고 있었잖소!"
+  },
+  {
+    "key": "K17005",
+    "speaker": "Henry",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "Why would I care if that jongleur lived or died?",
+    "ko": "그 유랑 예인이 살든 죽든 내가 왜 신경 쓰겠소?"
+  },
+  {
+    "key": "K17006",
+    "speaker": "Waleran",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "Your brother cared.",
+    "ko": "당신 형님은 신경 썼소."
+  },
+  {
+    "key": "K17007",
+    "speaker": "Waleran",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "The jongleur survived the sinking of the White Ship!",
+    "ko": "그 유랑 예인은 화이트십호 침몰에서 살아남았소!"
+  },
+  {
+    "key": "K17008",
+    "speaker": "Waleran",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "He saw how your brother's men killed the king's family, so that he could take the throne!",
+    "ko": "당신 형님이 왕좌를 차지하도록 그 부하들이 왕의 가족을 죽이는 걸 봤단 말이오!"
+  },
+  {
+    "key": "K17009",
+    "speaker": "Henry",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "This is preposterous!",
+    "ko": "터무니없는 소리!"
+  },
+  {
+    "key": "K17010",
+    "speaker": "Waleran",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "Bishop Henry and King Stephen ordered us to kill the man!",
+    "ko": "헨리 주교와 스티븐 왕이 우리에게 그자를 죽이라고 명했소!"
+  },
+  {
+    "key": "K17011",
+    "speaker": "Waleran",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "You want the truth? That's the truth.",
+    "ko": "진실을 원하시오? 그게 진실이오."
+  },
+  {
+    "key": "K17012",
+    "speaker": "Waleran",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "Right there!",
+    "ko": "바로 저기!"
+  },
+  {
+    "key": "K17013",
+    "speaker": "Regan",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "It is not!",
+    "ko": "아니오!"
+  },
+  {
+    "key": "K17014",
+    "speaker": "Regan",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "Waleran is a liar!",
+    "ko": "월러런은 거짓말쟁이요!"
+  },
+  {
+    "key": "K17015",
+    "speaker": "Henry",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "Regan Hamleigh.",
+    "ko": "리건 햄리."
+  },
+  {
+    "key": "K17016",
+    "speaker": "B606citizen1",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "Who is she?",
+    "ko": "저 여자는 누구지?"
+  },
+  {
+    "key": "K17017",
+    "speaker": "B606citizen3",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "It's Regan Hamleigh.",
+    "ko": "리건 햄리야."
+  },
+  {
+    "key": "K17018",
+    "speaker": "B606citizen4",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "Is Waleran speaking the truth?",
+    "ko": "월러런 말이 사실일까?"
+  },
+  {
+    "key": "K17019",
+    "speaker": "Current character",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "(murmur)",
+    "ko": "(웅성거린다)"
+  },
+  {
+    "key": "K17020",
+    "speaker": "Current character",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "It's the earl's mother...",
+    "ko": "백작의 어머니야..."
+  },
+  {
+    "key": "K17021",
+    "speaker": "Regan",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "I have waited long enough for this day.",
+    "ko": "이날을 오래도 기다렸소."
+  },
+  {
+    "key": "K17022",
+    "speaker": "Regan",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "It is time I raise my voice.",
+    "ko": "이제 내가 목소리를 낼 때요."
+  },
+  {
+    "key": "K17023",
+    "speaker": "Regan",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "The woman, Ellen—",
+    "ko": "그 여자, 엘런은—"
+  },
+  {
+    "key": "K17024",
+    "speaker": "Regan",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "She spoke the truth.",
+    "ko": "진실을 말했소."
+  },
+  {
+    "key": "K17025",
+    "speaker": "Regan",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "Three men were responsible for the death of the jongleur.",
+    "ko": "그 유랑 예인의 죽음에는 세 사람이 책임이 있소."
+  },
+  {
+    "key": "K17026",
+    "speaker": "Regan",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "James, the prior of Kingsbridge.",
+    "ko": "킹스브리지의 수도원장 제임스."
+  },
+  {
+    "key": "K17027",
+    "speaker": "Regan",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "The sheriff, my husband, Percy Hamleigh.",
+    "ko": "주 장관이자 내 남편, 퍼시 햄리."
+  },
+  {
+    "key": "K17028",
+    "speaker": "Regan",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "But it was Waleran who was behind it.",
+    "ko": "하지만 그 뒤에 있던 건 월러런이었소."
+  },
+  {
+    "key": "K17029",
+    "speaker": "Regan",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "And only Waleran.",
+    "ko": "오직 월러런뿐이오."
+  },
+  {
+    "key": "K17030",
+    "speaker": "Regan",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "He had heard rumours.",
+    "ko": "그는 소문을 들었소."
+  },
+  {
+    "key": "K17031",
+    "speaker": "Regan",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "About the White Ship.",
+    "ko": "화이트십호에 관한."
+  },
+  {
+    "key": "K17032",
+    "speaker": "Regan",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "About our king.",
+    "ko": "우리 왕에 관한."
+  },
+  {
+    "key": "K17033",
+    "speaker": "Regan",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "He had hoped to win the king's favour...",
+    "ko": "왕의 총애를 얻고 싶어 했지..."
+  },
+  {
+    "key": "K17034",
+    "speaker": "Regan",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "By hanging an innocent man.",
+    "ko": "죄 없는 사람을 목매달아서."
+  },
+  {
+    "key": "K17035",
+    "speaker": "Waleran",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "But it was not just me. They all knew!",
+    "ko": "하지만 나 혼자가 아니었소. 다들 알고 있었단 말이오!"
+  },
+  {
+    "key": "K17036",
+    "speaker": "Henry",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "Take him away!",
+    "ko": "끌고 가라!"
+  },
+  {
+    "key": "K17037",
+    "speaker": "Ellen",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "This is for taking my husband's life.",
+    "ko": "이건 내 남편의 목숨을 앗아 간 대가야."
+  },
+  {
+    "key": "K17038",
+    "speaker": "B606citizen1",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "It was Waleran.",
+    "ko": "월러런이었어."
+  },
+  {
+    "key": "K17039",
+    "speaker": "B606citizen2",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "The witch was right.",
+    "ko": "마녀 말이 맞았네."
+  },
+  {
+    "key": "K17040",
+    "speaker": "B606citizen3",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "She is not a witch.",
+    "ko": "저 여자는 마녀가 아니야."
+  },
+  {
+    "key": "K17041",
+    "speaker": "B606citizen4",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "It's over.",
+    "ko": "끝났어."
+  },
+  {
+    "key": "K17042",
+    "speaker": "Current character",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "I heard many died when the ship went down...",
+    "ko": "배가 가라앉았을 때 많이 죽었다던데..."
+  },
+  {
+    "key": "K17043",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "We did it! It is over!",
+    "ko": "해냈어요! 끝났어요!"
+  },
+  {
+    "key": "K17044",
+    "speaker": "Jack",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "Yes, it is over.",
+    "ko": "그래, 끝났어."
+  },
+  {
+    "key": "K17045",
+    "speaker": "Henry",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "Thank you, Lady Hamleigh.",
+    "ko": "고맙소, 햄리 부인."
+  },
+  {
+    "key": "K17046",
+    "speaker": "Regan",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "This monk must learn his lesson.",
+    "ko": "이 수도사도 교훈을 얻어야 하오."
+  },
+  {
+    "key": "K17047",
+    "speaker": "Henry",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "The pope would agree.",
+    "ko": "교황께서도 동의하실 거요."
+  },
+  {
+    "key": "K17048",
+    "speaker": "Henry",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "This trial is not over.",
+    "ko": "이 재판은 아직 끝나지 않았소."
+  },
+  {
+    "key": "K17049",
+    "speaker": "Henry",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "Philip has admitted to heresy.",
+    "ko": "필립은 이단임을 인정했소."
+  },
+  {
+    "key": "K17050",
+    "speaker": "Henry",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "He challenged the teachings and the authority of the church.",
+    "ko": "그는 교회의 가르침과 권위에 도전했소."
+  },
+  {
+    "key": "K17051",
+    "speaker": "Henry",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "Philip pleaded not guilty.",
+    "ko": "필립은 무죄를 주장했소."
+  },
+  {
+    "key": "K17052",
+    "speaker": "Henry",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "But he challenged the teachings and the authority of the church.",
+    "ko": "하지만 그는 교회의 가르침과 권위에 도전했소."
+  },
+  {
+    "key": "K17053",
+    "speaker": "Henry",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "The ordeal of fire will take place!",
+    "ko": "불의 시련을 치르게 하겠소!"
+  },
+  {
+    "key": "K17054",
+    "speaker": "B606citizen1",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "They are going to burn him.",
+    "ko": "저 사람을 불태우려나 봐."
+  },
+  {
+    "key": "K17055",
+    "speaker": "B606citizen2",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "(loud murmuring)",
+    "ko": "(크게 웅성거린다)"
+  },
+  {
+    "key": "K17056",
+    "speaker": "B606citizen4",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "The ordeal of fire. Give him what he deserves.",
+    "ko": "불의 시련이라. 받아야 할 벌을 받게 해."
+  },
+  {
+    "key": "K17057",
+    "speaker": "Current character",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "He will go to hell.",
+    "ko": "지옥에 떨어질 거야."
+  },
+  {
+    "key": "K17058",
+    "speaker": "Henry",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "To show that the church is not above God—",
+    "ko": "교회가 하느님 위에 있지 않음을 보이기 위해—"
+  },
+  {
+    "key": "K17059",
+    "speaker": "Henry",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "To show that my brother, the king of the English, is not above God—",
+    "ko": "내 형님, 잉글랜드인의 왕도 하느님 위에 있지 않음을 보이기 위해—"
+  },
+  {
+    "key": "K17060",
+    "speaker": "Henry",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "Not we but God shall judge this man.",
+    "ko": "우리가 아니라 하느님께서 이 사람을 심판하실 것이오."
+  },
+  {
+    "key": "K17061",
+    "speaker": "Jack",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "This is madness!",
+    "ko": "미친 짓이야!"
+  },
+  {
+    "key": "K17062",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "No, they can't do this.",
+    "ko": "안 돼, 이럴 순 없어."
+  },
+  {
+    "key": "K17063",
+    "speaker": "Philip",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "(prays)",
+    "ko": "(기도한다)"
+  },
+  {
+    "key": "K17064",
+    "speaker": "Aliena",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "You cannot do this!",
+    "ko": "이러시면 안 됩니다!"
+  },
+  {
+    "key": "K17065",
+    "speaker": "Henry",
+    "scene": "B606_0041_Bishops_Cathedral",
+    "en": "This is now a matter of the church, Lady Aliena.",
+    "ko": "이제 이건 교회의 일이오, 알리에나 아가씨."
+  }
+]

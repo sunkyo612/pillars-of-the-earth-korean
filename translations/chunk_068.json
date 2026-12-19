@@ -1,0 +1,1626 @@
+[
+  {
+    "key": "K14549",
+    "speaker": "Choice",
+    "scene": "B503_D2",
+    "en": "”Have you seen his father?”",
+    "ko": "“이 아이 아버지를 보셨나요?”"
+  },
+  {
+    "key": "K14550",
+    "speaker": "Choice",
+    "scene": "B503_D2",
+    "en": "”Can you give us food?”",
+    "ko": "“먹을 것 좀 주실 수 있나요?”"
+  },
+  {
+    "key": "K14551",
+    "speaker": "Choice",
+    "scene": "B503_D2",
+    "en": "”I haven't given him a name yet.”",
+    "ko": "“아직 이름을 지어 주지 않았어요.”"
+  },
+  {
+    "key": "K14552",
+    "speaker": "Choice",
+    "scene": "B503_D2",
+    "en": "”He's a mason.”",
+    "ko": "“석공이에요.”"
+  },
+  {
+    "key": "K14553",
+    "speaker": "Choice",
+    "scene": "B503_D2",
+    "en": "”He's a jongleur.”",
+    "ko": "“유랑 예인이에요.”"
+  },
+  {
+    "key": "K14554",
+    "speaker": "Choice",
+    "scene": "B503_D2",
+    "en": "”He's a simple traveller.”",
+    "ko": "“그냥 평범한 여행자예요.”"
+  },
+  {
+    "key": "K14555",
+    "speaker": "Choice",
+    "scene": "B503_D2",
+    "en": "”He went to Toledo?”",
+    "ko": "“톨레도로 갔다고요?”"
+  },
+  {
+    "key": "K14556",
+    "speaker": "Choice",
+    "scene": "B503_D2",
+    "en": "”Are you certain you've seen my Jack?”",
+    "ko": "“정말 제 잭을 보신 게 맞나요?”"
+  },
+  {
+    "key": "K14557",
+    "speaker": "Choice",
+    "scene": "B503_D2",
+    "en": "”So, he is not here?”",
+    "ko": "“그럼 여기 없다는 건가요?”"
+  },
+  {
+    "key": "K14558",
+    "speaker": "Choice",
+    "scene": "B503_D2",
+    "en": "(Point at something)",
+    "ko": "(무언가를 가리키기)"
+  },
+  {
+    "key": "K14559",
+    "speaker": "Choice",
+    "scene": "B503_D2",
+    "en": "”Is there a guest who could translate?”",
+    "ko": "“통역해 줄 손님이 있나요?”"
+  },
+  {
+    "key": "K14560",
+    "speaker": "Choice",
+    "scene": "B503_D2",
+    "en": "”I don't understand you...”",
+    "ko": "“무슨 말씀인지 모르겠어요...”"
+  },
+  {
+    "key": "K14561",
+    "speaker": "Inkeep",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Oh, que cousiña. Éche rubio.",
+    "ko": "Oh, que cousiña. Éche rubio."
+  },
+  {
+    "key": "K14562",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Si, redhead.",
+    "ko": "Si, 빨간 머리예요."
+  },
+  {
+    "key": "K14563",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "She's seen enough of him.",
+    "ko": "이제 충분히 봤을 텐데."
+  },
+  {
+    "key": "K14564",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "I am looking for a man who likes to read a lot.",
+    "ko": "책 읽는 걸 무척 좋아하는 남자를 찾고 있어요."
+  },
+  {
+    "key": "K14565",
+    "speaker": "Inkeep",
+    "scene": "B503_D02_Innkeeper",
+    "en": "E logo andas sempre cun libro enriba?",
+    "ko": "E logo andas sempre cun libro enriba?"
+  },
+  {
+    "key": "K14566",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Have you seen anyone like that?",
+    "ko": "그런 사람 보신 적 있나요?"
+  },
+  {
+    "key": "K14567",
+    "speaker": "Inkeep",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Pero, por que levas un libro enriba? Vaste escangallar co peso!",
+    "ko": "Pero, por que levas un libro enriba? Vaste escangallar co peso!"
+  },
+  {
+    "key": "K14568",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Hm. She doesn't even understand that I am looking for a person yet.",
+    "ko": "음. 내가 사람을 찾고 있다는 것조차 아직 못 알아듣네."
+  },
+  {
+    "key": "K14569",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "The man I am looking for loves to read.",
+    "ko": "제가 찾는 사람은 책 읽기를 아주 좋아해요."
+  },
+  {
+    "key": "K14570",
+    "speaker": "Inkeep",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Anda, isto éche do masón?",
+    "ko": "Anda, isto éche do masón?"
+  },
+  {
+    "key": "K14571",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Si! It's his!",
+    "ko": "Si! 그 사람 거예요!"
+  },
+  {
+    "key": "K14572",
+    "speaker": "Inkeep",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Isto pertence ao teu amigo?",
+    "ko": "Isto pertence ao teu amigo?"
+  },
+  {
+    "key": "K14573",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Si! It's his! This is my amigo's!",
+    "ko": "Si! 그 사람 거예요! 내 amigo 거예요!"
+  },
+  {
+    "key": "K14574",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "He's a mason. He likes to build things.",
+    "ko": "석공이에요. 무언가 짓는 걸 좋아해요."
+  },
+  {
+    "key": "K14575",
+    "speaker": "Inkeep",
+    "scene": "B503_D02_Innkeeper",
+    "en": "”Bilthings”?",
+    "ko": "“Bilthings”?"
+  },
+  {
+    "key": "K14576",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Hm, how do I tell her what I mean?",
+    "ko": "음, 내 뜻을 어떻게 전하지?"
+  },
+  {
+    "key": "K14577",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "She knows that Jack likes to read.",
+    "ko": "잭이 책 읽는 걸 좋아한다는 건 알았어."
+  },
+  {
+    "key": "K14578",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Now I need to somehow tell her that he is a mason.",
+    "ko": "이제 어떻게든 잭이 석공이라는 걸 알려 줘야 해."
+  },
+  {
+    "key": "K14579",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Buenos días. Do you understand me?",
+    "ko": "Buenos días. 제 말 알아들으시겠어요?"
+  },
+  {
+    "key": "K14580",
+    "speaker": "Inkeep",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Síntocho ben, pero non temos camas dispoñibles.",
+    "ko": "Síntocho ben, pero non temos camas dispoñibles."
+  },
+  {
+    "key": "K14581",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Um, no, I don't need a room.",
+    "ko": "음, 아니요, 방이 필요한 게 아니에요."
+  },
+  {
+    "key": "K14582",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "I was told a friend of mine stayed here some time ago.",
+    "ko": "얼마 전에 제 친구가 여기 머물렀다고 들었어요."
+  },
+  {
+    "key": "K14583",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "A red-haired Englishman called Jack. Do you remember him?",
+    "ko": "잭이라는 빨간 머리 잉글랜드 사람이에요. 기억나시나요?"
+  },
+  {
+    "key": "K14584",
+    "speaker": "Inkeep",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Eu só che falo en galego, miña rula.",
+    "ko": "Eu só che falo en galego, miña rula."
+  },
+  {
+    "key": "K14585",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Français? English?",
+    "ko": "Français? English?"
+  },
+  {
+    "key": "K14586",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Have you seen a man called Jack Jackson?",
+    "ko": "잭 잭슨이라는 남자를 보신 적 있나요?"
+  },
+  {
+    "key": "K14587",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Jack? He's a mason.",
+    "ko": "잭이요? 석공이에요."
+  },
+  {
+    "key": "K14588",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Yes, have you seen him?",
+    "ko": "네, 그 사람을 보셨나요?"
+  },
+  {
+    "key": "K14589",
+    "speaker": "Inkeep",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Pásanche por aquí centos de peregrinos, e cada un éche de seu pai.",
+    "ko": "Pásanche por aquí centos de peregrinos, e cada un éche de seu pai."
+  },
+  {
+    "key": "K14590",
+    "speaker": "Inkeep",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Vas ter que ser algo máis específica.",
+    "ko": "Vas ter que ser algo máis específica."
+  },
+  {
+    "key": "K14591",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "I don't understand...",
+    "ko": "무슨 말씀인지 모르겠어요..."
+  },
+  {
+    "key": "K14592",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Have you seen a man called Jack Builder?",
+    "ko": "잭 빌더라는 남자를 보신 적 있나요?"
+  },
+  {
+    "key": "K14593",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "I was told that Jack stayed here.",
+    "ko": "잭이 여기 머물렀다고 들었는데."
+  },
+  {
+    "key": "K14594",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "But how can I make myself understood?",
+    "ko": "하지만 어떻게 내 말을 이해시키지?"
+  },
+  {
+    "key": "K14595",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "They told me to look for him in Toledo.",
+    "ko": "톨레도에서 찾아보라고 했지."
+  },
+  {
+    "key": "K14596",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Oh, I am so tired of travelling.",
+    "ko": "아, 여행하는 것도 이제 너무 지쳤어."
+  },
+  {
+    "key": "K14597",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Have you seen his father? Padre del niño?",
+    "ko": "이 아이 아버지를 보셨나요? Padre del niño?"
+  },
+  {
+    "key": "K14598",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Jack Jackson?",
+    "ko": "잭 잭슨이요?"
+  },
+  {
+    "key": "K14599",
+    "speaker": "Inkeep",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Ven sendo un peregrino?",
+    "ko": "Ven sendo un peregrino?"
+  },
+  {
+    "key": "K14600",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Jack Builder?",
+    "ko": "잭 빌더요?"
+  },
+  {
+    "key": "K14601",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Can you give us food? Comida?",
+    "ko": "먹을 것 좀 주실 수 있나요? Comida?"
+  },
+  {
+    "key": "K14602",
+    "speaker": "Inkeep",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Se queres xantar, terás que pagar.",
+    "ko": "Se queres xantar, terás que pagar."
+  },
+  {
+    "key": "K14603",
+    "speaker": "Inkeep",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Síntocho, pero non es a única muller cun fillo que vén por aquí pedindo comida.",
+    "ko": "Síntocho, pero non es a única muller cun fillo que vén por aquí pedindo comida."
+  },
+  {
+    "key": "K14604",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "I haven't given him a name yet.",
+    "ko": "아직 이름을 지어 주지 않았어요."
+  },
+  {
+    "key": "K14605",
+    "speaker": "Inkeep",
+    "scene": "B503_D02_Innkeeper",
+    "en": "E logo, como dis que se chama?",
+    "ko": "E logo, como dis que se chama?"
+  },
+  {
+    "key": "K14606",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "I want his father to have a say in it too.",
+    "ko": "아이 아버지 의견도 듣고 싶어서요."
+  },
+  {
+    "key": "K14607",
+    "speaker": "Inkeep",
+    "scene": "B503_D02_Innkeeper",
+    "en": "O seu pai ten que estar moi orgulhoso?",
+    "ko": "O seu pai ten que estar moi orgulhoso?"
+  },
+  {
+    "key": "K14608",
+    "speaker": "Inkeep",
+    "scene": "B503_D02_Innkeeper",
+    "en": "E un peregrino?",
+    "ko": "E un peregrino?"
+  },
+  {
+    "key": "K14609",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Oh, non. Non.",
+    "ko": "아, non. Non."
+  },
+  {
+    "key": "K14610",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "He's not a pilgrim.",
+    "ko": "순례자가 아니에요."
+  },
+  {
+    "key": "K14611",
+    "speaker": "Inkeep",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Entón quen vén sendo?",
+    "ko": "Entón quen vén sendo?"
+  },
+  {
+    "key": "K14612",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "He's a mason.",
+    "ko": "석공이에요."
+  },
+  {
+    "key": "K14613",
+    "speaker": "Inkeep",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Mal raio me parta se entendo o que me estás a contar.",
+    "ko": "Mal raio me parta se entendo o que me estás a contar."
+  },
+  {
+    "key": "K14614",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "He's a jongleur. A storyteller.",
+    "ko": "유랑 예인이에요. 이야기꾼이죠."
+  },
+  {
+    "key": "K14615",
+    "speaker": "Inkeep",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Na miña hospedaría non vai quedar jonglar algún.",
+    "ko": "Na miña hospedaría non vai quedar jonglar algún."
+  },
+  {
+    "key": "K14616",
+    "speaker": "Inkeep",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Xa temos jonglares dabondo por aquí. Téñenme ata o curuto.",
+    "ko": "Xa temos jonglares dabondo por aquí. Téñenme ata o curuto."
+  },
+  {
+    "key": "K14617",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "You don't seem to like jongleurs, do you?",
+    "ko": "유랑 예인을 별로 안 좋아하시나 보네요?"
+  },
+  {
+    "key": "K14618",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "He's just a simple traveller like anyone else.",
+    "ko": "그냥 다른 사람들처럼 평범한 여행자예요."
+  },
+  {
+    "key": "K14619",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "I bet that doesn't help much.",
+    "ko": "별로 도움이 안 되겠지."
+  },
+  {
+    "key": "K14620",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Is there someone inside who might be able to translate for us?",
+    "ko": "안에 우리 말을 통역해 줄 사람이 있을까요?"
+  },
+  {
+    "key": "K14621",
+    "speaker": "Inkeep",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Nena, que te merque quen te entenda.",
+    "ko": "Nena, que te merque quen te entenda."
+  },
+  {
+    "key": "K14622",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "A translator, a guest?",
+    "ko": "통역사나 손님 중에요?"
+  },
+  {
+    "key": "K14623",
+    "speaker": "Inkeep",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Agora mesmo, estanche todos a durmir.",
+    "ko": "Agora mesmo, estanche todos a durmir."
+  },
+  {
+    "key": "K14624",
+    "speaker": "Inkeep",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Case che diría que volvas mañá pola mañá.",
+    "ko": "Case che diría que volvas mañá pola mañá."
+  },
+  {
+    "key": "K14625",
+    "speaker": "Choice",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Oín falar dun masón que disque se dedica a traducir libros en Toledo.",
+    "ko": "Oín falar dun masón que disque se dedica a traducir libros en Toledo."
+  },
+  {
+    "key": "K14626",
+    "speaker": "Inkeep",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Polo visto, di que se chama Jack.",
+    "ko": "Polo visto, di que se chama Jack."
+  },
+  {
+    "key": "K14627",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Yes, Jack. Have YOU seen him?",
+    "ko": "네, 잭이에요. 직접 보셨나요?"
+  },
+  {
+    "key": "K14628",
+    "speaker": "Stock Pilgrim Front",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Non sei cal será o seu apelido, pero ben é certo que non che hai moitos masóns rubios aos que lles guste ler.",
+    "ko": "Non sei cal será o seu apelido, pero ben é certo que non che hai moitos masóns rubios aos que lles guste ler."
+  },
+  {
+    "key": "K14629",
+    "speaker": "Stock Pilgrim Front",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Se tan desesperada está, por que non vai a Toledo a comprobalo por si mesma?",
+    "ko": "Se tan desesperada está, por que non vai a Toledo a comprobalo por si mesma?"
+  },
+  {
+    "key": "K14630",
+    "speaker": "Inkeep",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Entón, marchou para Toledo?",
+    "ko": "Entón, marchou para Toledo?"
+  },
+  {
+    "key": "K14631",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "He went to Toledo?",
+    "ko": "톨레도로 갔다고요?"
+  },
+  {
+    "key": "K14632",
+    "speaker": "Stock Pilgrim Front",
+    "scene": "B503_D02_Innkeeper",
+    "en": "A Toledo marchou, si.",
+    "ko": "A Toledo marchou, si."
+  },
+  {
+    "key": "K14633",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Are you certain you've seen my Jack?",
+    "ko": "정말 제 잭을 보신 게 맞나요?"
+  },
+  {
+    "key": "K14634",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "So, he is not here?",
+    "ko": "그럼 여기 없다는 건가요?"
+  },
+  {
+    "key": "K14635",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "I don't understand you...",
+    "ko": "무슨 말씀인지 모르겠어요..."
+  },
+  {
+    "key": "K14636",
+    "speaker": "Inkeep",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Di que o teu Jack podería estar en Toledo.",
+    "ko": "Di que o teu Jack podería estar en Toledo."
+  },
+  {
+    "key": "K14637",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "All right. So, I will go to Toledo then.",
+    "ko": "알겠어요. 그럼 톨레도로 가 볼게요."
+  },
+  {
+    "key": "K14638",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "Graciñas.",
+    "ko": "Graciñas."
+  },
+  {
+    "key": "K14639",
+    "speaker": "Aliena",
+    "scene": "B503_D02_Innkeeper",
+    "en": "I just pray that I understood you correctly.",
+    "ko": "부디 제대로 알아들은 거기만 바랄 뿐이에요."
+  },
+  {
+    "key": "K14640",
+    "speaker": "Choice",
+    "scene": "B503_D4",
+    "en": "”I was asked to wait here.”",
+    "ko": "“여기서 기다리라고 하셔서요.”"
+  },
+  {
+    "key": "K14641",
+    "speaker": "Choice",
+    "scene": "B503_D4",
+    "en": "”Maybe he took a different name.”",
+    "ko": "“다른 이름을 쓰고 있을지도 몰라요.”"
+  },
+  {
+    "key": "K14642",
+    "speaker": "Choice",
+    "scene": "B503_D4",
+    "en": "”I found his slingshot.”",
+    "ko": "“그 사람의 새총을 찾았어요.”"
+  },
+  {
+    "key": "K14643",
+    "speaker": "Choice",
+    "scene": "B503_D4",
+    "en": "”I am here because I love him.”",
+    "ko": "“그 사람을 사랑해서 왔어요.”"
+  },
+  {
+    "key": "K14644",
+    "speaker": "Choice",
+    "scene": "B503_D4",
+    "en": "”I won't take him away from you.”",
+    "ko": "“당신에게서 그 사람을 빼앗지 않을게요.”"
+  },
+  {
+    "key": "K14645",
+    "speaker": "Choice",
+    "scene": "B503_D4",
+    "en": "”You're talking about him as if he were gone.”",
+    "ko": "“마치 그 사람이 떠난 것처럼 말씀하시네요.”"
+  },
+  {
+    "key": "K14646",
+    "speaker": "Choice",
+    "scene": "B503_D4",
+    "en": "”He always had his head in the clouds.”",
+    "ko": "“그 사람은 늘 뜬구름을 잡곤 했죠.”"
+  },
+  {
+    "key": "K14647",
+    "speaker": "Choice",
+    "scene": "B503_D4",
+    "en": "”I had to.”",
+    "ko": "“어쩔 수 없었어요.”"
+  },
+  {
+    "key": "K14648",
+    "speaker": "Choice",
+    "scene": "B503_D4",
+    "en": "”It was a mistake.”",
+    "ko": "“실수였어요.”"
+  },
+  {
+    "key": "K14649",
+    "speaker": "Choice",
+    "scene": "B503_D4",
+    "en": "”I am sorry for all this.”",
+    "ko": "“이 모든 일에 대해 미안해요.”"
+  },
+  {
+    "key": "K14650",
+    "speaker": "Choice",
+    "scene": "B503_D4",
+    "en": "”Thank you and all the best.”",
+    "ko": "“고마워요, 부디 평안하세요.”"
+  },
+  {
+    "key": "K14651",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "Oh, there you are!",
+    "ko": "아, 여기 계셨군요!"
+  },
+  {
+    "key": "K14652",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "May I ask who let you stroll around our house?",
+    "ko": "누구 허락을 받고 우리 집을 돌아다니시는 건지 여쭤봐도 될까요?"
+  },
+  {
+    "key": "K14653",
+    "speaker": "Aliena",
+    "scene": "B503_D04_Aysha",
+    "en": "I was asked to wait here.",
+    "ko": "여기서 기다리라고 하셔서요."
+  },
+  {
+    "key": "K14654",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "Yes, my servant told me already.",
+    "ko": "네, 하인에게 이미 들었어요."
+  },
+  {
+    "key": "K14655",
+    "speaker": "Aliena",
+    "scene": "B503_D04_Aysha",
+    "en": "I travelled hundreds of miles looking for a man called Jack Jackson.",
+    "ko": "잭 잭슨이라는 남자를 찾아 수백 마일을 여행해 왔어요."
+  },
+  {
+    "key": "K14656",
+    "speaker": "Aliena",
+    "scene": "B503_D04_Aysha",
+    "en": "I travelled hundreds of miles looking for a man called Jack Builder.",
+    "ko": "잭 빌더라는 남자를 찾아 수백 마일을 여행해 왔어요."
+  },
+  {
+    "key": "K14657",
+    "speaker": "Aliena",
+    "scene": "B503_D04_Aysha",
+    "en": "A scholar told me that I would find him here.",
+    "ko": "한 학자가 여기 가면 그를 찾을 수 있을 거라고 했거든요."
+  },
+  {
+    "key": "K14658",
+    "speaker": "Aliena",
+    "scene": "B503_D04_Aysha",
+    "en": "Well, who are you?",
+    "ko": "그런데 당신은 누구신가요?"
+  },
+  {
+    "key": "K14659",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "I am a daughter of this house. I have every right to be here.",
+    "ko": "전 이 집 딸이에요. 여기 있을 권리가 충분하죠."
+  },
+  {
+    "key": "K14660",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "My servant told me there would be a guest.",
+    "ko": "하인이 손님이 오셨다고 전하더군요."
+  },
+  {
+    "key": "K14661",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "My father is not here at the moment, so you will have to make do with me.",
+    "ko": "아버지는 지금 안 계시니 저로 만족하셔야겠어요."
+  },
+  {
+    "key": "K14662",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "Unfortunately I must disappoint you. There is no one called Jack living in this house.",
+    "ko": "유감이지만 실망시켜 드려야겠네요. 이 집에 잭이라는 사람은 살지 않아요."
+  },
+  {
+    "key": "K14663",
+    "speaker": "Aliena",
+    "scene": "B503_D04_Aysha",
+    "en": "Maybe he took a different name, then.",
+    "ko": "그럼 다른 이름을 쓰고 있을지도 모르죠."
+  },
+  {
+    "key": "K14664",
+    "speaker": "Aliena",
+    "scene": "B503_D04_Aysha",
+    "en": "He must be here. I found his slingshot.",
+    "ko": "여기 있는 게 틀림없어요. 그 사람의 새총을 찾았거든요."
+  },
+  {
+    "key": "K14665",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "What? ",
+    "ko": "뭐라고요?"
+  },
+  {
+    "key": "K14666",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "Who allowed you inside my father's archive?",
+    "ko": "누가 아버지 서고에 들어가도 된다고 했죠?"
+  },
+  {
+    "key": "K14667",
+    "speaker": "Aliena",
+    "scene": "B503_D04_Aysha",
+    "en": "I didn't mean to be disrespectful of your hospitality.",
+    "ko": "환대에 무례를 범하려던 건 아니에요."
+  },
+  {
+    "key": "K14668",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "I just hope for your sake that you didn't touch anything.",
+    "ko": "당신을 위해서라도 아무것도 건드리지 않았길 바라요."
+  },
+  {
+    "key": "K14669",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "Every piece in there is precious to my father—even that slingshot.",
+    "ko": "그 안의 물건은 하나하나 다 아버지께 소중한 거예요—그 새총마저도요."
+  },
+  {
+    "key": "K14670",
+    "speaker": "Aliena",
+    "scene": "B503_D04_Aysha",
+    "en": "Please let me talk to him.",
+    "ko": "제발 그 사람과 이야기하게 해 주세요."
+  },
+  {
+    "key": "K14671",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "I'm sorry. But this is not easy—for any of us.",
+    "ko": "미안해요. 하지만 이건 쉽지 않은 일이에요—우리 모두에게요."
+  },
+  {
+    "key": "K14672",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "I think you should know that Jack and I are promised to each other.",
+    "ko": "아셔야 할 것 같네요. 잭과 저는 약혼한 사이예요."
+  },
+  {
+    "key": "K14673",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "Maybe we should go inside.",
+    "ko": "안으로 들어가는 게 좋겠어요."
+  },
+  {
+    "key": "K14674",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "The sun is burning and my mother doesn't need to hear us...",
+    "ko": "햇볕도 뜨겁고 어머니께서 우리 얘기를 들으실 필요는 없으니까요..."
+  },
+  {
+    "key": "K14675",
+    "speaker": "Choice",
+    "scene": "B503_D04_Aysha",
+    "en": "”I need my son to meet his father.”",
+    "ko": "“제 아들이 아버지를 만나야 해요.”"
+  },
+  {
+    "key": "K14676",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "Jack told me about you. You are Aliena.",
+    "ko": "잭에게서 당신 얘기를 들었어요. 알리에나시군요."
+  },
+  {
+    "key": "K14677",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "You're the one who rejected him and married his stepbrother.",
+    "ko": "잭을 거절하고 의붓형과 결혼한 분이시잖아요."
+  },
+  {
+    "key": "K14678",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "And now you want him back...",
+    "ko": "그런데 이제 와서 그를 되찾고 싶다니..."
+  },
+  {
+    "key": "K14679",
+    "speaker": "Aliena",
+    "scene": "B503_D04_Aysha",
+    "en": "I am here because I love him.",
+    "ko": "그 사람을 사랑해서 여기 왔어요."
+  },
+  {
+    "key": "K14680",
+    "speaker": "Aliena",
+    "scene": "B503_D04_Aysha",
+    "en": "I am sorry. I did not know he was engaged to someone else.",
+    "ko": "미안해요. 다른 분과 약혼한 줄은 몰랐어요."
+  },
+  {
+    "key": "K14681",
+    "speaker": "Aliena",
+    "scene": "B503_D04_Aysha",
+    "en": "It is not my intention to cause you two any trouble.",
+    "ko": "두 분 사이에 분란을 일으킬 생각은 없어요."
+  },
+  {
+    "key": "K14682",
+    "speaker": "Aliena",
+    "scene": "B503_D04_Aysha",
+    "en": "I need my son to meet his father.",
+    "ko": "제 아들이 아버지를 만나야 해요."
+  },
+  {
+    "key": "K14683",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "His father?",
+    "ko": "아버지라고요?"
+  },
+  {
+    "key": "K14684",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "The little one is Jack's son?",
+    "ko": "이 작은 아이가 잭의 아들이에요?"
+  },
+  {
+    "key": "K14685",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "He always said that he had come here to find out about his family...",
+    "ko": "잭은 늘 자기 가족에 대해 알아보려고 여기 왔다고 말했죠..."
+  },
+  {
+    "key": "K14686",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "...but instead he found out about everything else. About philosophy, mathematics...",
+    "ko": "...하지만 대신 다른 모든 걸 알아냈어요. 철학이며 수학이며..."
+  },
+  {
+    "key": "K14687",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "When he and my father met, it was love at first sight. They studied together and made great plans.",
+    "ko": "잭과 아버지는 만나자마자 첫눈에 통했어요. 함께 공부하며 원대한 계획을 세웠죠."
+  },
+  {
+    "key": "K14688",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "But in the end Jack would always start talking about his cathedral again. This great church he would build one day.",
+    "ko": "하지만 결국 잭은 언제나 자기 대성당 얘기로 돌아오곤 했어요. 언젠가 지을 그 위대한 성당 말이죠."
+  },
+  {
+    "key": "K14689",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "Rib-vaults and pointed windows... He would ramble about it for hours. And stare up at that ceiling. ",
+    "ko": "리브 궁륭이며 뾰족한 창문이며... 몇 시간이고 주절거리곤 했어요. 저 천장을 올려다보면서요."
+  },
+  {
+    "key": "K14690",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "We three sat here for hours and talked. And then in the evenings it would be just the two of us.",
+    "ko": "우리 셋이 여기 앉아 몇 시간씩 이야기를 나눴어요. 그러다 저녁이면 우리 둘만 남았죠."
+  },
+  {
+    "key": "K14691",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "So many strange ideas about the future—some barely more than silly dreams, others almost in arm's reach.",
+    "ko": "미래에 대한 온갖 기이한 생각들—어떤 건 허황된 꿈에 불과했고, 어떤 건 금방이라도 손에 닿을 듯했죠."
+  },
+  {
+    "key": "K14692",
+    "speaker": "Aliena",
+    "scene": "B503_D04_Aysha",
+    "en": "You're talking about him as if he were gone.",
+    "ko": "마치 그 사람이 떠난 것처럼 말씀하시네요."
+  },
+  {
+    "key": "K14693",
+    "speaker": "Aliena",
+    "scene": "B503_D04_Aysha",
+    "en": "He always had his head in the clouds.",
+    "ko": "그 사람은 늘 뜬구름을 잡곤 했죠."
+  },
+  {
+    "key": "K14694",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "Oh yes.",
+    "ko": "정말 그랬죠."
+  },
+  {
+    "key": "K14695",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "Well, he's not here anymore.",
+    "ko": "글쎄요, 잭은 더 이상 여기 없어요."
+  },
+  {
+    "key": "K14696",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "My father had offered him work as a master builder here in Toledo.",
+    "ko": "아버지께서 여기 톨레도에서 건축 장인으로 일할 자리를 제안하셨어요."
+  },
+  {
+    "key": "K14697",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "He would have been well off and free to spend his evenings under vaults like this—with me as his wife.",
+    "ko": "넉넉하게 살면서 이런 궁륭 천장 아래서 저녁을 보낼 수도 있었을 텐데—저를 아내로 맞이해서요."
+  },
+  {
+    "key": "K14698",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "But in the end he refused.",
+    "ko": "하지만 결국 거절했어요."
+  },
+  {
+    "key": "K14699",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "Tell me, did you really marry his stepbrother?",
+    "ko": "말해 봐요, 정말 잭의 의붓형과 결혼했나요?"
+  },
+  {
+    "key": "K14700",
+    "speaker": "Aliena",
+    "scene": "B503_D04_Aysha",
+    "en": "It was the hardest decision I ever made.",
+    "ko": "제 인생에서 가장 힘든 결정이었어요."
+  },
+  {
+    "key": "K14701",
+    "speaker": "Aliena",
+    "scene": "B503_D04_Aysha",
+    "en": "But it also felt like a sacrifice I had to make to fulfill a promise I made to my father.",
+    "ko": "하지만 아버지께 드린 약속을 지키기 위해 반드시 치러야 할 희생처럼 느껴졌어요."
+  },
+  {
+    "key": "K14702",
+    "speaker": "Aliena",
+    "scene": "B503_D04_Aysha",
+    "en": "It was all for nothing.",
+    "ko": "결국 다 헛수고였지만요."
+  },
+  {
+    "key": "K14703",
+    "speaker": "Aliena",
+    "scene": "B503_D04_Aysha",
+    "en": "It was a mistake. I know that now.",
+    "ko": "실수였어요. 이제는 알아요."
+  },
+  {
+    "key": "K14704",
+    "speaker": "Aliena",
+    "scene": "B503_D04_Aysha",
+    "en": "I did it to fulfill a promise I'd made to my father.",
+    "ko": "아버지께 드린 약속을 지키려고 한 일이었어요."
+  },
+  {
+    "key": "K14705",
+    "speaker": "Aliena",
+    "scene": "B503_D04_Aysha",
+    "en": "I thought I had no choice. I didn't want to hurt him.",
+    "ko": "선택의 여지가 없는 줄 알았어요. 잭에게 상처 주고 싶지 않았어요."
+  },
+  {
+    "key": "K14706",
+    "speaker": "Aliena",
+    "scene": "B503_D04_Aysha",
+    "en": "Believe me.",
+    "ko": "믿어 주세요."
+  },
+  {
+    "key": "K14707",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "I do...",
+    "ko": "믿어요..."
+  },
+  {
+    "key": "K14708",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "You know...",
+    "ko": "있잖아요..."
+  },
+  {
+    "key": "K14709",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "He left me because of you.",
+    "ko": "잭은 당신 때문에 날 떠났어요."
+  },
+  {
+    "key": "K14710",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "Even after all you did to him he couldn't let go.",
+    "ko": "당신이 그에게 그런 짓을 했는데도 끝내 놓지 못하더군요."
+  },
+  {
+    "key": "K14711",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "You can be glad that you ran into me and not my mother. She was enraged when he left.",
+    "ko": "어머니가 아니라 절 마주친 걸 다행으로 여기세요. 잭이 떠났을 때 어머니가 격노하셨거든요."
+  },
+  {
+    "key": "K14712",
+    "speaker": "Aliena",
+    "scene": "B503_D04_Aysha",
+    "en": "He can have that effect on people.",
+    "ko": "그 사람에겐 사람 마음을 흔드는 데가 있죠."
+  },
+  {
+    "key": "K14713",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "But apart from that we made our peace with him.",
+    "ko": "그래도 그 일만 빼면 잭과 좋게 마무리했어요."
+  },
+  {
+    "key": "K14714",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "Father even gave him one of his favourite pieces of his collection as a parting gift.",
+    "ko": "아버지께서는 작별 선물로 아끼시던 수집품 중 하나까지 주셨는걸요."
+  },
+  {
+    "key": "K14715",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "A small wooden statue with stone eyes in exchange for his slingshot.",
+    "ko": "잭의 새총과 맞바꾼 돌 눈이 박힌 작은 목조상이었죠."
+  },
+  {
+    "key": "K14716",
+    "speaker": "Aliena",
+    "scene": "B503_D04_Aysha",
+    "en": "Would you mind telling me where he went?",
+    "ko": "어디로 갔는지 알려 주실 수 있나요?"
+  },
+  {
+    "key": "K14717",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "He went to Paris.",
+    "ko": "파리로 갔어요."
+  },
+  {
+    "key": "K14718",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "To work on the cathedral of Saint-Denis.",
+    "ko": "생드니 대성당 공사에 참여하려고요."
+  },
+  {
+    "key": "K14719",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "He said he never found out about his father, so there was no reason to stay down here anymore.",
+    "ko": "아버지에 대해 끝내 알아내지 못했으니, 더 이상 여기 머물 이유가 없다고 했어요."
+  },
+  {
+    "key": "K14720",
+    "speaker": "Aliena",
+    "scene": "B503_D04_Aysha",
+    "en": "Paris.",
+    "ko": "파리라니."
+  },
+  {
+    "key": "K14721",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "If you find him there, tell him I don't miss him.",
+    "ko": "거기서 잭을 찾거든, 제가 그리워하지 않는다고 전해 주세요."
+  },
+  {
+    "key": "K14722",
+    "speaker": "Aliena",
+    "scene": "B503_D04_Aysha",
+    "en": "I am sorry for all this.",
+    "ko": "이 모든 일에 대해 미안해요."
+  },
+  {
+    "key": "K14723",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "You don't have to be.",
+    "ko": "미안해할 필요 없어요."
+  },
+  {
+    "key": "K14724",
+    "speaker": "Aliena",
+    "scene": "B503_D04_Aysha",
+    "en": "Thank you and all the best to your family.",
+    "ko": "고마워요, 가족분들 모두 평안하시길 빌게요."
+  },
+  {
+    "key": "K14725",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "What's the child's name by the way?",
+    "ko": "그런데 아이 이름이 뭐예요?"
+  },
+  {
+    "key": "K14726",
+    "speaker": "Aliena",
+    "scene": "B503_D04_Aysha",
+    "en": "He has none yet. I wouldn't name him without Jack.",
+    "ko": "아직 없어요. 잭 없이 이름을 짓고 싶지 않아서요."
+  },
+  {
+    "key": "K14727",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "Isn't that a bit silly?",
+    "ko": "좀 어리석은 생각 아닌가요?"
+  },
+  {
+    "key": "K14728",
+    "speaker": "Aliena",
+    "scene": "B503_D04_Aysha",
+    "en": "But he is his son as well as mine.",
+    "ko": "하지만 내 아들이자 그 사람의 아들이기도 한걸요."
+  },
+  {
+    "key": "K14729",
+    "speaker": "Aliena",
+    "scene": "B503_D04_Aysha",
+    "en": "It's his right to have a say in it, too.",
+    "ko": "그 사람에게도 의견을 낼 권리가 있어요."
+  },
+  {
+    "key": "K14730",
+    "speaker": "Aysha",
+    "scene": "B503_D04_Aysha",
+    "en": "Then off to Paris! That baby needs a name.",
+    "ko": "그럼 어서 파리로 가세요! 저 아기에게 이름이 필요하잖아요."
+  },
+  {
+    "key": "K14731",
+    "speaker": "Aliena",
+    "scene": "B503_D04_Aysha",
+    "en": "He will get one. Thank you.",
+    "ko": "곧 생기겠죠. 고마워요."
+  },
+  {
+    "key": "K14732",
+    "speaker": "Choice",
+    "scene": "B503_D5",
+    "en": "(Apologise to the pilgrims)",
+    "ko": "(순례자들에게 사과하기)"
+  },
+  {
+    "key": "K14733",
+    "speaker": "Choice",
+    "scene": "B503_D5",
+    "en": "(Keep talking to the pilgrims)",
+    "ko": "(순례자들에게 계속 말 걸기)"
+  },
+  {
+    "key": "K14734",
+    "speaker": "Choice",
+    "scene": "B503_D5",
+    "en": "(Go for a walk)",
+    "ko": "(산책하러 나가기)"
+  },
+  {
+    "key": "K14735",
+    "speaker": "Choice",
+    "scene": "B503_D5",
+    "en": "(Rock the baby)",
+    "ko": "(아기를 흔들어 달래기)"
+  },
+  {
+    "key": "K14736",
+    "speaker": "Choice",
+    "scene": "B503_D5",
+    "en": "(Hum a song)",
+    "ko": "(노래 흥얼거리기)"
+  },
+  {
+    "key": "K14737",
+    "speaker": "NPC",
+    "scene": "B503_D05_Camp",
+    "en": "(hums the lark song)",
+    "ko": "(종달새 노래를 흥얼거린다)"
+  },
+  {
+    "key": "K14738",
+    "speaker": "Aliena",
+    "scene": "B503_D05_Camp",
+    "en": "I am sorry. ",
+    "ko": "죄송해요."
+  },
+  {
+    "key": "K14739",
+    "speaker": "Aliena",
+    "scene": "B503_D05_Camp",
+    "en": "He has to cry himself out before he will fall asleep.",
+    "ko": "실컷 울어야 잠이 드는 애라서요."
+  },
+  {
+    "key": "K14740",
+    "speaker": "Aliena",
+    "scene": "B503_D05_Camp",
+    "en": "It will give you a strong voice one day, won't it?",
+    "ko": "나중에 아주 힘찬 목소리를 갖게 되겠지, 안 그래?"
+  },
+  {
+    "key": "K14741",
+    "speaker": "Aliena",
+    "scene": "B503_D05_Camp",
+    "en": "Do you have children?",
+    "ko": "자녀분이 있으신가요?"
+  },
+  {
+    "key": "K14742",
+    "speaker": "Aliena",
+    "scene": "B503_D05_Camp",
+    "en": "How long have you been travelling to get here?",
+    "ko": "여기까지 오시는 데 얼마나 걸리셨나요?"
+  },
+  {
+    "key": "K14743",
+    "speaker": "Aliena",
+    "scene": "B503_D05_Camp",
+    "en": "I met pilgrims from as far east as Franconia.",
+    "ko": "저 멀리 동쪽 프랑코니아에서 온 순례자들도 만났거든요."
+  },
+  {
+    "key": "K14744",
+    "speaker": "Aliena",
+    "scene": "B503_D05_Camp",
+    "en": "We'll go for a walk, so you can get some rest.",
+    "ko": "푹 쉬실 수 있게 저희는 좀 걷고 올게요."
+  },
+  {
+    "key": "K14745",
+    "speaker": "Choice",
+    "scene": "B503_D7",
+    "en": "(Stay with her)",
+    "ko": "(곁에 남기)"
+  },
+  {
+    "key": "K14746",
+    "speaker": "Choice",
+    "scene": "B503_D7",
+    "en": "(Continue to stay)",
+    "ko": "(계속 남기)"
+  },
+  {
+    "key": "K14747",
+    "speaker": "Choice",
+    "scene": "B503_D7",
+    "en": "(Leave without her)",
+    "ko": "(그녀를 두고 떠나기)"
+  },
+  {
+    "key": "K14748",
+    "speaker": "",
+    "scene": "B503_findjack",
+    "en": "Find Jack.",
+    "ko": "잭 찾기."
+  },
+  {
+    "key": "K14749",
+    "speaker": "",
+    "scene": "B503_helpwoman",
+    "en": "Help the woman.",
+    "ko": "여인 돕기."
+  },
+  {
+    "key": "K14750",
+    "speaker": "Item",
+    "scene": "B503_i001_doc_camino",
+    "en": "Camino de Santiago–<br/><br/>El Camino de Santiago, also known as ”The Way of Saint James,” is a Christian pilgrimage route to the Cathedral of Santiago de Compostela, where the remains of Jesus' apostle Saint James the Greater were presumably put to rest. The pilgrimage to Santiago, besides Jerusalem and Rome, is one of the most important pilgrimages in Christianity, and is believed to be one of the only ways to free a pilgrim of their sins. By the 12th century, it has become a well-organised undertaking. Even a book was written as a travel-guide for pilgrims: the Codex Calixtinus, supporting the pilgrims in completing their travel. The scallop shell is used to guide the pilgrims on their way and serves as a symbol of Saint James and the Camino, because at the end of their travel, the pilgrims will almost have reached the ocean.<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/><br/>",
+    "ko": "산티아고 순례길–<br/><br/>“성 야고보의 길”로도 알려진 산티아고 순례길은 예수의 사도 대 야고보의 유해가 안치된 것으로 여겨지는 산티아고 데 콤포스텔라 대성당으로 향하는 기독교 순례길이다. 산티아고 순례는 예루살렘, 로마와 함께 기독교에서 가장 중요한 순례 중 하나로, 순례자의 죄를 사할 수 있는 몇 안 되는 길 중 하나로 믿어졌다. 12세기에 이르러 이 순례는 체계적으로 조직된 여정이 되었다. 심지어 순례자들이 여정을 마칠 수 있도록 돕는 안내서인 『코덱스 칼릭스티누스』까지 쓰였다. 가리비 껍데기는 순례자들의 길을 안내하는 표식이자 성 야고보와 순례길의 상징으로 쓰이는데, 여정의 끝에 다다르면 순례자들이 거의 바다에 닿게 되기 때문이다.<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/><br/>"
+  },
+  {
+    "key": "K14751",
+    "speaker": "Item",
+    "scene": "B503_Items",
+    "en": "He's been restless.",
+    "ko": "계속 보채고 있어."
+  },
+  {
+    "key": "K14752",
+    "speaker": "Item",
+    "scene": "B503_Items",
+    "en": "“The Amores“. Some pages are starting to fall out...",
+    "ko": "『사랑의 노래』. 몇 장이 떨어져 나가기 시작했네..."
+  },
+  {
+    "key": "K14753",
+    "speaker": "Item",
+    "scene": "B503_Items",
+    "en": "A little redhead... just like his father.",
+    "ko": "조그만 빨간 머리... 아빠랑 똑같아."
+  },
+  {
+    "key": "K14754",
+    "speaker": "Item",
+    "scene": "B503_Items",
+    "en": "“The Amores“. Jack and I always loved to read.",
+    "ko": "『사랑의 노래』. 잭과 나는 언제나 책 읽기를 좋아했지."
+  },
+  {
+    "key": "K14755",
+    "speaker": "Item",
+    "scene": "B503_Items",
+    "en": "Jack is here! This is all the proof I need. ",
+    "ko": "잭이 여기 있어! 이만한 증거면 충분해."
+  },
+  {
+    "key": "K14756",
+    "speaker": "Item",
+    "scene": "B503_Items",
+    "en": "Jack's slingshot. Aysha insisted that I keep it.",
+    "ko": "잭의 새총. 아이샤가 꼭 가져가라고 했다."
+  },
+  {
+    "key": "K14757",
+    "speaker": "Item",
+    "scene": "B503_Items",
+    "en": "My old slingshot. Aliena brought it back.",
+    "ko": "내 낡은 새총이야. 알리에나가 되찾아 와 줬어."
+  },
+  {
+    "key": "K14758",
+    "speaker": "Item",
+    "scene": "B503_Items",
+    "en": "He's growing fast.",
+    "ko": "쑥쑥 크고 있어."
+  },
+  {
+    "key": "K14759",
+    "speaker": "Item",
+    "scene": "B503_Items",
+    "en": "Camino de Santiago",
+    "ko": "산티아고 순례길"
+  },
+  {
+    "key": "K14760",
+    "speaker": "",
+    "scene": "B503_jackreallyhere",
+    "en": "Is Jack really here?",
+    "ko": "잭이 정말 여기 있을까?"
+  },
+  {
+    "key": "K14761",
+    "speaker": "",
+    "scene": "B503_jackwashere",
+    "en": "Find out if Jack was here.",
+    "ko": "잭이 여기 있었는지 알아내기."
+  },
+  {
+    "key": "K14762",
+    "speaker": "Choice",
+    "scene": "B503_maptravel",
+    "en": "Of course, I stayed with her. I brought her food and water and sat by her side, but day after day her condition grew worse.<br/> <br/> She kept on urging me to go, to find Jack, saying the monks of Ponferrada would take care of her.",
+    "ko": "물론 나는 그녀 곁에 남았다. 음식과 물을 가져다주고 곁을 지켰지만, 그녀의 상태는 날이 갈수록 나빠졌다.<br/> <br/> 그녀는 폰페라다의 수도사들이 자신을 돌봐 줄 테니 어서 떠나 잭을 찾으라고 계속 재촉했다."
+  },
+  {
+    "key": "K14763",
+    "speaker": "Choice",
+    "scene": "B503_maptravel",
+    "en": "I was about to leave when a monk stopped me. He urged me to stay at least for another day and, feeling that he was right, I remained.",
+    "ko": "막 떠나려던 참에 한 수도사가 나를 붙잡았다. 그는 적어도 하루만 더 머물라고 권했고, 그 말이 옳다고 느낀 나는 곁에 남았다."
+  },
+  {
+    "key": "K14764",
+    "speaker": "Object",
+    "scene": "B503_maptravel",
+    "en": "I'd hardly known her. And most of the time she had tried to push me away. As if she considered herself a nuisance that had slowed me down and who didn't deserve company.",
+    "ko": "나는 그녀에 대해 거의 알지 못했다. 게다가 그녀는 대부분의 시간 동안 나를 밀어내려 했다. 마치 자신이 내 발목을 잡는 짐이자, 동행할 자격조차 없는 사람이라고 여기는 듯했다."
+  },
+  {
+    "key": "K14765",
+    "speaker": "Object",
+    "scene": "B503_maptravel",
+    "en": "It wasn't until a few moments before she died that, for the first time, she smiled at me, and I like to believe that she saw me smile back.",
+    "ko": "숨을 거두기 직전이 되어서야 그녀는 처음으로 내게 미소 지었고, 나는 그녀가 내 답례의 미소도 보았으리라 믿고 싶다."
+  },
+  {
+    "key": "K14766",
+    "speaker": "Object",
+    "scene": "B503_maptravel",
+    "en": "I still like to believe that here in this unlikely place—dying next to a near stranger—she had found a moment of serenity and happiness. But she had not reached Santiago.",
+    "ko": "나는 지금도 이 낯선 곳에서—거의 남이나 다름없는 사람 곁에서 죽어 가면서도—그녀가 잠시나마 평온과 행복을 찾았으리라 믿고 싶다. 하지만 그녀는 끝내 산티아고에 닿지 못했다."
+  },
+  {
+    "key": "K14767",
+    "speaker": "Object",
+    "scene": "B503_maptravel",
+    "en": "When I left that thought still haunted me. To see that a journey could come to an end so suddenly. But what would be different if she had reached Santiago? Could she have been disappointed by what she found?",
+    "ko": "그곳을 떠날 때도 그 생각이 나를 놓아주지 않았다. 하나의 여정이 이토록 갑작스럽게 끝날 수 있다는 사실이. 하지만 그녀가 산티아고에 도착했더라도 무엇이 달라졌을까? 그곳에서 마주한 것에 실망하지는 않았을까?"
+  },
+  {
+    "key": "K14768",
+    "speaker": "Object",
+    "scene": "B503_maptravel",
+    "en": "The woman's name was Alba. She came from a small town somewhere in Catalonia. I quickly got used to her constantly feeling out for her stepmother's ring and the sad guilt that would always follow in her milky eyes.",
+    "ko": "그 여인의 이름은 알바였다. 카탈루냐 어딘가의 작은 마을에서 왔다고 했다. 그녀가 끊임없이 새어머니의 반지를 더듬어 찾는 모습과, 그럴 때마다 뿌연 눈에 서리던 슬픈 죄책감에 나는 금세 익숙해졌다."
+  },
+  {
+    "key": "K14769",
+    "speaker": "Object",
+    "scene": "B503_maptravel",
+    "en": "I wasn't sure if she appreciated my company, but I could not leave her on her own either. <br/><br/>By the time we reached Los Arcos, she had stopped talking, while I kept on dropping a kind word here and there to let her know I was still by her side.",
+    "ko": "그녀가 내 동행을 반기는지는 확실치 않았지만, 그렇다고 혼자 둘 수도 없었다.<br/><br/>로스아르코스에 다다를 무렵 그녀는 말을 멈추었고, 나는 여전히 곁에 있다는 걸 알려 주기 위해 이따금 다정한 말을 건넸다."
+  },
+  {
+    "key": "K14770",
+    "speaker": "Object",
+    "scene": "B503_maptravel",
+    "en": "Alba believed herself to be of weak mind and body, and yet she walked the Camino with a strong sense of purpose that willed her onward.<br/><br/>It made me wonder about what I had told her about my own journey. Did I hope for love—or was I really travelling because I needed him to forgive me?",
+    "ko": "알바는 스스로 몸도 마음도 약하다고 믿었지만, 그럼에도 앞으로 나아가게 하는 굳건한 목적의식으로 순례길을 걸었다.<br/><br/>그 모습을 보며 내 여정에 대해 그녀에게 했던 말이 떠올랐다. 내가 바란 것은 사랑이었을까—아니면 사실 그 사람의 용서가 필요해서 길을 떠난 것이었을까?"
+  },
+  {
+    "key": "K14771",
+    "speaker": "Object",
+    "scene": "B503_maptravel",
+    "en": "\"But what was there to forgive? My decision to marry Alfred had been in the best interest of the people of Shiring. It was a sacrifice I had to make to stop the evil reign of William Hamleigh. <br/><br/>These questions had haunted me for a long time now. But if I really was going to see Jack soon, it was time to make up my mind.\"",
+    "ko": "“하지만 용서받을 일이 뭐가 있단 말인가? 앨프리드와 결혼한 건 샤이어링 백성들을 위한 최선의 결정이었다. 윌리엄 햄리의 사악한 지배를 막기 위해 치러야 했던 희생이었다.<br/><br/>이런 의문들은 오랫동안 나를 괴롭혀 왔다. 하지만 정말 머지않아 잭을 만나게 된다면, 이제는 마음을 정할 때였다.”"
+  },
+  {
+    "key": "K14772",
+    "speaker": "Object",
+    "scene": "B503_maptravel",
+    "en": "Around Leon the path began to gradually turn uphill. It was only two more weeks till we'd reach Santiago.<br/><br/>The baby was in a good mood and so—surprisingly—was Alba.",
+    "ko": "레온 부근에서 길은 서서히 오르막으로 접어들었다. 산티아고까지는 이제 겨우 2주 남짓 남았을 뿐이었다.<br/><br/>아기의 기분도 좋았고—놀랍게도—알바의 기분도 좋았다."
+  },
+  {
+    "key": "K14773",
+    "speaker": "Object",
+    "scene": "B503_maptravel",
+    "en": "After Astorga the trail got more difficult. Alba became slower and slower and we had to rest more. She became quiet again. The strain on her old body grew and she worried that she might not be able to reach the end. Still we managed to push onward.",
+    "ko": "아스토르가를 지나자 길은 더욱 험해졌다. 알바의 걸음은 점점 느려졌고 우리는 더 자주 쉬어야 했다. 그녀는 다시 말수가 줄었다. 늙은 몸에 무리가 쌓여 갔고, 끝까지 닿지 못할까 봐 걱정했다. 그래도 우리는 어떻게든 앞으로 나아갔다."
+  },
+  {
+    "key": "K14774",
+    "speaker": "Object",
+    "scene": "B503_maptravel",
+    "en": "The next morning she refused to get up. Her breathing was disturbingly shallow and she hardly noticed me touching her forehead.<br/><br/>”Everything hurts,” she said and urged me to continue without her.",
+    "ko": "다음 날 아침, 그녀는 일어나기를 거부했다. 숨결은 불길할 정도로 얕았고, 내가 이마에 손을 대도 거의 알아채지 못했다.<br/><br/>“온몸이 아파요,” 그녀가 말하며 자신을 두고 혼자 길을 계속 가라고 재촉했다."
+  },
+  {
+    "key": "K14775",
+    "speaker": "Choice",
+    "scene": "B503_maptravel3",
+    "en": "I was sure I would slap him for running away without a word.",
+    "ko": "말도 없이 도망친 죄로 뺨을 때려 줄 게 분명했다."
+  },
+  {
+    "key": "K14776",
+    "speaker": "Choice",
+    "scene": "B503_maptravel3",
+    "en": "I would pull him very very close, wishing for all the wounds to heal as quickly as they could.",
+    "ko": "그를 아주, 아주 꼭 끌어안으며 모든 상처가 하루빨리 아물기를 빌 것이었다."
+  },
+  {
+    "key": "K14777",
+    "speaker": "Choice",
+    "scene": "B503_maptravel3",
+    "en": "We had to hear each other out, before we could walk on again—in whatever direction that would be.",
+    "ko": "어느 방향으로든 다시 함께 걷기 전에, 서로의 이야기를 끝까지 들어야 했다."
+  },
+  {
+    "key": "K14778",
+    "speaker": "Object",
+    "scene": "B503_maptravel3",
+    "en": "My mind kept on circling around my fears and my doubts—until finally I reached the outskirts of Saint Denis...",
+    "ko": "내 머릿속은 온통 두려움과 의심으로 맴돌았다—마침내 생드니 외곽에 다다를 때까지..."
+  },
+  {
+    "key": "K14779",
+    "speaker": "Object",
+    "scene": "B503_maptravel3",
+    "en": "I travelled back along the Way of Saint James, passing through Astorga, Leon and Burgos. I crossed the Pyrenees, revisiting Bordeaux, Angôuleme, Poitiers, but never stayed longer than one night.<br/><br/>The closer I came to Paris, the stronger my old doubts and fears resurfaced.",
+    "ko": "나는 성 야고보의 길을 되짚어 아스토르가, 레온, 부르고스를 지나왔다. 피레네산맥을 넘어 보르도, 앙굴렘, 푸아티에를 다시 거쳤지만, 어느 곳에서도 하룻밤 이상 머물지 않았다.<br/><br/>파리에 가까워질수록 오래된 의심과 두려움이 더욱 강하게 되살아났다."
+  },
+  {
+    "key": "K14780",
+    "speaker": "Object",
+    "scene": "B503_maptravel3",
+    "en": "If Jack really was there, what was I to say to him?",
+    "ko": "만약 잭이 정말 거기에 있다면, 나는 그에게 무슨 말을 해야 할까?"
+  }
+]

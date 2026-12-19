@@ -1,0 +1,107 @@
+[
+  {
+    "key": "K18355",
+    "speaker": "",
+    "scene": "teaserdescription_33_B601_cry",
+    "en": "Take care of a kindred soul.",
+    "ko": "동병상련의 영혼을 돌본다."
+  },
+  {
+    "key": "K18356",
+    "speaker": "",
+    "scene": "teaserdescription_34_B601_measures",
+    "en": "Prepare Elizabeth for the worst.",
+    "ko": "엘리자베스에게 최악에 대비하게 한다."
+  },
+  {
+    "key": "K18357",
+    "speaker": "",
+    "scene": "teaserdescription_35_B603_brotherMarcus",
+    "en": "Meet the consequences of your past.",
+    "ko": "과거의 대가와 마주한다."
+  },
+  {
+    "key": "K18358",
+    "speaker": "",
+    "scene": "teaserdescription_36_B604_voxPopuli",
+    "en": "Gather an army.",
+    "ko": "군대를 모은다."
+  },
+  {
+    "key": "K18359",
+    "speaker": "",
+    "scene": "teaserdescription_38_B605_countress",
+    "en": "Become countess.",
+    "ko": "백작 부인이 된다."
+  },
+  {
+    "key": "K18360",
+    "speaker": "",
+    "scene": "teaserdescription_39_B605_oath",
+    "en": "Fulfill your vow.",
+    "ko": "맹세를 지킨다."
+  },
+  {
+    "key": "K18361",
+    "speaker": "",
+    "scene": "teaserdescription_40_B606_allComesTogether",
+    "en": "Reveal the conspiracy.",
+    "ko": "음모를 밝힌다."
+  },
+  {
+    "key": "K18362",
+    "speaker": "",
+    "scene": "teaserdescription_41_B607_episodeThreeEnd",
+    "en": "Complete Book Three!",
+    "ko": "제3권을 마친다!"
+  },
+  {
+    "key": "K18363",
+    "speaker": "",
+    "scene": "title_33_B601_cry",
+    "en": "A cry for help",
+    "ko": "도움을 청하는 외침"
+  },
+  {
+    "key": "K18364",
+    "speaker": "",
+    "scene": "title_34_B601_measures",
+    "en": "Self-defense",
+    "ko": "자기방어"
+  },
+  {
+    "key": "K18365",
+    "speaker": "",
+    "scene": "title_35_B603_brotherMarcus",
+    "en": "Brother Marcus",
+    "ko": "마커스 수사"
+  },
+  {
+    "key": "K18366",
+    "speaker": "",
+    "scene": "title_36_B604_voxPopuli",
+    "en": "Vox Populi",
+    "ko": "민중의 목소리"
+  },
+  {
+    "key": "K18367",
+    "speaker": "",
+    "scene": "title_38_B605_countress",
+    "en": "Countess Aliena",
+    "ko": "백작 부인 알리에나"
+  },
+  {
+    "key": "K18368",
+    "speaker": "",
+    "scene": "title_39_B605_oath",
+    "en": "The oath",
+    "ko": "맹세"
+  },
+  {
+    "key": "K18369",
+    "speaker": "",
+    "scene": "title_40_B606_allComesTogether",
+    "en": "The truth revealed",
+    "ko": "드러난 진실"
+  }
+]

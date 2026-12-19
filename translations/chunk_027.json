@@ -1,0 +1,1577 @@
+[
+  {
+    "key": "K05817",
+    "speaker": "Choice",
+    "scene": "B202_D1",
+    "en": "”We’re fine, Father.”",
+    "ko": "“저희는 괜찮아요, 아버지.”"
+  },
+  {
+    "key": "K05818",
+    "speaker": "Choice",
+    "scene": "B202_D1",
+    "en": "”We lost everything.”",
+    "ko": "“저희는 전부 잃었어요.”"
+  },
+  {
+    "key": "K05819",
+    "speaker": "Choice",
+    "scene": "B202_D1",
+    "en": "”He was killed.”",
+    "ko": "“그는 죽었어요.”"
+  },
+  {
+    "key": "K05820",
+    "speaker": "Choice",
+    "scene": "B202_D1",
+    "en": "”He got away.”",
+    "ko": "“그는 무사히 빠져나갔어요.”"
+  },
+  {
+    "key": "K05821",
+    "speaker": "Choice",
+    "scene": "B202_D1",
+    "en": "”What will we do then?”",
+    "ko": "“그럼 저희는 어떻게 해요?”"
+  },
+  {
+    "key": "K05822",
+    "speaker": "Choice",
+    "scene": "B202_D1",
+    "en": "”But I don't want to leave you here!”",
+    "ko": "“하지만 아버지를 여기 두고 가기 싫어요!”"
+  },
+  {
+    "key": "K05823",
+    "speaker": "Choice",
+    "scene": "B202_D1",
+    "en": "”I don't want to take care of Richard!”",
+    "ko": "“리처드를 돌보고 싶지 않아요!”"
+  },
+  {
+    "key": "K05824",
+    "speaker": "Choice",
+    "scene": "B202_D1",
+    "en": "”I swear.”",
+    "ko": "“맹세할게요.”"
+  },
+  {
+    "key": "K05825",
+    "speaker": "Choice",
+    "scene": "B202_D1",
+    "en": "”We must get you freed!”",
+    "ko": "“아버지를 꼭 풀려나게 해야 해요!”"
+  },
+  {
+    "key": "K05826",
+    "speaker": "Aliena",
+    "scene": "B202_D01_Bartholomew",
+    "en": "We’re fine, Father. Don't you worry.",
+    "ko": "저희는 괜찮아요, 아버지. 걱정하지 마세요."
+  },
+  {
+    "key": "K05827",
+    "speaker": "Aliena",
+    "scene": "B202_D01_Bartholomew",
+    "en": "After they took you, we lost everything.",
+    "ko": "아버지가 끌려가신 뒤로 저희는 전부 잃었어요."
+  },
+  {
+    "key": "K05828",
+    "speaker": "Father 403",
+    "scene": "B202_D01_Bartholomew",
+    "en": "I am sorry for what happened to you.",
+    "ko": "너희가 그런 일을 겪게 해서 미안하구나."
+  },
+  {
+    "key": "K05829",
+    "speaker": "Father 403",
+    "scene": "B202_D01_Bartholomew",
+    "en": "Have you found a new home yet?",
+    "ko": "새로 지낼 곳은 찾았니?"
+  },
+  {
+    "key": "K05830",
+    "speaker": "Richard",
+    "scene": "B202_D01_Bartholomew",
+    "en": "We’ve been living in the castle. Matthew has been taking care of us.",
+    "ko": "성에서 지내고 있었어요. 매슈가 저희를 돌봐 줬고요."
+  },
+  {
+    "key": "K05831",
+    "speaker": "Father 403",
+    "scene": "B202_D01_Bartholomew",
+    "en": "But you can’t live there anymore.",
+    "ko": "하지만 이제 거기서는 살 수 없다."
+  },
+  {
+    "key": "K05832",
+    "speaker": "Father 403",
+    "scene": "B202_D01_Bartholomew",
+    "en": "By now the king has probably made that dumb oaf Percy Hamleigh the earl.",
+    "ko": "지금쯤이면 왕이 그 멍청한 얼간이 퍼시 햄리를 백작으로 앉혔을 테지."
+  },
+  {
+    "key": "K05833",
+    "speaker": "Father 403",
+    "scene": "B202_D01_Bartholomew",
+    "en": "But—where’s Matthew? Why isn’t he with you?",
+    "ko": "그런데—매슈는 어디 있니? 왜 너희와 함께 있지 않은 거냐?"
+  },
+  {
+    "key": "K05834",
+    "speaker": "Aliena",
+    "scene": "B202_D01_Bartholomew",
+    "en": "He was killed by the Hamleighs.",
+    "ko": "햄리 가문 사람들에게 죽임을 당했어요."
+  },
+  {
+    "key": "K05835",
+    "speaker": "Richard",
+    "scene": "B202_D01_Bartholomew",
+    "en": "But they did us no harm.",
+    "ko": "하지만 저희는 해치지 않았어요."
+  },
+  {
+    "key": "K05836",
+    "speaker": "Aliena",
+    "scene": "B202_D01_Bartholomew",
+    "en": "He got away with us.",
+    "ko": "저희와 함께 무사히 빠져나왔어요."
+  },
+  {
+    "key": "K05837",
+    "speaker": "Father 403",
+    "scene": "B202_D01_Bartholomew",
+    "en": "What a relief!",
+    "ko": "천만다행이구나!"
+  },
+  {
+    "key": "K05838",
+    "speaker": "Father 403",
+    "scene": "B202_D01_Bartholomew",
+    "en": "He deserves some peace after everything I put him through.",
+    "ko": "내가 그토록 고생을 시켰으니, 이제 좀 편히 쉬어야 할 사람이지."
+  },
+  {
+    "key": "K05839",
+    "speaker": "Father 403",
+    "scene": "B202_D01_Bartholomew",
+    "en": "Then what happened to your ear, Richard?",
+    "ko": "그럼 리처드, 네 귀는 어쩌다 그렇게 된 거냐?"
+  },
+  {
+    "key": "K05840",
+    "speaker": "Richard",
+    "scene": "B202_D01_Bartholomew",
+    "en": "It is nothing but a mere scratch.",
+    "ko": "그냥 살짝 긁힌 것뿐이에요."
+  },
+  {
+    "key": "K05841",
+    "speaker": "Richard",
+    "scene": "B202_D01_Bartholomew",
+    "en": "He didn't make it.",
+    "ko": "매슈는 살아남지 못했어요."
+  },
+  {
+    "key": "K05842",
+    "speaker": "Aliena",
+    "scene": "B202_D01_Bartholomew",
+    "en": "It was one of William Hamleigh's men.",
+    "ko": "윌리엄 햄리의 부하 짓이에요."
+  },
+  {
+    "key": "K05843",
+    "speaker": "Aliena",
+    "scene": "B202_D01_Bartholomew",
+    "en": "We have to ask King Stephen to release you!",
+    "ko": "스티븐 왕께 아버지를 풀어 달라고 청해야 해요!"
+  },
+  {
+    "key": "K05844",
+    "speaker": "Father 403",
+    "scene": "B202_D01_Bartholomew",
+    "en": "I swore an oath to King Henry! Princess Maud and her sons will rule.",
+    "ko": "나는 헨리 왕께 맹세했다! 모드 공주와 그 아들들이 나라를 다스릴 것이다."
+  },
+  {
+    "key": "K05845",
+    "speaker": "Father 403",
+    "scene": "B202_D01_Bartholomew",
+    "en": "I shall not swear allegiance to Stephen, and neither will you!",
+    "ko": "나는 스티븐에게 충성을 맹세하지 않을 것이고, 너희도 마찬가지다!"
+  },
+  {
+    "key": "K05846",
+    "speaker": "Father 403",
+    "scene": "B202_D01_Bartholomew",
+    "en": "Even if the other barons did.",
+    "ko": "다른 귀족들이 다 맹세했다 해도 말이다."
+  },
+  {
+    "key": "K05847",
+    "speaker": "Father 403",
+    "scene": "B202_D01_Bartholomew",
+    "en": "Do you hear me?",
+    "ko": "알아듣겠느냐?"
+  },
+  {
+    "key": "K05848",
+    "speaker": "Father 403",
+    "scene": "B202_D01_Bartholomew",
+    "en": "Stephen is not our king! Not mine and not yours!",
+    "ko": "스티븐은 우리 왕이 아니다! 나의 왕도, 너희의 왕도 아니야!"
+  },
+  {
+    "key": "K05849",
+    "speaker": "Aliena",
+    "scene": "B202_D01_Bartholomew",
+    "en": "Please, Father! Please calm yourself.",
+    "ko": "제발요, 아버지! 진정하세요."
+  },
+  {
+    "key": "K05850",
+    "speaker": "Father 403",
+    "scene": "B202_D01_Bartholomew",
+    "en": "Children.",
+    "ko": "얘들아."
+  },
+  {
+    "key": "K05851",
+    "speaker": "Father 403",
+    "scene": "B202_D01_Bartholomew",
+    "en": "When the Hamleighs brought me here...",
+    "ko": "햄리 가문 놈들이 나를 여기로 끌고 올 때..."
+  },
+  {
+    "key": "K05852",
+    "speaker": "Father 403",
+    "scene": "B202_D01_Bartholomew",
+    "en": "I hid fifty bezants on a belt under my shirt. I gave that belt to a priest.",
+    "ko": "셔츠 안에 찬 허리띠에 베잔트 금화 쉰 닢을 숨겨 두었다. 그 허리띠를 한 사제에게 맡겼지."
+  },
+  {
+    "key": "K05853",
+    "speaker": "Richard",
+    "scene": "B202_D01_Bartholomew",
+    "en": "Fifty!",
+    "ko": "쉰 닢이나요!"
+  },
+  {
+    "key": "K05854",
+    "speaker": "Aliena",
+    "scene": "B202_D01_Bartholomew",
+    "en": "What priest?",
+    "ko": "어떤 사제요?"
+  },
+  {
+    "key": "K05855",
+    "speaker": "Father 403",
+    "scene": "B202_D01_Bartholomew",
+    "en": "I don't know his name. ",
+    "ko": "이름은 모른다. "
+  },
+  {
+    "key": "K05856",
+    "speaker": "Father 403",
+    "scene": "B202_D01_Bartholomew",
+    "en": "I gave him the belt, and demanded that he keep it safe for you.",
+    "ko": "허리띠를 건네주면서 너희를 위해 잘 보관하라고 단단히 일렀다."
+  },
+  {
+    "key": "K05857",
+    "speaker": "Father 403",
+    "scene": "B202_D01_Bartholomew",
+    "en": "He was near the West Gate.",
+    "ko": "서문 근처에 있던 사제였다."
+  },
+  {
+    "key": "K05858",
+    "speaker": "Aliena",
+    "scene": "B202_D01_Bartholomew",
+    "en": "First, we must get you freed!",
+    "ko": "그보다 먼저 아버지를 풀려나게 해야 해요!"
+  },
+  {
+    "key": "K05859",
+    "speaker": "Richard",
+    "scene": "B202_D01_Bartholomew",
+    "en": "Father, this place is not well guarded while the king is away. With a few men I believe I could break you out.",
+    "ko": "아버지, 왕이 자리를 비운 동안은 여기 경비가 허술해요. 사람 몇만 있으면 아버지를 빼낼 수 있을 거예요."
+  },
+  {
+    "key": "K05860",
+    "speaker": "Father 403",
+    "scene": "B202_D01_Bartholomew",
+    "en": "Stop it children!",
+    "ko": "그만둬라, 얘들아!"
+  },
+  {
+    "key": "K05861",
+    "speaker": "Father 403",
+    "scene": "B202_D01_Bartholomew",
+    "en": "I forbid you.",
+    "ko": "절대 안 된다."
+  },
+  {
+    "key": "K05862",
+    "speaker": "Aliena",
+    "scene": "B202_D01_Bartholomew",
+    "en": "What about after we get the money? What should we do?",
+    "ko": "돈을 찾은 다음에는요? 저희는 어떻게 해야 해요?"
+  },
+  {
+    "key": "K05863",
+    "speaker": "Richard",
+    "scene": "B202_D01_Bartholomew",
+    "en": "We will find the monk!",
+    "ko": "그 수도사를 찾을 거예요!"
+  },
+  {
+    "key": "K05864",
+    "speaker": "Richard",
+    "scene": "B202_D01_Bartholomew",
+    "en": "But what then??",
+    "ko": "하지만 그다음엔요??"
+  },
+  {
+    "key": "K05865",
+    "speaker": "Father 403",
+    "scene": "B202_D01_Bartholomew",
+    "en": "Your Aunt Edith lives in the village of Huntleigh, on the road to Gloucester.",
+    "ko": "너희 이디스 숙모가 글로스터로 가는 길목의 헌틀리 마을에 산다."
+  },
+  {
+    "key": "K05866",
+    "speaker": "Father 403",
+    "scene": "B202_D01_Bartholomew",
+    "en": "You are to go there.",
+    "ko": "그리로 가거라."
+  },
+  {
+    "key": "K05867",
+    "speaker": "Father 403",
+    "scene": "B202_D01_Bartholomew",
+    "en": "Richard. You will be a squire to her husband, Sir Simon.",
+    "ko": "리처드. 너는 숙모의 남편인 사이먼 경의 종자가 되어라."
+  },
+  {
+    "key": "K05868",
+    "speaker": "Father 403",
+    "scene": "B202_D01_Bartholomew",
+    "en": "You will learn the arts of knighthood.",
+    "ko": "거기서 기사의 도를 배우거라."
+  },
+  {
+    "key": "K05869",
+    "speaker": "Father 403",
+    "scene": "B202_D01_Bartholomew",
+    "en": "Aliena. You will be lady-in-waiting to Aunt Edith until you marry.",
+    "ko": "알리에나. 너는 시집갈 때까지 이디스 숙모의 시녀로 지내거라."
+  },
+  {
+    "key": "K05870",
+    "speaker": "Richard",
+    "scene": "B202_D01_Bartholomew",
+    "en": "What about you?",
+    "ko": "아버지는요?"
+  },
+  {
+    "key": "K05871",
+    "speaker": "Father 403",
+    "scene": "B202_D01_Bartholomew",
+    "en": "I will die in this cell.",
+    "ko": "나는 이 감방에서 죽을 거다."
+  },
+  {
+    "key": "K05872",
+    "speaker": "Aliena",
+    "scene": "B202_D01_Bartholomew",
+    "en": "We won't let you!",
+    "ko": "저희가 그렇게 두지 않을 거예요!"
+  },
+  {
+    "key": "K05873",
+    "speaker": "Father 403",
+    "scene": "B202_D01_Bartholomew",
+    "en": "You will and before you leave, I want you both to swear an oath.",
+    "ko": "그렇게 두게 될 거다. 그리고 떠나기 전에, 너희 둘 다 맹세를 해 다오."
+  },
+  {
+    "key": "K05874",
+    "speaker": "Richard",
+    "scene": "B202_D01_Bartholomew",
+    "en": "We can’t leave you like this!",
+    "ko": "아버지를 이렇게 두고 갈 순 없어요!"
+  },
+  {
+    "key": "K05875",
+    "speaker": "Father 403",
+    "scene": "B202_D01_Bartholomew",
+    "en": "You can. And you will.",
+    "ko": "갈 수 있다. 그리고 가야 한다."
+  },
+  {
+    "key": "K05876",
+    "speaker": "Father CU 403",
+    "scene": "B202_D01_Bartholomew",
+    "en": "Richard, pull out your sword.",
+    "ko": "리처드, 검을 뽑아라."
+  },
+  {
+    "key": "K05877",
+    "speaker": "Father CU 403",
+    "scene": "B202_D01_Bartholomew",
+    "en": "Now put your hand on the hilt, my son.",
+    "ko": "이제 칼자루에 손을 얹거라, 아들아."
+  },
+  {
+    "key": "K05878",
+    "speaker": "Father 403",
+    "scene": "B202_D01_Bartholomew",
+    "en": "Swear by Almighty God, and Jesus Christ, and all the saints...",
+    "ko": "전능하신 하느님과 예수 그리스도와 모든 성인의 이름으로 맹세하거라..."
+  },
+  {
+    "key": "K05879",
+    "speaker": "Father 403",
+    "scene": "B202_D01_Bartholomew",
+    "en": "That you will not rest until you are earl of Shiring and lord of all the lands I ruled.",
+    "ko": "네가 샤이어링 백작이 되어 내가 다스리던 모든 땅의 영주가 될 때까지 결코 쉬지 않겠다고."
+  },
+  {
+    "key": "K05880",
+    "speaker": "Richard",
+    "scene": "B202_D01_Bartholomew",
+    "en": "I swear by Almighty God, and Jesus Christ, and all the saints...",
+    "ko": "전능하신 하느님과 예수 그리스도와 모든 성인의 이름으로 맹세합니다..."
+  },
+  {
+    "key": "K05881",
+    "speaker": "Richard",
+    "scene": "B202_D01_Bartholomew",
+    "en": "That I will not rest until I am earl of Shiring, and lord of all the lands you ruled.",
+    "ko": "제가 샤이어링 백작이 되어 아버지가 다스리시던 모든 땅의 영주가 될 때까지 결코 쉬지 않겠습니다."
+  },
+  {
+    "key": "K05882",
+    "speaker": "Father 403",
+    "scene": "B202_D01_Bartholomew",
+    "en": "Now you, Aliena.",
+    "ko": "이제 네 차례다, 알리에나."
+  },
+  {
+    "key": "K05883",
+    "speaker": "Father 403",
+    "scene": "B202_D01_Bartholomew",
+    "en": "That you will take care of your brother Richard until he has fulfilled his vow.",
+    "ko": "네 동생 리처드가 서원을 이룰 때까지 그 아이를 돌보겠다고."
+  },
+  {
+    "key": "K05884",
+    "speaker": "Aliena",
+    "scene": "B202_D01_Bartholomew",
+    "en": "But I...",
+    "ko": "하지만 저는..."
+  },
+  {
+    "key": "K05885",
+    "speaker": "Richard",
+    "scene": "B202_D01_Bartholomew",
+    "en": "Allie. This isn't a game.",
+    "ko": "앨리. 이건 장난이 아니야."
+  },
+  {
+    "key": "K05886",
+    "speaker": "Aliena",
+    "scene": "B202_D01_Bartholomew",
+    "en": "I don't...",
+    "ko": "저는..."
+  },
+  {
+    "key": "K05887",
+    "speaker": "Richard",
+    "scene": "B202_D01_Bartholomew",
+    "en": "Allie. What are you waiting for?",
+    "ko": "앨리. 뭘 망설이는 거야?"
+  },
+  {
+    "key": "K05888",
+    "speaker": "Aliena",
+    "scene": "B202_D01_Bartholomew",
+    "en": "That I will take care of my brother Richard until he has fulfilled his vow.",
+    "ko": "제 동생 리처드가 서원을 이룰 때까지 그 아이를 돌보겠습니다."
+  },
+  {
+    "key": "K05889",
+    "speaker": "Father CU 403",
+    "scene": "B202_D01_Bartholomew",
+    "en": "Now you need never come to this place again.",
+    "ko": "이제 너희는 다시는 이곳에 올 필요가 없다."
+  },
+  {
+    "key": "K05890",
+    "speaker": "Aliena",
+    "scene": "B202_D01_Bartholomew",
+    "en": "Don't say that!",
+    "ko": "그런 말씀 마세요!"
+  },
+  {
+    "key": "K05891",
+    "speaker": "Father 403",
+    "scene": "B202_D01_Bartholomew",
+    "en": "You have promised to rebuild what we have lost.",
+    "ko": "너희는 우리가 잃은 것을 되찾겠다고 약속했다."
+  },
+  {
+    "key": "K05892",
+    "speaker": "Father 403",
+    "scene": "B202_D01_Bartholomew",
+    "en": "Today I will confess my sins. Pray for my soul.",
+    "ko": "오늘 나는 내 죄를 고해할 것이다. 내 영혼을 위해 기도해 다오."
+  },
+  {
+    "key": "K05893",
+    "speaker": "Father 403",
+    "scene": "B202_D01_Bartholomew",
+    "en": "Now go.",
+    "ko": "이제 가거라."
+  },
+  {
+    "key": "K05894",
+    "speaker": "Choice (Exit)",
+    "scene": "B202_D2",
+    "en": "(Keep on looking.)",
+    "ko": "(계속 찾아본다.)"
+  },
+  {
+    "key": "K05895",
+    "speaker": "Choice (Exit)",
+    "scene": "B202_D2",
+    "en": "“I will have a look around.“",
+    "ko": "“내가 좀 둘러볼게.”"
+  },
+  {
+    "key": "K05896",
+    "speaker": "Choice",
+    "scene": "B202_D2",
+    "en": "“He has to fear us.“",
+    "ko": "“저자가 우릴 두려워하게 만들어야 해.”"
+  },
+  {
+    "key": "K05897",
+    "speaker": "Choice",
+    "scene": "B202_D2",
+    "en": "“You're an earl. Act like one!“",
+    "ko": "“넌 백작이야. 백작답게 굴어!”"
+  },
+  {
+    "key": "K05898",
+    "speaker": "Choice",
+    "scene": "B202_D2",
+    "en": "“Maybe we can expose him.“",
+    "ko": "“저자의 정체를 폭로할 수 있을지도 몰라.”"
+  },
+  {
+    "key": "K05899",
+    "speaker": "Choice",
+    "scene": "B202_D2",
+    "en": "“We need proof that he is lying.“",
+    "ko": "“저자가 거짓말한다는 증거가 필요해.”"
+  },
+  {
+    "key": "K05900",
+    "speaker": "Aliena",
+    "scene": "B202_D02_Richard",
+    "en": "We need proof that he is lying.",
+    "ko": "저자가 거짓말한다는 증거가 필요해."
+  },
+  {
+    "key": "K05901",
+    "speaker": "Richard",
+    "scene": "B202_D02_Richard",
+    "en": "Like what?",
+    "ko": "예를 들면?"
+  },
+  {
+    "key": "K05902",
+    "speaker": "Aliena",
+    "scene": "B202_D02_Richard",
+    "en": "Maybe something he recently purchased that a monk couldn't normally afford.",
+    "ko": "최근에 산 물건 같은 거. 수도사 형편으로는 보통 살 수 없는 것 말이야."
+  },
+  {
+    "key": "K05903",
+    "speaker": "Richard",
+    "scene": "B202_D02_Richard",
+    "en": "That's smart, Allie! And then?",
+    "ko": "똑똑한데, 앨리! 그다음엔?"
+  },
+  {
+    "key": "K05904",
+    "speaker": "Aliena",
+    "scene": "B202_D02_Richard",
+    "en": "I don't know. ",
+    "ko": "모르겠어. "
+  },
+  {
+    "key": "K05905",
+    "speaker": "Aliena",
+    "scene": "B202_D02_Richard",
+    "en": "At least we'll be sure that he's lying, right?",
+    "ko": "적어도 저자가 거짓말한다는 건 확실해지잖아, 그렇지?"
+  },
+  {
+    "key": "K05906",
+    "speaker": "Aliena",
+    "scene": "B202_D02_Richard",
+    "en": "Maybe if we expose him, he'll give in.",
+    "ko": "정체를 폭로하면 저자가 굴복할지도 몰라."
+  },
+  {
+    "key": "K05907",
+    "speaker": "Richard",
+    "scene": "B202_D02_Richard",
+    "en": "Are you sure?",
+    "ko": "확실해?"
+  },
+  {
+    "key": "K05908",
+    "speaker": "Aliena",
+    "scene": "B202_D02_Richard",
+    "en": "No, but you can see the guilt eating at him already.",
+    "ko": "아니. 하지만 벌써 죄책감에 시달리는 게 보이잖아."
+  },
+  {
+    "key": "K05909",
+    "speaker": "Aliena",
+    "scene": "B202_D02_Richard",
+    "en": "Look at him. He's just a bitter old man. He's no match for you.",
+    "ko": "저자를 봐. 그냥 심술궂은 늙은이야. 너한테는 상대도 안 돼."
+  },
+  {
+    "key": "K05910",
+    "speaker": "Richard",
+    "scene": "B202_D02_Richard",
+    "en": "I can't just rob him!",
+    "ko": "그냥 털어 갈 수는 없잖아!"
+  },
+  {
+    "key": "K05911",
+    "speaker": "Aliena",
+    "scene": "B202_D02_Richard",
+    "en": "Then make him obey you. Be the one in charge.",
+    "ko": "그럼 네 말을 따르게 해. 네가 주도권을 쥐어."
+  },
+  {
+    "key": "K05912",
+    "speaker": "Aliena",
+    "scene": "B202_D02_Richard",
+    "en": "You're supposed to be an earl. Act like one!",
+    "ko": "넌 백작이 될 사람이야. 백작답게 굴어!"
+  },
+  {
+    "key": "K05913",
+    "speaker": "Richard",
+    "scene": "B202_D02_Richard",
+    "en": "Allie, I don't know how. People don't respect us anymore.",
+    "ko": "앨리, 어떻게 하는지 모르겠어. 이제 사람들이 우릴 존중하지 않아."
+  },
+  {
+    "key": "K05914",
+    "speaker": "Aliena",
+    "scene": "B202_D02_Richard",
+    "en": "It's all right. I'll take care of it.",
+    "ko": "괜찮아. 내가 처리할게."
+  },
+  {
+    "key": "K05915",
+    "speaker": "Aliena",
+    "scene": "B202_D02_Richard",
+    "en": "He has to fear us.",
+    "ko": "저자가 우릴 두려워하게 만들어야 해."
+  },
+  {
+    "key": "K05916",
+    "speaker": "Richard",
+    "scene": "B202_D02_Richard",
+    "en": "But we're just children. Why would he?",
+    "ko": "하지만 우린 그냥 애들이잖아. 저자가 왜 우릴 두려워하겠어?"
+  },
+  {
+    "key": "K05917",
+    "speaker": "Aliena",
+    "scene": "B202_D02_Richard",
+    "en": "Keep an eye on him. I will have a look around.",
+    "ko": "저자를 잘 지켜보고 있어. 내가 좀 둘러볼게."
+  },
+  {
+    "key": "K05918",
+    "speaker": "Choice",
+    "scene": "B202_D3",
+    "en": "”Our father gave you money.”",
+    "ko": "“저희 아버지가 돈을 맡기셨죠.”"
+  },
+  {
+    "key": "K05919",
+    "speaker": "Choice",
+    "scene": "B202_D3",
+    "en": "(Let Richard do the talking)",
+    "ko": "(리처드에게 말을 맡긴다)"
+  },
+  {
+    "key": "K05920",
+    "speaker": "Choice",
+    "scene": "B202_D3",
+    "en": "”Give us our money, monk!”",
+    "ko": "“우리 돈 내놔요, 수도사!”"
+  },
+  {
+    "key": "K05921",
+    "speaker": "Choice",
+    "scene": "B202_D3",
+    "en": "”You are about to commit a great sin.”",
+    "ko": "“당신은 큰 죄를 저지르려는 거예요.”"
+  },
+  {
+    "key": "K05922",
+    "speaker": "Choice (Richard)",
+    "scene": "B202_D3",
+    "en": "(Richard must do this alone)",
+    "ko": "(리처드 혼자 해내야 한다)"
+  },
+  {
+    "key": "K05923",
+    "speaker": "Choice",
+    "scene": "B202_D3",
+    "en": "”They will cut your hands off.”",
+    "ko": "“손이 잘릴 거예요.”"
+  },
+  {
+    "key": "K05924",
+    "speaker": "Choice",
+    "scene": "B202_D3",
+    "en": "”We will put you on trial!”",
+    "ko": "“당신을 재판에 세울 거예요!”"
+  },
+  {
+    "key": "K05925",
+    "speaker": "Choice",
+    "scene": "B202_D3",
+    "en": "”You won't get away with this!”",
+    "ko": "“이러고도 무사할 줄 알아요?”"
+  },
+  {
+    "key": "K05926",
+    "speaker": "Choice",
+    "scene": "B202_D3",
+    "en": "”We'll make you pay!”",
+    "ko": "“대가를 치르게 할 거예요!”"
+  },
+  {
+    "key": "K05927",
+    "speaker": "Choice",
+    "scene": "B202_D3",
+    "en": "”I found this under your barrel.”",
+    "ko": "“당신 통 밑에서 이걸 찾았어요.”"
+  },
+  {
+    "key": "K05928",
+    "speaker": "Choice",
+    "scene": "B202_D3",
+    "en": "”Give us the money!”",
+    "ko": "“돈 내놔!”"
+  },
+  {
+    "key": "K05929",
+    "speaker": "Choice",
+    "scene": "B202_D3",
+    "en": "(Put the knife to his throat)",
+    "ko": "(목에 칼을 들이댄다)"
+  },
+  {
+    "key": "K05930",
+    "speaker": "Choice",
+    "scene": "B202_D3",
+    "en": "”Richard, guard the alley!”",
+    "ko": "“리처드, 골목을 지켜!”"
+  },
+  {
+    "key": "K05931",
+    "speaker": "Choice (Exit)",
+    "scene": "B202_D3",
+    "en": "(Sheath dagger)",
+    "ko": "(단검을 집어넣는다)"
+  },
+  {
+    "key": "K05932",
+    "speaker": "Aliena",
+    "scene": "B202_D03_Ralph",
+    "en": "Are you Father Ralph?",
+    "ko": "랠프 신부님이세요?"
+  },
+  {
+    "key": "K05933",
+    "speaker": "Monk Father Ralph",
+    "scene": "B202_D03_Ralph",
+    "en": "What if I am?",
+    "ko": "그렇다면 어쩔 건데?"
+  },
+  {
+    "key": "K05934",
+    "speaker": "Richard",
+    "scene": "B202_D03_Ralph",
+    "en": "Does that mean yes?",
+    "ko": "그렇다는 뜻이에요?"
+  },
+  {
+    "key": "K05935",
+    "speaker": "Aliena",
+    "scene": "B202_D03_Ralph",
+    "en": "I guess so. He's the only monk around.",
+    "ko": "그런가 봐. 이 근처에 수도사는 저 사람뿐이야."
+  },
+  {
+    "key": "K05936",
+    "speaker": "Richard",
+    "scene": "B202_D03_Ralph",
+    "en": "Well, I am the son of Bartholomew, the earl of Shiring.",
+    "ko": "자, 저는 샤이어링 백작 바살러뮤의 아들이에요."
+  },
+  {
+    "key": "K05937",
+    "speaker": "Aliena",
+    "scene": "B202_D03_Ralph",
+    "en": "Our father gave you money for safekeeping.",
+    "ko": "저희 아버지가 맡아 달라고 돈을 드렸잖아요."
+  },
+  {
+    "key": "K05938",
+    "speaker": "Richard",
+    "scene": "B202_D03_Ralph",
+    "en": "My father gave you money. Fifty bezants.",
+    "ko": "저희 아버지가 돈을 드렸어요. 베잔트 금화 쉰 닢이요."
+  },
+  {
+    "key": "K05939",
+    "speaker": "Choice",
+    "scene": "B202_D03_Ralph",
+    "en": "I don’t know what you’re talking about.",
+    "ko": "무슨 소리를 하는지 모르겠다."
+  },
+  {
+    "key": "K05940",
+    "speaker": "Monk Father Ralph",
+    "scene": "B202_D03_Ralph",
+    "en": "I mean, I don’t know what you’re talking about. Now piss off.",
+    "ko": "그러니까, 무슨 소리를 하는지 모르겠다고. 이제 꺼져."
+  },
+  {
+    "key": "K05941",
+    "speaker": "Aliena",
+    "scene": "B202_D03_Ralph",
+    "en": "Give us our money, monk!",
+    "ko": "우리 돈 내놔요, 수도사!"
+  },
+  {
+    "key": "K05942",
+    "speaker": "Monk Father Ralph",
+    "scene": "B202_D03_Ralph",
+    "en": "If you don't shut up, I'll get a stick and teach you some respect.",
+    "ko": "입 다물지 않으면 몽둥이를 가져와서 예의를 가르쳐 주마."
+  },
+  {
+    "key": "K05943",
+    "speaker": "Aliena",
+    "scene": "B202_D03_Ralph",
+    "en": "You are about to commit a great sin.",
+    "ko": "당신은 큰 죄를 저지르려는 거예요."
+  },
+  {
+    "key": "K05944",
+    "speaker": "Aliena",
+    "scene": "B202_D03_Ralph",
+    "en": "If we don't get that money, we will starve.",
+    "ko": "그 돈을 못 받으면 저희는 굶어 죽어요."
+  },
+  {
+    "key": "K05945",
+    "speaker": "Monk Father Ralph",
+    "scene": "B202_D03_Ralph",
+    "en": "Start begging for alms, then. You may not know it, but a lot of people live that way.",
+    "ko": "그럼 구걸이라도 하든가. 모르겠지만, 그렇게 사는 사람이 수두룩해."
+  },
+  {
+    "key": "K05946",
+    "speaker": "Richard",
+    "scene": "B202_D03_Ralph",
+    "en": "So, you're saying there is no money?",
+    "ko": "그러니까, 돈 같은 건 없다는 말씀이에요?"
+  },
+  {
+    "key": "K05947",
+    "speaker": "Choice",
+    "scene": "B202_D03_Ralph",
+    "en": "But my father said—",
+    "ko": "하지만 아버지는 분명—"
+  },
+  {
+    "key": "K05948",
+    "speaker": "Monk Father Ralph",
+    "scene": "B202_D03_Ralph",
+    "en": "Your father lied, then.",
+    "ko": "그럼 네 아버지가 거짓말을 한 거지."
+  },
+  {
+    "key": "K05949",
+    "speaker": "Aliena",
+    "scene": "B202_D03_Ralph",
+    "en": "We should talk to the sheriff.",
+    "ko": "주 장관에게 말해야겠어."
+  },
+  {
+    "key": "K05950",
+    "speaker": "Monk Father Ralph",
+    "scene": "B202_D03_Ralph",
+    "en": "It will be my word against the word of a jailed traitor.",
+    "ko": "내 말과 감옥에 갇힌 반역자의 말이 맞서는 거겠지."
+  },
+  {
+    "key": "K05951",
+    "speaker": "Monk Father Ralph",
+    "scene": "B202_D03_Ralph",
+    "en": "And now give me some peace. I'm hungry.",
+    "ko": "이제 좀 조용히 해 줘. 배고프다."
+  },
+  {
+    "key": "K05952",
+    "speaker": "Richard",
+    "scene": "B202_D03_Ralph",
+    "en": "He’s right, isn't he?",
+    "ko": "저 사람 말이 맞지 않아?"
+  },
+  {
+    "key": "K05953",
+    "speaker": "Choice",
+    "scene": "B202_D03_Ralph",
+    "en": "They cut off the hands of thieves in this city.",
+    "ko": "이 도시에서는 도둑의 손을 자른다던데요."
+  },
+  {
+    "key": "K05954",
+    "speaker": "Monk Father Ralph",
+    "scene": "B202_D03_Ralph",
+    "en": "They cut them off in every city.",
+    "ko": "어느 도시에서나 다 자르지."
+  },
+  {
+    "key": "K05955",
+    "speaker": "Aliena",
+    "scene": "B202_D03_Ralph",
+    "en": "They'll cut off yours!",
+    "ko": "당신 손도 잘릴 거예요!"
+  },
+  {
+    "key": "K05956",
+    "speaker": "Monk Father Ralph",
+    "scene": "B202_D03_Ralph",
+    "en": "You have no proof.",
+    "ko": "증거도 없잖아."
+  },
+  {
+    "key": "K05957",
+    "speaker": "Choice",
+    "scene": "B202_D03_Ralph",
+    "en": "We WILL put you on trial!",
+    "ko": "당신을 반드시 재판에 세울 거예요!"
+  },
+  {
+    "key": "K05958",
+    "speaker": "Monk Father Ralph",
+    "scene": "B202_D03_Ralph",
+    "en": "On what grounds?",
+    "ko": "무슨 근거로?"
+  },
+  {
+    "key": "K05959",
+    "speaker": "Aliena",
+    "scene": "B202_D03_Ralph",
+    "en": "You won't get away with this!",
+    "ko": "이러고도 무사할 줄 알아요?"
+  },
+  {
+    "key": "K05960",
+    "speaker": "Monk Father Ralph",
+    "scene": "B202_D03_Ralph",
+    "en": "Why would anyone listen to you?",
+    "ko": "누가 너희 말을 들어 주겠냐?"
+  },
+  {
+    "key": "K05961",
+    "speaker": "Aliena",
+    "scene": "B202_D03_Ralph",
+    "en": "We'll make you pay!",
+    "ko": "대가를 치르게 할 거예요!"
+  },
+  {
+    "key": "K05962",
+    "speaker": "Monk Father Ralph",
+    "scene": "B202_D03_Ralph",
+    "en": "Piss off!",
+    "ko": "꺼져!"
+  },
+  {
+    "key": "K05963",
+    "speaker": "Aliena",
+    "scene": "B202_D03_Ralph",
+    "en": "Don't pretend you didn't see, monk!",
+    "ko": "못 본 척하지 마요, 수도사!"
+  },
+  {
+    "key": "K05964",
+    "speaker": "Aliena",
+    "scene": "B202_D03_Ralph",
+    "en": "I found this under your barrel. You ARE a thief!",
+    "ko": "당신 통 밑에서 이걸 찾았어요. 당신 도둑 맞잖아요!"
+  },
+  {
+    "key": "K05965",
+    "speaker": "Monk Father Ralph",
+    "scene": "B202_D03_Ralph",
+    "en": "That strap proves nothing.",
+    "ko": "그 끈 쪼가리로는 아무것도 증명 못 해."
+  },
+  {
+    "key": "K05966",
+    "speaker": "Aliena",
+    "scene": "B202_D03_Ralph",
+    "en": "You seem very certain of this.",
+    "ko": "꽤 자신 있나 보네요."
+  },
+  {
+    "key": "K05967",
+    "speaker": "Aliena",
+    "scene": "B202_D03_Ralph",
+    "en": "SHERIFF!",
+    "ko": "주 장관님!"
+  },
+  {
+    "key": "K05968",
+    "speaker": "Monk Father Ralph",
+    "scene": "B202_D03_Ralph",
+    "en": "Hush, you stupid brat!",
+    "ko": "쉿, 이 멍청한 계집애야!"
+  },
+  {
+    "key": "K05969",
+    "speaker": "Monk Father Ralph",
+    "scene": "B202_D03_Ralph",
+    "en": "The sheriff is a bastard. He will take everything for himself.",
+    "ko": "주 장관은 개자식이야. 전부 제 몫으로 챙길 거라고."
+  },
+  {
+    "key": "K05970",
+    "speaker": "Aliena",
+    "scene": "B202_D03_Ralph",
+    "en": "But first he'll take your hands.",
+    "ko": "하지만 그 전에 당신 손부터 챙기겠죠."
+  },
+  {
+    "key": "K05971",
+    "speaker": "Choice",
+    "scene": "B202_D03_Ralph",
+    "en": "Sheriff or no sheriff, you won't get your money.",
+    "ko": "주 장관이 오든 말든, 너희 돈은 못 받아."
+  },
+  {
+    "key": "K05972",
+    "speaker": "Richard",
+    "scene": "B202_D03_Ralph",
+    "en": "Allie, this isn't going anywhere.",
+    "ko": "앨리, 이래선 아무 소용 없어."
+  },
+  {
+    "key": "K05973",
+    "speaker": "Aliena",
+    "scene": "B202_D03_Ralph",
+    "en": "Well, at least we know now that he won't call for help.",
+    "ko": "그래도 저자가 도움을 청하지 않으리란 건 이제 알았잖아."
+  },
+  {
+    "key": "K05974",
+    "speaker": "Aliena",
+    "scene": "B202_D03_Ralph",
+    "en": "Give us the money!",
+    "ko": "돈 내놔요!"
+  },
+  {
+    "key": "K05975",
+    "speaker": "Monk Father Ralph",
+    "scene": "B202_D03_Ralph",
+    "en": "It belonged to a traitor to the crown. By giving it to me, he paid his debt to God.",
+    "ko": "그건 왕관을 배반한 반역자의 돈이었다. 그걸 내게 줌으로써 그자는 하느님께 진 빚을 갚은 거야."
+  },
+  {
+    "key": "K05976",
+    "speaker": "Richard",
+    "scene": "B202_D03_Ralph",
+    "en": "We will make you pay, you monster!",
+    "ko": "대가를 치르게 해 주겠어, 이 괴물아!"
+  },
+  {
+    "key": "K05977",
+    "speaker": "Monk Father Ralph",
+    "scene": "B202_D03_Ralph",
+    "en": "You wouldn't hurt a man of the church.",
+    "ko": "너희가 성직자를 해칠 리 없지."
+  },
+  {
+    "key": "K05978",
+    "speaker": "Monk Father Ralph",
+    "scene": "B202_D03_Ralph",
+    "en": "He-HELP!",
+    "ko": "사-사람 살려!"
+  },
+  {
+    "key": "K05979",
+    "speaker": "NPC",
+    "scene": "B202_D03_Ralph",
+    "en": "Get the sheriff! Father Ralph needs help!",
+    "ko": "주 장관을 불러! 랠프 신부님이 위험해!"
+  },
+  {
+    "key": "K05980",
+    "speaker": "Aliena",
+    "scene": "B202_D03_Ralph",
+    "en": "I will tell them the truth about you.",
+    "ko": "당신의 진짜 모습을 사람들한테 다 말할 거예요."
+  },
+  {
+    "key": "K05981",
+    "speaker": "Monk Father Ralph",
+    "scene": "B202_D03_Ralph",
+    "en": "You've got no proof. No one will believe you. ",
+    "ko": "증거도 없잖아. 아무도 너희 말을 안 믿어. "
+  },
+  {
+    "key": "K05982",
+    "speaker": "Monk Father Ralph",
+    "scene": "B202_D03_Ralph",
+    "en": "You will hang for this.",
+    "ko": "이 일로 넌 교수형을 당할 거다."
+  },
+  {
+    "key": "K05983",
+    "speaker": "Richard",
+    "scene": "B202_D03_Ralph",
+    "en": "Allie! They're coming!",
+    "ko": "앨리! 사람들이 오고 있어!"
+  },
+  {
+    "key": "K05984",
+    "speaker": "Monk Father Ralph",
+    "scene": "B202_D03_Ralph",
+    "en": "He-",
+    "ko": "사-"
+  },
+  {
+    "key": "K05985",
+    "speaker": "Monk Father Ralph",
+    "scene": "B202_D03_Ralph",
+    "en": "You’re a devil...",
+    "ko": "넌 악마야..."
+  },
+  {
+    "key": "K05986",
+    "speaker": "Aliena",
+    "scene": "B202_D03_Ralph",
+    "en": "I’m going to cut out your eyes, one by one. First the left eye—",
+    "ko": "네 눈알을 하나씩 도려내 주지. 먼저 왼쪽 눈부터—"
+  },
+  {
+    "key": "K05987",
+    "speaker": "Monk Father Ralph",
+    "scene": "B202_D03_Ralph",
+    "en": "No, please, don't!",
+    "ko": "안 돼, 제발, 그러지 마!"
+  },
+  {
+    "key": "K05988",
+    "speaker": "Aliena",
+    "scene": "B202_D03_Ralph",
+    "en": "Where’s the money?",
+    "ko": "돈은 어디 있어?"
+  },
+  {
+    "key": "K05989",
+    "speaker": "Monk Father Ralph",
+    "scene": "B202_D03_Ralph",
+    "en": "Here, here. I got it on me.",
+    "ko": "여기, 여기 있어. 몸에 지니고 있었어."
+  },
+  {
+    "key": "K05990",
+    "speaker": "Aliena",
+    "scene": "B202_D03_Ralph",
+    "en": "Where’s the rest?",
+    "ko": "나머지는?"
+  },
+  {
+    "key": "K05991",
+    "speaker": "Monk Father Ralph",
+    "scene": "B202_D03_Ralph",
+    "en": "Gone.",
+    "ko": "없어."
+  },
+  {
+    "key": "K05992",
+    "speaker": "Aliena",
+    "scene": "B202_D03_Ralph",
+    "en": "Gone where?",
+    "ko": "없다니, 어디로?"
+  },
+  {
+    "key": "K05993",
+    "speaker": "Monk Father Ralph",
+    "scene": "B202_D03_Ralph",
+    "en": "I spent it.",
+    "ko": "써 버렸어."
+  },
+  {
+    "key": "K05994",
+    "speaker": "Richard",
+    "scene": "B202_D03_Ralph",
+    "en": "Let’s take what we’ve got and go.",
+    "ko": "찾은 것만 챙겨서 가자."
+  },
+  {
+    "key": "K05995",
+    "speaker": "Aliena",
+    "scene": "B202_D03_Ralph",
+    "en": "All right. ",
+    "ko": "알았어. "
+  },
+  {
+    "key": "K05996",
+    "speaker": "Aliena",
+    "scene": "B202_D03_Ralph",
+    "en": "I may come back one day, and then I'll collect what you owe us.",
+    "ko": "언젠가 다시 올지도 몰라. 그때 네가 진 빚을 받아 가겠어."
+  },
+  {
+    "key": "K05997",
+    "speaker": "Richard",
+    "scene": "B202_D03_Ralph",
+    "en": "You were wonderful, Allie! You scared him half to death!",
+    "ko": "대단했어, 앨리! 저자를 거의 죽을 만큼 겁줬잖아!"
+  },
+  {
+    "key": "K05998",
+    "speaker": "Aliena",
+    "scene": "B202_D03_Ralph",
+    "en": "Yes well, now come on. Father wants us to find Aunt Edith.",
+    "ko": "그래, 뭐. 이제 가자. 아버지가 이디스 숙모를 찾아가라고 하셨잖아."
+  },
+  {
+    "key": "K05999",
+    "speaker": "Choice (Aliena)",
+    "scene": "B202_D4",
+    "en": "(Decline and leave)",
+    "ko": "(거절하고 떠난다)"
+  },
+  {
+    "key": "K06000",
+    "speaker": "Choice (Aliena)",
+    "scene": "B202_D4",
+    "en": "(Ask for a cheaper pair)",
+    "ko": "(더 싼 신발을 달라고 한다)"
+  },
+  {
+    "key": "K06001",
+    "speaker": "Choice (Aliena)",
+    "scene": "B202_D4",
+    "en": "(Pay the full price)",
+    "ko": "(제값을 다 낸다)"
+  },
+  {
+    "key": "K06002",
+    "speaker": "Choice (Aliena)",
+    "scene": "B202_D4",
+    "en": "(Buy the cheap and shabby pair)",
+    "ko": "(싸고 허름한 신발을 산다)"
+  },
+  {
+    "key": "K06003",
+    "speaker": "Choice (Aliena)",
+    "scene": "B202_D4",
+    "en": "(Pay for the expensive boots)",
+    "ko": "(비싼 장화 값을 낸다)"
+  },
+  {
+    "key": "K06004",
+    "speaker": "Choice",
+    "scene": "B202_D5",
+    "en": "”Actually, they're ignoring us.”",
+    "ko": "“사실 다들 우리한테 관심도 없어.”"
+  },
+  {
+    "key": "K06005",
+    "speaker": "Choice",
+    "scene": "B202_D5",
+    "en": "”How is your ear?”",
+    "ko": "“귀는 좀 어때?”"
+  },
+  {
+    "key": "K06006",
+    "speaker": "Choice",
+    "scene": "B202_D5",
+    "en": "”Don't you ever do this again!”",
+    "ko": "“다시는 이러지 마!”"
+  },
+  {
+    "key": "K06007",
+    "speaker": "Choice",
+    "scene": "B202_D5",
+    "en": "”That was stupid. We must stick together.”",
+    "ko": "“바보 같은 짓이었어. 우린 붙어 다녀야 해.”"
+  },
+  {
+    "key": "K06008",
+    "speaker": "Choice",
+    "scene": "B202_D5",
+    "en": "”It's all right. You were just trying to help.”",
+    "ko": "“괜찮아. 도와주려고 그런 거잖아.”"
+  },
+  {
+    "key": "K06009",
+    "speaker": "Choice",
+    "scene": "B202_D5",
+    "en": "”That was sweet, but also very stupid.”",
+    "ko": "“기특하긴 한데, 정말 바보 같은 짓이었어.”"
+  },
+  {
+    "key": "K06010",
+    "speaker": "Aliena",
+    "scene": "B202_D05_Richard",
+    "en": "Richard?",
+    "ko": "리처드?"
+  },
+  {
+    "key": "K06011",
+    "speaker": "Richard",
+    "scene": "B202_D05_Richard",
+    "en": "Oh, it's you. ",
+    "ko": "아, 앨리구나. "
+  },
+  {
+    "key": "K06012",
+    "speaker": "Richard",
+    "scene": "B202_D05_Richard",
+    "en": "You're up already?",
+    "ko": "벌써 일어났어?"
+  },
+  {
+    "key": "K06013",
+    "speaker": "Aliena",
+    "scene": "B202_D05_Richard",
+    "en": "Of course I am up! ",
+    "ko": "당연히 일어났지! "
+  },
+  {
+    "key": "K06014",
+    "speaker": "Aliena",
+    "scene": "B202_D05_Richard",
+    "en": "And what were you thinking, running away like that?",
+    "ko": "그렇게 혼자 뛰쳐나가다니, 무슨 생각이었어?"
+  },
+  {
+    "key": "K06015",
+    "speaker": "Aliena",
+    "scene": "B202_D05_Richard",
+    "en": "I don't think that they care.",
+    "ko": "다들 신경도 안 쓰는 것 같던데."
+  },
+  {
+    "key": "K06016",
+    "speaker": "Aliena",
+    "scene": "B202_D05_Richard",
+    "en": "How is your ear?",
+    "ko": "귀는 좀 어때?"
+  },
+  {
+    "key": "K06017",
+    "speaker": "Richard",
+    "scene": "B202_D05_Richard",
+    "en": "It's pounding like a drum.",
+    "ko": "북 치듯이 욱신거려."
+  },
+  {
+    "key": "K06018",
+    "speaker": "Aliena",
+    "scene": "B202_D05_Richard",
+    "en": "Don't you ever do this again!",
+    "ko": "다시는 이러지 마!"
+  },
+  {
+    "key": "K06019",
+    "speaker": "Richard",
+    "scene": "B202_D05_Richard",
+    "en": "I am sorry.",
+    "ko": "미안해."
+  },
+  {
+    "key": "K06020",
+    "speaker": "Richard",
+    "scene": "B202_D05_Richard",
+    "en": "I thought I could talk to the king before you woke.",
+    "ko": "앨리가 깨기 전에 왕을 만나 볼 수 있을 줄 알았어."
+  },
+  {
+    "key": "K06021",
+    "speaker": "Richard",
+    "scene": "B202_D05_Richard",
+    "en": "You did so much yesterday, I didn't want to wake you.",
+    "ko": "어제 앨리가 너무 고생해서 깨우고 싶지 않았어."
+  },
+  {
+    "key": "K06022",
+    "speaker": "Richard",
+    "scene": "B202_D05_Richard",
+    "en": "Please, don't be cross!",
+    "ko": "제발 화내지 마!"
+  },
+  {
+    "key": "K06023",
+    "speaker": "Aliena",
+    "scene": "B202_D05_Richard",
+    "en": "I am cross, because you were stupid!",
+    "ko": "화나지, 네가 바보 같은 짓을 했으니까!"
+  },
+  {
+    "key": "K06024",
+    "speaker": "Aliena",
+    "scene": "B202_D05_Richard",
+    "en": "We must stick together!",
+    "ko": "우린 붙어 다녀야 해!"
+  },
+  {
+    "key": "K06025",
+    "speaker": "Aliena",
+    "scene": "B202_D05_Richard",
+    "en": "It's all right. You were just trying to help.",
+    "ko": "괜찮아. 도와주려고 그런 거잖아."
+  },
+  {
+    "key": "K06026",
+    "speaker": "Aliena",
+    "scene": "B202_D05_Richard",
+    "en": "That was sweet of you, but also very stupid.",
+    "ko": "기특하긴 한데, 정말 바보 같은 짓이었어."
+  },
+  {
+    "key": "K06027",
+    "speaker": "Aliena",
+    "scene": "B202_D05_Richard",
+    "en": "Oh, don't give me that look!",
+    "ko": "아, 그런 눈으로 보지 마!"
+  },
+  {
+    "key": "K06028",
+    "speaker": "Richard",
+    "scene": "B202_D05_Richard",
+    "en": "Shall we go and see Father now?",
+    "ko": "이제 아버지 뵈러 갈까?"
+  },
+  {
+    "key": "K06029",
+    "speaker": "Aliena",
+    "scene": "B202_D05_Richard",
+    "en": "Did you talk to the king?",
+    "ko": "왕은 만나 봤어?"
+  },
+  {
+    "key": "K06030",
+    "speaker": "Richard",
+    "scene": "B202_D05_Richard",
+    "en": "No, I—I haven't tried yet. I was feeling too dizzy. My whole head hurts. Even my teeth.",
+    "ko": "아니, 나—아직 못 해 봤어. 너무 어지러웠거든. 머리 전체가 아파. 이빨까지."
+  },
+  {
+    "key": "K06031",
+    "speaker": "Aliena",
+    "scene": "B202_D05_Richard",
+    "en": "Let us do it together, shall we?",
+    "ko": "같이 해 보자, 응?"
+  },
+  {
+    "key": "K06032",
+    "speaker": "Choice",
+    "scene": "B202_D6",
+    "en": "”I'll get you a penny.”",
+    "ko": "“1페니 구해 올게요.”"
+  },
+  {
+    "key": "K06033",
+    "speaker": "Choice",
+    "scene": "B202_D6",
+    "en": "”Let us see him now.”",
+    "ko": "“지금 아버지를 뵐게요.”"
+  },
+  {
+    "key": "K06034",
+    "speaker": "Choice",
+    "scene": "B202_D6",
+    "en": "”Who was that woman?”",
+    "ko": "“그 여자는 누구였어요?”"
+  },
+  {
+    "key": "K06035",
+    "speaker": "Choice",
+    "scene": "B202_D6",
+    "en": "(Give him the penny)",
+    "ko": "(1페니를 건넨다)"
+  },
+  {
+    "key": "K06036",
+    "speaker": "Choice",
+    "scene": "B202_D6",
+    "en": "”That's not what we agreed upon!”",
+    "ko": "“약속한 거랑 다르잖아요!”"
+  },
+  {
+    "key": "K06037",
+    "speaker": "Choice",
+    "scene": "B202_D6",
+    "en": "”Meg told us you would try to cheat.”",
+    "ko": "“당신이 속이려 들 거라고 메그가 그러더군요.”"
+  },
+  {
+    "key": "K06038",
+    "speaker": "Choice",
+    "scene": "B202_D6",
+    "en": "”I didn't expect that from you.”",
+    "ko": "“당신이 이럴 줄은 몰랐어요.”"
+  },
+  {
+    "key": "K06039",
+    "speaker": "Choice",
+    "scene": "B202_D6",
+    "en": "(Pay for both of you)",
+    "ko": "(둘 몫을 다 낸다)"
+  },
+  {
+    "key": "K06040",
+    "speaker": "Choice",
+    "scene": "B202_D6",
+    "en": "”I thought you were a decent person.”",
+    "ko": "“괜찮은 사람인 줄 알았는데.”"
+  },
+  {
+    "key": "K06041",
+    "speaker": "Choice",
+    "scene": "B202_D6",
+    "en": "”You're worse than your prisoners.”",
+    "ko": "“당신은 당신이 가둔 죄수들보다 더 나빠요.”"
+  }
+]

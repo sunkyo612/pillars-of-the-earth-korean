@@ -1,0 +1,1591 @@
+[
+  {
+    "key": "K12192",
+    "speaker": "voice dummy",
+    "scene": "B305_2035_Kingsbridge_Cathedral",
+    "en": "Ugh!",
+    "ko": "윽!"
+  },
+  {
+    "key": "K12193",
+    "speaker": "voice dummy",
+    "scene": "B305_2035_Kingsbridge_Cathedral",
+    "en": "(yelp)",
+    "ko": "(비명)"
+  },
+  {
+    "key": "K12194",
+    "speaker": "Jonathan",
+    "scene": "B305_2035_Kingsbridge_Cathedral",
+    "en": "Who's that man?",
+    "ko": "저 사람 누구예요?"
+  },
+  {
+    "key": "K12195",
+    "speaker": "Tom",
+    "scene": "B305_2035_Kingsbridge_Cathedral",
+    "en": "Stay with me, Jonathan.",
+    "ko": "내 옆에 있어라, 조너선."
+  },
+  {
+    "key": "K12196",
+    "speaker": "William on horse",
+    "scene": "B305_2035_Kingsbridge_Cathedral",
+    "en": "Now. While my men inspect your market, tell me—",
+    "ko": "자. 내 부하들이 너희 시장을 살피는 동안 말해 봐라—"
+  },
+  {
+    "key": "K12197",
+    "speaker": "William on horse",
+    "scene": "B305_2035_Kingsbridge_Cathedral",
+    "en": "Where is your saint?",
+    "ko": "너희 성인은 어디 있지?"
+  },
+  {
+    "key": "K12198",
+    "speaker": "Tom",
+    "scene": "B305_2035_Kingsbridge_Cathedral",
+    "en": "The crypt.",
+    "ko": "지하 묘소에 있습니다."
+  },
+  {
+    "key": "K12199",
+    "speaker": "William on horse",
+    "scene": "B305_2035_Kingsbridge_Cathedral",
+    "en": "Speak up!",
+    "ko": "크게 말해!"
+  },
+  {
+    "key": "K12200",
+    "speaker": "Jonathan",
+    "scene": "B305_2035_Kingsbridge_Cathedral",
+    "en": "Tom!",
+    "ko": "톰!"
+  },
+  {
+    "key": "K12201",
+    "speaker": "Tom",
+    "scene": "B305_2035_Kingsbridge_Cathedral",
+    "en": "The crypt!",
+    "ko": "지하 묘소에 있습니다!"
+  },
+  {
+    "key": "K12202",
+    "speaker": "William on horse",
+    "scene": "B305_2035_Kingsbridge_Cathedral",
+    "en": "I heard that your master builder died in an accident.",
+    "ko": "너희 건축 장인이 사고로 죽었다고 들었는데."
+  },
+  {
+    "key": "K12203",
+    "speaker": "William on horse",
+    "scene": "B305_2035_Kingsbridge_Cathedral",
+    "en": "Oh, you are Tom Builder.",
+    "ko": "아, 네가 톰 빌더로군."
+  },
+  {
+    "key": "K12204",
+    "speaker": "William on horse",
+    "scene": "B305_2035_Kingsbridge_Cathedral",
+    "en": "Two birds, with one stone.",
+    "ko": "일석이조로군."
+  },
+  {
+    "key": "K12205",
+    "speaker": "Ugly",
+    "scene": "B305_2035_Kingsbridge_Cathedral",
+    "en": "Hargh!",
+    "ko": "흐아악!"
+  },
+  {
+    "key": "K12206",
+    "speaker": "Tom",
+    "scene": "B305_2035_Kingsbridge_Cathedral",
+    "en": "Now, now.",
+    "ko": "자, 자."
+  },
+  {
+    "key": "K12207",
+    "speaker": "Tom",
+    "scene": "B305_2035_Kingsbridge_Cathedral",
+    "en": "I'm here.",
+    "ko": "아빠 여기 있다."
+  },
+  {
+    "key": "K12208",
+    "speaker": "Tom",
+    "scene": "B305_2035_Kingsbridge_Cathedral",
+    "en": "I should have looked out for you.",
+    "ko": "내가 잘 지켜봤어야 했는데."
+  },
+  {
+    "key": "K12209",
+    "speaker": "Tom",
+    "scene": "B305_2035_Kingsbridge_Cathedral",
+    "en": "You wanted to go all the way up there, like Alfred and Jack do?",
+    "ko": "앨프리드랑 잭처럼 저 꼭대기까지 올라가 보고 싶었니?"
+  },
+  {
+    "key": "K12210",
+    "speaker": "Tom",
+    "scene": "B305_2035_Kingsbridge_Cathedral",
+    "en": "Come on.",
+    "ko": "가자."
+  },
+  {
+    "key": "K12211",
+    "speaker": "Tom",
+    "scene": "B305_2035_Kingsbridge_Cathedral",
+    "en": "We'll go together, you and me.",
+    "ko": "같이 가자, 너랑 나랑."
+  },
+  {
+    "key": "K12212",
+    "speaker": "Milius",
+    "scene": "B305_2083_Kingsbridge_Prior",
+    "en": "In the last two days of the fleece fair we have collected more money than we did during the last three markets combined.",
+    "ko": "양모 시장 마지막 이틀 동안 지난 시장 세 번을 합친 것보다 더 많은 돈을 거뒀어요."
+  },
+  {
+    "key": "K12213",
+    "speaker": "Andrew Sacrist",
+    "scene": "B305_2083_Kingsbridge_Prior",
+    "en": "Is the earl of Shiring not opposed to us doing a fleece fair of our own?",
+    "ko": "샤이어링 백작이 우리가 따로 양모 시장을 여는 걸 반대하지 않을까요?"
+  },
+  {
+    "key": "K12214",
+    "speaker": "Milius",
+    "scene": "B305_2083_Kingsbridge_Prior",
+    "en": "The law protects us.",
+    "ko": "법이 우리를 지켜 줘요."
+  },
+  {
+    "key": "K12215",
+    "speaker": "Andrew Sacrist",
+    "scene": "B305_2083_Kingsbridge_Prior",
+    "en": "And our Lord.",
+    "ko": "주님께서도요."
+  },
+  {
+    "key": "K12216",
+    "speaker": "Milius",
+    "scene": "B305_2083_Kingsbridge_Prior",
+    "en": "He is. Our time of trepidation is finally over.",
+    "ko": "그렇지요. 근심하던 시절도 드디어 끝났어요."
+  },
+  {
+    "key": "K12217",
+    "speaker": "Philip",
+    "scene": "B305_2083_Kingsbridge_Prior",
+    "en": "It will never be over.",
+    "ko": "절대 끝나지 않을 걸세."
+  },
+  {
+    "key": "K12218",
+    "speaker": "Milius",
+    "scene": "B305_2083_Kingsbridge_Prior",
+    "en": "What did you say, Philip?",
+    "ko": "뭐라고 했어요, 필립?"
+  },
+  {
+    "key": "K12219",
+    "speaker": "Philip",
+    "scene": "B305_2083_Kingsbridge_Prior",
+    "en": "The music is too loud!",
+    "ko": "음악이 너무 시끄럽군!"
+  },
+  {
+    "key": "K12220",
+    "speaker": "Remigius UPA",
+    "scene": "B305_2083_Kingsbridge_Prior",
+    "en": "Our prior is right! The display out there is not appropriate for our monastery.",
+    "ko": "수도원장님 말씀이 옳습니다! 저 밖의 소란은 우리 수도원에 어울리지 않습니다."
+  },
+  {
+    "key": "K12221",
+    "speaker": "Milius",
+    "scene": "B305_2083_Kingsbridge_Prior",
+    "en": "The fair will be over soon.",
+    "ko": "시장도 곧 끝나요."
+  },
+  {
+    "key": "K12222",
+    "speaker": "Milius",
+    "scene": "B305_2083_Kingsbridge_Prior",
+    "en": "And by then Kingsbridge will be self-sufficient.",
+    "ko": "그때쯤이면 킹스브리지는 자급자족할 수 있을 거예요."
+  },
+  {
+    "key": "K12223",
+    "speaker": "Tom",
+    "scene": "B305_2083_Kingsbridge_Prior",
+    "en": "Hm. Need to talk to Philip first.",
+    "ko": "음. 먼저 필립하고 얘기해야겠군."
+  },
+  {
+    "key": "K12224",
+    "speaker": "Tom",
+    "scene": "B305_2083_Kingsbridge_Prior",
+    "en": "Philip wanted to see me.",
+    "ko": "필립이 나를 보자고 했지."
+  },
+  {
+    "key": "K12225",
+    "speaker": "Philip",
+    "scene": "B305_2083_Kingsbridge_Prior",
+    "en": "Wait for me.",
+    "ko": "기다리게."
+  },
+  {
+    "key": "K12226",
+    "speaker": "Milius",
+    "scene": "B305_2083_Kingsbridge_Prior",
+    "en": "Something is ailing you, isn't it?",
+    "ko": "뭔가 마음에 걸리는 게 있죠?"
+  },
+  {
+    "key": "K12227",
+    "speaker": "Milius",
+    "scene": "B305_2083_Kingsbridge_Prior",
+    "en": "Philip, you told me and Cuthbert once that if you became prior, you would want to expand our scriptorium.",
+    "ko": "필립, 예전에 저랑 커스버트한테 수도원장이 되면 필사실을 넓히고 싶다고 했었죠."
+  },
+  {
+    "key": "K12228",
+    "speaker": "Milius",
+    "scene": "B305_2083_Kingsbridge_Prior",
+    "en": "Remember? It was the day little Jonathan came to us.",
+    "ko": "기억나요? 꼬마 조너선이 우리한테 온 날이었어요."
+  },
+  {
+    "key": "K12229",
+    "speaker": "Philip",
+    "scene": "B305_2083_Kingsbridge_Prior",
+    "en": "Yes, I remember.",
+    "ko": "그래, 기억하네."
+  },
+  {
+    "key": "K12230",
+    "speaker": "Philip",
+    "scene": "B305_2083_Kingsbridge_Prior",
+    "en": "He was so little.",
+    "ko": "정말 조그마했지."
+  },
+  {
+    "key": "K12231",
+    "speaker": "Milius",
+    "scene": "B305_2083_Kingsbridge_Prior",
+    "en": "You achieved what you set out to do. And so much more!",
+    "ko": "목표하던 걸 이뤘어요. 그보다 훨씬 많은 것도요!"
+  },
+  {
+    "key": "K12232",
+    "speaker": "Milius",
+    "scene": "B305_2083_Kingsbridge_Prior",
+    "en": "If only Cuthbert was still here with us to see this.",
+    "ko": "커스버트가 아직 살아서 이걸 봤더라면 좋았을 텐데."
+  },
+  {
+    "key": "K12233",
+    "speaker": "Philip",
+    "scene": "B305_2083_Kingsbridge_Prior",
+    "en": "Milius.",
+    "ko": "밀리우스."
+  },
+  {
+    "key": "K12234",
+    "speaker": "Philip",
+    "scene": "B305_2083_Kingsbridge_Prior",
+    "en": "We have not had time to talk since I returned.",
+    "ko": "내가 돌아온 뒤로 이야기할 시간이 없었군."
+  },
+  {
+    "key": "K12235",
+    "speaker": "Milius",
+    "scene": "B305_2083_Kingsbridge_Prior",
+    "en": "There was time, but you avoided it.",
+    "ko": "시간은 있었어요. 형제님이 피했을 뿐이죠."
+  },
+  {
+    "key": "K12236",
+    "speaker": "Philip",
+    "scene": "B305_2083_Kingsbridge_Prior",
+    "en": "I have a bad feeling about all this.",
+    "ko": "이 모든 게 불길하네."
+  },
+  {
+    "key": "K12237",
+    "speaker": "Milius",
+    "scene": "B305_2083_Kingsbridge_Prior",
+    "en": "Why? For once all is well.",
+    "ko": "왜요? 모처럼 다 잘 풀리고 있는데."
+  },
+  {
+    "key": "K12238",
+    "speaker": "Philip",
+    "scene": "B305_2083_Kingsbridge_Prior",
+    "en": "It started even before I left my brother in Winchester. But he's still in the middle of all the chaos out there.",
+    "ko": "윈체스터에서 동생과 헤어지기 전부터 그랬네. 그런데 동생은 아직 저 밖의 혼란 한가운데에 있어."
+  },
+  {
+    "key": "K12239",
+    "speaker": "Philip",
+    "scene": "B305_2083_Kingsbridge_Prior",
+    "en": "I haven't seen my brother Francis in a long time.",
+    "ko": "동생 프랜시스를 못 본 지도 오래됐군."
+  },
+  {
+    "key": "K12240",
+    "speaker": "Philip",
+    "scene": "B305_2083_Kingsbridge_Prior",
+    "en": "I am afraid. For him. For all of us.",
+    "ko": "두렵네. 그 애가. 우리 모두가."
+  },
+  {
+    "key": "K12241",
+    "speaker": "Philip",
+    "scene": "B305_2083_Kingsbridge_Prior",
+    "en": "But it's not just that.",
+    "ko": "하지만 그것만이 아니야."
+  },
+  {
+    "key": "K12242",
+    "speaker": "Philip",
+    "scene": "B305_2083_Kingsbridge_Prior",
+    "en": "I think I've lost my faith.",
+    "ko": "믿음을 잃은 것 같네."
+  },
+  {
+    "key": "K12243",
+    "speaker": "Milius",
+    "scene": "B305_2083_Kingsbridge_Prior",
+    "en": "You?",
+    "ko": "형제님이요?"
+  },
+  {
+    "key": "K12244",
+    "speaker": "Philip",
+    "scene": "B305_2083_Kingsbridge_Prior",
+    "en": "Let us talk, later. Like we used to.",
+    "ko": "나중에 이야기하세. 예전처럼."
+  },
+  {
+    "key": "K12245",
+    "speaker": "Milius",
+    "scene": "B305_2083_Kingsbridge_Prior",
+    "en": "We will.",
+    "ko": "그래요."
+  },
+  {
+    "key": "K12246",
+    "speaker": "Philip",
+    "scene": "B305_2083_Kingsbridge_Prior",
+    "en": "Are you not coming, Remigius?",
+    "ko": "안 오는가, 레미기우스?"
+  },
+  {
+    "key": "K12247",
+    "speaker": "Remigius UPA",
+    "scene": "B305_2083_Kingsbridge_Prior",
+    "en": "I have pressing matters to attend to, my prior.",
+    "ko": "급히 처리할 일이 있습니다, 수도원장님."
+  },
+  {
+    "key": "K12248",
+    "speaker": "Milius",
+    "scene": "B305_2083_Kingsbridge_Prior",
+    "en": "Philip, you told me and Cuthbert once that if you became prior, you would want to repair our cathedral.",
+    "ko": "필립, 예전에 저랑 커스버트한테 수도원장이 되면 대성당을 고치고 싶다고 했었죠."
+  },
+  {
+    "key": "K12249",
+    "speaker": "Milius",
+    "scene": "B305_2083_Kingsbridge_Prior",
+    "en": "Philip, you told me and Cuthbert once that if you became prior, you would want to fight the priory's debt.",
+    "ko": "필립, 예전에 저랑 커스버트한테 수도원장이 되면 수도원 빚을 갚아 나가고 싶다고 했었죠."
+  },
+  {
+    "key": "K12250",
+    "speaker": "Milius",
+    "scene": "B305_2083_Kingsbridge_Prior",
+    "en": "Philip, you told me and Cuthbert once that if you became prior, you would want the novices to be treated well.",
+    "ko": "필립, 예전에 저랑 커스버트한테 수도원장이 되면 수련 수사들을 잘 대해 주고 싶다고 했었죠."
+  },
+  {
+    "key": "K12251",
+    "speaker": "Milius",
+    "scene": "B305_2083_Kingsbridge_Prior",
+    "en": "Unlike how Remigius treated Brother Marcus, before he left us.",
+    "ko": "레미기우스가 떠나기 전 마커스 수사를 대하던 것과는 다르게요."
+  },
+  {
+    "key": "K12252",
+    "speaker": "Milius",
+    "scene": "B305_2083_Kingsbridge_Prior",
+    "en": "Philip, you told me and Cuthbert once that if you became prior, you would want the monks to become more pious.",
+    "ko": "필립, 예전에 저랑 커스버트한테 수도원장이 되면 수도사들이 더 경건해지길 바란다고 했었죠."
+  },
+  {
+    "key": "K12253",
+    "speaker": "Tom",
+    "scene": "B305_2083_Kingsbridge_Prior",
+    "en": "(slightly clears his throat)",
+    "ko": "(가볍게 헛기침한다)"
+  },
+  {
+    "key": "K12254",
+    "speaker": "Vendor1",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "The finest cloths between Salisbury and Winchester!",
+    "ko": "솔즈베리와 윈체스터를 통틀어 가장 좋은 옷감이오!"
+  },
+  {
+    "key": "K12255",
+    "speaker": "Vendor1",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "Soft to the touch and yet sturdy!",
+    "ko": "손에 닿는 감촉은 부드럽고 튼튼하기까지 하지요!"
+  },
+  {
+    "key": "K12256",
+    "speaker": "Vendor1",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "What the devil was that?",
+    "ko": "대체 뭐지?"
+  },
+  {
+    "key": "K12257",
+    "speaker": "Vendor1",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "A fire.",
+    "ko": "불이다."
+  },
+  {
+    "key": "K12258",
+    "speaker": "Philip",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "Dear God.",
+    "ko": "오, 하느님."
+  },
+  {
+    "key": "K12259",
+    "speaker": "Vendor2",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "Lower prices than in Shiring!",
+    "ko": "샤이어링보다 쌉니다!"
+  },
+  {
+    "key": "K12260",
+    "speaker": "Vendor2",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "That's right, sir!",
+    "ko": "그렇고말고요, 나리!"
+  },
+  {
+    "key": "K12261",
+    "speaker": "Vendor2",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "Yes, yes. Come here.",
+    "ko": "네, 네. 이리 오세요."
+  },
+  {
+    "key": "K12262",
+    "speaker": "Vendor2",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "What's going on?!",
+    "ko": "무슨 일이야?!"
+  },
+  {
+    "key": "K12263",
+    "speaker": "Vendor3",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "Sure, we can do that.",
+    "ko": "물론이죠, 그렇게 해 드리지요."
+  },
+  {
+    "key": "K12264",
+    "speaker": "Vendor3",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "You want to buy twice as much - I will sell you twice as much!",
+    "ko": "두 배로 사신다면 두 배로 팔아 드리지요!"
+  },
+  {
+    "key": "K12265",
+    "speaker": "Vendor3",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "That is a deal!",
+    "ko": "거래 성사입니다!"
+  },
+  {
+    "key": "K12266",
+    "speaker": "Vendor3",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "What's happening?",
+    "ko": "무슨 일이지?"
+  },
+  {
+    "key": "K12267",
+    "speaker": "Aliena",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "And what kind of surprise is it?",
+    "ko": "그래서 무슨 깜짝 선물인데?"
+  },
+  {
+    "key": "K12268",
+    "speaker": "Jack",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "Well, I think you will be amazed. Both of you.",
+    "ko": "음, 깜짝 놀랄 거야. 둘 다."
+  },
+  {
+    "key": "K12269",
+    "speaker": "Martha",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "Now I'm curious.",
+    "ko": "궁금해지는데요."
+  },
+  {
+    "key": "K12270",
+    "speaker": "Martha",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "When can we see it?",
+    "ko": "언제 볼 수 있어?"
+  },
+  {
+    "key": "K12271",
+    "speaker": "Jack",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "I should be done this afternoon!",
+    "ko": "오늘 오후면 다 끝날 거야!"
+  },
+  {
+    "key": "K12272",
+    "speaker": "Jack",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "Come on, Jonathan!",
+    "ko": "가자, 조너선!"
+  },
+  {
+    "key": "K12273",
+    "speaker": "Jack",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "Let's have a look at the bear!",
+    "ko": "곰 구경하러 가자!"
+  },
+  {
+    "key": "K12274",
+    "speaker": "Jonathan",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "Yes please!",
+    "ko": "네, 좋아요!"
+  },
+  {
+    "key": "K12275",
+    "speaker": "Aliena",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "Have fun, boys.",
+    "ko": "재밌게 놀다 와, 얘들아."
+  },
+  {
+    "key": "K12276",
+    "speaker": "Aliena",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "Any idea what he's up to?",
+    "ko": "잭이 뭘 꾸미는지 알아?"
+  },
+  {
+    "key": "K12277",
+    "speaker": "Alfred",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "Jack took tools from the site.",
+    "ko": "잭이 작업장에서 연장을 가져갔어."
+  },
+  {
+    "key": "K12278",
+    "speaker": "Alfred",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "I don't know what he did with them, but I know he took them.",
+    "ko": "그걸로 뭘 했는지는 몰라도 가져간 건 확실해."
+  },
+  {
+    "key": "K12279",
+    "speaker": "Tom",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "You two won't get a chance to quarrel in the future. Philip will see to that.",
+    "ko": "앞으로는 너희 둘이 다툴 일은 없을 거다. 필립이 그렇게 해 줄 테니."
+  },
+  {
+    "key": "K12280",
+    "speaker": "Tom",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "But Jack is not the only one to blame in this.",
+    "ko": "하지만 이번 일이 잭 탓만은 아니야."
+  },
+  {
+    "key": "K12281",
+    "speaker": "Aliena",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "Oh. By the way, I have heard from Richard!",
+    "ko": "아. 그나저나 리처드한테서 소식이 왔어!"
+  },
+  {
+    "key": "K12282",
+    "speaker": "Martha",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "Is he all right?",
+    "ko": "오빠는 괜찮대요?"
+  },
+  {
+    "key": "K12283",
+    "speaker": "Aliena",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "The message didn't say, but I assume he is fine.",
+    "ko": "편지엔 그런 말이 없었지만 잘 지내는 것 같아."
+  },
+  {
+    "key": "K12284",
+    "speaker": "Martha",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "Why's that?",
+    "ko": "왜요?"
+  },
+  {
+    "key": "K12285",
+    "speaker": "Aliena",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "He says he needs me to buy him a new horse.",
+    "ko": "새 말을 사 달라고 하더라고."
+  },
+  {
+    "key": "K12286",
+    "speaker": "Aliena",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "Oh. By the way, I have heard from Sir Catface!",
+    "ko": "아. 그나저나 캣페이스 경한테서 소식이 왔어!"
+  },
+  {
+    "key": "K12287",
+    "speaker": "NPC",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "Don't go wandering off on your own!",
+    "ko": "혼자 멀리 돌아다니지 마!"
+  },
+  {
+    "key": "K12288",
+    "speaker": "Ellen",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "What a busy place this has become.",
+    "ko": "여기가 이렇게 북적이게 됐구나."
+  },
+  {
+    "key": "K12289",
+    "speaker": "Martha",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "Ellen!",
+    "ko": "엘런!"
+  },
+  {
+    "key": "K12290",
+    "speaker": "Aliena",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "Hello.",
+    "ko": "안녕하세요."
+  },
+  {
+    "key": "K12291",
+    "speaker": "Martha",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "Papa was hoping you would come back.",
+    "ko": "아빠는 엘런이 돌아오길 바랐어요."
+  },
+  {
+    "key": "K12292",
+    "speaker": "Ellen",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "I've made up my mind: I will stay with him. Even if he's a stubborn fool.",
+    "ko": "마음을 정했어. 톰 곁에 있을 거야. 고집불통 바보라도."
+  },
+  {
+    "key": "K12293",
+    "speaker": "Martha",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "You're going to live with us again?!",
+    "ko": "다시 우리랑 같이 사는 거예요?!"
+  },
+  {
+    "key": "K12294",
+    "speaker": "Ellen",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "Yes. So where is that stubborn father of yours?",
+    "ko": "그래. 그래서 그 고집쟁이 아버지는 어디 있니?"
+  },
+  {
+    "key": "K12295",
+    "speaker": "Martha",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "I think he went to find Jack.",
+    "ko": "잭 찾으러 간 것 같아요."
+  },
+  {
+    "key": "K12296",
+    "speaker": "Alfred",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "Aliena—",
+    "ko": "알리에나—"
+  },
+  {
+    "key": "K12297",
+    "speaker": "Alfred",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "I have come to—",
+    "ko": "제가 온 건—"
+  },
+  {
+    "key": "K12298",
+    "speaker": "Ellen",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "What's wrong with your brother?",
+    "ko": "네 오빠 왜 저러니?"
+  },
+  {
+    "key": "K12299",
+    "speaker": "Martha",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "I've no idea.",
+    "ko": "저도 몰라요."
+  },
+  {
+    "key": "K12300",
+    "speaker": "Alfred",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "Aliena. I have come to ask for your hand. In marriage.",
+    "ko": "알리에나. 청혼하러 왔어요. 저와 결혼해 줘요."
+  },
+  {
+    "key": "K12301",
+    "speaker": "Martha",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "Are you mad, Alfred Builder?",
+    "ko": "미쳤어, 앨프리드 빌더?"
+  },
+  {
+    "key": "K12302",
+    "speaker": "Aliena",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "Why would you think that I—",
+    "ko": "대체 왜 내가—"
+  },
+  {
+    "key": "K12303",
+    "speaker": "Ellen",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "Have you two seen my son?",
+    "ko": "너희 둘, 우리 아들 봤니?"
+  },
+  {
+    "key": "K12304",
+    "speaker": "Martha",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "Ellen.",
+    "ko": "엘런."
+  },
+  {
+    "key": "K12305",
+    "speaker": "Aliena",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "He went over to see the bear fight.",
+    "ko": "곰 싸움 보러 갔어요."
+  },
+  {
+    "key": "K12306",
+    "speaker": "Tom",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "We were just inside.",
+    "ko": "방금 안에 있다 왔어."
+  },
+  {
+    "key": "K12307",
+    "speaker": "Tom",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "Jack isn't there.",
+    "ko": "잭은 거기 없어."
+  },
+  {
+    "key": "K12308",
+    "speaker": "Tom",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "No. Jonathan went into the cathedral.",
+    "ko": "아니. 조너선이 대성당에 들어갔어."
+  },
+  {
+    "key": "K12309",
+    "speaker": "Tom",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "Martha, have you seen Jack?",
+    "ko": "마사, 잭 봤니?"
+  },
+  {
+    "key": "K12310",
+    "speaker": "Martha",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "He went with Jonathan to see the bear fight.",
+    "ko": "조너선이랑 곰 싸움 보러 갔어요."
+  },
+  {
+    "key": "K12311",
+    "speaker": "Tom",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "With Jonathan?",
+    "ko": "조너선이랑?"
+  },
+  {
+    "key": "K12312",
+    "speaker": "Tom",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "That's dangerous!",
+    "ko": "위험한데!"
+  },
+  {
+    "key": "K12313",
+    "speaker": "Tom",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "What is he thinking?",
+    "ko": "무슨 생각인 거야?"
+  },
+  {
+    "key": "K12314",
+    "speaker": "Tom",
+    "scene": "B305_2114_Kingsbridge_Market",
+    "en": "I need to look after Jonathan.",
+    "ko": "조너선을 찾아야겠다."
+  },
+  {
+    "key": "K12315",
+    "speaker": "Jack",
+    "scene": "B305_2128_Kingsbridge_Cathedral",
+    "en": "Look at him go.",
+    "ko": "저 녀석 좀 봐."
+  },
+  {
+    "key": "K12316",
+    "speaker": "NPC",
+    "scene": "B305_2128_Kingsbridge_Cathedral",
+    "en": "(winces)",
+    "ko": "(움찔한다)"
+  },
+  {
+    "key": "K12317",
+    "speaker": "Mary",
+    "scene": "B305_2128_Kingsbridge_Cathedral",
+    "en": "Are you sure you want to see this?",
+    "ko": "정말 이걸 보고 싶어?"
+  },
+  {
+    "key": "K12318",
+    "speaker": "Peter",
+    "scene": "B305_2128_Kingsbridge_Cathedral",
+    "en": "Of course! What a show!",
+    "ko": "당연하지! 대단한 구경거리잖아!"
+  },
+  {
+    "key": "K12319",
+    "speaker": "Jonathan",
+    "scene": "B305_2128_Kingsbridge_Cathedral",
+    "en": "Why do the bear and the dog fight?",
+    "ko": "곰이랑 개는 왜 싸워요?"
+  },
+  {
+    "key": "K12320",
+    "speaker": "Jack",
+    "scene": "B305_2128_Kingsbridge_Cathedral",
+    "en": "It's in their nature. The beast that is more clever and stronger wins.",
+    "ko": "타고난 본성이야. 더 영리하고 더 센 짐승이 이기는 거지."
+  },
+  {
+    "key": "K12321",
+    "speaker": "Philip",
+    "scene": "B305_2128_Kingsbridge_Cathedral",
+    "en": "No. For them there is no winning.",
+    "ko": "아니. 저들에게 이기는 건 없네."
+  },
+  {
+    "key": "K12322",
+    "speaker": "Tom",
+    "scene": "B305_2128_Kingsbridge_Cathedral",
+    "en": "Jonathan. Come here.",
+    "ko": "조너선. 이리 오렴."
+  },
+  {
+    "key": "K12323",
+    "speaker": "Tom",
+    "scene": "B305_2128_Kingsbridge_Cathedral",
+    "en": "You shouldn't have brought him here. It's dangerous.",
+    "ko": "얘를 여기 데려오면 안 됐어. 위험해."
+  },
+  {
+    "key": "K12324",
+    "speaker": "Jack",
+    "scene": "B305_2128_Kingsbridge_Cathedral",
+    "en": "I'm always doing something wrong. No matter what I do.",
+    "ko": "늘 저만 잘못하죠. 뭘 하든요."
+  },
+  {
+    "key": "K12325",
+    "speaker": "Jack",
+    "scene": "B305_2128_Kingsbridge_Cathedral",
+    "en": "If Alfred had brought him here, I bet it wouldn't have been a problem.",
+    "ko": "앨프리드가 데려왔으면 분명 아무 문제 없었겠죠."
+  },
+  {
+    "key": "K12326",
+    "speaker": "Tom",
+    "scene": "B305_2128_Kingsbridge_Cathedral",
+    "en": "There would have.",
+    "ko": "그래도 문제였을 거다."
+  },
+  {
+    "key": "K12327",
+    "speaker": "Philip",
+    "scene": "B305_2128_Kingsbridge_Cathedral",
+    "en": "Maybe it's better if you and Jonathan go.",
+    "ko": "자네와 조너선은 가는 게 좋겠네."
+  },
+  {
+    "key": "K12328",
+    "speaker": "Philip",
+    "scene": "B305_2128_Kingsbridge_Cathedral",
+    "en": "I know how you feel.",
+    "ko": "자네 마음은 아네."
+  },
+  {
+    "key": "K12329",
+    "speaker": "Jack",
+    "scene": "B305_2128_Kingsbridge_Cathedral",
+    "en": "Oh, really?",
+    "ko": "아, 그러세요?"
+  },
+  {
+    "key": "K12330",
+    "speaker": "Philip",
+    "scene": "B305_2128_Kingsbridge_Cathedral",
+    "en": "The world is unjust.",
+    "ko": "세상은 불공평하네."
+  },
+  {
+    "key": "K12331",
+    "speaker": "Philip",
+    "scene": "B305_2128_Kingsbridge_Cathedral",
+    "en": "We are like these poor animals, forced to tear at each other's flesh.",
+    "ko": "우리는 저 불쌍한 짐승들 같아. 억지로 서로의 살을 물어뜯고 있지."
+  },
+  {
+    "key": "K12332",
+    "speaker": "Philip",
+    "scene": "B305_2128_Kingsbridge_Cathedral",
+    "en": "It is a game that they force us to play.",
+    "ko": "그들이 우리에게 억지로 시키는 놀이일세."
+  },
+  {
+    "key": "K12333",
+    "speaker": "Jack",
+    "scene": "B305_2128_Kingsbridge_Cathedral",
+    "en": "Who? Tom?",
+    "ko": "누구요? 톰이요?"
+  },
+  {
+    "key": "K12334",
+    "speaker": "Philip",
+    "scene": "B305_2128_Kingsbridge_Cathedral",
+    "en": "The kings and empresses. Even the bishop.",
+    "ko": "왕과 황후들. 주교도 마찬가지고."
+  },
+  {
+    "key": "K12335",
+    "speaker": "Philip",
+    "scene": "B305_2128_Kingsbridge_Cathedral",
+    "en": "Tom—and all of us—are made to live in an unjust world in which we are forced to make unjust decisions.",
+    "ko": "톰도—우리 모두도—불공평한 세상에 살면서 불공평한 결정을 강요당하고 있네."
+  },
+  {
+    "key": "K12336",
+    "speaker": "Philip",
+    "scene": "B305_2128_Kingsbridge_Cathedral",
+    "en": "Again and again.",
+    "ko": "몇 번이고."
+  },
+  {
+    "key": "K12337",
+    "speaker": "Philip",
+    "scene": "B305_2128_Kingsbridge_Cathedral",
+    "en": "You have every right to be angry.",
+    "ko": "자네가 화내는 건 당연하네."
+  },
+  {
+    "key": "K12338",
+    "speaker": "Philip",
+    "scene": "B305_2128_Kingsbridge_Cathedral",
+    "en": "But there is a way to remove yourself from that cage.",
+    "ko": "하지만 그 우리에서 벗어날 길이 있네."
+  },
+  {
+    "key": "K12339",
+    "speaker": "Philip",
+    "scene": "B305_2128_Kingsbridge_Cathedral",
+    "en": "Perhaps not for the sake of God.",
+    "ko": "하느님을 위해서가 아닐지는 몰라도."
+  },
+  {
+    "key": "K12340",
+    "speaker": "Philip",
+    "scene": "B305_2128_Kingsbridge_Cathedral",
+    "en": "But for the sake of man.",
+    "ko": "사람을 위해서."
+  },
+  {
+    "key": "K12341",
+    "speaker": "Philip",
+    "scene": "B305_2128_Kingsbridge_Cathedral",
+    "en": "I want you to become a monk.",
+    "ko": "자네가 수도사가 되었으면 하네."
+  },
+  {
+    "key": "K12342",
+    "speaker": "Philip",
+    "scene": "B305_2128_Kingsbridge_Cathedral",
+    "en": "And we don't even know we are playing their game.",
+    "ko": "그리고 우리는 그들의 놀이를 하고 있다는 것조차 모르지."
+  },
+  {
+    "key": "K12343",
+    "speaker": "Clue/Note",
+    "scene": "B305_Clues",
+    "en": "Philip offered to help with Jack. We can't go on like this.",
+    "ko": "필립이 잭 문제를 돕겠다고 했다. 이대로는 안 된다."
+  },
+  {
+    "key": "K12344",
+    "speaker": "Clue/Note",
+    "scene": "B305_Clues",
+    "en": "I can't allow anything to happen to Jonathan. I'm responsible for him.",
+    "ko": "조너선에게 무슨 일이 생기게 둘 수는 없다. 내가 책임져야 할 아이다."
+  },
+  {
+    "key": "K12345",
+    "speaker": "Choice",
+    "scene": "B305_D1",
+    "en": "”Yes. I want you to take Jack in as a novice.”",
+    "ko": "“네. 잭을 수련 수사로 받아 주십시오.”"
+  },
+  {
+    "key": "K12346",
+    "speaker": "Choice",
+    "scene": "B305_D1",
+    "en": "”I am not sure.”",
+    "ko": "“잘 모르겠습니다.”"
+  },
+  {
+    "key": "K12347",
+    "speaker": "Philip",
+    "scene": "B305_D01_Prior",
+    "en": "Ah, you're back. How are things at the quarry?",
+    "ko": "아, 돌아왔군. 채석장 일은 어떤가?"
+  },
+  {
+    "key": "K12348",
+    "speaker": "Tom",
+    "scene": "B305_D01_Prior",
+    "en": "All's in order. We won't have any further problems.",
+    "ko": "다 괜찮습니다. 더는 문제없을 겁니다."
+  },
+  {
+    "key": "K12349",
+    "speaker": "Tom",
+    "scene": "B305_D01_Prior",
+    "en": "So, why did you ask me to come?",
+    "ko": "그런데 무슨 일로 부르셨습니까?"
+  },
+  {
+    "key": "K12350",
+    "speaker": "Philip",
+    "scene": "B305_D01_Prior",
+    "en": "It's about Jack. He got into a fight with Alfred again.",
+    "ko": "잭 일일세. 또 앨프리드와 싸웠네."
+  },
+  {
+    "key": "K12351",
+    "speaker": "Philip",
+    "scene": "B305_D01_Prior",
+    "en": "Have you come to a decision yet? About my proposition?",
+    "ko": "결정은 내렸나? 내 제안 말일세."
+  },
+  {
+    "key": "K12352",
+    "speaker": "Tom",
+    "scene": "B305_D01_Prior",
+    "en": "Yes. I think it wise of you to take Jack in as a novice.",
+    "ko": "네. 잭을 수련 수사로 받아 주시는 게 현명하다고 생각합니다."
+  },
+  {
+    "key": "K12353",
+    "speaker": "Tom",
+    "scene": "B305_D01_Prior",
+    "en": "He wouldn't work on the cathedral, but he could stay in Kingsbridge.",
+    "ko": "대성당 일은 못 하겠지만 킹스브리지에는 머물 수 있을 테니까요."
+  },
+  {
+    "key": "K12354",
+    "speaker": "Philip",
+    "scene": "B305_D01_Prior",
+    "en": "Jack can already read and write and there is much more we can teach him here.",
+    "ko": "잭은 이미 읽고 쓸 줄 알고, 여기서 가르칠 것도 훨씬 많네."
+  },
+  {
+    "key": "K12355",
+    "speaker": "Philip",
+    "scene": "B305_D01_Prior",
+    "en": "What does his mother think?",
+    "ko": "잭 어머니는 어떻게 생각하나?"
+  },
+  {
+    "key": "K12356",
+    "speaker": "Tom",
+    "scene": "B305_D01_Prior",
+    "en": "She believes I'm favouring Alfred.",
+    "ko": "제가 앨프리드를 편애한다고 생각합니다."
+  },
+  {
+    "key": "K12357",
+    "speaker": "Tom",
+    "scene": "B305_D01_Prior",
+    "en": "But Alfred is the master craftsman. I taught him since he was six.",
+    "ko": "하지만 앨프리드는 장인입니다. 여섯 살 때부터 제가 가르쳤죠."
+  },
+  {
+    "key": "K12358",
+    "speaker": "Tom",
+    "scene": "B305_D01_Prior",
+    "en": "Jack is only an apprentice. And the two cannot go on like this.",
+    "ko": "잭은 견습생일 뿐이고요. 그리고 둘이 이대로는 안 됩니다."
+  },
+  {
+    "key": "K12359",
+    "speaker": "Philip",
+    "scene": "B305_D01_Prior",
+    "en": "No they cannot.",
+    "ko": "그래, 이대로는 안 되지."
+  },
+  {
+    "key": "K12360",
+    "speaker": "Tom",
+    "scene": "B305_D01_Prior",
+    "en": "I have no choice. I want the best for my children.",
+    "ko": "어쩔 수 없습니다. 저는 제 아이들이 잘되길 바랍니다."
+  },
+  {
+    "key": "K12361",
+    "speaker": "Tom",
+    "scene": "B305_D01_Prior",
+    "en": "For all of them.",
+    "ko": "모두 다요."
+  },
+  {
+    "key": "K12362",
+    "speaker": "Philip",
+    "scene": "B305_D01_Prior",
+    "en": "Let us talk to Jack, then.",
+    "ko": "그럼 잭과 이야기해 보세."
+  },
+  {
+    "key": "K12363",
+    "speaker": "Tom",
+    "scene": "B305_D01_Prior",
+    "en": "I'm not sure.",
+    "ko": "잘 모르겠습니다."
+  },
+  {
+    "key": "K12364",
+    "speaker": "Tom",
+    "scene": "B305_D01_Prior",
+    "en": "She may never agree to marry me because of this.",
+    "ko": "이 일 때문에 엘런이 끝내 저와 결혼하지 않을지도 모릅니다."
+  },
+  {
+    "key": "K12365",
+    "speaker": "Philip",
+    "scene": "B305_D01_Prior",
+    "en": "He could.",
+    "ko": "그야 그럴 수 있지."
+  },
+  {
+    "key": "K12366",
+    "speaker": "Tom",
+    "scene": "B305_D01_Prior",
+    "en": "Ellen won't talk to me because of this.",
+    "ko": "이 일 때문에 엘런이 저와 말을 안 하려 합니다."
+  },
+  {
+    "key": "K12367",
+    "speaker": "Choice",
+    "scene": "B305_D4",
+    "en": "”I am not dead.”",
+    "ko": "“저는 안 죽었습니다.”"
+  },
+  {
+    "key": "K12368",
+    "speaker": "Choice",
+    "scene": "B305_D4",
+    "en": "”Yes, he did.”",
+    "ko": "“네, 죽었습니다.”"
+  },
+  {
+    "key": "K12369",
+    "speaker": "Tom",
+    "scene": "B305_D04_William",
+    "en": "I'm not dead.",
+    "ko": "저는 안 죽었습니다."
+  },
+  {
+    "key": "K12370",
+    "speaker": "William on horse",
+    "scene": "B305_D04_William",
+    "en": "You are not dead?",
+    "ko": "안 죽었다고?"
+  },
+  {
+    "key": "K12371",
+    "speaker": "William on horse",
+    "scene": "B305_D04_William",
+    "en": "Oh, that Timothy will have a lot to explain.",
+    "ko": "허, 그 티머시 놈이 해명할 게 많겠군."
+  },
+  {
+    "key": "K12372",
+    "speaker": "William on horse",
+    "scene": "B305_D04_William",
+    "en": "A shame.",
+    "ko": "아깝군."
+  },
+  {
+    "key": "K12373",
+    "speaker": "William on horse",
+    "scene": "B305_D04_William",
+    "en": "This could have become a great cathedral.",
+    "ko": "훌륭한 대성당이 될 수도 있었는데."
+  },
+  {
+    "key": "K12374",
+    "speaker": "William on horse",
+    "scene": "B305_D04_William",
+    "en": "Now, out of my way!",
+    "ko": "자, 비켜라!"
+  },
+  {
+    "key": "K12375",
+    "speaker": "",
+    "scene": "B305_findjonathan",
+    "en": "Find Jonathan.",
+    "ko": "조너선을 찾는다."
+  },
+  {
+    "key": "K12376",
+    "speaker": "",
+    "scene": "B305_repent",
+    "en": "Repent.",
+    "ko": "속죄한다."
+  },
+  {
+    "key": "K12377",
+    "speaker": "",
+    "scene": "B305_talktojack",
+    "en": "Talk to Jack.",
+    "ko": "잭과 이야기한다."
+  },
+  {
+    "key": "K12378",
+    "speaker": "Thought",
+    "scene": "B305_Thoughts",
+    "en": "looks absent-minded",
+    "ko": "멍해 보이네"
+  },
+  {
+    "key": "K12379",
+    "speaker": "Thought",
+    "scene": "B305_Thoughts",
+    "en": "as if he was waiting for something",
+    "ko": "뭘 기다리는 것 같은데"
+  },
+  {
+    "key": "K12380",
+    "speaker": "Thought",
+    "scene": "B305_Thoughts",
+    "en": "disapproves of the busy fair",
+    "ko": "북적이는 시장이 못마땅한가 봐"
+  },
+  {
+    "key": "K12381",
+    "speaker": "Thought",
+    "scene": "B305_Thoughts",
+    "en": "in a good mood since Philip returned",
+    "ko": "필립이 돌아온 뒤로 기분이 좋아 보여"
+  },
+  {
+    "key": "K12382",
+    "speaker": "Thought",
+    "scene": "B305_Thoughts",
+    "en": "how many of them chose to be monks?",
+    "ko": "저 중에 스스로 수도사가 되길 택한 사람은 몇이나 될까?"
+  },
+  {
+    "key": "K12383",
+    "speaker": "Thought",
+    "scene": "B305_Thoughts",
+    "en": "how many of them were given to cloister by their parents?",
+    "ko": "부모 손에 수도원에 맡겨진 사람은 몇이나 될까?"
+  },
+  {
+    "key": "K12384",
+    "speaker": "Thought",
+    "scene": "B305_Thoughts",
+    "en": "not long now",
+    "ko": "이제 얼마 안 남았어"
+  },
+  {
+    "key": "K12385",
+    "speaker": "Thought",
+    "scene": "B305_Thoughts",
+    "en": "not long",
+    "ko": "얼마 안 남았어"
+  },
+  {
+    "key": "K12386",
+    "speaker": "Thought",
+    "scene": "B305_Thoughts",
+    "en": "what would I do next?",
+    "ko": "그다음엔 뭘 하지?"
+  },
+  {
+    "key": "K12387",
+    "speaker": "Thought",
+    "scene": "B305_Thoughts",
+    "en": "wants to talk to me",
+    "ko": "나를 보자고 하는군"
+  },
+  {
+    "key": "K12388",
+    "speaker": "Thought",
+    "scene": "B305_Thoughts",
+    "en": "what am I going to tell him?",
+    "ko": "뭐라고 말하지?"
+  },
+  {
+    "key": "K12389",
+    "speaker": "Thought",
+    "scene": "B305_Thoughts",
+    "en": "I must make a decision",
+    "ko": "결정을 내려야 해"
+  },
+  {
+    "key": "K12390",
+    "speaker": "Thought",
+    "scene": "B305_Thoughts",
+    "en": "never seen that many people here",
+    "ko": "여기 이렇게 사람이 많은 건 처음 봐"
+  },
+  {
+    "key": "K12391",
+    "speaker": "Thought",
+    "scene": "B305_Thoughts",
+    "en": "fleece merchants from all sorts of places",
+    "ko": "온갖 곳에서 온 양모 상인들"
+  },
+  {
+    "key": "K12392",
+    "speaker": "Thought",
+    "scene": "B305_Thoughts",
+    "en": "don't understand some of the languages",
+    "ko": "못 알아듣는 말도 있네"
+  },
+  {
+    "key": "K12393",
+    "speaker": "Thought",
+    "scene": "B305_Thoughts",
+    "en": "so proud of my little girl",
+    "ko": "우리 딸이 정말 자랑스러워"
+  },
+  {
+    "key": "K12394",
+    "speaker": "Thought",
+    "scene": "B305_Thoughts",
+    "en": "but she should find herself a husband",
+    "ko": "그래도 남편감을 찾아야 할 텐데"
+  },
+  {
+    "key": "K12395",
+    "speaker": "Thought",
+    "scene": "B305_Thoughts",
+    "en": "Aliena should too",
+    "ko": "알리에나도 그렇고"
+  },
+  {
+    "key": "K12396",
+    "speaker": "Thought",
+    "scene": "B305_Thoughts",
+    "en": "oh no",
+    "ko": "오, 이런"
+  },
+  {
+    "key": "K12397",
+    "speaker": "Thought",
+    "scene": "B305_Thoughts",
+    "en": "don't cry",
+    "ko": "울지 마라"
+  },
+  {
+    "key": "K12398",
+    "speaker": "Thought",
+    "scene": "B305_Thoughts",
+    "en": "pa is here",
+    "ko": "아빠 여기 있다"
+  },
+  {
+    "key": "K12399",
+    "speaker": "Thought",
+    "scene": "B305_Thoughts",
+    "en": "my Agnes",
+    "ko": "내 애그니스"
+  },
+  {
+    "key": "K12400",
+    "speaker": "Thought",
+    "scene": "B305_Thoughts",
+    "en": "I could not protect our son",
+    "ko": "우리 아들을 지키지 못했어"
+  },
+  {
+    "key": "K12401",
+    "speaker": "",
+    "scene": "description_25_B301_revenge",
+    "en": "Jack took revenge thrice.",
+    "ko": "잭이 세 번 복수했다."
+  },
+  {
+    "key": "K12402",
+    "speaker": "",
+    "scene": "description_26_B301_exterminator",
+    "en": "Jack destroyed three wasp nests.",
+    "ko": "잭이 말벌집 세 개를 없앴다."
+  },
+  {
+    "key": "K12403",
+    "speaker": "",
+    "scene": "description_27_B301_union",
+    "en": "Jack gave balm to the fullers.",
+    "ko": "잭이 축융공들에게 연고를 주었다."
+  },
+  {
+    "key": "K12404",
+    "speaker": "",
+    "scene": "description_28_B301_whodunnit",
+    "en": "Jack caught the monk in black.",
+    "ko": "잭이 검은 옷의 수도사를 붙잡았다."
+  },
+  {
+    "key": "K12405",
+    "speaker": "",
+    "scene": "description_29_B302_skilled",
+    "en": "Aliena showed good merchant skills.",
+    "ko": "알리에나가 뛰어난 상인 솜씨를 보였다."
+  },
+  {
+    "key": "K12406",
+    "speaker": "",
+    "scene": "description_30_B302_teamplayer",
+    "en": "Aliena pacified the knights and was a valuable advisor during play.",
+    "ko": "알리에나가 기사들을 달래고 놀이 중에 든든한 조언자가 되어 주었다."
+  },
+  {
+    "key": "K12407",
+    "speaker": "",
+    "scene": "teaserdescription_25_B301_revenge",
+    "en": "Take revenge.",
+    "ko": "복수한다."
+  },
+  {
+    "key": "K12408",
+    "speaker": "",
+    "scene": "teaserdescription_26_B301_exterminator",
+    "en": "Take care of Kingsbridge's insect problem.",
+    "ko": "킹스브리지의 벌레 문제를 해결한다."
+  },
+  {
+    "key": "K12409",
+    "speaker": "",
+    "scene": "teaserdescription_27_B301_union",
+    "en": "Help the fullers.",
+    "ko": "축융공들을 돕는다."
+  },
+  {
+    "key": "K12410",
+    "speaker": "",
+    "scene": "teaserdescription_28_B301_whodunnit",
+    "en": "Catch the suspect.",
+    "ko": "용의자를 붙잡는다."
+  },
+  {
+    "key": "K12411",
+    "speaker": "",
+    "scene": "teaserdescription_29_B302_skilled",
+    "en": "Negotiate well.",
+    "ko": "협상을 잘한다."
+  },
+  {
+    "key": "K12412",
+    "speaker": "",
+    "scene": "teaserdescription_30_B302_teamplayer",
+    "en": "Give moral support to the knights.",
+    "ko": "기사들의 사기를 북돋운다."
+  },
+  {
+    "key": "K12413",
+    "speaker": "",
+    "scene": "title_25_B301_revenge",
+    "en": "Revenge",
+    "ko": "복수"
+  },
+  {
+    "key": "K12414",
+    "speaker": "",
+    "scene": "title_26_B301_exterminator",
+    "en": "Exterminator",
+    "ko": "해충 퇴치사"
+  },
+  {
+    "key": "K12415",
+    "speaker": "",
+    "scene": "title_27_B301_union",
+    "en": "Workers' union",
+    "ko": "노동자 연대"
+  },
+  {
+    "key": "K12416",
+    "speaker": "",
+    "scene": "title_28_B301_whodunnit",
+    "en": "Whodunnit",
+    "ko": "범인은 누구인가"
+  },
+  {
+    "key": "K12417",
+    "speaker": "",
+    "scene": "title_29_B302_skilled",
+    "en": "Skilled merchant",
+    "ko": "솜씨 좋은 상인"
+  },
+  {
+    "key": "K12418",
+    "speaker": "",
+    "scene": "title_30_B302_teamplayer",
+    "en": "Team player",
+    "ko": "팀 플레이어"
+  }
+]

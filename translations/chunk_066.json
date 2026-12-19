@@ -1,0 +1,1850 @@
+[
+  {
+    "key": "K14024",
+    "speaker": "Aliena",
+    "scene": "B501_D05_Foreman",
+    "en": "Good day. Are you the master builder?",
+    "ko": "안녕하세요. 이곳의 건축 장인이신가요?"
+  },
+  {
+    "key": "K14025",
+    "speaker": "Aliena",
+    "scene": "B501_D05_Foreman",
+    "en": "I am looking for a mason who may have passed through here.",
+    "ko": "여기를 지나갔을지도 모르는 석공을 찾고 있어요."
+  },
+  {
+    "key": "K14026",
+    "speaker": "Aliena",
+    "scene": "B501_D05_Foreman",
+    "en": "An Englishman with carroty hair. He calls himself Jack Jackson.",
+    "ko": "당근빛 머리를 한 잉글랜드인이에요. 잭 잭슨이라고 부르죠."
+  },
+  {
+    "key": "K14027",
+    "speaker": "Foreman",
+    "scene": "B501_D05_Foreman",
+    "en": "A redhead.",
+    "ko": "빨간 머리라."
+  },
+  {
+    "key": "K14028",
+    "speaker": "Aliena",
+    "scene": "B501_D05_Foreman",
+    "en": "Yes. Did you see him? He might have asked for work here.",
+    "ko": "네. 그를 보셨나요? 여기서 일자리를 구했을지도 몰라요."
+  },
+  {
+    "key": "K14029",
+    "speaker": "Foreman",
+    "scene": "B501_D05_Foreman",
+    "en": "No no, I'm not looking for new masons. We're just doing repairs.",
+    "ko": "아니, 아니요. 새 석공은 안 구해요. 그냥 보수 공사만 하는 중이라서요."
+  },
+  {
+    "key": "K14030",
+    "speaker": "Aliena",
+    "scene": "B501_D05_Foreman",
+    "en": "But was he here?",
+    "ko": "그래도 여기 왔었나요?"
+  },
+  {
+    "key": "K14031",
+    "speaker": "Foreman",
+    "scene": "B501_D05_Foreman",
+    "en": "No, never seen him.",
+    "ko": "아니요, 본 적 없어요."
+  },
+  {
+    "key": "K14032",
+    "speaker": "Foreman",
+    "scene": "B501_D05_Foreman",
+    "en": "Now stand back, woman. Something could fall on your baby's head.",
+    "ko": "자, 뒤로 물러서세요, 댁. 아기 머리 위로 뭐가 떨어질 수도 있어요."
+  },
+  {
+    "key": "K14033",
+    "speaker": "Aliena",
+    "scene": "B501_D05_Foreman",
+    "en": "I was told he wanted to come here.",
+    "ko": "그가 여기 오려고 했다는 얘기를 들었어요."
+  },
+  {
+    "key": "K14034",
+    "speaker": "Foreman",
+    "scene": "B501_D05_Foreman",
+    "en": "Maybe he changed his mind.",
+    "ko": "마음이 바뀌었나 보죠."
+  },
+  {
+    "key": "K14035",
+    "speaker": "Aliena",
+    "scene": "B501_D05_Foreman",
+    "en": "Are you sure you haven't seen him?",
+    "ko": "정말 못 보신 게 확실한가요?"
+  },
+  {
+    "key": "K14036",
+    "speaker": "Foreman",
+    "scene": "B501_D05_Foreman",
+    "en": "I am.",
+    "ko": "확실해요."
+  },
+  {
+    "key": "K14037",
+    "speaker": "Aliena",
+    "scene": "B501_D05_Foreman",
+    "en": "Are there other construction sites around Tours?",
+    "ko": "투르 근처에 다른 공사장이 있나요?"
+  },
+  {
+    "key": "K14038",
+    "speaker": "Foreman",
+    "scene": "B501_D05_Foreman",
+    "en": "Well, yes. It's a big town. ",
+    "ko": "글쎄요, 있죠. 큰 도시니까요."
+  },
+  {
+    "key": "K14039",
+    "speaker": "Aliena",
+    "scene": "B501_D05_Foreman",
+    "en": "And where would an outsider most likely find a job?",
+    "ko": "외지인이 가장 일자리를 구하기 쉬운 곳은 어디일까요?"
+  },
+  {
+    "key": "K14040",
+    "speaker": "Foreman",
+    "scene": "B501_D05_Foreman",
+    "en": "Don't know. Ask around.",
+    "ko": "모르겠어요. 여기저기 물어보세요."
+  },
+  {
+    "key": "K14041",
+    "speaker": "Aliena",
+    "scene": "B501_D05_Foreman",
+    "en": "May I talk to your workers?",
+    "ko": "일꾼들과 이야기를 나눠 봐도 될까요?"
+  },
+  {
+    "key": "K14042",
+    "speaker": "Foreman",
+    "scene": "B501_D05_Foreman",
+    "en": "No, they're busy. And I can assure you they have nothing to say on that matter.",
+    "ko": "안 돼요, 다들 바쁘니까. 게다가 그 일에 대해선 할 말이 없을 거라고 장담하죠."
+  },
+  {
+    "key": "K14043",
+    "speaker": "Aliena",
+    "scene": "B501_D05_Foreman",
+    "en": "Perhaps I'll talk to them once they've finished for the day.",
+    "ko": "그럼 오늘 일이 끝난 뒤에 이야기를 나눠 봐야겠네요."
+  },
+  {
+    "key": "K14044",
+    "speaker": "Foreman",
+    "scene": "B501_D05_Foreman",
+    "en": "It would be a waste of time.",
+    "ko": "시간 낭비일 뿐이에요."
+  },
+  {
+    "key": "K14045",
+    "speaker": "Aliena",
+    "scene": "B501_D05_Foreman",
+    "en": "You hesitated when I mentioned a redhead.",
+    "ko": "빨간 머리 얘기를 꺼냈을 때 망설이셨잖아요."
+  },
+  {
+    "key": "K14046",
+    "speaker": "Foreman",
+    "scene": "B501_D05_Foreman",
+    "en": "Yes, I am sure.",
+    "ko": "네, 확실해요."
+  },
+  {
+    "key": "K14047",
+    "speaker": "Foreman",
+    "scene": "B501_D05_Foreman",
+    "en": "Well, that's your problem, not mine.",
+    "ko": "뭐, 그건 내 알 바 아니죠."
+  },
+  {
+    "key": "K14048",
+    "speaker": "Aliena",
+    "scene": "B501_D05_Foreman",
+    "en": "Why won't you tell me what you know?",
+    "ko": "왜 아시는 걸 말해 주지 않으시죠?"
+  },
+  {
+    "key": "K14049",
+    "speaker": "Foreman",
+    "scene": "B501_D05_Foreman",
+    "en": "Because there is nothing worth telling.",
+    "ko": "말할 가치도 없으니까요."
+  },
+  {
+    "key": "K14050",
+    "speaker": "Foreman",
+    "scene": "B501_D05_Foreman",
+    "en": "All right, all right. He was here.",
+    "ko": "알았어요, 알았어요. 여기 왔었어요."
+  },
+  {
+    "key": "K14051",
+    "speaker": "Foreman",
+    "scene": "B501_D05_Foreman",
+    "en": "Was working for me, but I had to throw him out after two or three days.",
+    "ko": "내 밑에서 일했는데, 이삼일 만에 쫓아낼 수밖에 없었죠."
+  },
+  {
+    "key": "K14052",
+    "speaker": "Foreman",
+    "scene": "B501_D05_Foreman",
+    "en": "Because he was all want want want. ",
+    "ko": "하고 싶은 게 어찌나 많던지."
+  },
+  {
+    "key": "K14053",
+    "speaker": "Foreman",
+    "scene": "B501_D05_Foreman",
+    "en": "”Let me redesign the roof. Let me make the nave lighter.”",
+    "ko": "“지붕을 다시 설계하게 해 달라. 신랑을 더 밝게 만들게 해 달라.”"
+  },
+  {
+    "key": "K14054",
+    "speaker": "Foreman",
+    "scene": "B501_D05_Foreman",
+    "en": "All pretty ideas, but he never shut up long enough to do the work he was supposed to do.",
+    "ko": "다 그럴듯한 생각이긴 했지만, 입을 다물고 제 할 일을 할 줄을 몰랐어요."
+  },
+  {
+    "key": "K14055",
+    "speaker": "Foreman",
+    "scene": "B501_D05_Foreman",
+    "en": "Shit, that man was almost as needy as my son when he was still a brat.",
+    "ko": "젠장, 그 사내는 내 아들이 철없던 꼬맹이 시절만큼이나 손이 많이 갔어요."
+  },
+  {
+    "key": "K14056",
+    "speaker": "Aliena",
+    "scene": "B501_D05_Foreman",
+    "en": "He does know a lot about his craft.",
+    "ko": "자기 일에 대해선 정말 많이 아는 사람이에요."
+  },
+  {
+    "key": "K14057",
+    "speaker": "Foreman",
+    "scene": "B501_D05_Foreman",
+    "en": "Well, I know masons like him. They grow up gifted, but without a mote of discipline in their guts.",
+    "ko": "뭐, 그런 석공들 잘 알죠. 재능은 타고났지만 뱃속에 규율이라곤 티끌만큼도 없이 자란 놈들이에요."
+  },
+  {
+    "key": "K14058",
+    "speaker": "Foreman",
+    "scene": "B501_D05_Foreman",
+    "en": "Can't work with someone like that.",
+    "ko": "그런 사람과는 같이 일 못 해요."
+  },
+  {
+    "key": "K14059",
+    "speaker": "Aliena",
+    "scene": "B501_D05_Foreman",
+    "en": "Do you know where he went next?",
+    "ko": "그다음에 어디로 갔는지 아시나요?"
+  },
+  {
+    "key": "K14060",
+    "speaker": "Foreman",
+    "scene": "B501_D05_Foreman",
+    "en": "Maybe to Limoges or Angoulême. Maybe even to La Rochelle.",
+    "ko": "리모주나 앙굴렘일 수도 있고. 어쩌면 라로셸까지 갔을지도 모르죠."
+  },
+  {
+    "key": "K14061",
+    "speaker": "Foreman",
+    "scene": "B501_D05_Foreman",
+    "en": "Seemed to have plans for every cathedral on God's green earth, but none for himself.",
+    "ko": "하느님이 만드신 세상의 모든 대성당에 대한 계획은 있으면서, 정작 자기 계획은 없는 것 같더군요."
+  },
+  {
+    "key": "K14062",
+    "speaker": "Aliena",
+    "scene": "B501_D05_Foreman",
+    "en": "I'll leave you to it, then.",
+    "ko": "그럼 일 계속하세요."
+  },
+  {
+    "key": "K14063",
+    "speaker": "Foreman",
+    "scene": "B501_D05_Foreman",
+    "en": "Bon voyage.",
+    "ko": "좋은 여행 되세요."
+  },
+  {
+    "key": "K14064",
+    "speaker": "Choice",
+    "scene": "B501_D6",
+    "en": "”Yes, I knew him once.”",
+    "ko": "“네, 예전에 알던 사람이에요.”"
+  },
+  {
+    "key": "K14065",
+    "speaker": "Choice",
+    "scene": "B501_D6",
+    "en": "”Had what in him?”",
+    "ko": "“무엇을 지녔다는 건가요?”"
+  },
+  {
+    "key": "K14066",
+    "speaker": "Choice",
+    "scene": "B501_D6",
+    "en": "”I thought he left after three days.”",
+    "ko": "“사흘 만에 떠났다고 들었는데요.”"
+  },
+  {
+    "key": "K14067",
+    "speaker": "Choice",
+    "scene": "B501_D6",
+    "en": "”What did he do?”",
+    "ko": "“무슨 일을 했나요?”"
+  },
+  {
+    "key": "K14068",
+    "speaker": "Choice",
+    "scene": "B501_D6",
+    "en": "”It bears so much pain.”",
+    "ko": "“너무 큰 고통이 담겨 있네요.”"
+  },
+  {
+    "key": "K14069",
+    "speaker": "Choice",
+    "scene": "B501_D6",
+    "en": "”Your master said he had no discipline.”",
+    "ko": "“장인께서는 그가 규율이 없었다고 하던데요.”"
+  },
+  {
+    "key": "K14070",
+    "speaker": "Apprentice",
+    "scene": "B501_D06_Apprentice",
+    "en": "It's amazing, isn't it?",
+    "ko": "정말 놀랍지 않나요?"
+  },
+  {
+    "key": "K14071",
+    "speaker": "Apprentice",
+    "scene": "B501_D06_Apprentice",
+    "en": "The man who did that really had it in him.",
+    "ko": "이걸 만든 사람은 정말 대단한 걸 지니고 있었어요."
+  },
+  {
+    "key": "K14072",
+    "speaker": "Aliena",
+    "scene": "B501_D06_Apprentice",
+    "en": "I agree. He always did.",
+    "ko": "맞아요. 늘 그랬죠."
+  },
+  {
+    "key": "K14073",
+    "speaker": "Apprentice",
+    "scene": "B501_D06_Apprentice",
+    "en": "Oh, you knew master Jacques?",
+    "ko": "아, 자크 장인을 아셨나요?"
+  },
+  {
+    "key": "K14074",
+    "speaker": "Aliena",
+    "scene": "B501_D06_Apprentice",
+    "en": "Yes, but it's been a while since I last saw him.",
+    "ko": "네, 하지만 마지막으로 본 지 꽤 됐어요."
+  },
+  {
+    "key": "K14075",
+    "speaker": "Aliena",
+    "scene": "B501_D06_Apprentice",
+    "en": "Had what in him?",
+    "ko": "무엇을 지녔다는 건가요?"
+  },
+  {
+    "key": "K14076",
+    "speaker": "Apprentice",
+    "scene": "B501_D06_Apprentice",
+    "en": "The spirit of a true mason.",
+    "ko": "진정한 석공의 혼이요."
+  },
+  {
+    "key": "K14077",
+    "speaker": "Apprentice",
+    "scene": "B501_D06_Apprentice",
+    "en": "It's a shame that the master let him go.",
+    "ko": "스승님이 그분을 내보내신 게 정말 아쉬워요."
+  },
+  {
+    "key": "K14078",
+    "speaker": "Apprentice",
+    "scene": "B501_D06_Apprentice",
+    "en": "In just one month he did so many things.",
+    "ko": "고작 한 달 만에 엄청나게 많은 일을 해내셨거든요."
+  },
+  {
+    "key": "K14079",
+    "speaker": "Aliena",
+    "scene": "B501_D06_Apprentice",
+    "en": "The master builder said he fired him after just three days.",
+    "ko": "건축 장인은 사흘 만에 해고했다고 하던데요."
+  },
+  {
+    "key": "K14080",
+    "speaker": "Apprentice",
+    "scene": "B501_D06_Apprentice",
+    "en": "Did he? Well, maybe that's how he remembers it.",
+    "ko": "그랬나요? 뭐, 스승님 기억엔 그런가 보죠."
+  },
+  {
+    "key": "K14081",
+    "speaker": "Apprentice",
+    "scene": "B501_D06_Apprentice",
+    "en": "The two didn't really see eye-to-eye, you know.",
+    "ko": "두 분이 영 뜻이 안 맞았거든요."
+  },
+  {
+    "key": "K14082",
+    "speaker": "Apprentice",
+    "scene": "B501_D06_Apprentice",
+    "en": "He came up with ideas for how to make the construction easier.",
+    "ko": "그분은 공사를 더 쉽게 할 아이디어를 척척 내놓으셨어요."
+  },
+  {
+    "key": "K14083",
+    "speaker": "Apprentice",
+    "scene": "B501_D06_Apprentice",
+    "en": "But the master didn't want to hear it. ",
+    "ko": "하지만 스승님은 들으려 하지 않으셨죠."
+  },
+  {
+    "key": "K14084",
+    "speaker": "Apprentice",
+    "scene": "B501_D06_Apprentice",
+    "en": "To tell you the truth, everyone thinks that he feared for his own job having someone like that around.",
+    "ko": "솔직히 말씀드리면, 다들 스승님이 그런 분을 곁에 뒀다가 자기 자리를 뺏길까 봐 두려워했다고 생각해요."
+  },
+  {
+    "key": "K14085",
+    "speaker": "Apprentice",
+    "scene": "B501_D06_Apprentice",
+    "en": "The last thing Jacques did was carve that corbel.",
+    "ko": "자크가 마지막으로 한 일이 저 코벨을 조각하는 거였어요."
+  },
+  {
+    "key": "K14086",
+    "speaker": "Apprentice",
+    "scene": "B501_D06_Apprentice",
+    "en": "It was the one thing the master let him do.",
+    "ko": "스승님이 허락한 유일한 일이었죠."
+  },
+  {
+    "key": "K14087",
+    "speaker": "Apprentice",
+    "scene": "B501_D06_Apprentice",
+    "en": "Then when he was done, he was asked to leave.",
+    "ko": "그러고 나서 다 끝내자마자 떠나 달라고 하셨어요."
+  },
+  {
+    "key": "K14088",
+    "speaker": "Aliena",
+    "scene": "B501_D06_Apprentice",
+    "en": "It bears so much pain.",
+    "ko": "너무 큰 고통이 담겨 있네요."
+  },
+  {
+    "key": "K14089",
+    "speaker": "Aliena",
+    "scene": "B501_D06_Apprentice",
+    "en": "Your master said he had no discipline.",
+    "ko": "장인께서는 그가 규율이 없었다고 하던데요."
+  },
+  {
+    "key": "K14090",
+    "speaker": "Apprentice",
+    "scene": "B501_D06_Apprentice",
+    "en": "Let me tell you something.",
+    "ko": "한 가지 말씀드리죠."
+  },
+  {
+    "key": "K14091",
+    "speaker": "Apprentice",
+    "scene": "B501_D06_Apprentice",
+    "en": "Jacques worked very hard on it.",
+    "ko": "자크는 이걸 정말 열심히 작업했어요."
+  },
+  {
+    "key": "K14092",
+    "speaker": "Apprentice",
+    "scene": "B501_D06_Apprentice",
+    "en": "He was impatient and had a temper, but you could see that he tried to overcome it.",
+    "ko": "성격이 급하고 화도 잘 냈지만, 그걸 이겨 내려 애쓰는 게 보였어요."
+  },
+  {
+    "key": "K14093",
+    "speaker": "Apprentice",
+    "scene": "B501_D06_Apprentice",
+    "en": "Conquering that rock was very important to him.",
+    "ko": "저 돌을 정복하는 게 그분한테는 아주 중요했거든요."
+  },
+  {
+    "key": "K14094",
+    "speaker": "Aliena",
+    "scene": "B501_D06_Apprentice",
+    "en": "Oh, I understand that so well.",
+    "ko": "아, 무슨 뜻인지 너무나 잘 알아요."
+  },
+  {
+    "key": "K14095",
+    "speaker": "Aliena",
+    "scene": "B501_D06_Apprentice",
+    "en": "Do you happen to know where he went next?",
+    "ko": "혹시 그다음에 어디로 갔는지 아시나요?"
+  },
+  {
+    "key": "K14096",
+    "speaker": "Apprentice",
+    "scene": "B501_D06_Apprentice",
+    "en": "He wanted to walk the pilgrim trail to Santiago de Compostela.",
+    "ko": "산티아고 데 콤포스텔라로 가는 순례길을 걷고 싶다고 했어요."
+  },
+  {
+    "key": "K14097",
+    "speaker": "Apprentice",
+    "scene": "B501_D06_Apprentice",
+    "en": "He said he might find someone there who knew his father.",
+    "ko": "거기 가면 자기 아버지를 알던 사람을 찾을지도 모른다면서요."
+  },
+  {
+    "key": "K14098",
+    "speaker": "Aliena",
+    "scene": "B501_D06_Apprentice",
+    "en": "Just one more thing. How was he when he left?",
+    "ko": "딱 한 가지만 더요. 떠날 때 모습이 어땠나요?"
+  },
+  {
+    "key": "K14099",
+    "speaker": "Apprentice",
+    "scene": "B501_D06_Apprentice",
+    "en": "Hm. Never thought about that.",
+    "ko": "음. 그건 생각해 본 적이 없네요."
+  },
+  {
+    "key": "K14100",
+    "speaker": "Apprentice",
+    "scene": "B501_D06_Apprentice",
+    "en": "Relieved, I guess.",
+    "ko": "후련해 보였던 것 같아요."
+  },
+  {
+    "key": "K14101",
+    "speaker": "Apprentice",
+    "scene": "B501_D06_Apprentice",
+    "en": "He seemed ready for something new.",
+    "ko": "뭔가 새로운 걸 맞이할 준비가 된 모습이었다고 할까요."
+  },
+  {
+    "key": "K14102",
+    "speaker": "Apprentice",
+    "scene": "B501_D06_Apprentice",
+    "en": "Think nothing of it.",
+    "ko": "별말씀을요."
+  },
+  {
+    "key": "K14103",
+    "speaker": "Apprentice",
+    "scene": "B501_D06_Apprentice",
+    "en": "And good luck on your travels. May you find what you are looking for.",
+    "ko": "여행길에 행운을 빕니다. 찾으시는 걸 꼭 찾으시길 바라요."
+  },
+  {
+    "key": "K14104",
+    "speaker": "Aliena",
+    "scene": "B501_D06_Apprentice",
+    "en": "The Camino? The Way of St. James?",
+    "ko": "순례길요? 성 야고보의 길 말씀인가요?"
+  },
+  {
+    "key": "K14105",
+    "speaker": "Aliena",
+    "scene": "B501_D06_Apprentice",
+    "en": "Thank you so much for your help.",
+    "ko": "도와주셔서 정말 감사해요."
+  },
+  {
+    "key": "K14106",
+    "speaker": "Choice",
+    "scene": "B501_D7",
+    "en": "(Feed him)",
+    "ko": "(젖을 먹이기)"
+  },
+  {
+    "key": "K14107",
+    "speaker": "Choice",
+    "scene": "B501_D7",
+    "en": "I was sure I would slap him.",
+    "ko": "그의 뺨을 때릴 게 분명했다."
+  },
+  {
+    "key": "K14108",
+    "speaker": "Choice",
+    "scene": "B501_D7",
+    "en": "We would have to sit down and talk.",
+    "ko": "마주 앉아 이야기를 나눠야 했다."
+  },
+  {
+    "key": "K14109",
+    "speaker": "Choice",
+    "scene": "B501_D7",
+    "en": "”What are you doing here?”",
+    "ko": "“여기서 뭐 하는 거죠?”"
+  },
+  {
+    "key": "K14110",
+    "speaker": "Choice",
+    "scene": "B501_D7",
+    "en": "(Observe from afar)",
+    "ko": "(멀리서 지켜보기)"
+  },
+  {
+    "key": "K14111",
+    "speaker": "Choice",
+    "scene": "B501_D7",
+    "en": "(Tell your plan)",
+    "ko": "(계획 말하기)"
+  },
+  {
+    "key": "K14112",
+    "speaker": "Choice",
+    "scene": "B501_D7",
+    "en": "”Let us go.”",
+    "ko": "“갑시다.”"
+  },
+  {
+    "key": "K14113",
+    "speaker": "Choice",
+    "scene": "B501_D7",
+    "en": "(Keep him warm)",
+    "ko": "(따뜻하게 감싸 주기)"
+  },
+  {
+    "key": "K14114",
+    "speaker": "Choice",
+    "scene": "B501_D7",
+    "en": "I would pull him very very close.",
+    "ko": "그를 아주, 아주 꼭 끌어안을 것이었다."
+  },
+  {
+    "key": "K14115",
+    "speaker": "Choice",
+    "scene": "B501_D7",
+    "en": "”Is that the bread you stole?”",
+    "ko": "“그게 훔친 빵인가요?”"
+  },
+  {
+    "key": "K14116",
+    "speaker": "Choice",
+    "scene": "B501_D7",
+    "en": "(Approach carefully)",
+    "ko": "(조심스럽게 다가가기)"
+  },
+  {
+    "key": "K14117",
+    "speaker": "Choice",
+    "scene": "B501_D7",
+    "en": "(Ask about The Butcher)",
+    "ko": "(도살자에 대해 묻기)"
+  },
+  {
+    "key": "K14118",
+    "speaker": "Choice",
+    "scene": "B501_D7",
+    "en": "(Express your hatred for William)",
+    "ko": "(윌리엄에 대한 증오 드러내기)"
+  },
+  {
+    "key": "K14119",
+    "speaker": "Choice",
+    "scene": "B501_D7",
+    "en": "”Do you want to join us?”",
+    "ko": "“우리와 함께할 생각 있나요?”"
+  },
+  {
+    "key": "K14120",
+    "speaker": "Choice",
+    "scene": "B501_D7",
+    "en": "”Do you have a leader?”",
+    "ko": "“우두머리가 있나요?”"
+  },
+  {
+    "key": "K14121",
+    "speaker": "Item",
+    "scene": "B501_i001_doc_whiteship",
+    "en": "The Sinking of the White Ship, 1120 –<br/><br/>The White Ship was one of the fastest ships of its time. It was steered by the son of the captain of the \"Mora\", the ship that brought William the Conqueror from Normandy to England, when he invaded England in 1066. Like his father before him, the captain of the White Ship gladly offered his vessel to many members of the royal household of King Henry for passage on their travel from Normandy to England to visit the king. But like all of the poor souls who went aboard the ship, the captain did not survive the voyage. In the dark of night, the ship hit rocks and a fire broke out. The ship was dragged down into the dark abyss of the sea, and with it, many of the king's heirs.<br/><br/>Stephen of Blois was meant to be on board as well. But it is said a sudden sickness caused him to leave the ship before it set sail. That November night, as the White Ship sank, Stephen became the last remaining male heir to the English throne. And thus, some claim he was responsible for the sinking.<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/>",
+    "ko": "화이트십호 침몰 사건, 1120년 –<br/><br/>화이트십호는 당대 가장 빠른 배 중 하나였다. 1066년 잉글랜드 침공 당시 정복왕 윌리엄을 노르망디에서 잉글랜드로 실어 날랐던 배 “모라”호 선장의 아들이 키를 잡았다. 아버지가 그랬듯 화이트십호의 선장 역시 헨리 왕을 뵈러 노르망디에서 잉글랜드로 건너가는 수많은 왕실 인사들에게 기꺼이 배를 내주었다. 그러나 배에 오른 가엾은 영혼들 모두가 그러했듯, 선장 또한 그 항해에서 살아남지 못했다. 칠흑 같은 밤중에 배가 암초에 부딪히고 불이 났다. 배는 어두운 바다 심연 속으로 끌려 들어갔고, 왕의 수많은 후계자들도 함께 가라앉았다.<br/><br/>블루아의 스티븐 역시 그 배에 탈 예정이었다. 그러나 출항 직전 갑작스러운 병으로 배에서 내렸다고 전해진다. 그해 11월의 밤, 화이트십호가 침몰하면서 스티븐은 잉글랜드 왕위의 마지막 남은 남성 후계자가 되었다. 그래서 일각에서는 침몰 사건의 배후가 그라고 주장하기도 한다.<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/>"
+  },
+  {
+    "key": "K14122",
+    "speaker": "Item",
+    "scene": "B501_i002_doc_frenchharbors",
+    "en": "The harbours of Normandy–<br/><br/>Barfleur is one of the chief ports of embarkation for England and is important for Normandy's ship construction. It is the most popular harbour for the voyages of rulers and royalty on their way to or from England.<br/><br/>Harfleur is another prominent seaport, which used to be the principal port of the ancient Caletes. In old times, a Roman road led from Harfleur directly to Troyes. Honfleur is another small port not far away from Harfleur.<br/><br/>Cherbourg is a fishing town, but has recently become a centre of political conflict. In their effort to win the on-going war, Stephen of England and Geoffrey of Anjou, the Norman husband of Empress Maude, have fought more than once to each claim Cherbourg and its harbour for their side.<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/>",
+    "ko": "노르망디의 항구들–<br/><br/>바르플뢰르는 잉글랜드로 출항하는 주요 항구 중 하나로, 노르망디 조선업의 요충지다. 잉글랜드로 오가는 통치자들과 왕족들이 항해할 때 가장 즐겨 찾는 항구이기도 하다.<br/><br/>아르플뢰르 역시 손꼽히는 항구로, 옛 칼레테스족의 중심 항구였다. 고대에는 아르플뢰르에서 트루아까지 로마 도로가 곧장 이어져 있었다. 옹플뢰르는 아르플뢰르에서 그리 멀지 않은 작은 항구다.<br/><br/>셰르부르는 어촌이지만 최근 정치적 갈등의 중심지가 되었다. 진행 중인 전쟁에서 승리하기 위해 잉글랜드의 스티븐과 모드 황후의 노르만인 남편 앙주의 조프루아는 셰르부르와 그 항구를 자기 편으로 차지하려 한 차례 이상 맞붙었다.<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/>"
+  },
+  {
+    "key": "K14123",
+    "speaker": "Item",
+    "scene": "B501_Items",
+    "en": "I won't give the baby a name until I've found Jack.",
+    "ko": "잭을 찾기 전까지는 아기에게 이름을 지어 주지 않을 거야."
+  },
+  {
+    "key": "K14124",
+    "speaker": "Item",
+    "scene": "B501_Items",
+    "en": "Father's dagger. How could he make us swear that oath —",
+    "ko": "아버지의 단검. 어떻게 우리에게 그런 맹세를 시키실 수 있었는지 —"
+  },
+  {
+    "key": "K14125",
+    "speaker": "Item",
+    "scene": "B501_Items",
+    "en": "“The Amores“.",
+    "ko": "『사랑의 노래』."
+  },
+  {
+    "key": "K14126",
+    "speaker": "Item",
+    "scene": "B501_Items",
+    "en": "“The Amores“. The book is starting to fall apart.",
+    "ko": "『사랑의 노래』. 책이 점점 낡아 떨어지고 있어."
+  },
+  {
+    "key": "K14127",
+    "speaker": "Item",
+    "scene": "B501_Items",
+    "en": "The White Ship",
+    "ko": "화이트십호"
+  },
+  {
+    "key": "K14128",
+    "speaker": "Item",
+    "scene": "B501_Items",
+    "en": "The harbours of Normandy",
+    "ko": "노르망디의 항구들"
+  },
+  {
+    "key": "K14129",
+    "speaker": "Object",
+    "scene": "B501_maptravel1",
+    "en": "We went to Barfleur, a scenic port town built on granite. It was the biggest harbour in Normandy and the main entry point for the Normans to their new possession of the isle of England. ",
+    "ko": "우리는 화강암 위에 세워진 풍경 좋은 항구 도시 바르플뢰르로 갔다. 노르망디에서 가장 큰 항구이자, 노르만인들이 새로 손에 넣은 잉글랜드 섬으로 건너가는 주요 관문이었다."
+  },
+  {
+    "key": "K14130",
+    "speaker": "Object",
+    "scene": "B501_maptravel1",
+    "en": "I talked to some of the sailors and fishermen, but no one had remembered seeing Jack. How could they? Almost a year had passed since he—a simple mason—had journeyed through the busy town, a town with no memory other than that of the last king who passed through on yet another one of his violent conquests.",
+    "ko": "선원들과 어부 몇몇에게 말을 걸어 보았지만, 잭을 본 기억이 있다는 사람은 없었다. 당연한 일이었다. 일개 석공에 불과한 그가 이 분주한 도시를 지나간 지 거의 일 년이 흘렀으니. 또 한 번의 잔혹한 정복 전쟁을 치르러 지나간 마지막 왕 말고는 아무것도 기억하지 못하는 도시였다."
+  },
+  {
+    "key": "K14131",
+    "speaker": "Object",
+    "scene": "B501_maptravel1",
+    "en": "Maybe I was approaching this the wrong way.<br/><br/>What had drawn him to France in the first place? The distance to Kingsbridge? Or something specific? What was my lead?",
+    "ko": "어쩌면 접근 방식이 틀렸는지도 몰랐다.<br/><br/>애초에 그를 프랑스로 이끈 것은 무엇이었을까? 킹스브리지와의 거리? 아니면 어떤 특별한 이유? 내가 쥔 단서는 무엇이었을까?"
+  },
+  {
+    "key": "K14132",
+    "speaker": "Object",
+    "scene": "B501_maptravel1",
+    "en": "I arrived in Harfleur and finally got a lead.<br/><br/>In an inn, a man remembered a red-haired Englishman who had planned to head past Lessay to the Mont-Saint-Michel.",
+    "ko": "아르플뢰르에 도착해서야 마침내 단서를 얻었다.<br/><br/>한 여관에서 어떤 사내가 레세를 지나 몽생미셸로 갈 계획이라던 빨간 머리 잉글랜드인을 기억해 냈다."
+  },
+  {
+    "key": "K14133",
+    "speaker": "Object",
+    "scene": "B501_maptravel1",
+    "en": "I thanked him and was about to leave, when a group of pilgrims asked me over to their table. <br/> <br/> They told me that they too were heading for Mont-Saint-Michel. And although they had no intentions to stop in Lessay, I knew that joining a group would be a lot safer than travelling alone.",
+    "ko": "그에게 감사를 표하고 막 떠나려는데, 순례자 무리가 나를 자기들 탁자로 불렀다.<br/> <br/>그들 역시 몽생미셸로 향하는 길이라고 했다. 레세에는 들를 생각이 없다 했지만, 혼자 여행하는 것보다 무리에 합류하는 편이 훨씬 안전하리라는 걸 알고 있었다."
+  },
+  {
+    "key": "K14134",
+    "speaker": "Object",
+    "scene": "B501_maptravel1",
+    "en": "Lessay was tiny, but—as it turned out—worth the trip.<br/><br/>In the small abbey church of the Trinity, I met a monk who claimed to have talked to a man fitting Jack's description. He had been fascinated by the abbey's rib-vaulting and had asked the monks countless questions about the place's construction. The monk apologised that he couldn't tell me where Jack had travelled next, but I didn't mind. ",
+    "ko": "레세는 아주 작았지만, 결과적으로는 들를 만한 가치가 있었다.<br/><br/>작은 삼위일체 대수도원 성당에서 잭의 인상착의와 일치하는 남자와 이야기를 나눴다는 수도사를 만났다. 그는 대수도원의 리브 궁륭에 매료되어 건축에 대해 수없이 많은 질문을 쏟아냈다고 했다. 수도사는 잭이 다음으로 어디로 갔는지는 모른다며 미안해했지만, 나는 괜찮았다."
+  },
+  {
+    "key": "K14135",
+    "speaker": "Object",
+    "scene": "B501_maptravel1",
+    "en": "I lay down to sleep on the floor of the abbey guest-house and—for the first time in almost a year—I felt relief. As I drifted into sleep, I hugged our baby tight and whispered into his tiny pink ear:<br/><br/>\"We're going to find your daddy.\"",
+    "ko": "대수도원 손님 숙소 바닥에 누워 잠을 청하며, 거의 일 년 만에 처음으로 안도감을 느꼈다. 잠에 빠져들며 우리 아기를 꼭 끌어안고 조그만 분홍빛 귀에 속삭였다.<br/><br/>“우리 아빠를 찾을 수 있을 거야.”"
+  },
+  {
+    "key": "K14136",
+    "speaker": "Object",
+    "scene": "B501_maptravel1",
+    "en": "My father had once told me tales of the Mont Saint-Michel. Long ago the Archangel Michael had urged Aubert of Avranches to build an abbey on a lonely rock on the ocean by burning a hole into his head. They say one can go see his penetrated skull on display in the church of his home town.",
+    "ko": "아버지는 예전에 몽생미셸 이야기를 들려주신 적이 있다. 먼 옛날 대천사 미카엘이 아브랑슈의 오베르의 머리에 구멍을 태워 가며 바다 위 외딴 바위에 대수도원을 세우라고 재촉했다는 이야기였다. 사람들은 그의 고향 성당에 가면 구멍이 뚫린 그의 두개골이 전시되어 있다고들 했다."
+  },
+  {
+    "key": "K14137",
+    "speaker": "Object",
+    "scene": "B501_maptravel1",
+    "en": "It was a windy day when I arrived. And the place was crowded with pilgrims. Pilgrims—and jongleurs.<br/> <br/> I remembered Jack's fascination with these tellers of stories. I spoke to one who was just taking a break. As it happened he had indeed met Jack, although not in Mont-Saint-Michel, but on a road heading east from there.",
+    "ko": "도착한 날은 바람이 세차게 불었다. 그곳은 순례자들로 붐볐다. 순례자들—그리고 유랑 예인들.<br/> <br/>잭이 이 이야기꾼들에게 얼마나 매료되어 있었는지 떠올랐다. 나는 마침 쉬고 있던 예인 한 명에게 말을 걸었다. 마침내 그가 잭을 만난 적이 있다는 사실을 알아냈다. 몽생미셸에서가 아니라, 거기서 동쪽으로 향하는 길 위에서였다."
+  },
+  {
+    "key": "K14138",
+    "speaker": "Object",
+    "scene": "B501_maptravel1",
+    "en": "Apparently Jack had been hopelessly tracking jongleurs who might have known his father, Jack Shareburg. But as he had been gradually running out of money, he had intended to look for work in Le Mans or Tours. <br/><br/>That was about six months ago. I was catching up.",
+    "ko": "알고 보니 잭은 자기 아버지 잭 셰어버그를 알 만한 유랑 예인들을 찾아 정처 없이 헤매고 있었던 모양이다. 하지만 돈이 점점 떨어지자 르망이나 투르에서 일자리를 구할 생각이었다고 했다.<br/><br/>그게 대략 반년 전 일이었다. 내가 점점 따라잡고 있었다."
+  },
+  {
+    "key": "K14139",
+    "speaker": "Object",
+    "scene": "B501_maptravel1",
+    "en": "Going to Le Mans reminded me of all the trouble I had left behind in England. Thirty years ago Le Mans had been conquered by the Plantagenet, Geoffrey of Anjou, Maud's husband. And although they had held it ever since, other noble families kept on pulling at the city, like Maud and Stephen tearing at England.",
+    "ko": "르망에 가니 잉글랜드에 두고 온 온갖 골칫거리가 떠올랐다. 삼십 년 전 르망은 모드의 남편인 플랜태저넷 가문의 앙주의 조프루아에게 정복당했다. 그 이후로 줄곧 그들이 차지하고 있었지만, 모드와 스티븐이 잉글랜드를 갈기갈기 찢어 놓듯 다른 귀족 가문들이 끊임없이 이 도시를 노리고 있었다."
+  },
+  {
+    "key": "K14140",
+    "speaker": "Object",
+    "scene": "B501_maptravel1",
+    "en": "There was no sign of Jack, but I got news of a new kind of cathedral being built in Saint-Denis just north of Paris.<br/> <br/> It was possible that Jack had gone there to learn from the craftsmen. That was, if he hadn't travelled farther south looking for work in one of the many churches in Tours—the home town of Saint Martin.",
+    "ko": "잭의 흔적은 없었지만, 파리 바로 북쪽 생드니에 새로운 양식의 대성당이 지어지고 있다는 소식을 들었다.<br/> <br/>잭이 장인들에게 배우려고 거기로 갔을 가능성도 있었다. 물론 성 마르티누스의 고향인 투르의 수많은 성당 중 한 곳에서 일자리를 찾으려 더 남쪽으로 내려가지 않았다면 말이지만."
+  },
+  {
+    "key": "K14141",
+    "speaker": "Object",
+    "scene": "B501_maptravel1",
+    "en": "North of Paris I visited the construction of the great cathedral of Saint-Denis. It was far from finished, but already I could feel its magnificence. It was like nothing I had ever seen before.",
+    "ko": "파리 북쪽에서 생드니 대성당의 공사 현장을 찾았다. 완공되려면 아직 멀었지만, 그 웅장함이 벌써 느껴졌다. 지금까지 본 어떤 것과도 달랐다."
+  },
+  {
+    "key": "K14142",
+    "speaker": "Object",
+    "scene": "B501_maptravel1",
+    "en": "I assumed, if Jack had come near Paris, he would have ended up here. Unfortunately I was wrong. No one among the army of masons raising the cathedral of Saint-Denis had known him.<br/> <br/> My stomach churned when I realised that my strenuous walk to Paris had been for naught.",
+    "ko": "잭이 파리 근처에 왔다면 분명 이곳으로 왔으리라 짐작했다. 안타깝게도 내 생각은 틀렸다. 생드니 대성당을 세우는 수많은 석공 중 그를 아는 사람은 아무도 없었다.<br/> <br/>파리까지 그 고된 걸음을 한 게 모두 헛수고였다는 걸 깨닫자 속이 뒤틀렸다."
+  },
+  {
+    "key": "K14143",
+    "speaker": "Object",
+    "scene": "B501_maptravel2",
+    "en": "We had just left Tours when I suddenly felt dizzy.<br/><br/>I stopped and made rest, trying to catch my breath, then lost my breakfast in a ditch at the side of the road.",
+    "ko": "투르를 막 벗어났을 때 갑자기 어지럼증이 밀려왔다.<br/><br/>걸음을 멈추고 숨을 고르려 쉬다가, 길가 도랑에 아침에 먹은 것을 모두 토해 냈다."
+  },
+  {
+    "key": "K14144",
+    "speaker": "Object",
+    "scene": "B501_maptravel2",
+    "en": "To my horror our baby, too, had grown pale—his breath shallow like that of an old man. <br/><br/>I tried not to panic, but the next inn was a long distance away and we couldn't stay on the road where it was wet and cold.",
+    "ko": "끔찍하게도 우리 아기마저 얼굴이 창백해져 있었다—숨결이 노인처럼 얕았다.<br/><br/>당황하지 않으려 애썼지만, 다음 여관까지는 갈 길이 멀었고 춥고 축축한 길바닥에 머무를 수는 없었다."
+  },
+  {
+    "key": "K14145",
+    "speaker": "Object",
+    "scene": "B501_maptravel2",
+    "en": "I managed to walk until the sun had fully risen, before I keeled over.<br/><br/>A knife merchant who had been travelling behind me flagged down a coach heading back to Tours and haggled with the coachman to carry me to an inn.",
+    "ko": "해가 완전히 떠오를 때까지 어떻게든 걸었지만, 결국 쓰러지고 말았다.<br/><br/>내 뒤를 따라오던 칼 장수가 투르로 돌아가는 마차를 세워, 나를 여관까지 태워 달라고 마부와 흥정해 주었다."
+  },
+  {
+    "key": "K14146",
+    "speaker": "Object",
+    "scene": "B501_maptravel2",
+    "en": "Back in Tours the fever got worse. <br/><br/>I remember people carrying me into a room, laying me on a bed. I tried to feed my baby, but after that everything turned into a blur.",
+    "ko": "투르로 돌아오자 열이 더 심해졌다.<br/><br/>사람들이 나를 방으로 옮겨 침대에 눕혔던 기억이 난다. 아기에게 젖을 물리려 했지만, 그 뒤로는 모든 것이 흐릿해졌다."
+  },
+  {
+    "key": "K14147",
+    "speaker": "Object",
+    "scene": "B501_maptravel2",
+    "en": "When I awoke Jack was standing next to my bed.",
+    "ko": "눈을 떴을 때 잭이 내 침대 곁에 서 있었다."
+  },
+  {
+    "key": "K14148",
+    "speaker": "Object",
+    "scene": "B501_maptravel2",
+    "en": "He scolded me for following him.<br/><br/>\"You know, you could go anywhere you want,\" he whispered. \"Why be stupid and follow me?\"",
+    "ko": "그는 나를 따라왔다고 꾸짖었다.<br/><br/>“당신은 어디든 원하는 곳으로 갈 수 있잖아.” 그가 속삭였다. “왜 바보같이 날 따라온 거야?”"
+  },
+  {
+    "key": "K14149",
+    "speaker": "Object",
+    "scene": "B501_maptravel2",
+    "en": "I tried to answer, but he just opened the window and jumped out heading toward ancient Greece or maybe all the way to Arabia.<br/><br/>And in my feverish mind I followed him.",
+    "ko": "대답하려 했지만, 그는 그냥 창문을 열고 고대 그리스 쪽으로, 아니면 아예 아라비아까지 향하듯 뛰어내려 버렸다.<br/><br/>그리고 열에 들뜬 머릿속에서 나는 그를 뒤쫓았다."
+  },
+  {
+    "key": "K14150",
+    "speaker": "Object",
+    "scene": "B501_maptravel2",
+    "en": "The farther I went, the angrier I got.<br/><br/>For years I had been fighting for my family. I had committed myself to an oath to my father. I had built up a business to sustain it and even married a man I despised so I could create a future for the people around me.",
+    "ko": "멀리 갈수록 화가 치밀어 올랐다.<br/><br/>몇 년 동안 나는 가족을 위해 싸워 왔다. 아버지께 한 맹세에 몸을 바쳤다. 그 맹세를 지키려 장사를 일구었고, 내 주변 사람들에게 미래를 만들어 주기 위해 경멸하는 남자와 결혼까지 했다."
+  },
+  {
+    "key": "K14151",
+    "speaker": "Object",
+    "scene": "B501_maptravel2",
+    "en": "I had known nothing but my duty to the men in my life, while the man I was trying to find lived a life of casual irresponsibility. He travelled the world on a whim, to learn about mathematics and philosophy, while I had to raise the child he'd fathered.",
+    "ko": "내 삶 속 남자들에 대한 의무밖에 모르고 살아온 나와 달리, 내가 찾으려는 남자는 제멋대로 무책임한 삶을 살고 있었다. 자기가 낳은 아이를 내가 키워야 하는 동안, 그는 기분 내키는 대로 세상을 떠돌며 수학과 철학 따위를 배우고 있었다."
+  },
+  {
+    "key": "K14152",
+    "speaker": "Object",
+    "scene": "B501_maptravel2",
+    "en": "”When could I ever do anything just for myself?” I asked the world as I went on.",
+    "ko": "“나는 대체 언제쯤 오로지 나 자신을 위해 무언가를 할 수 있을까?” 나는 길을 걸으며 세상을 향해 물었다."
+  },
+  {
+    "key": "K14153",
+    "speaker": "Object",
+    "scene": "B501_maptravel2",
+    "en": "I travelled in a circle, all the way to the edge of the world and back—only to return to the place of our failure.<br/><br/>With my eyes closed I listened to the sound of ripping yarn and crumbling walls and of coaches carrying good people away into a cloud of crimson dust.",
+    "ko": "세상 끝까지 갔다가 돌아오며 제자리를 맴돌았지만—결국 되돌아온 곳은 우리의 실패가 있던 자리였다.<br/><br/>눈을 감은 채, 실이 찢어지고 벽이 무너져 내리는 소리와, 선량한 사람들을 싣고 붉은 먼지 구름 속으로 사라지는 마차 소리에 귀를 기울였다."
+  },
+  {
+    "key": "K14154",
+    "speaker": "Object",
+    "scene": "B501_maptravel2",
+    "en": "When the last mote had settled, I opened my eyes again and found myself in a dirty little room.<br/> <br/>An old maid was sitting next to my bed and smiled at me, then handed me my baby.",
+    "ko": "마지막 먼지 한 톨까지 가라앉았을 때 다시 눈을 뜨니, 나는 지저분한 작은 방 안에 누워 있었다.<br/> <br/>늙은 하녀가 침대 곁에 앉아 나를 향해 미소 짓더니 아기를 건네주었다."
+  },
+  {
+    "key": "K14155",
+    "speaker": "Object",
+    "scene": "B501_maptravel2",
+    "en": "Oh dear God, he still looked so pale.",
+    "ko": "오 하느님, 아기는 여전히 너무나 창백해 보였다."
+  },
+  {
+    "key": "K14156",
+    "speaker": "Choice",
+    "scene": "B501_maptravel2",
+    "en": "I tried to feed him, but he refused. ",
+    "ko": "젖을 먹이려 했지만, 아기는 거부했다."
+  },
+  {
+    "key": "K14157",
+    "speaker": "Choice",
+    "scene": "B501_maptravel2",
+    "en": "The more I tried to keep him warm, the colder he felt.",
+    "ko": "따뜻하게 해 주려 애쓸수록 아이의 몸은 더 차갑게 느껴졌다."
+  },
+  {
+    "key": "K14158",
+    "speaker": "Object",
+    "scene": "B501_maptravel2",
+    "en": "”Oh please, God, let him live! Don't punish him for my own sins!”",
+    "ko": "“오 제발, 하느님, 이 아이를 살려 주십시오! 제 죄로 이 아이에게 벌을 내리지 마십시오!”"
+  },
+  {
+    "key": "K14159",
+    "speaker": "Object",
+    "scene": "B501_maptravel2",
+    "en": "I gently caressed his head, until finally he put his mouth to my breast and drank and drank more and more, becoming greedier with every swallow.",
+    "ko": "아기의 머리를 부드럽게 쓰다듬자, 마침내 아이가 내 가슴에 입을 대고 젖을 빨기 시작했다. 한 모금 삼킬 때마다 점점 더 힘차게 빨아댔다."
+  },
+  {
+    "key": "K14160",
+    "speaker": "Object",
+    "scene": "B501_maptravel2",
+    "en": "We had both been spared.<br/><br/>We rested one more day, then I gathered my things and headed back to the cathedral to thank the Lord for his mercy.",
+    "ko": "우리 둘 다 살아남았다.<br/><br/>하루 더 쉰 뒤, 나는 짐을 챙겨 주님의 자비에 감사드리기 위해 다시 대성당으로 향했다."
+  },
+  {
+    "key": "K14161",
+    "speaker": "",
+    "scene": "B501_pray",
+    "en": "Pray.",
+    "ko": "기도하기."
+  },
+  {
+    "key": "K14162",
+    "speaker": "",
+    "scene": "B501_pray",
+    "en": "**You are awesome!",
+    "ko": "**당신은 정말 멋져요!"
+  },
+  {
+    "key": "K14163",
+    "speaker": "Thought",
+    "scene": "B501_Thoughts",
+    "en": "I took the first ship in the morning",
+    "ko": "아침 첫 배를 탔어"
+  },
+  {
+    "key": "K14164",
+    "speaker": "Thought",
+    "scene": "B501_Thoughts",
+    "en": "had to get away as fast as possible",
+    "ko": "최대한 빨리 떠나야 했으니까"
+  },
+  {
+    "key": "K14165",
+    "speaker": "Thought",
+    "scene": "B501_Thoughts",
+    "en": "heard there is a lot of fighting for that castle",
+    "ko": "저 성을 두고 싸움이 치열하다고 들었어"
+  },
+  {
+    "key": "K14166",
+    "speaker": "Thought",
+    "scene": "B501_Thoughts",
+    "en": "the ship wouldn't land there",
+    "ko": "배가 거기엔 대지 않겠지"
+  },
+  {
+    "key": "K14167",
+    "speaker": "Thought",
+    "scene": "B501_Thoughts",
+    "en": "they're selling fish",
+    "ko": "생선을 팔고 있네"
+  },
+  {
+    "key": "K14168",
+    "speaker": "Thought",
+    "scene": "B501_Thoughts",
+    "en": "and whatever cargo they can get their hands on",
+    "ko": "손에 잡히는 화물은 뭐든 다 파는 모양이야"
+  },
+  {
+    "key": "K14169",
+    "speaker": "Thought",
+    "scene": "B501_Thoughts",
+    "en": "I recognise those tools",
+    "ko": "저 도구들, 알아볼 수 있어"
+  },
+  {
+    "key": "K14170",
+    "speaker": "Thought",
+    "scene": "B501_Thoughts",
+    "en": "appears to be her coach",
+    "ko": "저 여자 마차인 것 같아"
+  },
+  {
+    "key": "K14171",
+    "speaker": "Thought",
+    "scene": "B501_Thoughts",
+    "en": "for a moment I thought...",
+    "ko": "잠깐이나마 난..."
+  },
+  {
+    "key": "K14172",
+    "speaker": "Thought",
+    "scene": "B501_Thoughts",
+    "en": "you and me both know:",
+    "ko": "너도 알고 나도 알지:"
+  },
+  {
+    "key": "K14173",
+    "speaker": "Thought",
+    "scene": "B501_Thoughts",
+    "en": "being a mother is not easy",
+    "ko": "어머니가 된다는 건 쉬운 일이 아니야"
+  },
+  {
+    "key": "K14174",
+    "speaker": "Thought",
+    "scene": "B501_Thoughts",
+    "en": "a good place to say my prayers",
+    "ko": "기도하기 좋은 곳이네"
+  },
+  {
+    "key": "K14175",
+    "speaker": "Thought",
+    "scene": "B501_Thoughts",
+    "en": "aren't they usually round?",
+    "ko": "보통은 둥글지 않나?"
+  },
+  {
+    "key": "K14176",
+    "speaker": "Thought",
+    "scene": "B501_Thoughts",
+    "en": "never seen them like this",
+    "ko": "이런 건 본 적이 없어"
+  },
+  {
+    "key": "K14177",
+    "speaker": "Thought",
+    "scene": "B501_Thoughts",
+    "en": "like the ones Tom used to make",
+    "ko": "톰이 만들곤 했던 것 같아"
+  },
+  {
+    "key": "K14178",
+    "speaker": "Thought",
+    "scene": "B501_Thoughts",
+    "en": "back in Kingsbridge",
+    "ko": "킹스브리지에서 말이야"
+  },
+  {
+    "key": "K14179",
+    "speaker": "Thought",
+    "scene": "B501_Thoughts",
+    "en": "everything feels so far away now",
+    "ko": "이젠 모든 게 너무 멀게만 느껴져"
+  },
+  {
+    "key": "K14180",
+    "speaker": "Thought",
+    "scene": "B501_Thoughts",
+    "en": "seems self-assured",
+    "ko": "자신감이 넘쳐 보이네"
+  },
+  {
+    "key": "K14181",
+    "speaker": "Thought",
+    "scene": "B501_Thoughts",
+    "en": "a bit of anger on his lip, though",
+    "ko": "하지만 입가엔 약간의 분노가 서려 있어"
+  },
+  {
+    "key": "K14182",
+    "speaker": "Thought",
+    "scene": "B501_Thoughts",
+    "en": "she must know her way around France",
+    "ko": "프랑스 지리를 잘 알겠지"
+  },
+  {
+    "key": "K14183",
+    "speaker": "Thought",
+    "scene": "B501_Thoughts",
+    "en": "but it's not him",
+    "ko": "하지만 그가 아니야"
+  },
+  {
+    "key": "K14184",
+    "speaker": "Thought",
+    "scene": "B501_Thoughts",
+    "en": "a mason like Jack",
+    "ko": "잭 같은 석공이네"
+  },
+  {
+    "key": "K14185",
+    "speaker": "Thought",
+    "scene": "B501_Thoughts",
+    "en": "they're bargaining for passage",
+    "ko": "뱃삯을 흥정하고 있군"
+  },
+  {
+    "key": "K14186",
+    "speaker": "Thought",
+    "scene": "B501_Thoughts",
+    "en": "doing business with the English must pay",
+    "ko": "잉글랜드인과 거래하면 돈이 꽤 되나 봐"
+  },
+  {
+    "key": "K14187",
+    "speaker": "Thought",
+    "scene": "B501_Thoughts",
+    "en": "just like in Kingsbridge",
+    "ko": "킹스브리지랑 똑같네"
+  },
+  {
+    "key": "K14188",
+    "speaker": "Thought",
+    "scene": "B501_Thoughts",
+    "en": "although the design looks very different",
+    "ko": "설계는 아주 달라 보이지만"
+  },
+  {
+    "key": "K14189",
+    "speaker": "Thought",
+    "scene": "B501_Thoughts",
+    "en": "almost from another world",
+    "ko": "마치 다른 세상에서 온 것 같아"
+  },
+  {
+    "key": "K14190",
+    "speaker": "Thought",
+    "scene": "B501_Thoughts",
+    "en": "is this...?",
+    "ko": "이건 혹시...?"
+  },
+  {
+    "key": "K14191",
+    "speaker": "",
+    "scene": "B501_tracejacksroute",
+    "en": "Trace Jack's route into mainland Europe.",
+    "ko": "유럽 본토로 향한 잭의 행적을 추적하기."
+  },
+  {
+    "key": "K14192",
+    "speaker": "",
+    "scene": "B501_whatsthatstatue",
+    "en": "What's that statue?",
+    "ko": "저 조각상은 무엇일까?"
+  },
+  {
+    "key": "K14193",
+    "speaker": "Rashid",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "For one let me draw your attention to the magnificent songbird on the table...",
+    "ko": "우선 탁자 위의 저 멋진 노래하는 새에 주목해 보게..."
+  },
+  {
+    "key": "K14194",
+    "speaker": "Rashid",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "...and then to that wondrous donkey next to the entrance.",
+    "ko": "...그다음엔 입구 옆의 저 경이로운 당나귀를 보게나."
+  },
+  {
+    "key": "K14195",
+    "speaker": "Rashid",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "Although the most astounding thing of all stands right between them.",
+    "ko": "하지만 가장 놀라운 물건은 바로 그 둘 사이에 서 있지."
+  },
+  {
+    "key": "K14196",
+    "speaker": "Basim",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "That statuette?",
+    "ko": "저 작은 조각상 말인가?"
+  },
+  {
+    "key": "K14197",
+    "speaker": "Rashid",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "Precisely.",
+    "ko": "바로 그걸세."
+  },
+  {
+    "key": "K14198",
+    "speaker": "Rashid",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "But one thing at a time.",
+    "ko": "하지만 한 번에 하나씩 보자고."
+  },
+  {
+    "key": "K14199",
+    "speaker": "Rashid",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "Let us let Jack decide what to demonstrate first.",
+    "ko": "무엇부터 시연할지는 잭에게 맡기세."
+  },
+  {
+    "key": "K14200",
+    "speaker": "Adriel",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "He likes to take his time, doesn't he?",
+    "ko": "여유를 부리는 걸 좋아하는 모양이군, 안 그런가?"
+  },
+  {
+    "key": "K14201",
+    "speaker": "Basim",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "What is he doing now?",
+    "ko": "지금 뭘 하고 있는 거지?"
+  },
+  {
+    "key": "K14202",
+    "speaker": "Adriel",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "Not much, I suppose.",
+    "ko": "별거 안 하는 것 같은데."
+  },
+  {
+    "key": "K14203",
+    "speaker": "Rashid",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "Give him time.",
+    "ko": "시간을 좀 주게."
+  },
+  {
+    "key": "K14204",
+    "speaker": "Rashid",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "You mustn't hurry these things, if you want them to turn out well.",
+    "ko": "이런 일은 제대로 해내려면 서둘러선 안 되네."
+  },
+  {
+    "key": "K14205",
+    "speaker": "Adriel",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "So, who is this man, Raschid?",
+    "ko": "그런데 이 사람은 누군가, 라시드?"
+  },
+  {
+    "key": "K14206",
+    "speaker": "Rashid",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "Jack is a friend of the house.",
+    "ko": "잭은 우리 집의 친구일세."
+  },
+  {
+    "key": "K14207",
+    "speaker": "Rashid",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "A brilliant man, a scholar and a talented artist.",
+    "ko": "명석한 사람이지. 학자이자 재능 있는 예술가야."
+  },
+  {
+    "key": "K14208",
+    "speaker": "Rashid",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "Just the other day he explained Euclid to me.",
+    "ko": "바로 며칠 전에는 나에게 유클리드를 설명해 주었다네."
+  },
+  {
+    "key": "K14209",
+    "speaker": "Rashid",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "A Greek who wrote a book called ”The Elements of Geometry.”",
+    "ko": "“기하학 원론”이라는 책을 쓴 그리스인 말일세."
+  },
+  {
+    "key": "K14210",
+    "speaker": "Rashid",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "The Egyptians translated it into Arabic and now the Englishmen are turning it into Latin.",
+    "ko": "이집트인들이 아랍어로 번역했고, 이제는 잉글랜드인들이 라틴어로 옮기고 있지."
+  },
+  {
+    "key": "K14211",
+    "speaker": "Adriel",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "How very peculiar.",
+    "ko": "참으로 기묘하군."
+  },
+  {
+    "key": "K14212",
+    "speaker": "Aysha 5100",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "Are you playing with fire, Jack?",
+    "ko": "불장난하시는 건가요, 잭?"
+  },
+  {
+    "key": "K14213",
+    "speaker": "Jack",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "Don't worry. I know what I am doing.",
+    "ko": "걱정 마세요. 무슨 일을 하는지 알고 있으니까요."
+  },
+  {
+    "key": "K14214",
+    "speaker": "Rashid",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "Well, I do hope you do.",
+    "ko": "글쎄, 정말 그랬으면 좋겠군."
+  },
+  {
+    "key": "K14215",
+    "speaker": "Jack",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "Have you seen it already?",
+    "ko": "이미 보셨나요?"
+  },
+  {
+    "key": "K14216",
+    "speaker": "Aysha 5100",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "Of course. Father showed it to me the moment he brought it home.",
+    "ko": "물론이죠. 아버지가 집에 가져오시자마자 보여 주셨어요."
+  },
+  {
+    "key": "K14217",
+    "speaker": "Aysha 5100",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "It's very strange.",
+    "ko": "아주 신기하더라고요."
+  },
+  {
+    "key": "K14218",
+    "speaker": "Aysha 5100",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "Have you forgotten how it works, Jack?",
+    "ko": "작동하는 법을 잊어버리셨나요, 잭?"
+  },
+  {
+    "key": "K14219",
+    "speaker": "Aysha 5100",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "Don't let me distract you, Jack.",
+    "ko": "저 때문에 방해받지 마세요, 잭."
+  },
+  {
+    "key": "K14220",
+    "speaker": "Aysha 5100",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "You really like to take your time with this.",
+    "ko": "이걸 정말 느긋하게 하시네요."
+  },
+  {
+    "key": "K14221",
+    "speaker": "Aysha 5100",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "Don't keep us waiting.",
+    "ko": "너무 오래 기다리게 하지 마세요."
+  },
+  {
+    "key": "K14222",
+    "speaker": "Jack",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "You've seen my slingshot?",
+    "ko": "제 새총 보신 적 있나요?"
+  },
+  {
+    "key": "K14223",
+    "speaker": "Aysha 5100",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "Yes, when you showed it to Father.",
+    "ko": "네, 아버지께 보여 드리셨을 때요."
+  },
+  {
+    "key": "K14224",
+    "speaker": "Aysha 5100",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "It's very sweet.",
+    "ko": "아주 귀엽더군요."
+  },
+  {
+    "key": "K14225",
+    "speaker": "Jack",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "The slingshot doesn't really impress her.",
+    "ko": "새총은 그리 감흥이 없는 모양이야."
+  },
+  {
+    "key": "K14226",
+    "speaker": "Aysha 5100",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "Wouldn't you rather have some tea?",
+    "ko": "차라도 한잔하시지 않을래요?"
+  },
+  {
+    "key": "K14227",
+    "speaker": "Rashid",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "Please, stop fooling around.",
+    "ko": "제발, 장난 좀 그만두게."
+  },
+  {
+    "key": "K14228",
+    "speaker": "Jack",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "The invention of the candle ceased to amaze people a long time ago.",
+    "ko": "양초의 발명이 사람들을 놀라게 하던 시절은 오래전에 지났지."
+  },
+  {
+    "key": "K14229",
+    "speaker": "Rashid",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "Now, put her in that cool corner over there, will you, Jack?",
+    "ko": "자, 저기 서늘한 구석에 그 여인을 놓아 주겠나, 잭?"
+  },
+  {
+    "key": "K14230",
+    "speaker": "Jack",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "I think they've seen slingshots before.",
+    "ko": "저 사람들도 새총쯤은 전에 본 적이 있겠지."
+  },
+  {
+    "key": "K14231",
+    "speaker": "Jack",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "Although all the devices are different, they always work with water in one way or another.",
+    "ko": "장치마다 모습은 달라도, 모두 어떤 식으로든 물로 작동해요."
+  },
+  {
+    "key": "K14232",
+    "speaker": "Basim",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "If they are inspired by the Banū Mūsā they should be.",
+    "ko": "바누 무사에게서 영감을 받은 것이라면 그래야 마땅하지."
+  },
+  {
+    "key": "K14233",
+    "speaker": "Adriel",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "You showed it to us already.",
+    "ko": "그건 아까 이미 보여 줬네."
+  },
+  {
+    "key": "K14234",
+    "speaker": "Rashid",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "No! Keep that candle away!",
+    "ko": "안 돼! 그 양초 치우게!"
+  },
+  {
+    "key": "K14235",
+    "speaker": "Adriel",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "Why? What would happen if you set it on fire?",
+    "ko": "왜? 불을 붙이면 어떻게 되기에?"
+  },
+  {
+    "key": "K14236",
+    "speaker": "Basim",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "Yes, Raschid. We're curious.",
+    "ko": "그래, 라시드. 궁금하군."
+  },
+  {
+    "key": "K14237",
+    "speaker": "Rashid",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "You are not. You're just fooling around.",
+    "ko": "궁금하긴 뭐가 궁금해. 그냥 장난치는 거면서."
+  },
+  {
+    "key": "K14238",
+    "speaker": "Rashid",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "And so are you, Jack.",
+    "ko": "자네도 마찬가지야, 잭."
+  },
+  {
+    "key": "K14239",
+    "speaker": "Jack",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "No, I teased him enough already.",
+    "ko": "아니, 충분히 놀려 먹었어."
+  },
+  {
+    "key": "K14240",
+    "speaker": "Jack",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "There is no space to put her here.",
+    "ko": "여긴 그 조각상을 놓을 자리가 없어."
+  },
+  {
+    "key": "K14241",
+    "speaker": "Basim",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "What's that invisible liquid he's pouring?",
+    "ko": "저 사람이 붓고 있는 보이지 않는 액체는 뭔가?"
+  },
+  {
+    "key": "K14242",
+    "speaker": "Adriel",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "Is that the famous transformable blood from your magical prophet, Raschid?",
+    "ko": "그게 자네 마법사 예언자의 그 유명한 변신하는 피인가, 라시드?"
+  },
+  {
+    "key": "K14243",
+    "speaker": "Rashid",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "Adriel, at least my God presented himself in flesh and blood and did not hide behind obscure mysticism.",
+    "ko": "아드리엘, 적어도 내 하느님은 살과 피의 모습으로 직접 나타나셨지, 모호한 신비주의 뒤에 숨지 않으셨네."
+  },
+  {
+    "key": "K14244",
+    "speaker": "Rashid",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "No, Jack simply forgot to fill the tank with water.",
+    "ko": "아니, 잭이 그냥 물통에 물 채우는 걸 깜빡한 걸세."
+  },
+  {
+    "key": "K14245",
+    "speaker": "Jack",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "It won't work without water.",
+    "ko": "물이 없으면 작동하지 않아."
+  },
+  {
+    "key": "K14246",
+    "speaker": "Rashid",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "Now we need to add some water.",
+    "ko": "이제 물을 좀 넣어야 하네."
+  },
+  {
+    "key": "K14247",
+    "speaker": "Rashid",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "Erm, did you fill the tank yet?",
+    "ko": "음, 물통에 물은 채웠나?"
+  },
+  {
+    "key": "K14248",
+    "speaker": "Adriel",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "We're waiting, Raschid.",
+    "ko": "기다리고 있네, 라시드."
+  },
+  {
+    "key": "K14249",
+    "speaker": "Rashid",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "Erm, yes, he still needs to fill the tank with water.",
+    "ko": "음, 그러니까, 잭이 아직 물통에 물을 채워야 해서 말일세."
+  },
+  {
+    "key": "K14250",
+    "speaker": "Rashid",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "Now Jack will heat the water in the tank.",
+    "ko": "이제 잭이 물통 속 물을 데울 걸세."
+  },
+  {
+    "key": "K14251",
+    "speaker": "Jack",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "She's too precious to be burned.",
+    "ko": "불태우기엔 너무 귀한 조각상이야."
+  },
+  {
+    "key": "K14252",
+    "speaker": "Rashid",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "Hm, on second thought...why don't you save the lady for last.",
+    "ko": "흠, 다시 생각해 보니...그 여인은 맨 마지막에 보여 주는 게 어떻겠나."
+  },
+  {
+    "key": "K14253",
+    "speaker": "Rashid",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "Otherwise the other two devices might appear bland and boring in comparison.",
+    "ko": "안 그러면 다른 두 장치가 비교돼서 밋밋하고 지루해 보일 테니까."
+  },
+  {
+    "key": "K14254",
+    "speaker": "Rashid",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "Oh, you will love this! Just watch!",
+    "ko": "오, 자네들도 분명 좋아할 걸세! 잘 보게!"
+  },
+  {
+    "key": "K14255",
+    "speaker": "Jack",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "Raschid, when this is done, would you give me the statuette in exchange for my slingshot?",
+    "ko": "라시드, 이 시연이 끝나면 제 새총과 저 작은 조각상을 바꿔 주실 수 있나요?"
+  },
+  {
+    "key": "K14256",
+    "speaker": "Rashid",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "Only if you can tell me how she works...",
+    "ko": "그 여인이 어떻게 작동하는지 내게 설명해 줄 수 있다면야..."
+  },
+  {
+    "key": "K14257",
+    "speaker": "Jack",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "It's a deal.",
+    "ko": "약속하죠."
+  },
+  {
+    "key": "K14258",
+    "speaker": "Rashid",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "...and you finished the performance for my friends.",
+    "ko": "...그리고 내 친구들을 위한 시연을 마친 뒤에 말이네."
+  },
+  {
+    "key": "K14259",
+    "speaker": "Basim",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "Yes, go on, please!",
+    "ko": "그래, 어서 계속하게!"
+  },
+  {
+    "key": "K14260",
+    "speaker": "Jack",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "First I need to figure her out.",
+    "ko": "먼저 저 조각상의 원리를 알아내야 해."
+  },
+  {
+    "key": "K14261",
+    "speaker": "Jack",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "That's not how she works.",
+    "ko": "그런 식으로 작동하는 게 아니야."
+  },
+  {
+    "key": "K14262",
+    "speaker": "Basim",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "Where is this going, Raschid?",
+    "ko": "어떻게 돼 가는 건가, 라시드?"
+  },
+  {
+    "key": "K14263",
+    "speaker": "Rashid",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "Patience, my friend. It won't be long now. ",
+    "ko": "조금만 참게, 친구. 이제 곧 될 걸세."
+  },
+  {
+    "key": "K14264",
+    "speaker": "Rashid",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "That is, unless my friend Jack accidentally drops our only burning candle into the water.",
+    "ko": "물론 내 친구 잭이 하나뿐인 불붙은 양초를 실수로 물에 빠뜨리지 않는다면 말이지."
+  },
+  {
+    "key": "K14265",
+    "speaker": "Rashid",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "Please, be careful with that candle, my friend.",
+    "ko": "부디 그 양초 조심하게, 친구."
+  },
+  {
+    "key": "K14266",
+    "speaker": "Jack",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "A wet statue would ruin the whole trick.",
+    "ko": "조각상이 젖으면 속임수가 다 망가질 거야."
+  },
+  {
+    "key": "K14267",
+    "speaker": "Basim",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "What's he mumbling?",
+    "ko": "뭐라고 중얼거리는 건가?"
+  },
+  {
+    "key": "K14268",
+    "speaker": "Rashid",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "All will become clear shortly.",
+    "ko": "곧 모든 게 분명해질 걸세."
+  },
+  {
+    "key": "K14269",
+    "speaker": "Jack",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "It's too heavy.",
+    "ko": "너무 무거워."
+  },
+  {
+    "key": "K14270",
+    "speaker": "Adriel",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "I could watch this man scoop up water all day.",
+    "ko": "이 사람이 물 퍼 올리는 걸 하루 종일이라도 구경할 수 있겠군."
+  },
+  {
+    "key": "K14271",
+    "speaker": "Jack",
+    "scene": "B502_5100_Toledo_Int",
+    "en": "I have enough for now.",
+    "ko": "지금은 이 정도면 충분해."
+  },
+  {
+    "key": "K14272",
+    "speaker": "Rashid",
+    "scene": "B502_Cutscenes",
+    "en": "Isn't it odd?",
+    "ko": "참 묘하지 않나?"
+  },
+  {
+    "key": "K14273",
+    "speaker": "Rashid",
+    "scene": "B502_Cutscenes",
+    "en": "Just when you stop looking, you come across the most curious of things.",
+    "ko": "찾기를 멈춘 순간에야 가장 기이한 물건을 만나게 되니 말일세."
+  },
+  {
+    "key": "K14274",
+    "speaker": "Rashid",
+    "scene": "B502_Cutscenes",
+    "en": "Like these three devices that one of my merchants brought back from Baghdad.",
+    "ko": "내 상인 중 한 명이 바그다드에서 가져온 이 세 가지 장치처럼 말이야."
+  },
+  {
+    "key": "K14275",
+    "speaker": "Adriel",
+    "scene": "B502_Cutscenes",
+    "en": "Oh no. Is it another one of your Banū Mūsā toys, Raschid?",
+    "ko": "아이고. 또 자네의 바누 무사 장난감 중 하나인가, 라시드?"
+  },
+  {
+    "key": "K14276",
+    "speaker": "Basim",
+    "scene": "B502_Cutscenes",
+    "en": "They're not toys, Adriel. They're objects of scholarly ingenuity and reflection.",
+    "ko": "장난감이 아니야, 아드리엘. 학문적 창의성과 사색의 산물이지."
+  },
+  {
+    "key": "K14277",
+    "speaker": "Rashid",
+    "scene": "B502_Cutscenes",
+    "en": "I will let my valued friend from the north do the honours.",
+    "ko": "북쪽에서 온 나의 귀한 친구에게 시연을 맡기도록 하지."
+  },
+  {
+    "key": "K14278",
+    "speaker": "Rashid",
+    "scene": "B502_Cutscenes",
+    "en": "Jack, if you may?",
+    "ko": "잭, 부탁해도 되겠나?"
+  },
+  {
+    "key": "K14279",
+    "speaker": "Choice",
+    "scene": "B502_D1",
+    "en": "(Explain it)",
+    "ko": "(설명하기)"
+  },
+  {
+    "key": "K14280",
+    "speaker": "Choice",
+    "scene": "B502_D1",
+    "en": "”It's pure magic.”",
+    "ko": "“순수한 마법이에요.”"
+  },
+  {
+    "key": "K14281",
+    "speaker": "Choice",
+    "scene": "B502_D1",
+    "en": "”It's possessed by an evil spirit.”",
+    "ko": "“악령이 씌었어요.”"
+  },
+  {
+    "key": "K14282",
+    "speaker": "Choice",
+    "scene": "B502_D1",
+    "en": "”We don't know.”",
+    "ko": "“우리도 몰라요.”"
+  },
+  {
+    "key": "K14283",
+    "speaker": "Choice",
+    "scene": "B502_D1",
+    "en": "”It's a mystery.”",
+    "ko": "“수수께끼예요.”"
+  },
+  {
+    "key": "K14284",
+    "speaker": "Choice",
+    "scene": "B502_D1",
+    "en": "”Wouldn't that be annoying?”",
+    "ko": "“그럼 귀찮지 않을까요?”"
+  },
+  {
+    "key": "K14285",
+    "speaker": "Choice",
+    "scene": "B502_D1",
+    "en": "”That would be pretty clever.”",
+    "ko": "“꽤 영리한 방법이네요.”"
+  },
+  {
+    "key": "K14286",
+    "speaker": "Choice",
+    "scene": "B502_D1",
+    "en": "”She's right.”",
+    "ko": "“그녀 말이 맞아요.”"
+  },
+  {
+    "key": "K14287",
+    "speaker": "Choice",
+    "scene": "B502_D1",
+    "en": "(Ask her to go on)",
+    "ko": "(계속 말해 달라고 하기)"
+  }
+]

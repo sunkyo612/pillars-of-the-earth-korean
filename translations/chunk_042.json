@@ -1,0 +1,1066 @@
+[
+  {
+    "key": "K08869",
+    "speaker": "Worker grim UPA",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "I want to be paid before you run out of money.",
+    "ko": "돈 떨어지기 전에 품삯부터 받고 싶습니다."
+  },
+  {
+    "key": "K08870",
+    "speaker": "NPC",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "I need to feed my family.",
+    "ko": "식구들을 먹여 살려야 한다고요."
+  },
+  {
+    "key": "K08871",
+    "speaker": "Alfred",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "You heard the prior. He will talk to the earl himself.",
+    "ko": "수도원장님 말씀 들었잖아. 백작과 직접 담판을 지으시겠대."
+  },
+  {
+    "key": "K08872",
+    "speaker": "Tom",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "And I'd planned ahead for a day like this.",
+    "ko": "게다가 이런 날을 대비해서 미리 준비해 뒀어."
+  },
+  {
+    "key": "K08873",
+    "speaker": "Tom",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "You will be paid soon. And there will be plenty of work for at least another month. For all of you.",
+    "ko": "품삯은 곧 줄 거야. 그리고 적어도 한 달은 일거리가 넉넉해. 너희 모두에게."
+  },
+  {
+    "key": "K08874",
+    "speaker": "Worker lightblue UPA",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "I trust Tom!",
+    "ko": "난 톰을 믿어!"
+  },
+  {
+    "key": "K08875",
+    "speaker": "NPC",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "I say we stay!",
+    "ko": "우린 남자고!"
+  },
+  {
+    "key": "K08876",
+    "speaker": "Tom",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "And I trust our prior.",
+    "ko": "그리고 난 우리 수도원장님을 믿어."
+  },
+  {
+    "key": "K08877",
+    "speaker": "Philip",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "I will prepare everything immediately.",
+    "ko": "당장 모든 채비를 하겠네."
+  },
+  {
+    "key": "K08878",
+    "speaker": "Tom",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "I will be with you in a moment.",
+    "ko": "곧 가겠습니다."
+  },
+  {
+    "key": "K08879",
+    "speaker": "Worker2 UPA",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "What if the earl won't listen to Philip?",
+    "ko": "백작이 필립 수도원장님 말을 안 들으면요?"
+  },
+  {
+    "key": "K08880",
+    "speaker": "Aliena",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "I need to talk to Philip.",
+    "ko": "필립 신부님과 얘기해야겠어요."
+  },
+  {
+    "key": "K08881",
+    "speaker": "Aliena",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "See me later at my house alright?",
+    "ko": "나중에 우리 집으로 와요, 알았죠?"
+  },
+  {
+    "key": "K08882",
+    "speaker": "Jack",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "What about the book we wanted to look for?",
+    "ko": "우리가 찾으려던 책은요?"
+  },
+  {
+    "key": "K08883",
+    "speaker": "Aliena",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Not now—I think I can help here!",
+    "ko": "지금은 안 돼요—여기서 내가 도울 수 있을 것 같아요!"
+  },
+  {
+    "key": "K08884",
+    "speaker": "Jack",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "I'll find the book!",
+    "ko": "책은 내가 찾을게요!"
+  },
+  {
+    "key": "K08885",
+    "speaker": "Tom",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "We will sort this out! And now back to work!",
+    "ko": "이 일은 우리가 해결한다! 이제 다들 일하러 돌아가!"
+  },
+  {
+    "key": "K08886",
+    "speaker": "Tom",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "This cathedral won't build itself!",
+    "ko": "대성당이 저절로 지어지진 않아!"
+  },
+  {
+    "key": "K08887",
+    "speaker": "Tom",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "And you, Jack, watch Jonathan!",
+    "ko": "그리고 잭, 넌 조너선을 봐라!"
+  },
+  {
+    "key": "K08888",
+    "speaker": "Jack",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "What? Again?",
+    "ko": "네? 또요?"
+  },
+  {
+    "key": "K08889",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Have you seen Alfred the master builder?",
+    "ko": "앨프리드 건축 장인님 봤어요?"
+  },
+  {
+    "key": "K08890",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Get back to work, Jack.",
+    "ko": "일이나 해, 잭."
+  },
+  {
+    "key": "K08891",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Ah, there he is! Speak of the devil.",
+    "ko": "아, 저기 있네! 호랑이도 제 말 하면 온다더니."
+  },
+  {
+    "key": "K08892",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "No... It's only funny once.",
+    "ko": "아니... 그 농담은 한 번이면 족해."
+  },
+  {
+    "key": "K08893",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "I am looking for a book. And, before you ask, it's not the Bible.",
+    "ko": "책을 찾고 있어요. 그리고 묻기 전에 말하는데, 성경은 아니에요."
+  },
+  {
+    "key": "K08894",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "There are books in the scriptorium at the prior's house. Maybe you can find it there.",
+    "ko": "수도원장님 거처의 필사실에 책이 있어요. 거기서 찾을 수 있을지도 몰라요."
+  },
+  {
+    "key": "K08895",
+    "speaker": "Item",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "How much do you think Alfred deserves ants in the back of his shirt?",
+    "ko": "앨프리드 셔츠 등에 개미를 넣어 줄 만큼 걔가 그럴 만한가?"
+  },
+  {
+    "key": "K08896",
+    "speaker": "Item",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "A lot? Yes, I thought so, as well.",
+    "ko": "많이? 그래, 나도 그렇게 생각했어."
+  },
+  {
+    "key": "K08897",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Are you taking a break as well?",
+    "ko": "당신도 쉬는 중이에요?"
+  },
+  {
+    "key": "K08898",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "No, no. I'm just waiting for the right moment to climb up there.",
+    "ko": "아니, 아니요. 저 위로 올라갈 때를 기다리는 중이에요."
+  },
+  {
+    "key": "K08899",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "I just need some time. That's all.",
+    "ko": "시간이 좀 필요할 뿐이에요."
+  },
+  {
+    "key": "K08900",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "I don't think so, no.",
+    "ko": "그렇진 않은 것 같아요."
+  },
+  {
+    "key": "K08901",
+    "speaker": "Item",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "I want to make some balm. Can you help me?",
+    "ko": "연고를 좀 만들고 싶은데 도와줄 수 있어요?"
+  },
+  {
+    "key": "K08902",
+    "speaker": "Item",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Cuthbert knew about things like that.",
+    "ko": "커스버트 수사님이 그런 걸 잘 아셨는데요."
+  },
+  {
+    "key": "K08903",
+    "speaker": "Item",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Unfortunately I never asked him to teach me.",
+    "ko": "아쉽게도 가르쳐 달라고 부탁드린 적이 없어요."
+  },
+  {
+    "key": "K08904",
+    "speaker": "Jack",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Are you looking for someone?",
+    "ko": "누구 찾아요?"
+  },
+  {
+    "key": "K08905",
+    "speaker": "ChoirMonk3 UPA",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "I'm supposed to bring this bread to our Cantor.",
+    "ko": "이 빵을 선창 수사님께 갖다드려야 해요."
+  },
+  {
+    "key": "K08906",
+    "speaker": "ChoirMonk3 UPA",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "He's spending the day up there on the roof of the cathedral.",
+    "ko": "오늘은 종일 저 위 대성당 지붕에 계시거든요."
+  },
+  {
+    "key": "K08907",
+    "speaker": "ChoirMonk3 UPA",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "But how am I ever going to make it all the way up there?",
+    "ko": "그런데 저기까지 어떻게 올라가죠?"
+  },
+  {
+    "key": "K08908",
+    "speaker": "Jack",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Afraid of heights, mh?",
+    "ko": "높은 데가 무섭군요, 응?"
+  },
+  {
+    "key": "K08909",
+    "speaker": "Jack",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Do you want me to go?",
+    "ko": "내가 갈까요?"
+  },
+  {
+    "key": "K08910",
+    "speaker": "ChoirMonk3 UPA",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "No, no! I'll make it... I just need time.",
+    "ko": "아니, 아니에요! 갈 수 있어요... 시간이 좀 필요할 뿐이에요."
+  },
+  {
+    "key": "K08911",
+    "speaker": "Item",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "That wouldn't help him.",
+    "ko": "그래 봐야 도움이 안 될 거야."
+  },
+  {
+    "key": "K08912",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Marcus.",
+    "ko": "마커스 수사님."
+  },
+  {
+    "key": "K08913",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "He went outside.",
+    "ko": "밖으로 나갔어요."
+  },
+  {
+    "key": "K08914",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Ah, all right.",
+    "ko": "아, 그렇군요."
+  },
+  {
+    "key": "K08915",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Thanks.",
+    "ko": "고마워요."
+  },
+  {
+    "key": "K08916",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "He said Alfred left the cathedral.",
+    "ko": "앨프리드가 대성당을 나갔대."
+  },
+  {
+    "key": "K08917",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Could have figured that much.",
+    "ko": "그쯤은 짐작했어야 했는데."
+  },
+  {
+    "key": "K08918",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Yes, she was here. Then she left.",
+    "ko": "네, 여기 있었어요. 그러다 나갔고요."
+  },
+  {
+    "key": "K08919",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Well, of course she did—otherwise she would still be here.",
+    "ko": "그야 당연하죠. 안 나갔으면 아직 여기 있겠죠."
+  },
+  {
+    "key": "K08920",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Yes, I guess she would be.",
+    "ko": "네, 그렇겠네요."
+  },
+  {
+    "key": "K08921",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "He doesn't know where she is.",
+    "ko": "어디 있는지 모른대."
+  },
+  {
+    "key": "K08922",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Do you know of Ovid?",
+    "ko": "오비디우스를 아세요?"
+  },
+  {
+    "key": "K08923",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Ovid. The author?",
+    "ko": "오비디우스요? 그 작가 말이에요?"
+  },
+  {
+    "key": "K08924",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "I don't know of him.",
+    "ko": "저는 모르는 사람이에요."
+  },
+  {
+    "key": "K08925",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Maybe the brothers working in the scriptorium know him.",
+    "ko": "필사실에서 일하는 수사님들은 알지도 몰라요."
+  },
+  {
+    "key": "K08926",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "They get to see and read a great many books.",
+    "ko": "그분들은 책을 아주 많이 보고 읽으니까요."
+  },
+  {
+    "key": "K08927",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "He doesn't know about Ovid. But he said the monks in the scriptorium might know.",
+    "ko": "오비디우스는 모른대. 대신 필사실 수도사들은 알지도 모른대."
+  },
+  {
+    "key": "K08928",
+    "speaker": "Item",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "No. He did nothing wrong.",
+    "ko": "아니. 그 사람은 잘못한 게 없어."
+  },
+  {
+    "key": "K08929",
+    "speaker": "Item",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Once these monks start talking you can't get them to stop.",
+    "ko": "이 수도사들은 한번 말을 시작하면 멈출 줄을 몰라."
+  },
+  {
+    "key": "K08930",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Shouldn't you be working as well?",
+    "ko": "당신도 일해야 하는 거 아니에요?"
+  },
+  {
+    "key": "K08931",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "There are hours for work and there are hours for contemplation.",
+    "ko": "일할 때가 있고 묵상할 때가 있는 법이지요."
+  },
+  {
+    "key": "K08932",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Ha.",
+    "ko": "하."
+  },
+  {
+    "key": "K08933",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Try telling Tom that.",
+    "ko": "톰한테 그렇게 말해 보세요."
+  },
+  {
+    "key": "K08934",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "No. He looks like he already has enough to think about.",
+    "ko": "아니. 이미 생각할 게 많아 보여."
+  },
+  {
+    "key": "K08935",
+    "speaker": "NPC",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Brother Marcus!",
+    "ko": "마커스 수사님!"
+  },
+  {
+    "key": "K08936",
+    "speaker": "Aliena",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Oh, Jack.",
+    "ko": "아, 잭."
+  },
+  {
+    "key": "K08937",
+    "speaker": "Jack",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "What are you pondering about?",
+    "ko": "무슨 생각 해요?"
+  },
+  {
+    "key": "K08938",
+    "speaker": "FishingNovice UPA",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "I was just thinking about how my life would have turned out if it had not been for Philip.",
+    "ko": "필립 수도원장님이 아니었다면 제 인생이 어떻게 됐을까 생각하고 있었어요."
+  },
+  {
+    "key": "K08939",
+    "speaker": "FishingNovice UPA",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "He saved me from Remigius' cane. And then he saved me from myself.",
+    "ko": "레미기우스 부수도원장님의 회초리에서 저를 구해 주셨죠. 그리고 저 자신에게서도 구해 주셨고요."
+  },
+  {
+    "key": "K08940",
+    "speaker": "Jack",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "And now? Are you happy living as a monk?",
+    "ko": "그럼 지금은요? 수도사로 사는 게 행복해요?"
+  },
+  {
+    "key": "K08941",
+    "speaker": "Jack",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Spending your time alone. Never ever kissing anyone.",
+    "ko": "늘 혼자 지내고. 평생 누구하고도 입 맞추지 않고."
+  },
+  {
+    "key": "K08942",
+    "speaker": "FishingNovice UPA",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "I...ergh.",
+    "ko": "저... 어흠."
+  },
+  {
+    "key": "K08943",
+    "speaker": "FishingNovice UPA",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Philip says being a servant for our Lord is a decision you have to make again, every day.",
+    "ko": "필립 수도원장님 말씀으로는, 주님의 종으로 사는 건 날마다 새로 내려야 하는 결정이래요."
+  },
+  {
+    "key": "K08944",
+    "speaker": "FishingNovice UPA",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Today I decide to serve the Lord.",
+    "ko": "오늘도 저는 주님을 섬기기로 했어요."
+  },
+  {
+    "key": "K08945",
+    "speaker": "Jack",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Serve the Lord. As long as it's your decision.",
+    "ko": "주님을 섬겨요. 당신이 정한 거라면요."
+  },
+  {
+    "key": "K08946",
+    "speaker": "Item",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "No, I'm not a small child anymore.",
+    "ko": "아니, 난 이제 꼬마가 아니야."
+  },
+  {
+    "key": "K08947",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Alfred is always on time with his work.",
+    "ko": "앨프리드는 늘 일을 제때 끝내."
+  },
+  {
+    "key": "K08948",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "But then Alfred is happy with less than average.",
+    "ko": "하긴 앨프리드는 평균 이하로도 만족하니까."
+  },
+  {
+    "key": "K08949",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "I wonder if she'll like it.",
+    "ko": "마음에 들어 할까."
+  },
+  {
+    "key": "K08950",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "I'm done. For now.",
+    "ko": "다 했어. 일단은."
+  },
+  {
+    "key": "K08951",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "I just can't stand looking at it anymore.",
+    "ko": "더는 쳐다보기도 싫어."
+  },
+  {
+    "key": "K08952",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Sometimes I have rough hands as well.",
+    "ko": "나도 가끔 손이 거칠어지지."
+  },
+  {
+    "key": "K08953",
+    "speaker": "Item",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Mother's balm might even help me with my own blisters after a long day's work.",
+    "ko": "어머니 연고라면 종일 일하고 생긴 내 물집에도 도움이 될지 몰라."
+  },
+  {
+    "key": "K08954",
+    "speaker": "Jack",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Time to get this done.",
+    "ko": "이제 끝내 보자."
+  },
+  {
+    "key": "K08955",
+    "speaker": "Jack",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "What's wrong with me? Why can't I focus today?",
+    "ko": "나 왜 이러지? 오늘은 왜 집중이 안 될까?"
+  },
+  {
+    "key": "K08956",
+    "speaker": "Jack",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "And the face still isn't right... I can never get the face right.",
+    "ko": "얼굴도 여전히 별로야... 얼굴은 늘 제대로 안 돼."
+  },
+  {
+    "key": "K08957",
+    "speaker": "Jack",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "This could be better.",
+    "ko": "더 잘할 수 있을 텐데."
+  },
+  {
+    "key": "K08958",
+    "speaker": "Jack",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Somehow I can't focus today.",
+    "ko": "왠지 오늘은 집중이 안 돼."
+  },
+  {
+    "key": "K08959",
+    "speaker": "Jack",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "For some reason I'm full of energy today!",
+    "ko": "왠지 오늘은 힘이 넘쳐!"
+  },
+  {
+    "key": "K08960",
+    "speaker": "Jack",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "But the face still isn't right... I can never get the face right.",
+    "ko": "그래도 얼굴은 여전히 별로야... 얼굴은 늘 제대로 안 돼."
+  },
+  {
+    "key": "K08961",
+    "speaker": "Jack",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Damn!",
+    "ko": "젠장!"
+  },
+  {
+    "key": "K08962",
+    "speaker": "Andrew Sacrist",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Watch your tongue!",
+    "ko": "말조심하게!"
+  },
+  {
+    "key": "K08963",
+    "speaker": "Jack",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "I will!",
+    "ko": "그럴게요!"
+  },
+  {
+    "key": "K08964",
+    "speaker": "Jack",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Damn.",
+    "ko": "젠장."
+  },
+  {
+    "key": "K08965",
+    "speaker": "Jack",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "I need to get much better at this.",
+    "ko": "훨씬 더 잘해야 해."
+  },
+  {
+    "key": "K08966",
+    "speaker": "Jack",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "I can never get the expression right.",
+    "ko": "표정은 늘 제대로 안 나와."
+  },
+  {
+    "key": "K08967",
+    "speaker": "Jack",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "That's not humility, sorrow and dignity.",
+    "ko": "이건 겸손도, 슬픔도, 위엄도 아니야."
+  },
+  {
+    "key": "K08968",
+    "speaker": "Jack",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "It looks surprised. A surprised corbel—useless.",
+    "ko": "놀란 얼굴 같잖아. 놀란 코벨이라니—쓸모없어."
+  },
+  {
+    "key": "K08969",
+    "speaker": "Item",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Nah.",
+    "ko": "됐어."
+  },
+  {
+    "key": "K08970",
+    "speaker": "Item",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "It's not that bad.",
+    "ko": "그렇게 나쁘진 않아."
+  },
+  {
+    "key": "K08971",
+    "speaker": "Item",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "And Tom would get mad at me.",
+    "ko": "게다가 톰이 화낼 거야."
+  },
+  {
+    "key": "K08972",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "No. If Tom hears me shouting Alfred's name, I will be in trouble.",
+    "ko": "안 돼. 내가 앨프리드 이름을 외치는 걸 톰이 들으면 혼날 거야."
+  },
+  {
+    "key": "K08973",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Hey up there!",
+    "ko": "어이, 거기 위에요!"
+  },
+  {
+    "key": "K08974",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Hold up! Let me see!",
+    "ko": "잠깐! 어디 보자!"
+  },
+  {
+    "key": "K08975",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Ah, yes! I can see her!",
+    "ko": "아, 그래! 보인다!"
+  },
+  {
+    "key": "K08976",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "She's at the mill sitting under the willow tree!",
+    "ko": "방앗간 버드나무 아래 앉아 있어!"
+  },
+  {
+    "key": "K08977",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "At the mill under the willow tree! Thanks!",
+    "ko": "방앗간 버드나무 아래요! 고마워요!"
+  },
+  {
+    "key": "K08978",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Shouldn't you be working, Jack?",
+    "ko": "일해야 하는 거 아니야, 잭?"
+  },
+  {
+    "key": "K08979",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Jack?",
+    "ko": "잭?"
+  },
+  {
+    "key": "K08980",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "It is really hard to hear him up there.",
+    "ko": "저 위에 있으면 말이 잘 안 들려."
+  },
+  {
+    "key": "K08981",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "He said Aliena is at the mill.",
+    "ko": "알리에나가 방앗간에 있대."
+  },
+  {
+    "key": "K08982",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "I wonder if they ever get bored.",
+    "ko": "저 사람들은 지루하지도 않나."
+  },
+  {
+    "key": "K08983",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "I bet he's got dry and rough hands as well.",
+    "ko": "분명 저 사람도 손이 바싹 마르고 거칠 거야."
+  },
+  {
+    "key": "K08984",
+    "speaker": "NPC",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Hey down there!",
+    "ko": "어이, 거기 아래!"
+  },
+  {
+    "key": "K08985",
+    "speaker": "Jack",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Everything all right up there?",
+    "ko": "위에는 별일 없어요?"
+  },
+  {
+    "key": "K08986",
+    "speaker": "NPC",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Yeah, Jack! Now piss off!",
+    "ko": "그래, 잭! 이제 꺼져!"
+  },
+  {
+    "key": "K08987",
+    "speaker": "Andrew Sacrist",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Watch your language, Jack!",
+    "ko": "말 가려 해라, 잭!"
+  },
+  {
+    "key": "K08988",
+    "speaker": "Jack",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Hey! What did I do?",
+    "ko": "네? 제가 뭘 했는데요?"
+  },
+  {
+    "key": "K08989",
+    "speaker": "Item",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Bet I can hit you from down here!",
+    "ko": "여기서도 맞힐 수 있겠는걸!"
+  },
+  {
+    "key": "K08990",
+    "speaker": "Item",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Bet you could!",
+    "ko": "그러시겠지!"
+  },
+  {
+    "key": "K08991",
+    "speaker": "Item",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Bet I could knock your teeth out, Jack!",
+    "ko": "난 네 이를 다 부러뜨릴 수 있지, 잭!"
+  },
+  {
+    "key": "K08992",
+    "speaker": "Item",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Bet he could.",
+    "ko": "그러겠지."
+  },
+  {
+    "key": "K08993",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Aliena likes it. She told me.",
+    "ko": "알리에나는 마음에 든대. 그렇게 말해 줬어."
+  },
+  {
+    "key": "K08994",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "I would like to continue working on this one. But Tom said I am not allowed to.",
+    "ko": "이거 계속 작업하고 싶은데. 톰이 안 된대."
+  },
+  {
+    "key": "K08995",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Maybe it would have turned out better if my hands hadn't been rough and dry when I made it.",
+    "ko": "손이 거칠고 트지 않았으면 더 잘 나왔을지도 몰라."
+  },
+  {
+    "key": "K08996",
+    "speaker": "Jack",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "The tree of life. When I was small I wanted something with animals.",
+    "ko": "생명의 나무. 어릴 때는 동물이 들어간 걸 하고 싶었는데."
+  },
+  {
+    "key": "K08997",
+    "speaker": "Jack",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "I tried to make it look like no other tree—more like a thought.",
+    "ko": "다른 어떤 나무와도 다르게 만들려고 했어—생각에 더 가깝게."
+  },
+  {
+    "key": "K08998",
+    "speaker": "Jack",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "I like it, but nobody recognises that it's supposed to be a tree.",
+    "ko": "난 마음에 드는데, 이게 나무라는 걸 아무도 못 알아봐."
+  },
+  {
+    "key": "K08999",
+    "speaker": "Jack",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Well. Tom says it's done and he won't let me do another one.",
+    "ko": "뭐. 톰은 다 됐다면서 하나 더 만들게 해 주지 않을 거야."
+  },
+  {
+    "key": "K09000",
+    "speaker": "Jack",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Judgement Day. Martha had the idea for this when she was small. Show people hell, she said.",
+    "ko": "최후의 심판. 마사가 어렸을 때 낸 생각이야. 사람들한테 지옥을 보여 줘, 그랬지."
+  },
+  {
+    "key": "K09001",
+    "speaker": "Jack",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Philip wanted it to be a warning.",
+    "ko": "필립 수도원장님은 이게 경고가 되길 바라셨어."
+  },
+  {
+    "key": "K09002",
+    "speaker": "Jack",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "That man I saw the night I set the church on fire...",
+    "ko": "내가 교회에 불을 지른 그날 밤 본 그 남자..."
+  },
+  {
+    "key": "K09003",
+    "speaker": "Jack",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "I tried to recreate his face when I made the faces of the sinners.",
+    "ko": "죄인들 얼굴을 만들 때 그 사람 얼굴을 되살려 보려고 했어."
+  },
+  {
+    "key": "K09004",
+    "speaker": "Jack",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Maybe I will be judged as well at the end of days.",
+    "ko": "어쩌면 나도 마지막 날에 심판받겠지."
+  },
+  {
+    "key": "K09005",
+    "speaker": "Jack",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Maybe not. Who knows.",
+    "ko": "아닐 수도 있고. 누가 알겠어."
+  },
+  {
+    "key": "K09006",
+    "speaker": "Item",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "I wouldn't mind starting over—but then Tom would be right about me never finishing anything.",
+    "ko": "처음부터 다시 해도 상관없지만—그러면 내가 뭐 하나 끝내지 못한다는 톰 말이 맞게 되잖아."
+  },
+  {
+    "key": "K09007",
+    "speaker": "Item",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "No. It took me months to make this.",
+    "ko": "안 돼. 이거 만드는 데 몇 달이 걸렸어."
+  },
+  {
+    "key": "K09008",
+    "speaker": "Item",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Never.",
+    "ko": "절대 안 돼."
+  },
+  {
+    "key": "K09009",
+    "speaker": "Clue/Note",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Even Tom doesn't know how to fix this problem. So how am I supposed to know?",
+    "ko": "톰도 이 문제를 어떻게 해결할지 모르는데. 내가 어떻게 알겠어?"
+  },
+  {
+    "key": "K09010",
+    "speaker": "Jack",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Right. The wall is already coming apart and Alfred wants to put a stone ceiling on top instead of a wooden one.",
+    "ko": "그래. 벽은 벌써 갈라지는데 앨프리드는 나무 천장 대신 돌 천장을 올리겠다니."
+  },
+  {
+    "key": "K09011",
+    "speaker": "Jack",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Idiot!",
+    "ko": "멍청이!"
+  },
+  {
+    "key": "K09012",
+    "speaker": "Item",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "I don't want to make it worse.",
+    "ko": "더 나빠지게 하고 싶진 않아."
+  },
+  {
+    "key": "K09013",
+    "speaker": "Item",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "I'd better not.",
+    "ko": "안 하는 게 낫겠어."
+  },
+  {
+    "key": "K09014",
+    "speaker": "ChoirMonk3",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "(careful laugh)",
+    "ko": "(조심스러운 웃음)"
+  },
+  {
+    "key": "K09015",
+    "speaker": "Alfred adult UPA",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Why won't you let us work?",
+    "ko": "왜 일을 못 하게 하는 거야?"
+  },
+  {
+    "key": "K09016",
+    "speaker": "Alfred adult UPA",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Don't you know how serious the situation in Kingsbridge is right now??",
+    "ko": "지금 킹스브리지 사정이 얼마나 심각한지 몰라??"
+  },
+  {
+    "key": "K09017",
+    "speaker": "Alfred adult UPA",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "What? What did he write?",
+    "ko": "뭐? 뭐라고 썼는데?"
+  },
+  {
+    "key": "K09018",
+    "speaker": "Jonathan",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Alfred can't read!",
+    "ko": "앨프리드는 글을 못 읽어!"
+  },
+  {
+    "key": "K09019",
+    "speaker": "Jack",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Right, Jonathan! But you can. Well done!",
+    "ko": "맞아, 조너선! 그래도 넌 읽을 수 있지. 잘했어!"
+  },
+  {
+    "key": "K09020",
+    "speaker": "Alfred adult UPA",
+    "scene": "B301_2033_Kingsbridge_Cathedral",
+    "en": "Jack!! What is wrong with you?",
+    "ko": "잭!! 너 도대체 왜 그래?"
+  }
+]

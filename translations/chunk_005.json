@@ -1,0 +1,1864 @@
+[
+  {
+    "key": "K00680",
+    "speaker": "NPC",
+    "scene": "1042_B001_auto_event2_family",
+    "en": "(stomach grumbles)",
+    "ko": "(배가 꼬르륵거린다)"
+  },
+  {
+    "key": "K00681",
+    "speaker": "Choice",
+    "scene": "B000_D1",
+    "en": "(Cough to get your daughter's attention)",
+    "ko": "(기침해서 딸의 주의 끌기)"
+  },
+  {
+    "key": "K00682",
+    "speaker": "Choice",
+    "scene": "B000_D1",
+    "en": "(Wave to get your daughter's attention)",
+    "ko": "(손을 흔들어 딸의 주의 끌기)"
+  },
+  {
+    "key": "K00683",
+    "speaker": "Choice",
+    "scene": "B000_D1",
+    "en": "(Ask your daughter to come with you)",
+    "ko": "(딸에게 같이 가자고 하기)"
+  },
+  {
+    "key": "K00684",
+    "speaker": "Choice",
+    "scene": "B000_D1",
+    "en": "(Tell your daughter you will return later)",
+    "ko": "(딸에게 나중에 돌아오겠다고 말하기)"
+  },
+  {
+    "key": "K00685",
+    "speaker": "",
+    "scene": "B000_leaveCathedral",
+    "en": "Leave the cathedral.",
+    "ko": "대성당 나가기"
+  },
+  {
+    "key": "K00686",
+    "speaker": "",
+    "scene": "B000_talkSally",
+    "en": "Talk to Sally.",
+    "ko": "샐리와 대화하기"
+  },
+  {
+    "key": "K00687",
+    "speaker": "Tom",
+    "scene": "B001_1030_Woods_Crossing",
+    "en": "It's just more woods down that way.",
+    "ko": "저쪽도 그저 숲뿐이네."
+  },
+  {
+    "key": "K00688",
+    "speaker": "Object",
+    "scene": "B001_1030_Woods_Crossing",
+    "en": "Shoo!",
+    "ko": "훠이!"
+  },
+  {
+    "key": "K00689",
+    "speaker": "Tom",
+    "scene": "B001_1030_Woods_Crossing",
+    "en": "Beautiful.",
+    "ko": "아름답군."
+  },
+  {
+    "key": "K00690",
+    "speaker": "Object",
+    "scene": "B001_1030_Woods_Crossing",
+    "en": "Yeah, I can't carry a rock in a pot.",
+    "ko": "그래, 솥에 돌을 담아 갈 순 없지."
+  },
+  {
+    "key": "K00691",
+    "speaker": "Clue/Note",
+    "scene": "B001_1030_Woods_Crossing",
+    "en": "No water here, either. Only dirty snow.",
+    "ko": "여기도 물이 없네. 더러운 눈뿐이야."
+  },
+  {
+    "key": "K00692",
+    "speaker": "Tom",
+    "scene": "B001_1030_Woods_Crossing",
+    "en": "No. No getting through there.",
+    "ko": "안 되겠어. 저쪽은 못 지나가."
+  },
+  {
+    "key": "K00693",
+    "speaker": "Tom",
+    "scene": "B001_1030_Woods_Crossing",
+    "en": "There's nothing useful down there.",
+    "ko": "저 아래엔 쓸 만한 게 없어."
+  },
+  {
+    "key": "K00694",
+    "speaker": "Jack",
+    "scene": "B001_1030_Woods_Crossing",
+    "en": "(grunts)",
+    "ko": "(끙 소리를 낸다)"
+  },
+  {
+    "key": "K00695",
+    "speaker": "Tom",
+    "scene": "B001_1030_Woods_Crossing",
+    "en": "Too hard for my fist.",
+    "ko": "주먹으로 깨기엔 너무 단단해."
+  },
+  {
+    "key": "K00696",
+    "speaker": "Tom",
+    "scene": "B001_1030_Woods_Crossing",
+    "en": "But my pot should break it.",
+    "ko": "하지만 솥으로 치면 깨질 거야."
+  },
+  {
+    "key": "K00697",
+    "speaker": "Tom",
+    "scene": "B001_1030_Woods_Crossing",
+    "en": "Need something harder.",
+    "ko": "더 단단한 게 필요해."
+  },
+  {
+    "key": "K00698",
+    "speaker": "Tom",
+    "scene": "B001_1030_Woods_Crossing",
+    "en": "Like my pot.",
+    "ko": "내 솥 같은 거."
+  },
+  {
+    "key": "K00699",
+    "speaker": "Clue/Note",
+    "scene": "B001_1030_Woods_Crossing",
+    "en": "That should be enough. I just need to break the ice.",
+    "ko": "이 정도면 충분하겠어. 얼음만 깨면 돼."
+  },
+  {
+    "key": "K00700",
+    "speaker": "Tom",
+    "scene": "B001_1030_Woods_Crossing",
+    "en": "Houses and sheds.",
+    "ko": "집과 헛간이라."
+  },
+  {
+    "key": "K00701",
+    "speaker": "Tom",
+    "scene": "B001_1030_Woods_Crossing",
+    "en": "Walls and roofs.",
+    "ko": "벽과 지붕이라."
+  },
+  {
+    "key": "K00702",
+    "speaker": "Tom",
+    "scene": "B001_1030_Woods_Crossing",
+    "en": "I'd be glad.",
+    "ko": "만족할 거야."
+  },
+  {
+    "key": "K00703",
+    "speaker": "Tom",
+    "scene": "B001_1030_Woods_Crossing",
+    "en": "I should be glad.",
+    "ko": "만족해야지."
+  },
+  {
+    "key": "K00704",
+    "speaker": "Tom",
+    "scene": "B001_1030_Woods_Crossing",
+    "en": "(grumbles)",
+    "ko": "(투덜거린다)"
+  },
+  {
+    "key": "K00705",
+    "speaker": "Tom",
+    "scene": "B001_1030_Woods_Crossing",
+    "en": "Harder, Tom, harder!",
+    "ko": "더 세게, 톰, 더 세게!"
+  },
+  {
+    "key": "K00706",
+    "speaker": "Tom",
+    "scene": "B001_1030_Woods_Crossing",
+    "en": "By God!",
+    "ko": "하느님 맙소사!"
+  },
+  {
+    "key": "K00707",
+    "speaker": "Tom",
+    "scene": "B001_1030_Woods_Crossing",
+    "en": "I could do so much better.",
+    "ko": "난 훨씬 더 훌륭한 걸 지을 수 있는데."
+  },
+  {
+    "key": "K00708",
+    "speaker": "Tom",
+    "scene": "B001_1030_Woods_Crossing",
+    "en": "But I have to feed my family.",
+    "ko": "하지만 가족을 먹여 살려야 해."
+  },
+  {
+    "key": "K00709",
+    "speaker": "Tom",
+    "scene": "B001_1030_Woods_Crossing",
+    "en": "I can't carry it in my hands.",
+    "ko": "손으로 들고 갈 순 없어."
+  },
+  {
+    "key": "K00710",
+    "speaker": "Tom",
+    "scene": "B001_1030_Woods_Crossing",
+    "en": "I don't need any more.",
+    "ko": "더는 필요 없어."
+  },
+  {
+    "key": "K00711",
+    "speaker": "Tom",
+    "scene": "B001_1030_Woods_Crossing",
+    "en": "My family shouldn't have to eat dirty snow.",
+    "ko": "가족한테 더러운 눈을 먹일 순 없지."
+  },
+  {
+    "key": "K00712",
+    "speaker": "Agnes",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "I'll be right back.",
+    "ko": "금방 돌아올게."
+  },
+  {
+    "key": "K00713",
+    "speaker": "Agnes",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "I know.",
+    "ko": "알아요."
+  },
+  {
+    "key": "K00714",
+    "speaker": "Agnes",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "Just don't stroll too far.",
+    "ko": "너무 멀리 가지는 말아요."
+  },
+  {
+    "key": "K00715",
+    "speaker": "Agnes",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "I brought the water.",
+    "ko": "물을 가져왔어."
+  },
+  {
+    "key": "K00716",
+    "speaker": "Agnes",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "And Martha cut the turnips.",
+    "ko": "마사도 순무를 다 썰었어요."
+  },
+  {
+    "key": "K00717",
+    "speaker": "Agnes",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "Let's make it all boil.",
+    "ko": "이제 다 같이 끓여요."
+  },
+  {
+    "key": "K00718",
+    "speaker": "Agnes",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "Why not put your exploits on the fire, dear?",
+    "ko": "애써 구해 온 걸 불 위에 올리지 그래요, 여보?"
+  },
+  {
+    "key": "K00719",
+    "speaker": "Agnes",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "We would all like to enjoy them.",
+    "ko": "우리 모두 맛 좀 보게요."
+  },
+  {
+    "key": "K00720",
+    "speaker": "Agnes",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "That's our last pot. Be careful with it.",
+    "ko": "우리 마지막 솥이에요. 조심해서 다뤄요."
+  },
+  {
+    "key": "K00721",
+    "speaker": "Alfred",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "How far did you go into the forest?",
+    "ko": "숲속 얼마나 깊이까지 들어가 봤어?"
+  },
+  {
+    "key": "K00722",
+    "speaker": "Alfred",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "Far enough.",
+    "ko": "충분히 들어갔어."
+  },
+  {
+    "key": "K00723",
+    "speaker": "Alfred",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "But you could go farther, of course. It's a big forest after all.",
+    "ko": "물론 더 들어가 봐도 되고. 어차피 넓은 숲이니까."
+  },
+  {
+    "key": "K00724",
+    "speaker": "Item",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "Aren't you supposed to get water?",
+    "ko": "물 길어 오기로 한 거 아니었어?"
+  },
+  {
+    "key": "K00725",
+    "speaker": "Item",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "So, it's dirty snow after all.",
+    "ko": "결국 더러운 눈이잖아."
+  },
+  {
+    "key": "K00726",
+    "speaker": "Item",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "Doesn't look like proper water to me.",
+    "ko": "내 눈엔 제대로 된 물 같지 않은데."
+  },
+  {
+    "key": "K00727",
+    "speaker": "Clue/Note",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "Did you see a river nearby?",
+    "ko": "근처에서 강 못 봤어?"
+  },
+  {
+    "key": "K00728",
+    "speaker": "Clue/Note",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "No, it's just woods.",
+    "ko": "아니, 그냥 숲뿐이야."
+  },
+  {
+    "key": "K00729",
+    "speaker": "Clue/Note",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "Hmph.",
+    "ko": "흠."
+  },
+  {
+    "key": "K00730",
+    "speaker": "Clue/Note",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "No water here. That's what he said.",
+    "ko": "여긴 물이 없대. 녀석 말로는."
+  },
+  {
+    "key": "K00731",
+    "speaker": "Martha",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "And how's my little girl holding up?",
+    "ko": "우리 딸은 잘 버티고 있나?"
+  },
+  {
+    "key": "K00732",
+    "speaker": "Martha",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "I don't have time for holding up, I have to cut up our dinner.",
+    "ko": "버틸 시간 없어, 저녁거리를 썰어야 하거든."
+  },
+  {
+    "key": "K00733",
+    "speaker": "Martha",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "You're a steadfast lass, Martha.",
+    "ko": "참 듬직한 아이구나, 마사."
+  },
+  {
+    "key": "K00734",
+    "speaker": "Martha",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "Thank you.",
+    "ko": "고마워요."
+  },
+  {
+    "key": "K00735",
+    "speaker": "Martha",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "Good work, dear.",
+    "ko": "잘하고 있구나, 얘야."
+  },
+  {
+    "key": "K00736",
+    "speaker": "Martha",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "Don't distract me.",
+    "ko": "방해하지 마."
+  },
+  {
+    "key": "K00737",
+    "speaker": "Item",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "Here.",
+    "ko": "여기."
+  },
+  {
+    "key": "K00738",
+    "speaker": "Item",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "You will need it for the turnips.",
+    "ko": "순무 넣으려면 이게 필요할 거야."
+  },
+  {
+    "key": "K00739",
+    "speaker": "Item",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "But it's empty! You have to get water first.",
+    "ko": "비어 있잖아! 먼저 물부터 길어 와야지."
+  },
+  {
+    "key": "K00740",
+    "speaker": "Item",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "Want some snow?",
+    "ko": "눈 좀 줄까?"
+  },
+  {
+    "key": "K00741",
+    "speaker": "Item",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "Oh, didn't you find any proper water?",
+    "ko": "어, 제대로 된 물은 못 찾았어?"
+  },
+  {
+    "key": "K00742",
+    "speaker": "Item",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "Not yet.",
+    "ko": "아직."
+  },
+  {
+    "key": "K00743",
+    "speaker": "Item",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "Here. Water for your turnips.",
+    "ko": "자. 순무 끓일 물이야."
+  },
+  {
+    "key": "K00744",
+    "speaker": "Item",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "Hooray! You can put it on the fire.",
+    "ko": "만세! 이제 불 위에 올려도 돼."
+  },
+  {
+    "key": "K00745",
+    "speaker": "Clue/Note",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "Any idea where I could find some water?",
+    "ko": "어디 가면 물을 구할 수 있을까?"
+  },
+  {
+    "key": "K00746",
+    "speaker": "Clue/Note",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "Papa, no!",
+    "ko": "아빠, 안 돼!"
+  },
+  {
+    "key": "K00747",
+    "speaker": "Clue/Note",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "I'm doing my job, and you have to do yours.",
+    "ko": "난 내 일을 하고 있으니까, 아빠도 아빠 일을 해야지."
+  },
+  {
+    "key": "K00748",
+    "speaker": "Clue/Note",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "Anything else would be unfair!",
+    "ko": "안 그러면 불공평하잖아!"
+  },
+  {
+    "key": "K00749",
+    "speaker": "Clue/Note",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "I really have to find water without your help?",
+    "ko": "정말 네 도움 없이 혼자 물을 찾아야 해?"
+  },
+  {
+    "key": "K00750",
+    "speaker": "Clue/Note",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "Yes!",
+    "ko": "응!"
+  },
+  {
+    "key": "K00751",
+    "speaker": "Alfred",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "Maybe we can sell the baby.",
+    "ko": "아기를 팔아 버릴 수도 있잖아."
+  },
+  {
+    "key": "K00752",
+    "speaker": "Agnes",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "Alfred!",
+    "ko": "앨프리드!"
+  },
+  {
+    "key": "K00753",
+    "speaker": "Alfred",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "I'm joking. Don't listen to me.",
+    "ko": "농담이야. 신경 쓰지 마."
+  },
+  {
+    "key": "K00754",
+    "speaker": "Agnes",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "Stupid snow! Why did it have to come down just now?",
+    "ko": "지긋지긋한 눈! 왜 하필 지금 내리는 거야?"
+  },
+  {
+    "key": "K00755",
+    "speaker": "Alfred",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "Should never have left.",
+    "ko": "떠나지 말았어야 했어."
+  },
+  {
+    "key": "K00756",
+    "speaker": "Agnes",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "Well, we're here now. Guess there's no use complaining.",
+    "ko": "이미 여기까지 왔잖아. 투정 부려 봤자 소용없어."
+  },
+  {
+    "key": "K00757",
+    "speaker": "Agnes",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "Hungry?",
+    "ko": "배고파?"
+  },
+  {
+    "key": "K00758",
+    "speaker": "Tom",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "I'm fine.",
+    "ko": "괜찮아."
+  },
+  {
+    "key": "K00759",
+    "speaker": "Alfred",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "I liked Salisbury. I wish we had stayed.",
+    "ko": "솔즈베리가 좋았는데. 거기 남았으면 좋았을 걸."
+  },
+  {
+    "key": "K00760",
+    "speaker": "Agnes",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "They had no work for your father.",
+    "ko": "거기엔 네 아버지가 할 일이 없었잖아."
+  },
+  {
+    "key": "K00761",
+    "speaker": "Alfred",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "So what? I can work!",
+    "ko": "그래서 뭐? 내가 일하면 되잖아!"
+  },
+  {
+    "key": "K00762",
+    "speaker": "Agnes",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "You're a mason just like Tom. If he can't find work, you can't either.",
+    "ko": "너도 톰처럼 석공이야. 톰도 일자리를 못 구하는데 네가 어떻게 구해."
+  },
+  {
+    "key": "K00763",
+    "speaker": "Martha",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "Can I get a job when we arrive in Shiring?",
+    "ko": "샤이어링에 도착하면 나도 일할 수 있어?"
+  },
+  {
+    "key": "K00764",
+    "speaker": "Alfred",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "You're a little girl.",
+    "ko": "넌 아직 꼬마잖아."
+  },
+  {
+    "key": "K00765",
+    "speaker": "Agnes",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "You can all help.",
+    "ko": "다들 도울 수 있어."
+  },
+  {
+    "key": "K00766",
+    "speaker": "Agnes",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "We'll get through this together.",
+    "ko": "함께라면 이겨 낼 수 있어."
+  },
+  {
+    "key": "K00767",
+    "speaker": "Alfred",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "Hurry up! I'm freezing.",
+    "ko": "서둘러! 얼어 죽겠어."
+  },
+  {
+    "key": "K00768",
+    "speaker": "Choice",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "(shivers)",
+    "ko": "(몸을 떤다)"
+  },
+  {
+    "key": "K00769",
+    "speaker": "Agnes",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "Come closer, dear. I'll keep you warm.",
+    "ko": "이리 가까이 와, 얘야. 따뜻하게 해 줄게."
+  },
+  {
+    "key": "K00770",
+    "speaker": "Ellen",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "What's the matter?",
+    "ko": "무슨 일이야?"
+  },
+  {
+    "key": "K00771",
+    "speaker": "Agnes",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "Just use the flint stones, Tom.",
+    "ko": "그냥 부싯돌을 써요, 톰."
+  },
+  {
+    "key": "K00772",
+    "speaker": "Tom",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "Should be dry enough.",
+    "ko": "충분히 마른 것 같군."
+  },
+  {
+    "key": "K00773",
+    "speaker": "Alfred / Ellen",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "I told you.",
+    "ko": "내 말 맞지."
+  },
+  {
+    "key": "K00774",
+    "speaker": "Item",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "Shouldn't you get water first?",
+    "ko": "먼저 물부터 길어 와야 하지 않아?"
+  },
+  {
+    "key": "K00775",
+    "speaker": "Item",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "It's not enough yet.",
+    "ko": "아직 충분하지 않아."
+  },
+  {
+    "key": "K00776",
+    "speaker": "Clue/Note",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "Once I've found some, that's where it'll go.",
+    "ko": "물을 찾으면 저기 올려놓으면 되겠어."
+  },
+  {
+    "key": "K00777",
+    "speaker": "Agnes",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "Aren't you forgetting something?",
+    "ko": "뭘 깜빡한 거 아니에요?"
+  },
+  {
+    "key": "K00778",
+    "speaker": "Agnes",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "Or are you planning to carry the water with your bare hands?",
+    "ko": "아니면 맨손으로 물을 떠 올 셈이에요?"
+  },
+  {
+    "key": "K00779",
+    "speaker": "Agnes",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "Take the pot before you leave.",
+    "ko": "가기 전에 솥을 챙겨요."
+  },
+  {
+    "key": "K00780",
+    "speaker": "Agnes",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "You should really take the pot with you.",
+    "ko": "솥을 꼭 챙겨 가야 해요."
+  },
+  {
+    "key": "K00781",
+    "speaker": "Clue/Note",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "Just what I need.",
+    "ko": "딱 필요하던 거야."
+  },
+  {
+    "key": "K00782",
+    "speaker": "Agnes",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "Can you see the sun yet?",
+    "ko": "벌써 해가 보여요?"
+  },
+  {
+    "key": "K00783",
+    "speaker": "Tom",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "No, but Martha.",
+    "ko": "아니, 마사가 보이네."
+  },
+  {
+    "key": "K00784",
+    "speaker": "Martha",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "Don't distract me! I'm working!",
+    "ko": "방해하지 마! 나 일하고 있단 말이야!"
+  },
+  {
+    "key": "K00785",
+    "speaker": "Item",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "I don't need help carrying the pot.",
+    "ko": "솥을 드는 데 도움은 필요 없어."
+  },
+  {
+    "key": "K00786",
+    "speaker": "Clue/Note",
+    "scene": "B001_1040_Woods_Grave",
+    "en": "It's just a staff, not a divining rod.",
+    "ko": "그냥 지팡이지, 수맥봉이 아니야."
+  },
+  {
+    "key": "K00787",
+    "speaker": "",
+    "scene": "B001_boilwater",
+    "en": "Boil the water.",
+    "ko": "물 끓이기"
+  },
+  {
+    "key": "K00788",
+    "speaker": "Clue/Note",
+    "scene": "B001_Clues",
+    "en": "I need to find some proper water.",
+    "ko": "제대로 된 물을 찾아야 해."
+  },
+  {
+    "key": "K00789",
+    "speaker": "Alfred",
+    "scene": "B001_CU06_Labor",
+    "en": "The water's warm now.",
+    "ko": "물이 이제 따뜻해졌어."
+  },
+  {
+    "key": "K00790",
+    "speaker": "Tom",
+    "scene": "B001_CU06_Labor",
+    "en": "Put it next to me.",
+    "ko": "내 옆에 내려놓아 줘요."
+  },
+  {
+    "key": "K00791",
+    "speaker": "Alfred",
+    "scene": "B001_CU06_Labor",
+    "en": "I put more wood on the fire.",
+    "ko": "불에 장작을 더 넣었어."
+  },
+  {
+    "key": "K00792",
+    "speaker": "Tom",
+    "scene": "B001_CU06_Labor",
+    "en": "Can you feel the warmth?",
+    "ko": "온기가 느껴져?"
+  },
+  {
+    "key": "K00793",
+    "speaker": "Agnes",
+    "scene": "B001_CU06_Labor",
+    "en": "Yes.",
+    "ko": "네."
+  },
+  {
+    "key": "K00794",
+    "speaker": "Martha",
+    "scene": "B001_CU06_Labor",
+    "en": "Is the fire better now?",
+    "ko": "이제 불이 좀 나아졌어?"
+  },
+  {
+    "key": "K00795",
+    "speaker": "Agnes",
+    "scene": "B001_CU06_Labor",
+    "en": "It's not long now. Be ready!",
+    "ko": "얼마 안 남았어요. 준비해요!"
+  },
+  {
+    "key": "K00796",
+    "speaker": "Agnes",
+    "scene": "B001_CU06_Labor",
+    "en": "It's coming! Help me, Tom!",
+    "ko": "아기가 나와요! 도와줘요, 톰!"
+  },
+  {
+    "key": "K00797",
+    "speaker": "Item",
+    "scene": "B001_CU06_Labor",
+    "en": "Let me cover you.",
+    "ko": "덮어 줄게."
+  },
+  {
+    "key": "K00798",
+    "speaker": "Item",
+    "scene": "B001_CU06_Labor",
+    "en": "Don't fool around, please.",
+    "ko": "제발 장난치지 말아요."
+  },
+  {
+    "key": "K00799",
+    "speaker": "Item",
+    "scene": "B001_CU06_Labor",
+    "en": "We don't need it. Give it to Mother!",
+    "ko": "우린 필요 없어. 어머니한테 드려!"
+  },
+  {
+    "key": "K00800",
+    "speaker": "Item",
+    "scene": "B001_CU06_Labor",
+    "en": "Give it to Mama. She's freezing.",
+    "ko": "엄마한테 줘. 엄마가 너무 추워해."
+  },
+  {
+    "key": "K00801",
+    "speaker": "Item",
+    "scene": "B001_CU06_Labor",
+    "en": "Can you make the fire rise with this?",
+    "ko": "이걸로 불을 더 키울 수 있겠어?"
+  },
+  {
+    "key": "K00802",
+    "speaker": "Item",
+    "scene": "B001_CU06_Labor",
+    "en": "Not without more wood.",
+    "ko": "장작이 더 없으면 안 돼."
+  },
+  {
+    "key": "K00803",
+    "speaker": "Item",
+    "scene": "B001_CU06_Labor",
+    "en": "I—I don't know.",
+    "ko": "나—난 모르겠어."
+  },
+  {
+    "key": "K00804",
+    "speaker": "Item",
+    "scene": "B001_CU06_Labor",
+    "en": "It's all right, dear. You don't have to.",
+    "ko": "괜찮아, 얘야. 안 해도 돼."
+  },
+  {
+    "key": "K00805",
+    "speaker": "Item",
+    "scene": "B001_CU06_Labor",
+    "en": "Tom, that's not helping.",
+    "ko": "톰, 그건 도움이 안 돼요."
+  },
+  {
+    "key": "K00806",
+    "speaker": "Agnes",
+    "scene": "B001_Cutscenes",
+    "en": "The baby is coming.",
+    "ko": "아기가 나오려 해요."
+  },
+  {
+    "key": "K00807",
+    "speaker": "Tom",
+    "scene": "B001_Cutscenes",
+    "en": "But it's not due.",
+    "ko": "아직 예정일이 안 됐잖아."
+  },
+  {
+    "key": "K00808",
+    "speaker": "Tom",
+    "scene": "B001_Cutscenes",
+    "en": "Have your waters broken yet?",
+    "ko": "양수가 벌써 터졌어?"
+  },
+  {
+    "key": "K00809",
+    "speaker": "Agnes",
+    "scene": "B001_Cutscenes",
+    "en": "Soon after we started walking this morning.",
+    "ko": "오늘 아침에 걷기 시작하고 얼마 안 돼서요."
+  },
+  {
+    "key": "K00810",
+    "speaker": "Tom",
+    "scene": "B001_Cutscenes",
+    "en": "You should have told me.",
+    "ko": "나한테 말했어야지."
+  },
+  {
+    "key": "K00811",
+    "speaker": "Agnes",
+    "scene": "B001_Cutscenes",
+    "en": "I'm so tired. I don't believe I can bring it into the world.",
+    "ko": "너무 지쳤어요. 아기를 세상에 내보낼 힘이 없을 것 같아요."
+  },
+  {
+    "key": "K00812",
+    "speaker": "Alfred",
+    "scene": "B001_Cutscenes",
+    "en": "Look at all the blood!",
+    "ko": "피가 저렇게 많이 나!"
+  },
+  {
+    "key": "K00813",
+    "speaker": "NPC",
+    "scene": "B001_Cutscenes",
+    "en": "(crying)",
+    "ko": "(운다)"
+  },
+  {
+    "key": "K00814",
+    "speaker": "Agnes",
+    "scene": "B001_Cutscenes",
+    "en": "(screams)",
+    "ko": "(비명을 지른다)"
+  },
+  {
+    "key": "K00815",
+    "speaker": "Agnes",
+    "scene": "B001_Cutscenes",
+    "en": "It's coming.",
+    "ko": "나오고 있어요."
+  },
+  {
+    "key": "K00816",
+    "speaker": "Agnes",
+    "scene": "B001_Cutscenes",
+    "en": "(groan)",
+    "ko": "(신음한다)"
+  },
+  {
+    "key": "K00817",
+    "speaker": "Tom",
+    "scene": "B001_Cutscenes",
+    "en": "You're still bleeding.",
+    "ko": "아직도 피가 나잖아."
+  },
+  {
+    "key": "K00818",
+    "speaker": "Agnes",
+    "scene": "B001_Cutscenes",
+    "en": "It's all right. It will stop soon.",
+    "ko": "괜찮아요. 곧 멈출 거예요."
+  },
+  {
+    "key": "K00819",
+    "speaker": "Agnes",
+    "scene": "B001_Cutscenes",
+    "en": "Tom?",
+    "ko": "톰?"
+  },
+  {
+    "key": "K00820",
+    "speaker": "Tom",
+    "scene": "B001_Cutscenes",
+    "en": "Yes?",
+    "ko": "응?"
+  },
+  {
+    "key": "K00821",
+    "speaker": "Agnes",
+    "scene": "B001_Cutscenes",
+    "en": "Do you remember the night I came to you, in your lodge, when you were working on my father's church?",
+    "ko": "당신이 우리 아버지 교회에서 일하던 때, 내가 오두막으로 찾아갔던 그날 밤 기억해요?"
+  },
+  {
+    "key": "K00822",
+    "speaker": "Tom",
+    "scene": "B001_Cutscenes",
+    "en": "Of course. How could I ever forget?",
+    "ko": "물론이지. 그걸 어떻게 잊겠어?"
+  },
+  {
+    "key": "K00823",
+    "speaker": "Agnes",
+    "scene": "B001_Cutscenes",
+    "en": "I never regretted giving myself to you. Never, for one moment. Every time I think of that night, I feel so glad.",
+    "ko": "당신에게 내 몸을 맡긴 걸 한 번도 후회한 적 없어요. 단 한 순간도요. 그날 밤을 떠올릴 때마다 너무 행복해요."
+  },
+  {
+    "key": "K00824",
+    "speaker": "Tom",
+    "scene": "B001_Cutscenes",
+    "en": "Me, too.",
+    "ko": "나도 그래."
+  },
+  {
+    "key": "K00825",
+    "speaker": "Agnes",
+    "scene": "B001_Cutscenes",
+    "en": "I hope you build your cathedral.",
+    "ko": "당신이 꼭 대성당을 짓길 바라요."
+  },
+  {
+    "key": "K00826",
+    "speaker": "Tom",
+    "scene": "B001_Cutscenes",
+    "en": "I thought you were against it.",
+    "ko": "반대하는 줄 알았는데."
+  },
+  {
+    "key": "K00827",
+    "speaker": "Agnes",
+    "scene": "B001_Cutscenes",
+    "en": "I was, but I was wrong. You deserve something beautiful.",
+    "ko": "그랬죠, 하지만 내가 틀렸어요. 당신은 아름다운 걸 이룰 자격이 있어요."
+  },
+  {
+    "key": "K00828",
+    "speaker": "Agnes",
+    "scene": "B001_Cutscenes",
+    "en": "Build a beautiful cathedral for me.",
+    "ko": "날 위해 아름다운 대성당을 지어 줘요."
+  },
+  {
+    "key": "K00829",
+    "speaker": "Martha",
+    "scene": "B001_Cutscenes",
+    "en": "Papa! What's wrong with her face?!",
+    "ko": "아빠! 엄마 얼굴이 왜 그래?!"
+  },
+  {
+    "key": "K00830",
+    "speaker": "Tom",
+    "scene": "B001_Cutscenes",
+    "en": "Agnes?",
+    "ko": "애그니스?"
+  },
+  {
+    "key": "K00831",
+    "speaker": "Tom",
+    "scene": "B001_Cutscenes",
+    "en": "Agnes, wake up!",
+    "ko": "애그니스, 정신 차려!"
+  },
+  {
+    "key": "K00832",
+    "speaker": "Tom",
+    "scene": "B001_Cutscenes",
+    "en": "I can see it.",
+    "ko": "보여."
+  },
+  {
+    "key": "K00833",
+    "speaker": "Agnes",
+    "scene": "B001_Cutscenes",
+    "en": "You're a lousy midwife, you know that?",
+    "ko": "당신 정말 형편없는 산파인 거 알아요?"
+  },
+  {
+    "key": "K00834",
+    "speaker": "Agnes",
+    "scene": "B001_Cutscenes",
+    "en": "But don't do it for awe. People are scared enough these days.",
+    "ko": "하지만 경외심 때문엔 짓지 말아요. 요즘 사람들은 이미 충분히 두려워하고 있어요."
+  },
+  {
+    "key": "K00835",
+    "speaker": "Agnes",
+    "scene": "B001_Cutscenes",
+    "en": "Do it for me.",
+    "ko": "날 위해 지어 줘요."
+  },
+  {
+    "key": "K00836",
+    "speaker": "Agnes",
+    "scene": "B001_Cutscenes",
+    "en": "Thank you for being my midwife.",
+    "ko": "내 산파가 되어 줘서 고마워요."
+  },
+  {
+    "key": "K00837",
+    "speaker": "Agnes",
+    "scene": "B001_Cutscenes",
+    "en": "You make a fine midwife, did you know that?",
+    "ko": "당신 꽤 훌륭한 산파인 거 알아요?"
+  },
+  {
+    "key": "K00838",
+    "speaker": "Choice",
+    "scene": "B001_D1",
+    "en": "”I'd be glad to stay.”",
+    "ko": "“기꺼이 머무를 거야.”"
+  },
+  {
+    "key": "K00839",
+    "speaker": "Choice",
+    "scene": "B001_D1",
+    "en": "”You know I could do so much more.”",
+    "ko": "“내가 훨씬 더 많은 걸 할 수 있단 거 알잖아.”"
+  },
+  {
+    "key": "K00840",
+    "speaker": "Tom",
+    "scene": "B001_D01_Agnes",
+    "en": "This should do. How do you feel?",
+    "ko": "이 정도면 되겠어. 몸은 좀 어때?"
+  },
+  {
+    "key": "K00841",
+    "speaker": "Agnes",
+    "scene": "B001_D01_Agnes",
+    "en": "Can't complain. After all, there's a cozy tree in my back.",
+    "ko": "불평할 게 없네요. 등 뒤에 이렇게 아늑한 나무도 있는데요."
+  },
+  {
+    "key": "K00842",
+    "speaker": "Tom",
+    "scene": "B001_D01_Agnes",
+    "en": "I promise, this'll be the last fire.",
+    "ko": "약속할게, 이게 마지막 모닥불이야."
+  },
+  {
+    "key": "K00843",
+    "speaker": "Tom",
+    "scene": "B001_D01_Agnes",
+    "en": "After tonight it won't be trees anymore, but walls and a roof.",
+    "ko": "오늘 밤이 지나면 나무 대신 벽과 지붕 아래서 지낼 거야."
+  },
+  {
+    "key": "K00844",
+    "speaker": "Tom",
+    "scene": "B001_D01_Agnes",
+    "en": "In Shiring, I will find a job.",
+    "ko": "샤이어링에서 꼭 일자리를 구할게."
+  },
+  {
+    "key": "K00845",
+    "speaker": "Agnes",
+    "scene": "B001_D01_Agnes",
+    "en": "What if the bishop wants to hire you for life?",
+    "ko": "주교가 평생 당신을 고용하겠다고 하면 어떡할 거예요?"
+  },
+  {
+    "key": "K00846",
+    "speaker": "Agnes",
+    "scene": "B001_D01_Agnes",
+    "en": "To keep his palace in shape, maybe strengthen the town's defences.",
+    "ko": "주교궁을 관리하고, 마을 방벽이나 보강하는 일 말이에요."
+  },
+  {
+    "key": "K00847",
+    "speaker": "Agnes",
+    "scene": "B001_D01_Agnes",
+    "en": "Plain things, Tom Builder. Just walls and roofs.",
+    "ko": "평범한 일이죠, 톰 빌더. 그저 벽과 지붕을 짓는 일이요."
+  },
+  {
+    "key": "K00848",
+    "speaker": "Alfred",
+    "scene": "B001_D01_Agnes",
+    "en": "There.",
+    "ko": "자."
+  },
+  {
+    "key": "K00849",
+    "speaker": "Alfred",
+    "scene": "B001_D01_Agnes",
+    "en": "Took me a lifetime to find some dry ones in this wet.",
+    "ko": "이 축축한 데서 마른 장작 찾느라 한세월 걸렸어."
+  },
+  {
+    "key": "K00850",
+    "speaker": "Alfred",
+    "scene": "B001_D01_Agnes",
+    "en": "Why didn't we just use your staff? That old thing would have done nicely.",
+    "ko": "그냥 아버지 지팡이를 태우지 그랬어? 그 낡은 거면 아주 잘 탔을 텐데."
+  },
+  {
+    "key": "K00851",
+    "speaker": "Tom",
+    "scene": "B001_D01_Agnes",
+    "en": "Because that ”thing” is precious. It's not made to burn.",
+    "ko": "그 “물건”은 귀한 거니까. 태우려고 만든 게 아니야."
+  },
+  {
+    "key": "K00852",
+    "speaker": "Tom",
+    "scene": "B001_D01_Agnes",
+    "en": "And we might be able to sell it.",
+    "ko": "게다가 팔 수도 있을지 몰라."
+  },
+  {
+    "key": "K00853",
+    "speaker": "Tom",
+    "scene": "B001_D01_Agnes",
+    "en": "Right, now let's see if this does the trick.",
+    "ko": "자, 이걸로 불이 붙는지 보자."
+  },
+  {
+    "key": "K00854",
+    "speaker": "Agnes",
+    "scene": "B001_D01_Agnes",
+    "en": "Martha, you want to cut up some turnips? We'll be making soup.",
+    "ko": "마사, 순무 좀 썰어 줄래? 수프를 끓일 거야."
+  },
+  {
+    "key": "K00855",
+    "speaker": "Martha",
+    "scene": "B001_D01_Agnes",
+    "en": "If it helps.",
+    "ko": "도움이 된다면야."
+  },
+  {
+    "key": "K00856",
+    "speaker": "Agnes",
+    "scene": "B001_D01_Agnes",
+    "en": "Alfred, you go and look for water.",
+    "ko": "앨프리드, 넌 가서 물을 좀 찾아와."
+  },
+  {
+    "key": "K00857",
+    "speaker": "Alfred",
+    "scene": "B001_D01_Agnes",
+    "en": "We could just eat snow.",
+    "ko": "그냥 눈을 먹으면 되잖아."
+  },
+  {
+    "key": "K00858",
+    "speaker": "Item",
+    "scene": "B001_D01_Agnes",
+    "en": "No, it'll be proper water for my family.",
+    "ko": "안 돼, 내 가족에겐 제대로 된 물을 먹여야지."
+  },
+  {
+    "key": "K00859",
+    "speaker": "Tom",
+    "scene": "B001_D01_Agnes",
+    "en": "You sit. I'll take care of it.",
+    "ko": "앉아 있어. 내가 다녀올게."
+  },
+  {
+    "key": "K00860",
+    "speaker": "Agnes",
+    "scene": "B001_D01_Agnes",
+    "en": "You still haven't answered my question, Tom Builder.",
+    "ko": "아직 내 질문에 대답 안 했어요, 톰 빌더."
+  },
+  {
+    "key": "K00861",
+    "speaker": "Agnes",
+    "scene": "B001_D01_Agnes",
+    "en": "What if the bishop offered you a job like they did in Exeter?",
+    "ko": "주교가 엑서터 때처럼 일자리를 제안하면 어떡할 거예요?"
+  },
+  {
+    "key": "K00862",
+    "speaker": "Agnes",
+    "scene": "B001_D01_Agnes",
+    "en": "Something that is beneath your craft, but pays for a lifetime. Easy work.",
+    "ko": "당신 실력에는 못 미치지만 평생 먹고살 수 있는 일 말이에요. 편한 일이죠."
+  },
+  {
+    "key": "K00863",
+    "speaker": "Tom",
+    "scene": "B001_D01_Agnes",
+    "en": "Well, building something is never easy.",
+    "ko": "글쎄, 무언가를 짓는 건 결코 쉽지 않아."
+  },
+  {
+    "key": "K00864",
+    "speaker": "Agnes",
+    "scene": "B001_D01_Agnes",
+    "en": "You know what I mean. After Exeter, you said:",
+    "ko": "내 말뜻 알잖아요. 엑서터에서 나온 뒤에 당신이 그랬죠."
+  },
+  {
+    "key": "K00865",
+    "speaker": "Agnes",
+    "scene": "B001_D01_Agnes",
+    "en": "”I could create something that matters, something that stands for eternity, or I could die setting up houses and sheds.”",
+    "ko": "“뜻깊고 영원히 남을 무언가를 지을 수도 있고, 집과 헛간이나 짓다 죽을 수도 있다.”"
+  },
+  {
+    "key": "K00866",
+    "speaker": "Agnes",
+    "scene": "B001_D01_Agnes",
+    "en": "But what if houses and sheds would feed your family? Would you stay this time, or would you keep on looking?",
+    "ko": "하지만 집과 헛간을 지어 가족을 먹여 살릴 수 있다면요? 이번엔 머무를 거예요, 아니면 계속 찾아다닐 거예요?"
+  },
+  {
+    "key": "K00867",
+    "speaker": "Tom",
+    "scene": "B001_D01_Agnes",
+    "en": "I'd be glad to stay.",
+    "ko": "기꺼이 머무를 거야."
+  },
+  {
+    "key": "K00868",
+    "speaker": "Agnes",
+    "scene": "B001_D01_Agnes",
+    "en": "Would you now?",
+    "ko": "정말 그럴까요?"
+  },
+  {
+    "key": "K00869",
+    "speaker": "Tom",
+    "scene": "B001_D01_Agnes",
+    "en": "You know I could do so much more.",
+    "ko": "내가 훨씬 더 많은 걸 할 수 있단 거 알잖아."
+  },
+  {
+    "key": "K00870",
+    "speaker": "Agnes",
+    "scene": "B001_D01_Agnes",
+    "en": "You said the same thing then. And look where it brought us.",
+    "ko": "그때도 똑같은 말을 했어요. 그 결과가 어떤지 봐요."
+  },
+  {
+    "key": "K00871",
+    "speaker": "Agnes",
+    "scene": "B001_D01_Agnes",
+    "en": "Don't tell me you haven't thought about it.",
+    "ko": "생각해 본 적 없다고는 하지 말아요."
+  },
+  {
+    "key": "K00872",
+    "speaker": "Agnes",
+    "scene": "B001_D01_Agnes",
+    "en": "Just promise me you'll think about it.",
+    "ko": "고민해 보겠다고 약속만 해 줘요."
+  },
+  {
+    "key": "K00873",
+    "speaker": "Choice",
+    "scene": "B001_D2",
+    "en": "”I will take the job.”",
+    "ko": "“그 일을 맡을 거야.”"
+  },
+  {
+    "key": "K00874",
+    "speaker": "Choice",
+    "scene": "B001_D2",
+    "en": "”I might never build a cathedral.”",
+    "ko": "“평생 대성당을 못 지을지도 몰라.”"
+  },
+  {
+    "key": "K00875",
+    "speaker": "Choice",
+    "scene": "B001_D2",
+    "en": "(Start with the roof)",
+    "ko": "(지붕부터 시작하기)"
+  },
+  {
+    "key": "K00876",
+    "speaker": "Choice",
+    "scene": "B001_D2",
+    "en": "(Start with the walls)",
+    "ko": "(벽부터 시작하기)"
+  },
+  {
+    "key": "K00877",
+    "speaker": "Choice",
+    "scene": "B001_D2",
+    "en": "(Put in windows)",
+    "ko": "(창문 내기)"
+  },
+  {
+    "key": "K00878",
+    "speaker": "Choice",
+    "scene": "B001_D2",
+    "en": "(Build a porticus)",
+    "ko": "(주랑 현관 짓기)"
+  },
+  {
+    "key": "K00879",
+    "speaker": "Choice",
+    "scene": "B001_D2",
+    "en": "”So what do you suggest?”",
+    "ko": "“그럼 어떻게 하면 좋을까?”"
+  },
+  {
+    "key": "K00880",
+    "speaker": "Choice",
+    "scene": "B001_D2",
+    "en": "”So we need some doors.”",
+    "ko": "“그러니까 문이 필요해.”"
+  },
+  {
+    "key": "K00881",
+    "speaker": "Choice",
+    "scene": "B001_D2",
+    "en": "”That's why we need some windows.”",
+    "ko": "“그래서 창문이 필요한 거야.”"
+  },
+  {
+    "key": "K00882",
+    "speaker": "Choice",
+    "scene": "B001_D2",
+    "en": "”It will teach them awe.”",
+    "ko": "“경외심을 가르쳐 줄 거야.”"
+  },
+  {
+    "key": "K00883",
+    "speaker": "Choice",
+    "scene": "B001_D2",
+    "en": "”It will give them hope.”",
+    "ko": "“희망을 줄 거야.”"
+  },
+  {
+    "key": "K00884",
+    "speaker": "Agnes",
+    "scene": "B001_D02_Church",
+    "en": "And did you think about what I asked you?",
+    "ko": "내가 물었던 건 생각해 봤어요?"
+  },
+  {
+    "key": "K00885",
+    "speaker": "Tom",
+    "scene": "B001_D02_Church",
+    "en": "Dreaming of building a cathedral was foolish.",
+    "ko": "대성당을 짓겠다고 꿈꾼 건 어리석었어."
+  },
+  {
+    "key": "K00886",
+    "speaker": "Tom",
+    "scene": "B001_D02_Church",
+    "en": "When we get to Shiring, I'll take the job.",
+    "ko": "샤이어링에 가면 그 일을 맡을 거야."
+  },
+  {
+    "key": "K00887",
+    "speaker": "Tom",
+    "scene": "B001_D02_Church",
+    "en": "I might never build a cathedral.",
+    "ko": "평생 대성당을 못 지을지도 몰라."
+  },
+  {
+    "key": "K00888",
+    "speaker": "Agnes",
+    "scene": "B001_D02_Church",
+    "en": "Is that so bad?",
+    "ko": "그게 그렇게 나쁜 거예요?"
+  },
+  {
+    "key": "K00889",
+    "speaker": "Agnes",
+    "scene": "B001_D02_Church",
+    "en": "You're still thinking about your cathedral, aren't you?",
+    "ko": "아직도 대성당 생각뿐이네요, 그렇죠?"
+  },
+  {
+    "key": "K00890",
+    "speaker": "Martha",
+    "scene": "B001_D02_Church",
+    "en": "Why is a cathedral so special?",
+    "ko": "대성당이 왜 그렇게 특별해?"
+  },
+  {
+    "key": "K00891",
+    "speaker": "Tom",
+    "scene": "B001_D02_Church",
+    "en": "Well, you've seen a few. You should know.",
+    "ko": "글쎄, 너도 몇 번 봤잖아. 알 텐데."
+  },
+  {
+    "key": "K00892",
+    "speaker": "Martha",
+    "scene": "B001_D02_Church",
+    "en": "Yes, but there are so many already. Why do you have to build another one?",
+    "ko": "응, 근데 이미 아주 많잖아. 왜 또 지어야 해?"
+  },
+  {
+    "key": "K00893",
+    "speaker": "Martha",
+    "scene": "B001_D02_Church",
+    "en": "Is it because God needs more houses?",
+    "ko": "하느님께 집이 더 필요해서 그래?"
+  },
+  {
+    "key": "K00894",
+    "speaker": "Choice",
+    "scene": "B001_D02_Church",
+    "en": "(laughs)",
+    "ko": "(웃는다)"
+  },
+  {
+    "key": "K00895",
+    "speaker": "Tom",
+    "scene": "B001_D02_Church",
+    "en": "May I?",
+    "ko": "해도 될까?"
+  },
+  {
+    "key": "K00896",
+    "speaker": "Agnes",
+    "scene": "B001_D02_Church",
+    "en": "If you must.",
+    "ko": "꼭 그래야겠다면요."
+  },
+  {
+    "key": "K00897",
+    "speaker": "Tom",
+    "scene": "B001_D02_Church",
+    "en": "Well—",
+    "ko": "그게—"
+  },
+  {
+    "key": "K00898",
+    "speaker": "Tom",
+    "scene": "B001_D02_Church",
+    "en": "Actually, a cathedral isn't so different from any other house.",
+    "ko": "사실 대성당도 다른 집들과 크게 다르지 않아."
+  },
+  {
+    "key": "K00899",
+    "speaker": "Tom",
+    "scene": "B001_D02_Church",
+    "en": "At its heart, it's always about a roof to keep off the rain.",
+    "ko": "본질은 언제나 비를 막아 줄 지붕이거든."
+  },
+  {
+    "key": "K00900",
+    "speaker": "Martha",
+    "scene": "B001_D02_Church",
+    "en": "But don't you need walls first?",
+    "ko": "하지만 벽이 먼저 필요하지 않아?"
+  },
+  {
+    "key": "K00901",
+    "speaker": "Tom",
+    "scene": "B001_D02_Church",
+    "en": "It always starts simple—with some walls.",
+    "ko": "언제나 단순하게 시작해—벽을 세우는 거지."
+  },
+  {
+    "key": "K00902",
+    "speaker": "Martha",
+    "scene": "B001_D02_Church",
+    "en": "And on top of that you put a roof.",
+    "ko": "그리고 그 위에 지붕을 얹는 거고."
+  },
+  {
+    "key": "K00903",
+    "speaker": "Tom",
+    "scene": "B001_D02_Church",
+    "en": "Very good. A roof to keep off the rain and walls to keep up the roof.",
+    "ko": "아주 잘했어. 비를 막아 줄 지붕과, 그 지붕을 받쳐 줄 벽이지."
+  },
+  {
+    "key": "K00904",
+    "speaker": "Tom",
+    "scene": "B001_D02_Church",
+    "en": "Together that makes one big, long, but dark room. Like a cave.",
+    "ko": "그걸 합치면 크고 길지만 어두운 방 하나가 돼. 동굴처럼."
+  },
+  {
+    "key": "K00905",
+    "speaker": "Choice",
+    "scene": "B001_D02_Church",
+    "en": "(giggles)",
+    "ko": "(키득거린다)"
+  },
+  {
+    "key": "K00906",
+    "speaker": "Tom",
+    "scene": "B001_D02_Church",
+    "en": "So of course you may want some light coming in.",
+    "ko": "그러니 당연히 빛이 들어오면 좋겠지."
+  },
+  {
+    "key": "K00907",
+    "speaker": "Martha",
+    "scene": "B001_D02_Church",
+    "en": "Windows.",
+    "ko": "창문."
+  },
+  {
+    "key": "K00908",
+    "speaker": "Tom",
+    "scene": "B001_D02_Church",
+    "en": "Right.",
+    "ko": "그래."
+  },
+  {
+    "key": "K00909",
+    "speaker": "Tom",
+    "scene": "B001_D02_Church",
+    "en": "So the people inside can see what they're doing.",
+    "ko": "안의 사람들이 앞을 볼 수 있게 말이야."
+  },
+  {
+    "key": "K00910",
+    "speaker": "Martha",
+    "scene": "B001_D02_Church",
+    "en": "Erm, I think you forgot something.",
+    "ko": "음, 뭔가 빠뜨린 것 같은데."
+  },
+  {
+    "key": "K00911",
+    "speaker": "Martha",
+    "scene": "B001_D02_Church",
+    "en": "People can't get in if there are only walls.",
+    "ko": "벽만 있으면 사람들이 못 들어가잖아."
+  },
+  {
+    "key": "K00912",
+    "speaker": "Tom",
+    "scene": "B001_D02_Church",
+    "en": "Now we mustn't forget the doors.",
+    "ko": "자, 문을 잊으면 안 되지."
+  },
+  {
+    "key": "K00913",
+    "speaker": "Tom",
+    "scene": "B001_D02_Church",
+    "en": "And not only doors, but a big and impressive one—to let in as many people as possible.",
+    "ko": "그냥 문이 아니라 크고 웅장한 문이어야 해—최대한 많은 사람이 들어올 수 있게."
+  },
+  {
+    "key": "K00914",
+    "speaker": "Martha",
+    "scene": "B001_D02_Church",
+    "en": "But isn't it still dark in there?",
+    "ko": "근데 안은 여전히 어둡지 않아?"
+  },
+  {
+    "key": "K00915",
+    "speaker": "Tom",
+    "scene": "B001_D02_Church",
+    "en": "It is.",
+    "ko": "그렇지."
+  },
+  {
+    "key": "K00916",
+    "speaker": "Tom",
+    "scene": "B001_D02_Church",
+    "en": "So what do you suggest?",
+    "ko": "그럼 어떻게 하면 좋을까?"
+  },
+  {
+    "key": "K00917",
+    "speaker": "Martha",
+    "scene": "B001_D02_Church",
+    "en": "Doors, of course!",
+    "ko": "당연히 문이지!"
+  },
+  {
+    "key": "K00918",
+    "speaker": "Tom",
+    "scene": "B001_D02_Church",
+    "en": "Right, that's why we mustn't forget the doors.",
+    "ko": "그래, 그래서 문을 잊으면 안 되는 거야."
+  },
+  {
+    "key": "K00919",
+    "speaker": "Martha",
+    "scene": "B001_D02_Church",
+    "en": "Windows, of course!",
+    "ko": "당연히 창문이지!"
+  },
+  {
+    "key": "K00920",
+    "speaker": "Tom",
+    "scene": "B001_D02_Church",
+    "en": "That's why we need some windows.",
+    "ko": "그래서 창문이 필요한 거야."
+  },
+  {
+    "key": "K00921",
+    "speaker": "Tom",
+    "scene": "B001_D02_Church",
+    "en": "By now we've carved quite a few holes in our cathedral.",
+    "ko": "벌써 우리 대성당에 구멍을 꽤 많이 뚫었구나."
+  },
+  {
+    "key": "K00922",
+    "speaker": "Tom",
+    "scene": "B001_D02_Church",
+    "en": "Unfortunately not every building can carry a roof like that and have so many windows.",
+    "ko": "안타깝게도 모든 건물이 저런 지붕을 이고 창문을 그렇게 많이 낼 수 있는 건 아니야."
+  },
+  {
+    "key": "K00923",
+    "speaker": "Martha",
+    "scene": "B001_D02_Church",
+    "en": "So what do we do?",
+    "ko": "그럼 어떻게 해?"
+  },
+  {
+    "key": "K00924",
+    "speaker": "Tom",
+    "scene": "B001_D02_Church",
+    "en": "Good and solid work. That's what we do.",
+    "ko": "훌륭하고 탄탄하게 짓는 거야. 그게 우리가 할 일이지."
+  },
+  {
+    "key": "K00925",
+    "speaker": "Tom",
+    "scene": "B001_D02_Church",
+    "en": "If we don't want our cave to collapse, we have to make everything perfect. Not only strong, but consistent and perfectly even.",
+    "ko": "우리 동굴이 무너지지 않게 하려면 모든 걸 완벽하게 만들어야 해. 튼튼할 뿐만 아니라 일정하고 반듯하게."
+  },
+  {
+    "key": "K00926",
+    "speaker": "Tom",
+    "scene": "B001_D02_Church",
+    "en": "The walls, the roof, the windows—everything—perfectly proportioned.",
+    "ko": "벽도, 지붕도, 창문도—모든 게—완벽한 비례를 이루도록."
+  },
+  {
+    "key": "K00927",
+    "speaker": "Alfred",
+    "scene": "B001_D02_Church",
+    "en": "You shouldn't say big words like ”proportioned” when talking to a child.",
+    "ko": "아이한테 “비례” 같은 어려운 말을 쓰면 안 되지."
+  },
+  {
+    "key": "K00928",
+    "speaker": "Martha",
+    "scene": "B001_D02_Church",
+    "en": "What does it mean?",
+    "ko": "그게 무슨 뜻이야?"
+  },
+  {
+    "key": "K00929",
+    "speaker": "Tom",
+    "scene": "B001_D02_Church",
+    "en": "It means beauty.",
+    "ko": "아름다움이란 뜻이야."
+  },
+  {
+    "key": "K00930",
+    "speaker": "Tom",
+    "scene": "B001_D02_Church",
+    "en": "It means, not only will it keep them dry...",
+    "ko": "사람들에게 비를 피할 곳을 줄 뿐만 아니라..."
+  },
+  {
+    "key": "K00931",
+    "speaker": "Tom",
+    "scene": "B001_D02_Church",
+    "en": "It will teach them awe.",
+    "ko": "경외심을 가르쳐 줄 거야."
+  },
+  {
+    "key": "K00932",
+    "speaker": "Tom",
+    "scene": "B001_D02_Church",
+    "en": "It will give them hope.",
+    "ko": "희망을 줄 거야."
+  },
+  {
+    "key": "K00933",
+    "speaker": "Choice",
+    "scene": "B001_D02_Church",
+    "en": "(moans in pain)",
+    "ko": "(고통스럽게 신음한다)"
+  },
+  {
+    "key": "K00934",
+    "speaker": "Martha",
+    "scene": "B001_D02_Church",
+    "en": "Mama?",
+    "ko": "엄마?"
+  },
+  {
+    "key": "K00935",
+    "speaker": "Choice",
+    "scene": "B001_D3",
+    "en": "”What can I do to help?”",
+    "ko": "“내가 어떻게 도와줄까?”"
+  },
+  {
+    "key": "K00936",
+    "speaker": "Choice",
+    "scene": "B001_D3",
+    "en": "”What else can I do?”",
+    "ko": "“또 뭘 하면 될까?”"
+  },
+  {
+    "key": "K00937",
+    "speaker": "Choice",
+    "scene": "B001_D3",
+    "en": "(Tell her a story)",
+    "ko": "(이야기해 주기)"
+  },
+  {
+    "key": "K00938",
+    "speaker": "Choice",
+    "scene": "B001_D3",
+    "en": "(Tell her another story)",
+    "ko": "(다른 이야기해 주기)"
+  },
+  {
+    "key": "K00939",
+    "speaker": "Choice",
+    "scene": "B001_D3",
+    "en": "(Keep on talking)",
+    "ko": "(계속 말 걸기)"
+  },
+  {
+    "key": "K00940",
+    "speaker": "Choice",
+    "scene": "B001_D3",
+    "en": "(Hold her)",
+    "ko": "(안아 주기)"
+  },
+  {
+    "key": "K00941",
+    "speaker": "Choice",
+    "scene": "B001_D3",
+    "en": "(Hold her with cold hands)",
+    "ko": "(차가운 손으로 안아 주기)"
+  },
+  {
+    "key": "K00942",
+    "speaker": "Choice (Exit)",
+    "scene": "B001_D3",
+    "en": "(Look around)",
+    "ko": "(주위 둘러보기)"
+  },
+  {
+    "key": "K00943",
+    "speaker": "Choice",
+    "scene": "B001_D3",
+    "en": "”Well, you are worrying us now.”",
+    "ko": "“지금은 우리를 걱정시키고 있잖아.”"
+  },
+  {
+    "key": "K00944",
+    "speaker": "Choice",
+    "scene": "B001_D3",
+    "en": "”It's just like you to keep quiet about it.”",
+    "ko": "“말 안 하고 참는 건 정말 당신답네.”"
+  },
+  {
+    "key": "K00945",
+    "speaker": "Choice",
+    "scene": "B001_D3",
+    "en": "”It's all right.”",
+    "ko": "“괜찮아.”"
+  }
+]

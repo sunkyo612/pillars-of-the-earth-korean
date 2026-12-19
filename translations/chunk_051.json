@@ -1,0 +1,1192 @@
+[
+  {
+    "key": "K10614",
+    "speaker": "Philip",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "This is him?",
+    "ko": "저 사람인가요?"
+  },
+  {
+    "key": "K10615",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "A face like that never changes.",
+    "ko": "저런 얼굴은 변하지가 않죠."
+  },
+  {
+    "key": "K10616",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "If anyone can get you an audience with the earl, it's Sheriff Eustace.",
+    "ko": "백작을 만나게 해 줄 사람이 있다면 유스터스 주 장관일 거예요."
+  },
+  {
+    "key": "K10617",
+    "speaker": "Philip",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "I hope Percy Hamleigh will show more understanding with us than he did with the people of Wigleigh...",
+    "ko": "퍼시 햄리가 위글리 사람들한테보다는 우리한테 더 너그러웠으면 좋겠군요..."
+  },
+  {
+    "key": "K10618",
+    "speaker": "Philip",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "I'm concerned what kind of man Percy Hamleigh must have become, to kill people for mere poaching...",
+    "ko": "고작 밀렵 때문에 사람을 죽이다니, 퍼시 햄리가 대체 어떤 사람이 된 건지 걱정스럽군요..."
+  },
+  {
+    "key": "K10619",
+    "speaker": "Philip",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Good day, Sheriff. I must talk to the earl—it's a legal matter of utmost urgency.",
+    "ko": "안녕하십니까, 주 장관님. 백작님을 뵈어야 합니다. 아주 급한 법적 문제입니다."
+  },
+  {
+    "key": "K10620",
+    "speaker": "Sheriff Eustace",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Get in line, monk.",
+    "ko": "줄이나 서, 수도사."
+  },
+  {
+    "key": "K10621",
+    "speaker": "Philip",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Are they all waiting to see him?",
+    "ko": "저 사람들이 다 백작님을 뵈려고 기다리는 겁니까?"
+  },
+  {
+    "key": "K10622",
+    "speaker": "Sheriff Eustace",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "What did you expect on court day, monk?",
+    "ko": "재판 날에 뭘 기대했어, 수도사?"
+  },
+  {
+    "key": "K10623",
+    "speaker": "Philip",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "I fear this is going to take a while.",
+    "ko": "한참 걸리겠군요."
+  },
+  {
+    "key": "K10624",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "I'll go look for Richard.",
+    "ko": "저는 리처드를 찾아볼게요."
+  },
+  {
+    "key": "K10625",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "I'll go look for Sir Catface.",
+    "ko": "저는 캣페이스 경을 찾아볼게요."
+  },
+  {
+    "key": "K10626",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Seeing that he's going into battle, he needs equipment.",
+    "ko": "싸우러 나간다니 장비가 필요하잖아요."
+  },
+  {
+    "key": "K10627",
+    "speaker": "Philip",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "In the meantime let's hope I can persuade the earl to rethink this breach of our agreement.",
+    "ko": "그동안 저는 백작이 합의를 깬 일을 다시 생각하도록 설득해 보겠습니다."
+  },
+  {
+    "key": "K10628",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "I'll talk to Meg about the sales of the priory's wool as well.",
+    "ko": "메그 아줌마한테 수도원 양모 판매 얘기도 할게요."
+  },
+  {
+    "key": "K10629",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "We will find a way to keep the cathedral's construction going, Philip. With or without the stone and timber they took from us.",
+    "ko": "대성당 공사를 계속할 방법은 꼭 찾을 거예요, 필립. 저들이 가져간 돌과 목재가 있든 없든요."
+  },
+  {
+    "key": "K10630",
+    "speaker": "Customer",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Daylight robbery!",
+    "ko": "날강도가 따로 없군!"
+  },
+  {
+    "key": "K10631",
+    "speaker": "Customer",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Outrageous!",
+    "ko": "말도 안 돼!"
+  },
+  {
+    "key": "K10632",
+    "speaker": "Customer",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "I'm taking my business elsewhere.",
+    "ko": "딴 데 가서 사겠어."
+  },
+  {
+    "key": "K10633",
+    "speaker": "Customer",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "You're trying to rip me off.",
+    "ko": "바가지 씌우려는 거지."
+  },
+  {
+    "key": "K10634",
+    "speaker": "Customer",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "That's not the price we agreed on.",
+    "ko": "합의한 값이랑 다르잖아."
+  },
+  {
+    "key": "K10635",
+    "speaker": "Meg",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "We agreed on the price.",
+    "ko": "값은 합의했잖아요."
+  },
+  {
+    "key": "K10636",
+    "speaker": "Meg",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Let's negotiate.",
+    "ko": "흥정해 보죠."
+  },
+  {
+    "key": "K10637",
+    "speaker": "Meg",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Please calm down.",
+    "ko": "진정하세요."
+  },
+  {
+    "key": "K10638",
+    "speaker": "Meg",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Let us work out a compromise.",
+    "ko": "서로 양보할 방법을 찾아봐요."
+  },
+  {
+    "key": "K10639",
+    "speaker": "Meg",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "It is what we agreed on. Both of us.",
+    "ko": "우리가 합의한 값이에요. 둘 다요."
+  },
+  {
+    "key": "K10640",
+    "speaker": "Visitor 1",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Maybe another fleece on top?",
+    "ko": "양털 한 장 더 얹어 주면 안 되나?"
+  },
+  {
+    "key": "K10641",
+    "speaker": "Vendor 1",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Three. Not just going to give them away for free.",
+    "ko": "세 장. 공짜로 퍼 줄 순 없지."
+  },
+  {
+    "key": "K10642",
+    "speaker": "Vendor 1",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Come on, I thought you had more to spare than that.",
+    "ko": "에이, 그것보단 넉넉한 줄 알았는데."
+  },
+  {
+    "key": "K10643",
+    "speaker": "Visitor 1",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Had a pig eat half of my crops.",
+    "ko": "돼지가 내 농작물을 반이나 먹어 치웠어."
+  },
+  {
+    "key": "K10644",
+    "speaker": "Visitor 1",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "You thought the earl was bad before.",
+    "ko": "예전 백작이 나빴다고? 이건 더해."
+  },
+  {
+    "key": "K10645",
+    "speaker": "Visitor 1",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Damned taxes.",
+    "ko": "망할 놈의 세금."
+  },
+  {
+    "key": "K10646",
+    "speaker": "Visitor 3",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "How is your family?",
+    "ko": "가족들은 잘 지내?"
+  },
+  {
+    "key": "K10647",
+    "speaker": "Vendor 2",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "My father caught a cold. Gets sick from worrying too much.",
+    "ko": "아버지가 감기에 걸렸어. 걱정을 너무 해서 병이 나신 거지."
+  },
+  {
+    "key": "K10648",
+    "speaker": "Visitor 3",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Same as my wife.",
+    "ko": "우리 마누라도 그래."
+  },
+  {
+    "key": "K10649",
+    "speaker": "Visitor 2",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "How am I supposed to keep a family warm and fed like this.",
+    "ko": "이래서야 식구들 따뜻하게 먹이고 재울 수가 있나."
+  },
+  {
+    "key": "K10650",
+    "speaker": "Visitor 2",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "It's all too expensive!",
+    "ko": "다 너무 비싸!"
+  },
+  {
+    "key": "K10651",
+    "speaker": "Vendor 2",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Fabrics, good fabrics.",
+    "ko": "옷감, 좋은 옷감이요."
+  },
+  {
+    "key": "K10652",
+    "speaker": "Vendor 2",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Get them before the earl does.",
+    "ko": "백작이 가져가기 전에 사 가요."
+  },
+  {
+    "key": "K10653",
+    "speaker": "Visitor 2",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "The fleeces used to be bigger...",
+    "ko": "양털이 전엔 더 컸는데..."
+  },
+  {
+    "key": "K10654",
+    "speaker": "Visitor 3",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "And that's not because it rains.",
+    "ko": "비가 와서 그런 것도 아니고."
+  },
+  {
+    "key": "K10655",
+    "speaker": "Vendor 3",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Got to make up for those taxes somehow...",
+    "ko": "세금을 어떻게든 메워야지..."
+  },
+  {
+    "key": "K10656",
+    "speaker": "Vendor 3",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Sorry, this is all I got.",
+    "ko": "미안하지만 이게 다예요."
+  },
+  {
+    "key": "K10657",
+    "speaker": "Prophet",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Repent, for the kingdom of heaven is upon us!",
+    "ko": "회개하라, 하늘나라가 코앞에 닥쳤다!"
+  },
+  {
+    "key": "K10658",
+    "speaker": "Prophet",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "As it is written in the book of Matthew:",
+    "ko": "마태복음에 기록된 대로:"
+  },
+  {
+    "key": "K10659",
+    "speaker": "Prophet",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Things are taking place that will lead our generation to an end!",
+    "ko": "우리 세대를 끝으로 이끌 일들이 벌어지고 있다!"
+  },
+  {
+    "key": "K10660",
+    "speaker": "Prophet",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Open your eyes! The signs are all around us!",
+    "ko": "눈을 떠라! 징조가 사방에 있다!"
+  },
+  {
+    "key": "K10661",
+    "speaker": "Prophet",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Our food is rotting, our animals dying, our homes crumbling...",
+    "ko": "먹을 것은 썩고, 가축은 죽고, 집은 무너진다..."
+  },
+  {
+    "key": "K10662",
+    "speaker": "Prophet",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "How many of you have fallen from grace, seduced by hell's demons?",
+    "ko": "너희 중 얼마나 많은 이가 지옥의 악마에게 홀려 은총을 잃었느냐?"
+  },
+  {
+    "key": "K10663",
+    "speaker": "Prophet",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "The wilting of Shiring is an omen of the things to come...",
+    "ko": "샤이어링이 시들어 가는 것은 다가올 일의 징조다..."
+  },
+  {
+    "key": "K10664",
+    "speaker": "Prophet",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "And our earl will be the new apostle to lead us to salvation when the end comes!",
+    "ko": "종말이 오면 우리 백작께서 새 사도가 되어 우리를 구원으로 이끄시리라!"
+  },
+  {
+    "key": "K10665",
+    "speaker": "Prophet",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Our earl sees, and our earl acts!",
+    "ko": "우리 백작께서는 보시고, 행하신다!"
+  },
+  {
+    "key": "K10666",
+    "speaker": "Prophet",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "But we are not lost! We must prepare ourselves...",
+    "ko": "하지만 우리는 끝나지 않았다! 대비해야 한다..."
+  },
+  {
+    "key": "K10667",
+    "speaker": "Clue/Note",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Philip, do you know how to settle a fight between knights?",
+    "ko": "필립, 기사들끼리 싸움을 말리는 방법 아세요?"
+  },
+  {
+    "key": "K10668",
+    "speaker": "Clue/Note",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Oh, I'm afraid you know them much even better than I do.",
+    "ko": "아, 그쪽이라면 아가씨가 저보다 훨씬 잘 알 텐데요."
+  },
+  {
+    "key": "K10669",
+    "speaker": "Clue/Note",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Usually, understanding and compromise are the foundation for peace.",
+    "ko": "보통은 이해와 양보가 평화의 바탕이 되지요."
+  },
+  {
+    "key": "K10670",
+    "speaker": "Clue/Note",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "But I'm afraid not all are willing to try and would rather antagonise one another indefinitely.",
+    "ko": "하지만 다들 그러려고 하진 않고, 차라리 끝없이 서로 으르렁대려는 사람도 있더군요."
+  },
+  {
+    "key": "K10671",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Getting hungry from all the waiting?",
+    "ko": "기다리다 보니 배고프지 않으세요?"
+  },
+  {
+    "key": "K10672",
+    "speaker": "Philip",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "A kind offer, but I prefer to face the earl with an empty stomach and a clear head.",
+    "ko": "고맙지만 백작은 빈속에 맑은 정신으로 만나고 싶군요."
+  },
+  {
+    "key": "K10673",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "He doesn't want it. He's got a nervous stomach.",
+    "ko": "안 먹겠대. 속이 긴장했나 봐."
+  },
+  {
+    "key": "K10674",
+    "speaker": "Philip",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Why, are you trying to calm children that trouble your business?",
+    "ko": "왜요, 장사를 방해하는 아이들이라도 달래려고요?"
+  },
+  {
+    "key": "K10675",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "You could say that.",
+    "ko": "그런 셈이죠."
+  },
+  {
+    "key": "K10676",
+    "speaker": "Philip",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Unfortunately, no.",
+    "ko": "아쉽지만 아니에요."
+  },
+  {
+    "key": "K10677",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Have you seen Richard?",
+    "ko": "리처드 보셨어요?"
+  },
+  {
+    "key": "K10678",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Have you seen Sir Catface?",
+    "ko": "캣페이스 경 보셨어요?"
+  },
+  {
+    "key": "K10679",
+    "speaker": "Philip",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "I have not, I'm afraid.",
+    "ko": "유감이지만 못 봤어요."
+  },
+  {
+    "key": "K10680",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "He doesn't know where they are.",
+    "ko": "어디 있는지 모르시네."
+  },
+  {
+    "key": "K10681",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "The rest of the money is meant for Richard.",
+    "ko": "나머지 돈은 리처드 몫이에요."
+  },
+  {
+    "key": "K10682",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "The rest of the money is meant for Sir Catface.",
+    "ko": "나머지 돈은 캣페이스 경 몫이에요."
+  },
+  {
+    "key": "K10683",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Has the queue not moved at all?",
+    "ko": "줄이 하나도 안 줄었어요?"
+  },
+  {
+    "key": "K10684",
+    "speaker": "Philip",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "We stand like pillars of salt.",
+    "ko": "소금 기둥처럼 서 있기만 하네요."
+  },
+  {
+    "key": "K10685",
+    "speaker": "Philip",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "But I am sure the earl will accept petitioners soon.",
+    "ko": "그래도 백작이 곧 청원을 받아 주겠지요."
+  },
+  {
+    "key": "K10686",
+    "speaker": "Philip",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "I hope it's before the workers at Kingsbridge leave the construction site, because I cannot pay them.",
+    "ko": "킹스브리지 일꾼들이 공사장을 떠나기 전이면 좋겠군요. 품삯을 줄 수가 없으니까요."
+  },
+  {
+    "key": "K10687",
+    "speaker": "Philip",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Patience...is a virtue.",
+    "ko": "인내는...미덕이죠."
+  },
+  {
+    "key": "K10688",
+    "speaker": "Philip",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "”Be not hasty in thy spirit to be angry: for anger resteth in the bosom of fools.”",
+    "ko": "“성급히 화내지 마라. 분노는 어리석은 자의 가슴에 머문다.”"
+  },
+  {
+    "key": "K10689",
+    "speaker": "Philip",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "You don't have to wait with me—why don't you go and have a look around.",
+    "ko": "저랑 같이 기다릴 필요 없어요. 가서 좀 둘러보세요."
+  },
+  {
+    "key": "K10690",
+    "speaker": "Philip",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Is your brother ready for the battle?",
+    "ko": "동생은 싸울 준비가 됐나요?"
+  },
+  {
+    "key": "K10691",
+    "speaker": "Philip",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Is Sir Catface ready for the battle?",
+    "ko": "캣페이스 경은 싸울 준비가 됐나요?"
+  },
+  {
+    "key": "K10692",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "I still need to give him money for his equipment.",
+    "ko": "장비 살 돈을 아직 줘야 해요."
+  },
+  {
+    "key": "K10693",
+    "speaker": "Philip",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "By all means. I might have to wait here until Kingdom Come.",
+    "ko": "얼마든지요. 저는 세상 끝날 때까지 여기서 기다려야 할지도 모르니까요."
+  },
+  {
+    "key": "K10694",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Have you heard of the ”Lion and Lamb?”",
+    "ko": "“사자와 어린양”이라고 들어 보셨어요?"
+  },
+  {
+    "key": "K10695",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Apparently it's where Richard was last seen.",
+    "ko": "리처드를 마지막으로 본 데가 거기래요."
+  },
+  {
+    "key": "K10696",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Apparently it's where Sir Catface was last seen.",
+    "ko": "캣페이스 경을 마지막으로 본 데가 거기래요."
+  },
+  {
+    "key": "K10697",
+    "speaker": "Philip",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "A tavern, isn't it?",
+    "ko": "주점 아닌가요?"
+  },
+  {
+    "key": "K10698",
+    "speaker": "Philip",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Forgive me, I only recall the name.",
+    "ko": "미안하지만 이름만 기억나는군요."
+  },
+  {
+    "key": "K10699",
+    "speaker": "Philip",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "An interesting image. The lamb and the lion, drinking from the same trough.",
+    "ko": "재미있는 그림이네요. 어린양과 사자가 한 구유에서 마시다니."
+  },
+  {
+    "key": "K10700",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Philip doesn't know where the tavern is.",
+    "ko": "필립도 주점이 어딘지 모르시네."
+  },
+  {
+    "key": "K10701",
+    "speaker": "Item",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "The wool is from Kingsbridge.",
+    "ko": "킹스브리지에서 나온 양모예요."
+  },
+  {
+    "key": "K10702",
+    "speaker": "Item",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "He's already seen it.",
+    "ko": "이미 봤잖아."
+  },
+  {
+    "key": "K10703",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Do you have any games I could borrow?",
+    "ko": "빌려줄 만한 놀이 도구 있어요?"
+  },
+  {
+    "key": "K10704",
+    "speaker": "Meg",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "I have a nine-men's-morris at home.",
+    "ko": "집에 나인 멘스 모리스가 있긴 한데."
+  },
+  {
+    "key": "K10705",
+    "speaker": "Meg",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "But I could only fetch it after the fair closes.",
+    "ko": "시장이 끝나야 가져올 수 있어."
+  },
+  {
+    "key": "K10706",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "I need it sooner than that. But I'll keep it in mind.",
+    "ko": "그보단 빨리 필요해요. 그래도 기억해 둘게요."
+  },
+  {
+    "key": "K10707",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Good to see you, Meg. I'm here to collect the money we have made so far.",
+    "ko": "반가워요, 메그 아줌마. 지금까지 번 돈을 받으러 왔어요."
+  },
+  {
+    "key": "K10708",
+    "speaker": "Meg",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "You're right on time. We ran into a bit of trouble here...",
+    "ko": "딱 맞춰 왔구나. 여기 문제가 좀 생겼어..."
+  },
+  {
+    "key": "K10709",
+    "speaker": "Customer",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Um, excuse me! We were in the middle of something. ",
+    "ko": "어, 실례지만! 우리 얘기 중이었는데."
+  },
+  {
+    "key": "K10710",
+    "speaker": "Meg",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "He ordered the cartload of wool weeks ago.",
+    "ko": "이 사람이 몇 주 전에 양모 한 수레를 주문했거든."
+  },
+  {
+    "key": "K10711",
+    "speaker": "Meg",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "But now he refuses to pay the price we had agreed upon.",
+    "ko": "그런데 이제 와서 합의한 값을 못 내겠다는 거야."
+  },
+  {
+    "key": "K10712",
+    "speaker": "Customer",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Even you merchants have become thieves. What a rotten place this has become.",
+    "ko": "상인이란 것들까지 도둑이 됐군. 이 동네도 썩을 대로 썩었어."
+  },
+  {
+    "key": "K10713",
+    "speaker": "Customer",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "I will take my business elsewhere!",
+    "ko": "딴 데 가서 사겠소!"
+  },
+  {
+    "key": "K10714",
+    "speaker": "Meg",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "You won't find a better price.",
+    "ko": "이보다 좋은 값은 못 찾을걸요."
+  },
+  {
+    "key": "K10715",
+    "speaker": "Meg",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "You've learned well.",
+    "ko": "잘 배웠구나."
+  },
+  {
+    "key": "K10716",
+    "speaker": "Meg",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "A good merchant always strives for a deal that feels like a victory for both sides.",
+    "ko": "좋은 상인은 늘 양쪽 다 이겼다고 느끼는 거래를 하려고 애쓰지."
+  },
+  {
+    "key": "K10717",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "I had a good teacher.",
+    "ko": "좋은 스승을 둔 덕분이죠."
+  },
+  {
+    "key": "K10718",
+    "speaker": "Meg",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Next time, he will buy elsewhere, I'm afraid.",
+    "ko": "그래도 저 사람, 다음엔 딴 데서 살 거야."
+  },
+  {
+    "key": "K10719",
+    "speaker": "Meg",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Remember that.",
+    "ko": "그걸 기억해 둬."
+  },
+  {
+    "key": "K10720",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "We don't need customers like him.",
+    "ko": "저런 손님은 필요 없어요."
+  },
+  {
+    "key": "K10721",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "And we have our money.",
+    "ko": "돈도 받았고요."
+  },
+  {
+    "key": "K10722",
+    "speaker": "Meg",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Yes, and you have my thanks.",
+    "ko": "그래, 고맙다."
+  },
+  {
+    "key": "K10723",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Could you try to get Ovid's ”Amores” for me when you travel to Winchester? It's a book.",
+    "ko": "윈체스터에 가면 오비디우스의 『사랑의 노래』 좀 구해 주실 수 있어요? 책이에요."
+  },
+  {
+    "key": "K10724",
+    "speaker": "Meg",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Yes... I can ask Brother Theobald.",
+    "ko": "그래... 시어볼드 수사한테 물어보지."
+  },
+  {
+    "key": "K10725",
+    "speaker": "Meg",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "His book collection is more comprehensive than the church would like.",
+    "ko": "그 사람 책은 교회가 바라는 것보다 훨씬 많거든."
+  },
+  {
+    "key": "K10726",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Then he'll be the right one to ask. Thank you.",
+    "ko": "그럼 딱 맞는 분이네요. 고마워요."
+  },
+  {
+    "key": "K10727",
+    "speaker": "Meg",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "No problem at all.",
+    "ko": "별것 아니야."
+  },
+  {
+    "key": "K10728",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "What seems to be the trouble?",
+    "ko": "무슨 문제 있으세요?"
+  },
+  {
+    "key": "K10729",
+    "speaker": "Customer",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "She's raised the prices!",
+    "ko": "이 여자가 값을 올렸소!"
+  },
+  {
+    "key": "K10730",
+    "speaker": "Customer",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "This place is rotten, thieves left and right.",
+    "ko": "썩은 동네야, 사방이 도둑놈이고."
+  },
+  {
+    "key": "K10731",
+    "speaker": "Meg",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "If we had ever agreed on what you say we did, we could just start giving wool away for free.",
+    "ko": "당신 말대로 합의했다면 양모를 그냥 공짜로 나눠 주는 거나 마찬가지예요."
+  },
+  {
+    "key": "K10732",
+    "speaker": "Customer",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "First you say one thing, and then you say another!",
+    "ko": "처음엔 이 말 했다가 나중엔 저 말 하고!"
+  },
+  {
+    "key": "K10733",
+    "speaker": "Customer",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Is this how you treat all your customers?!",
+    "ko": "손님을 다 이렇게 대하는 거요?!"
+  },
+  {
+    "key": "K10734",
+    "speaker": "Customer",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Pleasure doing business with you.",
+    "ko": "거래해서 즐거웠소."
+  },
+  {
+    "key": "K10735",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Likewise.",
+    "ko": "저도요."
+  },
+  {
+    "key": "K10736",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Remember to come to the next fair!",
+    "ko": "다음 시장에도 꼭 오세요!"
+  },
+  {
+    "key": "K10737",
+    "speaker": "Customer",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "I hope it's not going to be here in Shiring. You'd be smart to sell somewhere else.",
+    "ko": "여기 샤이어링만 아니면 좋겠소. 당신도 딴 데서 파는 게 현명할 거요."
+  },
+  {
+    "key": "K10738",
+    "speaker": "Customer",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Your wool may be of best quality...",
+    "ko": "당신네 양모가 최상품일지는 몰라도..."
+  },
+  {
+    "key": "K10739",
+    "speaker": "Customer",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "But that doesn't make up for this market. It used to be a place of fair trading once.",
+    "ko": "이 시장 꼴은 그걸로도 메워지지 않소. 한때는 공정한 거래를 하던 곳이었는데."
+  },
+  {
+    "key": "K10740",
+    "speaker": "Customer",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "This is definitely the last year I come here.",
+    "ko": "여기 오는 것도 정말 올해가 마지막이오."
+  },
+  {
+    "key": "K10741",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "If they hadn't replaced Father I could have helped them.",
+    "ko": "아버지가 쫓겨나지만 않았어도 도와줄 수 있었을 텐데."
+  },
+  {
+    "key": "K10742",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "I cannot help them.",
+    "ko": "도와줄 수가 없어."
+  },
+  {
+    "key": "K10743",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "How would you solve a conflict?",
+    "ko": "다툼은 어떻게 해결하세요?"
+  },
+  {
+    "key": "K10744",
+    "speaker": "Sheriff Eustace",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "That's easy.",
+    "ko": "간단하지."
+  },
+  {
+    "key": "K10745",
+    "speaker": "Sheriff Eustace",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Just put the guilty devil in the stocks and let the crowd shame some sense into him!",
+    "ko": "잘못한 놈을 차꼬에 채워서 사람들 앞에서 망신을 줘 정신 차리게 하는 거야!"
+  },
+  {
+    "key": "K10746",
+    "speaker": "Sheriff Eustace",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "And if he's too poor to pay his due, we hang him.",
+    "ko": "벌금 낼 돈도 없을 만큼 가난하면 목을 매달고."
+  },
+  {
+    "key": "K10747",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "But what if no one involved is guilty?",
+    "ko": "하지만 아무도 잘못이 없다면요?"
+  },
+  {
+    "key": "K10748",
+    "speaker": "Sheriff Eustace",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Then we punish both sides for being a damn inconvenience to everybody else.",
+    "ko": "그럼 남들한테 귀찮게 군 죄로 양쪽 다 벌주지."
+  },
+  {
+    "key": "K10749",
+    "speaker": "Sheriff Eustace",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Why, you got a candidate for the stocks?",
+    "ko": "왜, 차꼬에 채울 놈이라도 있나?"
+  },
+  {
+    "key": "K10750",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "No, everything is in order, Sheriff.",
+    "ko": "아니요, 다 괜찮아요, 주 장관님."
+  },
+  {
+    "key": "K10751",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Truly a man of justice...",
+    "ko": "참 정의로운 분이시네..."
+  },
+  {
+    "key": "K10752",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Definitely not.",
+    "ko": "절대 아니지."
+  },
+  {
+    "key": "K10753",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "He probably only plays hangman.",
+    "ko": "교수형 놀이나 하겠지."
+  },
+  {
+    "key": "K10754",
+    "speaker": "Sheriff Eustace",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "You mean King Stephen's knights?",
+    "ko": "스티븐 왕의 기사들 말인가?"
+  },
+  {
+    "key": "K10755",
+    "speaker": "Sheriff Eustace",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Last time I saw them, they were chugging beer at the ”Lion and Lamb” tavern.",
+    "ko": "마지막으로 봤을 땐 “사자와 어린양 주점”에서 맥주를 들이붓고 있더군."
+  },
+  {
+    "key": "K10756",
+    "speaker": "Sheriff Eustace",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "They're going into battle! So they'd better not fall in love tonight.",
+    "ko": "곧 싸우러 갈 놈들이니 오늘 밤엔 사랑에 빠지지 않는 게 좋을 거야."
+  },
+  {
+    "key": "K10757",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "How thoughtful of you.",
+    "ko": "참 사려 깊으시네요."
+  },
+  {
+    "key": "K10758",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Good day, Sheriff.",
+    "ko": "안녕하세요, 주 장관님."
+  },
+  {
+    "key": "K10759",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Will these people have to wait much longer?",
+    "ko": "이 사람들 더 오래 기다려야 하나요?"
+  },
+  {
+    "key": "K10760",
+    "speaker": "Sheriff Eustace",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "If you have a complaint, talk to the earl.",
+    "ko": "불만이 있으면 백작한테 말해."
+  },
+  {
+    "key": "K10761",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "I don't think he even recognises me anymore.",
+    "ko": "날 알아보지도 못하는 것 같아."
+  },
+  {
+    "key": "K10762",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Shouldn't you be by the earl's side to be his advisor?",
+    "ko": "백작 곁에서 조언을 해야 하는 거 아니에요?"
+  },
+  {
+    "key": "K10763",
+    "speaker": "Sheriff Eustace",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Our earl, he has no use for me today—but I think you'd be to his liking!",
+    "ko": "우리 백작은 오늘 내가 필요 없대. 그런데 너라면 마음에 들어 하실걸!"
+  },
+  {
+    "key": "K10764",
+    "speaker": "Sheriff Eustace",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Go ahead and wait for your turn!",
+    "ko": "가서 네 차례나 기다려!"
+  },
+  {
+    "key": "K10765",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Excuse me, Sheriff—",
+    "ko": "실례지만, 주 장관님—"
+  },
+  {
+    "key": "K10766",
+    "speaker": "Sheriff Eustace",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Speak to the earl.",
+    "ko": "백작한테 말해."
+  },
+  {
+    "key": "K10767",
+    "speaker": "Sheriff Eustace",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Just follow the sound of drunkards.",
+    "ko": "술주정뱅이 소리만 따라가면 돼."
+  },
+  {
+    "key": "K10768",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "But there aren't any around.",
+    "ko": "그런데 주변에 하나도 없는데요."
+  },
+  {
+    "key": "K10769",
+    "speaker": "Sheriff Eustace",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Too bad. Looks like I'm doing my job too well.",
+    "ko": "아쉽군. 내가 일을 너무 잘하나 봐."
+  },
+  {
+    "key": "K10770",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "They say that Jack's father was a thief and hanged in Shiring.",
+    "ko": "잭의 아버지가 도둑이라 샤이어링에서 목매달렸다던데."
+  },
+  {
+    "key": "K10771",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "If that's true, then he must have died right here...",
+    "ko": "그게 사실이면 바로 여기서 죽었겠네..."
+  },
+  {
+    "key": "K10772",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Meg is managing this stall for me.",
+    "ko": "메그 아줌마가 나 대신 이 가게를 봐 주고 있어."
+  },
+  {
+    "key": "K10773",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Maybe later.",
+    "ko": "나중에."
+  },
+  {
+    "key": "K10774",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Hmm.",
+    "ko": "흠."
+  },
+  {
+    "key": "K10775",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Good quality.",
+    "ko": "품질이 좋네."
+  },
+  {
+    "key": "K10776",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "I'm not here to buy anything.",
+    "ko": "뭘 사러 온 건 아니야."
+  },
+  {
+    "key": "K10777",
+    "speaker": "Prophet",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "The end is upon us! But our earl will lead us to salvation!",
+    "ko": "종말이 닥쳤다! 하지만 우리 백작께서 구원으로 이끄시리라!"
+  },
+  {
+    "key": "K10778",
+    "speaker": "Prophet",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "A hard hand for hard times!",
+    "ko": "험한 시절엔 엄한 손이 필요하다!"
+  },
+  {
+    "key": "K10779",
+    "speaker": "Prophet",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "It will all make sense—you will see...",
+    "ko": "다 이해하게 될 것이다—두고 보라..."
+  },
+  {
+    "key": "K10780",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "No. He's talked himself into a rage...",
+    "ko": "아니. 혼자 떠들다 잔뜩 격해졌잖아..."
+  },
+  {
+    "key": "K10781",
+    "speaker": "Aliena",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "No... I better attend to my business.",
+    "ko": "아니... 내 일이나 보는 게 낫겠어."
+  },
+  {
+    "key": "K10782",
+    "speaker": "Item",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Do you want something to eat?",
+    "ko": "뭐 좀 드실래요?"
+  },
+  {
+    "key": "K10783",
+    "speaker": "Item",
+    "scene": "B302_0100_Shiring_Market",
+    "en": "Mh... Maybe he's not hungry after all.",
+    "ko": "음... 배가 안 고프신가 봐."
+  }
+]

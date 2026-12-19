@@ -1,0 +1,1661 @@
+[
+  {
+    "key": "K02255",
+    "speaker": "Philip",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "And this is why Prior James' wish must not be honoured.",
+    "ko": "바로 이런 이유로 제임스 수도원장의 유언을 따라서는 안 돼요."
+  },
+  {
+    "key": "K02256",
+    "speaker": "Philip",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Kingsbridge Priory would be beyond saving without financial records.",
+    "ko": "재정 기록이 없으면 킹스브리지 수도원은 회생할 수 없을 거예요."
+  },
+  {
+    "key": "K02257",
+    "speaker": "Andrew Sacrist",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "I think we have all understood the reason for your concern, Brother Philip.",
+    "ko": "필립 수사, 당신이 우려하는 바는 우리 모두 이해한 것 같군요."
+  },
+  {
+    "key": "K02258",
+    "speaker": "Andrew Sacrist",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "But before we come to a decision, let us hear other voices of concern.",
+    "ko": "하지만 결정을 내리기 전에 다른 의견도 들어 봅시다."
+  },
+  {
+    "key": "K02259",
+    "speaker": "Cantor",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "I would like to know why you would doubt the wisdom in Prior James' decision.",
+    "ko": "제임스 수도원장 결정의 지혜로움을 왜 의심하시는지 알고 싶군요."
+  },
+  {
+    "key": "K02260",
+    "speaker": "Remigius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Maybe you didn't know him as well as we did, Philip?",
+    "ko": "우리만큼 그분을 잘 알지 못했던 건 아닌가요, 필립?"
+  },
+  {
+    "key": "K02261",
+    "speaker": "Remigius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "What are you trying to achieve with your silence? You waste our time!",
+    "ko": "침묵으로 뭘 어쩌려는 거예요? 우리 시간만 낭비하고 있잖아요!"
+  },
+  {
+    "key": "K02262",
+    "speaker": "Milius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "I say he knew him well.",
+    "ko": "필립은 그분을 잘 알았어요."
+  },
+  {
+    "key": "K02263",
+    "speaker": "Cuthbert",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "James was the one who asked Philip to take care of St-John-in-the-Forest.",
+    "ko": "필립에게 숲속의 성 요한 수도원을 맡아 달라고 부탁한 분이 바로 제임스잖아요."
+  },
+  {
+    "key": "K02264",
+    "speaker": "Choice",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "I can say I knew him well!",
+    "ko": "나는 그분을 잘 알았다고 말할 수 있어요!"
+  },
+  {
+    "key": "K02265",
+    "speaker": "Choice",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "We all here knew him.",
+    "ko": "여기 우리 모두 그분을 알았죠."
+  },
+  {
+    "key": "K02266",
+    "speaker": "Choice",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "So? Did you know him?",
+    "ko": "그래서요? 당신은 그분을 잘 알았나요?"
+  },
+  {
+    "key": "K02267",
+    "speaker": "Philip",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "How wise was Prior James, really?",
+    "ko": "제임스 수도원장이 정말로 얼마나 지혜로우셨나요?"
+  },
+  {
+    "key": "K02268",
+    "speaker": "Remigius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Philip, you are going too far! I will tell the bishop about this!",
+    "ko": "필립, 도가 지나쳐요! 이 일은 주교께 고하겠어요!"
+  },
+  {
+    "key": "K02269",
+    "speaker": "Philip",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "I knew him well! And I know he would agree with me!",
+    "ko": "전 그분을 잘 알았어요! 그리고 그분도 제 뜻에 동의하셨을 거란 걸 알아요!"
+  },
+  {
+    "key": "K02270",
+    "speaker": "Andrew Sacrist",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Brothers be quiet.",
+    "ko": "형제들, 조용히 하세요."
+  },
+  {
+    "key": "K02271",
+    "speaker": "Monk Brother Paul",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Brothers, please.",
+    "ko": "형제들, 제발요."
+  },
+  {
+    "key": "K02272",
+    "speaker": "Cantor",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Well I don't know...",
+    "ko": "글쎄요, 잘 모르겠는데..."
+  },
+  {
+    "key": "K02273",
+    "speaker": "PhilipFan1",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Let Philip speak!",
+    "ko": "필립이 말하게 두세요!"
+  },
+  {
+    "key": "K02274",
+    "speaker": "PhilipFan2",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Oh heavens!",
+    "ko": "세상에!"
+  },
+  {
+    "key": "K02275",
+    "speaker": "Milius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Come on now, let him speak.",
+    "ko": "자, 어서 필립이 말하게 둡시다."
+  },
+  {
+    "key": "K02276",
+    "speaker": "Cuthbert",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Let's hear what he has to say.",
+    "ko": "무슨 말을 하려는지 들어 봅시다."
+  },
+  {
+    "key": "K02277",
+    "speaker": "Remigius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Unbelievable!",
+    "ko": "말도 안 돼!"
+  },
+  {
+    "key": "K02278",
+    "speaker": "ShovelMonk",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "I can't hear a bloody word!",
+    "ko": "빌어먹을, 한 마디도 안 들리네!"
+  },
+  {
+    "key": "K02279",
+    "speaker": "Andrew Sacrist",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Hear him out, brothers. I was stubborn as well, but he made me see it.",
+    "ko": "끝까지 들어 보세요, 형제들. 나도 고집을 부렸지만, 필립이 나를 깨우쳐 주었어요."
+  },
+  {
+    "key": "K02280",
+    "speaker": "Milius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Well that's not an easy thing to do.",
+    "ko": "그거 참 쉽지 않은 일인데 말이죠."
+  },
+  {
+    "key": "K02281",
+    "speaker": "Cuthbert",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Milius...",
+    "ko": "밀리우스..."
+  },
+  {
+    "key": "K02282",
+    "speaker": "Andrew Sacrist",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "He has a tendency to do that. He lost his temper with me, as well!",
+    "ko": "저 사람 원래 저런 성미예요. 나한테도 화를 냈다니까요!"
+  },
+  {
+    "key": "K02283",
+    "speaker": "Remigius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "And with me. Will you lose your temper again now, Philip?",
+    "ko": "나한테도 그랬죠. 지금 또 화를 낼 건가요, 필립?"
+  },
+  {
+    "key": "K02284",
+    "speaker": "Milius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Well, I'm about to.",
+    "ko": "글쎄요, 제가 곧 화가 날 것 같은데요."
+  },
+  {
+    "key": "K02285",
+    "speaker": "Cuthbert",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Shush, Milius.",
+    "ko": "쉿, 밀리우스."
+  },
+  {
+    "key": "K02286",
+    "speaker": "Philip",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "I owe James much.",
+    "ko": "전 제임스에게 큰 빚을 졌어요."
+  },
+  {
+    "key": "K02287",
+    "speaker": "Philip",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "He was the one who asked me to take care of St-John-in-the-Forest.",
+    "ko": "숲속의 성 요한 수도원을 맡아 달라고 저에게 부탁하신 분이 바로 그분이니까요."
+  },
+  {
+    "key": "K02288",
+    "speaker": "Milius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "One of the most prosperous cells in all of Shiring—if not England!",
+    "ko": "샤이어링 전체—아니, 잉글랜드 전체에서도 손꼽히게 번창한 부속 수도원이잖아요!"
+  },
+  {
+    "key": "K02289",
+    "speaker": "Monk Brother Paul",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "It was a wise decision then!",
+    "ko": "그럼 그건 지혜로운 결정이었네요!"
+  },
+  {
+    "key": "K02290",
+    "speaker": "Remigius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "But his last wish was not?",
+    "ko": "그런데 그분의 마지막 유언은 그렇지 않다는 건가요?"
+  },
+  {
+    "key": "K02291",
+    "speaker": "Remigius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Your silence is offensive! You came to talk, so talk!",
+    "ko": "그 침묵은 모욕적이에요! 말하려고 왔으면 말을 하세요!"
+  },
+  {
+    "key": "K02292",
+    "speaker": "Cuthbert",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Prior James was a troubled man.",
+    "ko": "제임스 수도원장은 괴로워하는 분이었어요."
+  },
+  {
+    "key": "K02293",
+    "speaker": "Milius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Yes. He left the priory in the dead of night.",
+    "ko": "맞아요. 한밤중에 수도원을 떠나셨잖아요."
+  },
+  {
+    "key": "K02294",
+    "speaker": "Choice",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Well, was it?",
+    "ko": "자, 그렇지 않나요?"
+  },
+  {
+    "key": "K02295",
+    "speaker": "Choice",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "What are you waiting for?",
+    "ko": "뭘 기다리고 있어요?"
+  },
+  {
+    "key": "K02296",
+    "speaker": "Choice",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Answer me!",
+    "ko": "대답하세요!"
+  },
+  {
+    "key": "K02297",
+    "speaker": "Philip",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Maybe none of you truly knew Prior James...",
+    "ko": "어쩌면 여기 누구도 제임스 수도원장을 진정으로 알지 못했을지도 몰라요..."
+  },
+  {
+    "key": "K02298",
+    "speaker": "Philip",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "From some of you I have heard that the devil walked by the prior's side.",
+    "ko": "수도원장 곁을 악마가 따라다녔다는 이야기를 몇몇 분께 들었어요."
+  },
+  {
+    "key": "K02299",
+    "speaker": "Philip",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "That James was followed by the accuser.",
+    "ko": "제임스가 사탄에게 쫓기고 있었다고요."
+  },
+  {
+    "key": "K02300",
+    "speaker": "Philip",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Tell me: why? Why did he have to suffer?",
+    "ko": "말씀해 보세요. 왜죠? 왜 그분이 고통받아야 했나요?"
+  },
+  {
+    "key": "K02301",
+    "speaker": "Philip",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Is walking on thin ice wise?",
+    "ko": "얇은 얼음 위를 걷는 게 지혜로운 일인가요?"
+  },
+  {
+    "key": "K02302",
+    "speaker": "Remigius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Who does he think he is?",
+    "ko": "자기가 뭐라도 되는 줄 아나?"
+  },
+  {
+    "key": "K02303",
+    "speaker": "Monk Brother Paul",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "May the Lord forgive him. He knows not what he is saying.",
+    "ko": "주님께서 저이를 용서하시기를. 지금 무슨 말을 하는지도 모르고 있어요."
+  },
+  {
+    "key": "K02304",
+    "speaker": "Cuthbert",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "No!",
+    "ko": "아니요!"
+  },
+  {
+    "key": "K02305",
+    "speaker": "Cuthbert",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "I have taken offence to Philip's words myself today.",
+    "ko": "저도 오늘 필립의 말에 기분이 상한 적이 있어요."
+  },
+  {
+    "key": "K02306",
+    "speaker": "Cuthbert",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Sometimes Brother Philip ought to temper his words.",
+    "ko": "필립 수사가 때로는 말을 좀 가려야 할 때도 있죠."
+  },
+  {
+    "key": "K02307",
+    "speaker": "Cuthbert",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "But there is always truth in them!",
+    "ko": "하지만 그 말에는 늘 진실이 담겨 있어요!"
+  },
+  {
+    "key": "K02308",
+    "speaker": "Cuthbert",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Philip was very hesitant to talk about the state of this priory with me.",
+    "ko": "필립은 저와 이 수도원의 형편에 대해 이야기하는 것도 아주 망설였어요."
+  },
+  {
+    "key": "K02309",
+    "speaker": "Cuthbert",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Usually he is as careful in his words as he is in his actions.",
+    "ko": "평소에는 행동만큼이나 말도 신중한 사람이에요."
+  },
+  {
+    "key": "K02310",
+    "speaker": "Milius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Yes. Philip asked us a question. Was it wise to walk out onto the ice?",
+    "ko": "그래요. 필립이 우리에게 물었잖아요. 얼음 위로 걸어 나간 게 지혜로운 일이었냐고요."
+  },
+  {
+    "key": "K02311",
+    "speaker": "Cantor",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "God was testing Prior James!",
+    "ko": "하느님께서 제임스 수도원장을 시험하신 거예요!"
+  },
+  {
+    "key": "K02312",
+    "speaker": "Remigius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "I say the devil chased him! Do you doubt that?",
+    "ko": "악마가 그분을 쫓았다고 했잖아요! 그걸 의심하는 건가요?"
+  },
+  {
+    "key": "K02313",
+    "speaker": "Remigius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Don't speak for him! He hasn't answered any of my questions!",
+    "ko": "필립을 대신해 말하지 마세요! 내 질문에는 하나도 대답하지 않았잖아요!"
+  },
+  {
+    "key": "K02314",
+    "speaker": "Remigius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Philip, you've been holding your tongue.",
+    "ko": "필립, 계속 입을 다물고 있군요."
+  },
+  {
+    "key": "K02315",
+    "speaker": "Remigius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Maybe you think you have already convinced everyone here.",
+    "ko": "여기 있는 사람들을 이미 다 설득했다고 생각하는 모양이죠."
+  },
+  {
+    "key": "K02316",
+    "speaker": "Choice",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Do you doubt that, Philip?",
+    "ko": "그걸 의심하나요, 필립?"
+  },
+  {
+    "key": "K02317",
+    "speaker": "Choice",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Surely you must have an answer.",
+    "ko": "분명 대답할 말이 있겠죠."
+  },
+  {
+    "key": "K02318",
+    "speaker": "Choice",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "I know, because Prior James confided in me!",
+    "ko": "난 알아요, 제임스 수도원장이 내게 털어놓았으니까요!"
+  },
+  {
+    "key": "K02319",
+    "speaker": "Philip",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "If the Lord tested James, then he is testing all of us!",
+    "ko": "주님께서 제임스를 시험하셨다면, 지금 우리 모두도 시험하고 계신 거예요!"
+  },
+  {
+    "key": "K02320",
+    "speaker": "Philip",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "I trust the Lord. So did James.",
+    "ko": "전 주님을 믿어요. 제임스도 그랬고요."
+  },
+  {
+    "key": "K02321",
+    "speaker": "Philip",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "And so should all of you.",
+    "ko": "여러분 모두도 그러셔야 해요."
+  },
+  {
+    "key": "K02322",
+    "speaker": "Philip",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "He was misguided when he walked onto the ice that night...",
+    "ko": "그분은 그날 밤 얼음 위로 걸어 나갔을 때 잘못된 길로 이끌리셨어요..."
+  },
+  {
+    "key": "K02323",
+    "speaker": "Philip",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "As he was misguided in his last wish.",
+    "ko": "마지막 유언을 남기셨을 때도 마찬가지였고요."
+  },
+  {
+    "key": "K02324",
+    "speaker": "Philip",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Whatever or whoever misguided him.",
+    "ko": "무엇이든, 혹은 누구든 그분을 그릇된 길로 이끈 것이죠."
+  },
+  {
+    "key": "K02325",
+    "speaker": "PhilipFan2",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Maybe it wasn't the devil. We've never seen him!",
+    "ko": "어쩌면 악마가 아니었을지도 몰라요. 우린 본 적이 없잖아요!"
+  },
+  {
+    "key": "K02326",
+    "speaker": "Philip",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Then the devil had a hand in his last wish as well!",
+    "ko": "그렇다면 그분의 마지막 유언에도 악마의 손길이 닿아 있었을 거예요!"
+  },
+  {
+    "key": "K02327",
+    "speaker": "Andrew Sacrist",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "I think this is going too far.",
+    "ko": "이건 도가 지나친 것 같군요."
+  },
+  {
+    "key": "K02328",
+    "speaker": "Monk Brother Paul",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "It's all my fault...",
+    "ko": "다 제 잘못이에요..."
+  },
+  {
+    "key": "K02329",
+    "speaker": "Cantor",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Well I'm not so sure...",
+    "ko": "글쎄요, 그건 잘 모르겠네요..."
+  },
+  {
+    "key": "K02330",
+    "speaker": "PhilipFan1",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Not the devil...",
+    "ko": "악마라니, 설마요..."
+  },
+  {
+    "key": "K02331",
+    "speaker": "PhilipFan2",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "The devil?",
+    "ko": "악마라고요?"
+  },
+  {
+    "key": "K02332",
+    "speaker": "Cuthbert",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Oh surely not!",
+    "ko": "설마 그럴 리가요!"
+  },
+  {
+    "key": "K02333",
+    "speaker": "Remigius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "He most certainly did not!",
+    "ko": "절대 그럴 리 없어요!"
+  },
+  {
+    "key": "K02334",
+    "speaker": "ShovelMonk",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "(mumbling)",
+    "ko": "(중얼거린다)"
+  },
+  {
+    "key": "K02335",
+    "speaker": "Philip",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "If the devil has come to Kingsbridge, we must cast him out!",
+    "ko": "악마가 킹스브리지에 들어왔다면, 우리가 몰아내야 해요!"
+  },
+  {
+    "key": "K02336",
+    "speaker": "Philip",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "He has come in the ways of neglect and self-righteousness.",
+    "ko": "악마는 태만과 독선의 모습으로 찾아왔어요."
+  },
+  {
+    "key": "K02337",
+    "speaker": "Philip",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Let us look into the books and ledgers.",
+    "ko": "서적과 회계 장부를 들여다봅시다."
+  },
+  {
+    "key": "K02338",
+    "speaker": "Philip",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Let us look into the problems that have ailed Kingsbridge for much too long.",
+    "ko": "오랜 세월 킹스브리지를 병들게 한 문제들을 직시합시다."
+  },
+  {
+    "key": "K02339",
+    "speaker": "Andrew Sacrist",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "I can't disagree with that.",
+    "ko": "그 말에는 반대할 수 없군요."
+  },
+  {
+    "key": "K02340",
+    "speaker": "Monk Brother Paul",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Well, I suppose...",
+    "ko": "음, 그렇긴 하겠네요..."
+  },
+  {
+    "key": "K02341",
+    "speaker": "Cantor",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "How dare he suggest that!",
+    "ko": "감히 그런 소리를 하다니!"
+  },
+  {
+    "key": "K02342",
+    "speaker": "PhilipFan1",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "I agree!",
+    "ko": "동의해요!"
+  },
+  {
+    "key": "K02343",
+    "speaker": "Milius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Philip is right.",
+    "ko": "필립 말이 맞아요."
+  },
+  {
+    "key": "K02344",
+    "speaker": "Cuthbert",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Hear hear!",
+    "ko": "옳소!"
+  },
+  {
+    "key": "K02345",
+    "speaker": "Remigius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "We don't need your meddling.",
+    "ko": "당신이 참견할 필요 없어요."
+  },
+  {
+    "key": "K02346",
+    "speaker": "ShovelMonk",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "(murmuring)",
+    "ko": "(중얼거린다)"
+  },
+  {
+    "key": "K02347",
+    "speaker": "PhilipFan2",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Yes! We must be more pious.",
+    "ko": "맞아요! 더 경건해져야 해요."
+  },
+  {
+    "key": "K02348",
+    "speaker": "PhilipFan1",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Only then will God keep the devil from harming us!",
+    "ko": "그래야만 하느님께서 악마가 우리를 해치지 못하게 막아 주실 거예요!"
+  },
+  {
+    "key": "K02349",
+    "speaker": "Andrew Sacrist",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "The novices would be better advised not to speak up!",
+    "ko": "수련 수사들은 함부로 입을 열지 않는 게 좋을 거예요!"
+  },
+  {
+    "key": "K02350",
+    "speaker": "PhilipFan2",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "He is right! We should not make room for the devil.",
+    "ko": "필립 말이 맞아요! 악마에게 틈을 주어선 안 돼요."
+  },
+  {
+    "key": "K02351",
+    "speaker": "PhilipFan1",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Neither here nor in our hearts.",
+    "ko": "이곳에도, 우리 마음속에도요."
+  },
+  {
+    "key": "K02352",
+    "speaker": "Monk Brother Paul",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Philip is a good man. He was the only one to say I should have a fire!",
+    "ko": "필립은 좋은 분이에요. 제게 불을 피워야 한다고 말해 준 유일한 분이거든요!"
+  },
+  {
+    "key": "K02353",
+    "speaker": "Remigius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "But did he do anything besides talk??",
+    "ko": "하지만 말만 했지 뭘 해 주기라도 했나요??"
+  },
+  {
+    "key": "K02354",
+    "speaker": "Monk Brother Paul",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Yes! He brought me a hot stone!",
+    "ko": "네! 뜨거운 돌을 가져다주셨어요!"
+  },
+  {
+    "key": "K02355",
+    "speaker": "Milius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "That's our Philip.",
+    "ko": "역시 우리 필립이에요."
+  },
+  {
+    "key": "K02356",
+    "speaker": "Cantor",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "So, he did nothing to sooth your pain. He had only warm words.",
+    "ko": "그러니까 고통을 덜어 줄 일은 아무것도 안 하고 따뜻한 말만 건넸다는 거군요."
+  },
+  {
+    "key": "K02357",
+    "speaker": "Remigius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Very well, Philip!",
+    "ko": "좋아요, 필립!"
+  },
+  {
+    "key": "K02358",
+    "speaker": "Remigius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "But why don't you tell us the real reason you have come before us?",
+    "ko": "그렇다면 우리 앞에 나선 진짜 이유를 말해 보시죠?"
+  },
+  {
+    "key": "K02359",
+    "speaker": "Francis",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Let me answer.",
+    "ko": "제가 대답하죠."
+  },
+  {
+    "key": "K02360",
+    "speaker": "Remigius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "No! Why is he not answering any of my questions?!",
+    "ko": "안 돼요! 저 사람은 왜 내 질문에 하나도 대답하지 않는 거죠?!"
+  },
+  {
+    "key": "K02361",
+    "speaker": "Remigius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Tell him! All of you! Tell him to answer me!",
+    "ko": "말하세요! 여러분 모두! 저 사람더러 내게 대답하라고 하세요!"
+  },
+  {
+    "key": "K02362",
+    "speaker": "Milius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Calm down, Remigius! Philip has said what he had to say.",
+    "ko": "진정해요, 레미기우스! 필립은 할 말을 다 했어요."
+  },
+  {
+    "key": "K02363",
+    "speaker": "Remigius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Why is no one listening to me?",
+    "ko": "왜 아무도 내 말을 듣지 않는 거죠?"
+  },
+  {
+    "key": "K02364",
+    "speaker": "Choice",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "You not only came to save these books.",
+    "ko": "당신은 그저 이 책들을 구하려고 온 게 아니잖아요."
+  },
+  {
+    "key": "K02365",
+    "speaker": "Choice",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "You have another motivation, do you not?",
+    "ko": "다른 속셈이 있는 거죠, 안 그래요?"
+  },
+  {
+    "key": "K02366",
+    "speaker": "Choice",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "We deserve the truth! What are your true intentions??",
+    "ko": "우리는 진실을 알 권리가 있어요! 당신의 진짜 의도가 뭐예요??"
+  },
+  {
+    "key": "K02367",
+    "speaker": "Philip",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "My brother is...",
+    "ko": "제 동생은..."
+  },
+  {
+    "key": "K02368",
+    "speaker": "Francis",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Yes, I reminded my brother that Kingsbridge can use help!",
+    "ko": "네, 킹스브리지에 도움이 필요하다고 형에게 말해 준 건 저예요!"
+  },
+  {
+    "key": "K02369",
+    "speaker": "Francis",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Look around you. This priory is in a sorry state.",
+    "ko": "주위를 둘러보세요. 이 수도원은 참담한 상태예요."
+  },
+  {
+    "key": "K02370",
+    "speaker": "Francis",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Please vote to save the prior's documents from the fire.",
+    "ko": "제발 수도원장의 문서들을 불길에서 구하는 데 투표해 주세요."
+  },
+  {
+    "key": "K02371",
+    "speaker": "Francis",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "It's the only way to help this priory.",
+    "ko": "이 수도원을 도울 유일한 길이에요."
+  },
+  {
+    "key": "K02372",
+    "speaker": "Andrew Sacrist",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "I say we leave the decision not up to a vote, but to Remigius!",
+    "ko": "투표에 부칠 게 아니라 레미기우스에게 결정을 맡기자고 제안해요!"
+  },
+  {
+    "key": "K02373",
+    "speaker": "Milius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "That is against the rules!",
+    "ko": "그건 규율 위반이에요!"
+  },
+  {
+    "key": "K02374",
+    "speaker": "Andrew Sacrist",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Is it? He will be our new prior, in a few days!",
+    "ko": "그런가요? 며칠 뒤면 우리 새 수도원장이 될 사람인데요!"
+  },
+  {
+    "key": "K02375",
+    "speaker": "Andrew Sacrist",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Cuthbert declined, do you not remember?",
+    "ko": "커스버트가 사양했잖아요, 기억 안 나요?"
+  },
+  {
+    "key": "K02376",
+    "speaker": "Milius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "I remember well. And I say, no one in Kingsbridge is better suited for prior than Remigius.",
+    "ko": "잘 기억해요. 그리고 킹스브리지 안에서는 레미기우스보다 수도원장에 적합한 이가 없다는 데 동의해요."
+  },
+  {
+    "key": "K02377",
+    "speaker": "Andrew Sacrist",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Well that's what I said.",
+    "ko": "거 봐요, 제 말이 그 말이에요."
+  },
+  {
+    "key": "K02378",
+    "speaker": "Monk Brother Paul",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "That's true...",
+    "ko": "그건 그렇죠..."
+  },
+  {
+    "key": "K02379",
+    "speaker": "Cantor",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Hear hear.",
+    "ko": "옳은 말이에요."
+  },
+  {
+    "key": "K02380",
+    "speaker": "PhilipFan1",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Surely not!",
+    "ko": "그럴 리가요!"
+  },
+  {
+    "key": "K02381",
+    "speaker": "PhilipFan2",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "I wonder why Cuthbert declined.",
+    "ko": "커스버트는 왜 사양했을까요."
+  },
+  {
+    "key": "K02382",
+    "speaker": "Milius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "(cough)",
+    "ko": "(기침을 한다)"
+  },
+  {
+    "key": "K02383",
+    "speaker": "Cuthbert",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Unfortunately not.",
+    "ko": "유감스럽게도 없죠."
+  },
+  {
+    "key": "K02384",
+    "speaker": "Remigius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Well, thank you brother",
+    "ko": "거 고맙군요, 형제."
+  },
+  {
+    "key": "K02385",
+    "speaker": "Milius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "That said...there is someone not from our priory. Someone better suited.",
+    "ko": "하지만... 우리 수도원 바깥에는 있어요. 더 적합한 사람이 말이죠."
+  },
+  {
+    "key": "K02386",
+    "speaker": "Remigius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "I knew it—that's why you're here!",
+    "ko": "그럴 줄 알았어요—그래서 여기 온 거군요!"
+  },
+  {
+    "key": "K02387",
+    "speaker": "Philip",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "No, I...",
+    "ko": "아니요, 저는..."
+  },
+  {
+    "key": "K02388",
+    "speaker": "Philip",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "I am here only to help this priory!",
+    "ko": "전 오직 이 수도원을 도우려고 왔을 뿐이에요!"
+  },
+  {
+    "key": "K02389",
+    "speaker": "Remigius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "This priory—of course.",
+    "ko": "이 수도원을—물론이겠죠."
+  },
+  {
+    "key": "K02390",
+    "speaker": "Remigius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "I say it is not a coincidence that he should make his voice heard now.",
+    "ko": "필립이 하필 지금 목소리를 높이는 건 우연이 아니라고 봐요."
+  },
+  {
+    "key": "K02391",
+    "speaker": "Remigius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Shortly after James' passing. And before the elections.",
+    "ko": "제임스가 세상을 떠난 직후, 그것도 선거를 앞두고 말이죠."
+  },
+  {
+    "key": "K02392",
+    "speaker": "Milius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "What are you saying, Brother Remigius?",
+    "ko": "무슨 말씀을 하시려는 거죠, 레미기우스 수사?"
+  },
+  {
+    "key": "K02393",
+    "speaker": "Remigius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "This is not about James. It is about him. He wants to be prior!",
+    "ko": "제임스 때문이 아니에요. 자기 때문이죠. 수도원장이 되고 싶은 거예요!"
+  },
+  {
+    "key": "K02394",
+    "speaker": "Philip",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "No. I came here to talk to James.",
+    "ko": "아니요. 전 제임스와 이야기하러 왔을 뿐이에요."
+  },
+  {
+    "key": "K02395",
+    "speaker": "Milius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "I think that is a wonderful idea.",
+    "ko": "그거 정말 멋진 생각인데요."
+  },
+  {
+    "key": "K02396",
+    "speaker": "Milius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "I nominate Philip of Gwynedd to be the new prior of Kingsbridge!",
+    "ko": "귀네드의 필립을 킹스브리지의 새 수도원장 후보로 추천해요!"
+  },
+  {
+    "key": "K02397",
+    "speaker": "Monk Brother Paul",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "What about Remigius?",
+    "ko": "레미기우스는 어떡하고요?"
+  },
+  {
+    "key": "K02398",
+    "speaker": "Cantor",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "That's surprising.",
+    "ko": "뜻밖이군요."
+  },
+  {
+    "key": "K02399",
+    "speaker": "PhilipFan1",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Great idea!",
+    "ko": "훌륭한 생각이에요!"
+  },
+  {
+    "key": "K02400",
+    "speaker": "Tom",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Prior Philip!",
+    "ko": "필립 수도원장!"
+  },
+  {
+    "key": "K02401",
+    "speaker": "Milius",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "What do you say, Philip?",
+    "ko": "어떻게 생각해요, 필립?"
+  },
+  {
+    "key": "K02402",
+    "speaker": "Cuthbert",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Excellent choice!",
+    "ko": "더할 나위 없는 선택이에요!"
+  },
+  {
+    "key": "K02403",
+    "speaker": "Jack",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "What?!",
+    "ko": "뭐라고?!"
+  },
+  {
+    "key": "K02404",
+    "speaker": "Francis",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Well yes, obviously my choice.",
+    "ko": "당연히 저도 찬성이에요."
+  },
+  {
+    "key": "K02405",
+    "speaker": "Andrew Sacrist",
+    "scene": "B101_D10_ChapterMeeting",
+    "en": "Brother Philip. Do you accept the nomination?",
+    "ko": "필립 수사. 후보 추천을 수락하시겠어요?"
+  },
+  {
+    "key": "K02406",
+    "speaker": "Choice",
+    "scene": "B101_D11",
+    "en": "”Why me?!”",
+    "ko": "“왜 나야?!”"
+  },
+  {
+    "key": "K02407",
+    "speaker": "Choice",
+    "scene": "B101_D11",
+    "en": "”The bishop of Kingsbridge?”",
+    "ko": "“킹스브리지 주교에게?”"
+  },
+  {
+    "key": "K02408",
+    "speaker": "Choice",
+    "scene": "B101_D11",
+    "en": "(Ask about Francis' motives)",
+    "ko": "(프랜시스의 의도 묻기)"
+  },
+  {
+    "key": "K02409",
+    "speaker": "Choice",
+    "scene": "B101_D11",
+    "en": "(Francis is committing treason!)",
+    "ko": "(프랜시스가 반역을 저지르고 있다!)"
+  },
+  {
+    "key": "K02410",
+    "speaker": "Choice",
+    "scene": "B101_D11",
+    "en": "(Refuse to go to the bishop!)",
+    "ko": "(주교에게 가길 거절하기!)"
+  },
+  {
+    "key": "K02411",
+    "speaker": "Choice",
+    "scene": "B101_D11",
+    "en": "(Agree to Francis' plan)",
+    "ko": "(프랜시스의 계획에 동의하기)"
+  },
+  {
+    "key": "K02412",
+    "speaker": "Francis",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "This is it.",
+    "ko": "바로 이거야."
+  },
+  {
+    "key": "K02413",
+    "speaker": "Francis",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "You found it.",
+    "ko": "찾아냈구나."
+  },
+  {
+    "key": "K02414",
+    "speaker": "Philip",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "The earl of Shiring is about to start a war?",
+    "ko": "샤이어링 백작이 전쟁을 일으키려 한다고?"
+  },
+  {
+    "key": "K02415",
+    "speaker": "Francis",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "Yes. He has made contact with my own master, Earl Robert of Gloucester.",
+    "ko": "그래. 내 주군인 글로스터의 로버트 백작과 손을 잡았어."
+  },
+  {
+    "key": "K02416",
+    "speaker": "Philip",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "Who is this King Stephen that has taken the throne?",
+    "ko": "왕좌에 올랐다는 이 스티븐 왕은 누구야?"
+  },
+  {
+    "key": "K02417",
+    "speaker": "Francis",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "A nephew of King Henry.",
+    "ko": "헨리 왕의 조카야."
+  },
+  {
+    "key": "K02418",
+    "speaker": "Francis",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "Do you ever think of the day our parents died?",
+    "ko": "부모님이 돌아가신 날을 떠올려 본 적 있어?"
+  },
+  {
+    "key": "K02419",
+    "speaker": "Philip",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "Francis. You know I don't like to talk of that.",
+    "ko": "프랜시스. 난 그 얘긴 하고 싶지 않다는 거 알잖아."
+  },
+  {
+    "key": "K02420",
+    "speaker": "Francis",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "I know. It's just that I think of them all the time. And I've always blamed King Henry.",
+    "ko": "알아. 그저 난 늘 부모님 생각을 해. 그리고 언제나 헨리 왕을 원망했지."
+  },
+  {
+    "key": "K02421",
+    "speaker": "Francis",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "The church suffered under his rule as much as we did in Wales.",
+    "ko": "우리가 웨일스에서 겪은 것만큼이나 교회도 그자의 통치 아래 고통받았어."
+  },
+  {
+    "key": "K02422",
+    "speaker": "Francis",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "Philip...",
+    "ko": "형..."
+  },
+  {
+    "key": "K02423",
+    "speaker": "Francis",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "You have to show this letter to the bishop of Kingsbridge!",
+    "ko": "이 편지를 킹스브리지 주교에게 보여 줘야 해!"
+  },
+  {
+    "key": "K02424",
+    "speaker": "Francis",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "Philip...please. You have to!",
+    "ko": "형... 제발. 꼭 그래야 해!"
+  },
+  {
+    "key": "K02425",
+    "speaker": "Phillip",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "The bishop of Kingsbridge? Why?",
+    "ko": "킹스브리지 주교에게? 왜?"
+  },
+  {
+    "key": "K02426",
+    "speaker": "Philip",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "Why me?!",
+    "ko": "왜 나야?!"
+  },
+  {
+    "key": "K02427",
+    "speaker": "Francis",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "Because you have to. There is no other way.",
+    "ko": "형이 해야 하니까. 다른 방법이 없어."
+  },
+  {
+    "key": "K02428",
+    "speaker": "Francis",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "Our late King Henry was opposed to Rome's influence in England.",
+    "ko": "선왕 헨리 왕은 잉글랜드에서 로마의 영향력을 배척했어."
+  },
+  {
+    "key": "K02429",
+    "speaker": "Francis",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "King Stephen, on the other hand, swore to preserve the rights and privileges of the Church. And we can help him! If you tell the bishop to protect Stephen.",
+    "ko": "반면 스티븐 왕은 교회의 권리와 특권을 지키겠다고 맹세했지. 우리가 그를 도울 수 있어! 형이 주교에게 스티븐을 지키라고 전하면 말이야."
+  },
+  {
+    "key": "K02430",
+    "speaker": "Francis",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "Philip... If you tell the bishop, then maybe he can stop the earl of Shiring!",
+    "ko": "형... 형이 주교에게 알리면, 어쩌면 샤이어링 백작을 막을 수 있을지도 몰라!"
+  },
+  {
+    "key": "K02431",
+    "speaker": "Philip",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "You are conspiring against your own lord, Earl Robert!",
+    "ko": "네 주군인 로버트 백작을 배신하고 음모를 꾸미고 있잖아!"
+  },
+  {
+    "key": "K02432",
+    "speaker": "Philip",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "You want the bishop to help the new king? King Stephen?",
+    "ko": "주교가 새 왕을 돕길 바라는 거야? 스티븐 왕을?"
+  },
+  {
+    "key": "K02433",
+    "speaker": "Francis",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "I want a king who supports the church. I want these dark times to end.",
+    "ko": "난 교회를 지지하는 왕을 원해. 이 암울한 시절이 끝나길 바랄 뿐이야."
+  },
+  {
+    "key": "K02434",
+    "speaker": "Francis",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "I want to stop the earl of Shiring from starting a war.",
+    "ko": "샤이어링 백작이 전쟁을 일으키는 걸 막고 싶어."
+  },
+  {
+    "key": "K02435",
+    "speaker": "Francis",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "He could set the whole of England on fire.",
+    "ko": "그자는 잉글랜드 전체를 불바다로 만들 수도 있어."
+  },
+  {
+    "key": "K02436",
+    "speaker": "Francis",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "My lord, the earl of Gloucester, can never know what I was doing here.",
+    "ko": "내 주군 글로스터 백작은 내가 여기서 뭘 했는지 절대 알아선 안 돼."
+  },
+  {
+    "key": "K02437",
+    "speaker": "Francis",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "You must not tell the truth about how or where you got this letter. Don't tell anyone I was involved.",
+    "ko": "이 편지를 어디서 어떻게 얻었는지 진실을 말해선 안 돼. 내가 관여했다는 건 아무에게도 말하지 마."
+  },
+  {
+    "key": "K02438",
+    "speaker": "Philip",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "Do you really think the bishop will help?",
+    "ko": "주교가 정말 도와줄 거라고 생각해?"
+  },
+  {
+    "key": "K02439",
+    "speaker": "Francis",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "Tell him you found the letter by coincidence.",
+    "ko": "편지는 우연히 주웠다고 말해."
+  },
+  {
+    "key": "K02440",
+    "speaker": "Philip",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "And if he does not believe me?",
+    "ko": "내 말을 믿지 않으면 어떡해?"
+  },
+  {
+    "key": "K02441",
+    "speaker": "Francis",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "He will believe you.",
+    "ko": "믿을 거야."
+  },
+  {
+    "key": "K02442",
+    "speaker": "Francis",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "The question is...will he really try to stop the earl of Shiring?",
+    "ko": "문제는... 그가 정말로 샤이어링 백작을 막으려 할지야."
+  },
+  {
+    "key": "K02443",
+    "speaker": "Francis",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "I will ride to St-John's and tell your monks you will stay in Kingsbridge until the election.",
+    "ko": "내가 성 요한 수도원으로 말을 타고 가서, 선거 때까지 형이 킹스브리지에 머문다고 수도사들에게 전해 둘게."
+  },
+  {
+    "key": "K02444",
+    "speaker": "Philip",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "What if the earl of Shiring finds out what I'm doing?",
+    "ko": "내가 하는 일을 샤이어링 백작이 알아차리면 어떡해?"
+  },
+  {
+    "key": "K02445",
+    "speaker": "Philip",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "What if the bishop tells him?",
+    "ko": "주교가 그에게 말해 버리면?"
+  },
+  {
+    "key": "K02446",
+    "speaker": "Francis",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "Philip, calm down. He is your bishop.",
+    "ko": "형, 진정해. 그래도 주교님이잖아."
+  },
+  {
+    "key": "K02447",
+    "speaker": "Philip",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "I'm a simple monk. Who am I to talk to a bishop?",
+    "ko": "난 일개 수도사일 뿐이야. 내가 무슨 자격으로 주교와 말을 섞겠어?"
+  },
+  {
+    "key": "K02448",
+    "speaker": "Philip",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "I have already lied for you. I will not do it again!",
+    "ko": "이미 널 위해 거짓말을 했어. 두 번은 안 할 거야!"
+  },
+  {
+    "key": "K02449",
+    "speaker": "Francis",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "Lied? You almost told the whole chapter about the letter!",
+    "ko": "거짓말? 수도사 총회 전체에 편지 얘기를 다 꺼낼 뻔했잖아!"
+  },
+  {
+    "key": "K02450",
+    "speaker": "Francis",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "Lied? You simply said you were here to help this priory.",
+    "ko": "거짓말? 형은 그저 이 수도원을 도우려고 왔다고 말했을 뿐이잖아."
+  },
+  {
+    "key": "K02451",
+    "speaker": "Francis",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "Lied? You didn't say a word, even when Remigius insisted.",
+    "ko": "거짓말? 레미기우스가 다그칠 때도 형은 한 마디도 안 했잖아."
+  },
+  {
+    "key": "K02452",
+    "speaker": "Philip",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "I lied. I told everyone I just wanted to save Prior James' documents.",
+    "ko": "거짓말했어. 모두에게 그저 제임스 수도원장의 문서를 지키고 싶었을 뿐이라고 말했잖아."
+  },
+  {
+    "key": "K02453",
+    "speaker": "Francis",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "Not mentioning the letter was an act of diplomacy.",
+    "ko": "편지를 언급하지 않은 건 외교적인 처사였어."
+  },
+  {
+    "key": "K02454",
+    "speaker": "Philip",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "I'm not like you. I'm not a diplomat.",
+    "ko": "난 너랑 달라. 외교관이 아니라고."
+  },
+  {
+    "key": "K02455",
+    "speaker": "Philip",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "I cannot and will not do this.",
+    "ko": "할 수도 없고 하지도 않을 거야."
+  },
+  {
+    "key": "K02456",
+    "speaker": "Francis",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "I understand.",
+    "ko": "이해해."
+  },
+  {
+    "key": "K02457",
+    "speaker": "Francis",
+    "scene": "B101_D11_FrancisFinale",
+    "en": "And then ... I must find a way to get this letter into the hands of the bishop!",
+    "ko": "그렇다면... 내가 이 편지를 주교의 손에 넘길 방법을 찾아야겠어!"
+  },
+  {
+    "key": "K02458",
+    "speaker": "Decision",
+    "scene": "B101_Decisions",
+    "en": "You helped Francis to uncover a conspiracy against the king!",
+    "ko": "프랜시스를 도와 왕을 노린 음모를 밝혀냈다!"
+  },
+  {
+    "key": "K02459",
+    "speaker": "Decision",
+    "scene": "B101_Decisions",
+    "en": "You were nominated to become prior of Kingsbridge!",
+    "ko": "킹스브리지 수도원장 후보로 추천되었다!"
+  },
+  {
+    "key": "K02460",
+    "speaker": "Decision",
+    "scene": "B101_Decisions",
+    "en": "You agreed to meet the bishop.",
+    "ko": "주교를 만나기로 동의했다."
+  },
+  {
+    "key": "K02461",
+    "speaker": "Decision",
+    "scene": "B101_Decisions",
+    "en": "You did not agree to meet the bishop. Your brother is on his own.",
+    "ko": "주교를 만나기로 동의하지 않았다. 동생은 혼자서 해결해야 한다."
+  },
+  {
+    "key": "K02462",
+    "speaker": "Decision",
+    "scene": "B101_Decisions",
+    "en": "You reported Brother Marcus, the thief.",
+    "ko": "도둑질한 마커스 수사를 보고했다."
+  },
+  {
+    "key": "K02463",
+    "speaker": "Decision",
+    "scene": "B101_Decisions",
+    "en": "You did not report Brother Marcus, the thief.",
+    "ko": "도둑질한 마커스 수사를 보고하지 않았다."
+  },
+  {
+    "key": "K02464",
+    "speaker": "Decision",
+    "scene": "B101_Decisions",
+    "en": "You gave Brother Paul a hot stone and soothed his pain.",
+    "ko": "폴 수사에게 뜨거운 돌을 주어 고통을 덜어 주었다."
+  },
+  {
+    "key": "K02465",
+    "speaker": "Decision",
+    "scene": "B101_Decisions",
+    "en": "You knew about Brother Paul's ailment but did nothing to soothe his pain.",
+    "ko": "폴 수사의 병환을 알고도 고통을 덜어 줄 일을 아무것도 하지 않았다."
+  },
+  {
+    "key": "K02466",
+    "speaker": "Decision",
+    "scene": "B101_Decisions",
+    "en": "Remigius lost his temper during the chapter meeting. He respects you.",
+    "ko": "레미기우스가 수도사 총회에서 평정심을 잃었다. 그는 당신을 존중한다."
+  },
+  {
+    "key": "K02467",
+    "speaker": "Decision",
+    "scene": "B101_Decisions",
+    "en": "You found a message in the mill.",
+    "ko": "방앗간에서 남긴 글을 발견했다."
+  },
+  {
+    "key": "K02468",
+    "speaker": "Decision",
+    "scene": "B101_Decisions",
+    "en": "You found beech nuts for Milius' garden.",
+    "ko": "밀리우스의 정원에 심을 너도밤나무 열매를 찾았다."
+  },
+  {
+    "key": "K02469",
+    "speaker": "Decision",
+    "scene": "B101_Decisions",
+    "en": "Remigius still holds you in contempt.",
+    "ko": "레미기우스는 여전히 당신을 경멸한다."
+  },
+  {
+    "key": "K02470",
+    "speaker": "",
+    "scene": "B101_findletter",
+    "en": "Find the letter.",
+    "ko": "편지 찾기"
+  },
+  {
+    "key": "K02471",
+    "speaker": "",
+    "scene": "B101_findmissingknight",
+    "en": "Find out about the missing knight.",
+    "ko": "사라진 기사의 행방 알아내기"
+  },
+  {
+    "key": "K02472",
+    "speaker": "",
+    "scene": "B101_findpriorjames",
+    "en": "Find Prior James.",
+    "ko": "제임스 수도원장 찾기"
+  },
+  {
+    "key": "K02473",
+    "speaker": "",
+    "scene": "B101_findwayintocathedral",
+    "en": "Find a way into the cathedral.",
+    "ko": "대성당으로 들어갈 방법 찾기"
+  },
+  {
+    "key": "K02474",
+    "speaker": "Item",
+    "scene": "B101_i001_doc_letterEarlBartholomew",
+    "en": "Letter dated December 18th, 1135<br/><br/>Robert of Gloucester –<br/>Name the day and we will be ready to shed blood in the name of Empress Maud. I and my bondsmen will ride against Stephen of Blois. We do not start the war, but we shall unleash it! Stephen himself started it, the day he betrayed King Henry's daughter and took her throne. He and those who swore loyalty to him.<br/> <br/>Bartholomew – Earl of Shiring<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> ",
+    "ko": "1135년 12월 18일 자 서신<br/><br/>글로스터의 로버트에게 –<br/>날짜만 정해 주시오. 그러면 우리는 모드 황후의 이름으로 피를 흘릴 준비가 되어 있소. 나와 내 가신들은 블루아의 스티븐에 맞서 출정할 것이오. 우리가 전쟁을 시작하는 것이 아니라, 묶여 있던 전쟁을 풀어놓을 뿐이오! 전쟁을 시작한 것은 헨리 왕의 딸을 배신하고 왕좌를 찬탈한 날의 스티븐 자신이오. 그자와 그에게 충성을 맹세한 자들 모두 마찬가지요.<br/> <br/>바살러뮤 – 샤이어링 백작<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> "
+  },
+  {
+    "key": "K02475",
+    "speaker": "Item",
+    "scene": "B101_i002_doc_messageThomas",
+    "en": "Words carved into wood in the old mill, found in January 1136<br/><br/>Brothers. I have to leave.<br/>I have not found God to be here with you.<br/>The cane of Sub-Prior Remigius shall never again hit my back. Never again.<br/>Maybe I shall find God elsewhere.<br/><br/>Thomas – September 1134<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> ",
+    "ko": "1136년 1월, 낡은 방앗간에서 발견된 나무에 새긴 글<br/><br/>형제들이여. 나는 떠나야만 한다.<br/>이곳 당신들 곁에서 하느님을 찾지 못했다.<br/>레미기우스 부수도원장의 회초리가 다시는 내 등을 내리치지 못할 것이다. 결코 다시는.<br/>어쩌면 다른 곳에서 하느님을 찾을지도 모르겠다.<br/><br/>토머스 – 1134년 9월<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> "
+  },
+  {
+    "key": "K02476",
+    "speaker": "Item",
+    "scene": "B101_i003_doc_noteFrancis1",
+    "en": "Francis' notes about the late King Henry, Empress Maud and King Stephen. Part 1, dated 1st of January 1136.<br/><br/>For many years our late King Henry had been without an heir. His only legitimate son—as well as several other relatives—had drowned while crossing the English Channel one night in 1120. Finally his daughter, Maud, gave birth to a boy. It was Henry's last wish that his infant grandson would continue his reign as Henry II once the boy came of age. And until that day his mother, the daughter of the king, would rule in his place.<br/><br/>Despite being the rightful heir to the throne, Empress Maud is viewed unfavourably by most of our Norman overlords. The reason is Maud's marriage to Geoffrey of Anjou. The county of Anjou and the duchy of Normandy have been rivals for a long time. A rivalry that now is about to become a war, taking place right here, in England—for Maud's cousin Stephen of Blois has now crossed the Channel from Normandy and taken the throne by force.<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> ",
+    "ko": "선왕 헨리 왕, 모드 황후, 그리고 스티븐 왕에 관한 프랜시스의 기록. 1부, 1136년 1월 1일.<br/><br/>선왕 헨리 왕은 오랫동안 후계자가 없었다. 유일한 적자가 1120년 어느 밤, 다른 친척 몇 명과 함께 영국 해협을 건너다 익사했기 때문이다. 마침내 딸 모드가 아들을 낳았고, 헨리 왕은 어린 손자가 성인이 되면 헨리 2세로서 왕위를 잇기를 마지막 유언으로 남겼다. 그리고 그날이 올 때까지는 아이의 어머니이자 왕의 딸이 그를 대신해 통치하기로 되어 있었다.<br/><br/>왕좌의 정당한 계승자임에도 모드 황후는 대다수 노르만 영주들에게 호감을 얻지 못하고 있다. 모드가 앙주의 조프루아와 혼인했기 때문이다. 앙주 백작령과 노르망디 공국은 오랜 세월 대립해 왔다. 이제 그 대립이 바로 이곳 잉글랜드에서 전쟁으로 번지려 하고 있다—모드의 사촌인 블루아의 스티븐이 노르망디에서 해협을 건너와 무력으로 왕좌를 차지했기 때문이다.<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> "
+  },
+  {
+    "key": "K02477",
+    "speaker": "Item",
+    "scene": "B101_i004_doc_noteFrancis2",
+    "en": "Francis' notes about the late King Henry, Empress Maud and King Stephen. Part 2, dated 1st of January 1136.<br/><br/>Our new king Stephen is supported by most of our Norman overlords and even by the church. His younger brother Henry is bishop of Winchester and one of the most important priests in all of England. He made Stephen swear an oath to reserve power to the church, which had little influence on political affairs under King Henry. A good day for the church and for us.<br/><br/>The trouble is that my lord Earl Robert of Gloucester is one of the king's bastards. He wants to see his half-sister Maud on the throne, believing she would heavily rely on his guidance and advice during her reign. In the name of Empress Maud he and his allies have formed a rebellion against King Stephen. Not long now and there will be war.<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> ",
+    "ko": "선왕 헨리 왕, 모드 황후, 그리고 스티븐 왕에 관한 프랜시스의 기록. 2부, 1136년 1월 1일.<br/><br/>새 왕 스티븐은 대다수 노르만 영주들은 물론 교회의 지지까지 받고 있다. 그의 동생 헨리는 윈체스터 주교이자 잉글랜드 전역에서 가장 영향력 있는 사제 중 한 명이다. 그는 헨리 왕 치세에는 정치적 영향력이 미미했던 교회에 권력을 보장하겠다는 맹세를 스티븐에게 받아 냈다. 교회와 우리 모두에게 좋은 날이다.<br/><br/>문제는 내 주군인 글로스터의 로버트 백작이 선왕의 사생아 중 한 명이라는 점이다. 그는 이복누이 모드가 왕좌에 오르면 통치 과정에서 자신의 지도와 조언에 크게 의지할 것이라 믿으며 그녀를 왕위에 앉히고 싶어 한다. 그와 동맹 세력은 모드 황후의 이름으로 스티븐 왕에 맞서 반란을 일으켰다. 머지않아 전쟁이 벌어질 것이다.<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> "
+  },
+  {
+    "key": "K02478",
+    "speaker": "Item",
+    "scene": "B101_Items",
+    "en": "The word of God.",
+    "ko": "하느님의 말씀."
+  },
+  {
+    "key": "K02479",
+    "speaker": "Item",
+    "scene": "B101_Items",
+    "en": "Cuthbert's keys unlock most of the doors and gates in this priory.",
+    "ko": "커스버트의 열쇠로 이 수도원의 웬만한 문과 대문은 다 열 수 있어."
+  },
+  {
+    "key": "K02480",
+    "speaker": "Item",
+    "scene": "B101_Items",
+    "en": "Some of the cheese we make at St-John.",
+    "ko": "성 요한 수도원에서 우리가 만든 치즈야."
+  },
+  {
+    "key": "K02481",
+    "speaker": "Item",
+    "scene": "B101_Items",
+    "en": "The cloth still smells a bit of the cheese that was wrapped in it.",
+    "ko": "천에 싸 두었던 치즈 냄새가 아직 조금 남아 있어."
+  },
+  {
+    "key": "K02482",
+    "speaker": "Item",
+    "scene": "B101_Items",
+    "en": "The stone is still hot. Perfect to keep warm on cold winter days.",
+    "ko": "돌이 아직 뜨거워. 추운 겨울날 몸을 녹이기에 딱 좋군."
+  },
+  {
+    "key": "K02483",
+    "speaker": "Item",
+    "scene": "B101_Items",
+    "en": "It's broken. It won't be any help around the kitchen.",
+    "ko": "부러졌군. 주방에서는 더 이상 쓸모가 없겠어."
+  },
+  {
+    "key": "K02484",
+    "speaker": "Item",
+    "scene": "B101_Items",
+    "en": "The earl of Shiring will start a war. This letter proves it.",
+    "ko": "샤이어링 백작이 전쟁을 일으키려 하고 있어. 이 편지가 그 증거야."
+  },
+  {
+    "key": "K02485",
+    "speaker": "Item",
+    "scene": "B101_Items",
+    "en": "Letter",
+    "ko": "편지"
+  },
+  {
+    "key": "K02486",
+    "speaker": "Item",
+    "scene": "B101_Items",
+    "en": "Words carved into wood",
+    "ko": "나무에 새긴 글"
+  },
+  {
+    "key": "K02487",
+    "speaker": "Item",
+    "scene": "B101_Items",
+    "en": "A few beech nuts I found.",
+    "ko": "주운 너도밤나무 열매 몇 알이야."
+  },
+  {
+    "key": "K02488",
+    "speaker": "Item",
+    "scene": "B101_Items",
+    "en": "Francis' notes: \"Rivalry for the throne\" (part 1)",
+    "ko": "프랜시스의 기록: “왕좌를 둘러싼 대립” (1부)"
+  },
+  {
+    "key": "K02489",
+    "speaker": "Item",
+    "scene": "B101_Items",
+    "en": "Francis' notes: \"Rivalry for the throne\" (part 2)",
+    "ko": "프랜시스의 기록: “왕좌를 둘러싼 대립” (2부)"
+  },
+  {
+    "key": "K02490",
+    "speaker": "",
+    "scene": "B101_preventdocumentsburning",
+    "en": "Prevent documents from being burnt.",
+    "ko": "문서 소각 막기"
+  },
+  {
+    "key": "K02491",
+    "speaker": "",
+    "scene": "B101_talktofrancis",
+    "en": "Talk to Francis.",
+    "ko": "프랜시스와 대화하기"
+  }
+]

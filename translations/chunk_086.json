@@ -1,0 +1,1892 @@
+[
+  {
+    "key": "K18370",
+    "speaker": "Jack",
+    "scene": "Common_ATTIC",
+    "en": "Mother wouldn't like that.",
+    "ko": "어머니가 싫어하실 거야."
+  },
+  {
+    "key": "K18371",
+    "speaker": "Jack",
+    "scene": "Common_ATTIC",
+    "en": "No. Mother made me promise to behave.",
+    "ko": "안 돼. 얌전히 있겠다고 어머니랑 약속했어."
+  },
+  {
+    "key": "K18372",
+    "speaker": "Jack",
+    "scene": "Common_ATTIC",
+    "en": "I'm holding onto this.",
+    "ko": "이건 갖고 있을래."
+  },
+  {
+    "key": "K18373",
+    "speaker": "Jack",
+    "scene": "Common_ATTIC",
+    "en": "Too much stone around here. Wouldn't burn well enough.",
+    "ko": "여긴 돌이 너무 많아. 잘 타지 않을 거야."
+  },
+  {
+    "key": "K18374",
+    "speaker": "Jack",
+    "scene": "Common_ATTIC",
+    "en": "Hm, it would only make everything wet.",
+    "ko": "흠, 다 젖기만 할 거야."
+  },
+  {
+    "key": "K18375",
+    "speaker": "Jack",
+    "scene": "Common_ATTIC",
+    "en": "It's not enough!",
+    "ko": "이걸론 부족해!"
+  },
+  {
+    "key": "K18376",
+    "speaker": "Jack",
+    "scene": "Common_ATTIC",
+    "en": "I rather not.",
+    "ko": "그러고 싶지 않아."
+  },
+  {
+    "key": "K18377",
+    "speaker": "Jack",
+    "scene": "Common_ATTIC",
+    "en": "I'd rather not.",
+    "ko": "안 하는 게 낫겠어."
+  },
+  {
+    "key": "K18378",
+    "speaker": "Jack",
+    "scene": "Common_ATTIC",
+    "en": "Tom wouldn't find work here.",
+    "ko": "여기선 톰이 일자리를 못 찾을 거야."
+  },
+  {
+    "key": "K18379",
+    "speaker": "Jack",
+    "scene": "Common_ATTIC",
+    "en": "I need to get out!",
+    "ko": "나가야 해!"
+  },
+  {
+    "key": "K18380",
+    "speaker": "Jack",
+    "scene": "Common_ATTIC",
+    "en": "Mother wouldn't want me to walk that far.",
+    "ko": "어머니는 내가 그렇게 멀리 걸어가는 걸 원치 않으실 거야."
+  },
+  {
+    "key": "K18381",
+    "speaker": "Jack",
+    "scene": "Common_ATTIC",
+    "en": "I don't want to leave!",
+    "ko": "떠나기 싫어!"
+  },
+  {
+    "key": "K18382",
+    "speaker": "Jack",
+    "scene": "Common_ATTIC",
+    "en": "I'd better stay here.",
+    "ko": "여기 있는 게 낫겠어."
+  },
+  {
+    "key": "K18383",
+    "speaker": "Philip",
+    "scene": "Common_CATHEDRAL",
+    "en": "That would be unwise.",
+    "ko": "현명하지 못한 일이야."
+  },
+  {
+    "key": "K18384",
+    "speaker": "Philip",
+    "scene": "Common_CATHEDRAL",
+    "en": "That is unnecessary.",
+    "ko": "그럴 필요 없어."
+  },
+  {
+    "key": "K18385",
+    "speaker": "Philip",
+    "scene": "Common_CATHEDRAL",
+    "en": "That might make things worse.",
+    "ko": "오히려 일을 그르칠지도 몰라."
+  },
+  {
+    "key": "K18386",
+    "speaker": "Philip",
+    "scene": "Common_CATHEDRAL",
+    "en": "That would be a waste.",
+    "ko": "낭비일 뿐이야."
+  },
+  {
+    "key": "K18387",
+    "speaker": "Philip",
+    "scene": "Common_CATHEDRAL",
+    "en": "I think I'll keep them for now.",
+    "ko": "일단은 갖고 있어야겠어."
+  },
+  {
+    "key": "K18388",
+    "speaker": "Philip",
+    "scene": "Common_CATHEDRAL",
+    "en": "I will contemplate this later.",
+    "ko": "이건 나중에 묵상하자."
+  },
+  {
+    "key": "K18389",
+    "speaker": "Philip",
+    "scene": "Common_CATHEDRAL",
+    "en": "It's not the time to consult scripture.",
+    "ko": "지금은 성경을 들여다볼 때가 아니야."
+  },
+  {
+    "key": "K18390",
+    "speaker": "Philip",
+    "scene": "Common_CATHEDRAL",
+    "en": "I should talk to Andrew Sacrist instead. It's the only way.",
+    "ko": "대신 성물 담당 앤드루 수사와 이야기해야겠어. 그 방법뿐이야."
+  },
+  {
+    "key": "K18391",
+    "speaker": "Philip",
+    "scene": "Common_CATHEDRAL",
+    "en": "That way I won't get Andrew to organise a chapter meeting.",
+    "ko": "이래서는 앤드루 수사가 수도사 총회를 열게 할 수 없어."
+  },
+  {
+    "key": "K18392",
+    "speaker": "Philip",
+    "scene": "Common_CATHEDRAL",
+    "en": "That will not get the chapter meeting started faster.",
+    "ko": "이런다고 수도사 총회가 빨리 열리진 않아."
+  },
+  {
+    "key": "K18393",
+    "speaker": "Philip",
+    "scene": "Common_CATHEDRAL",
+    "en": "A waste of time.",
+    "ko": "시간 낭비야."
+  },
+  {
+    "key": "K18394",
+    "speaker": "Philip",
+    "scene": "Common_CATHEDRAL",
+    "en": "Brother Cuthbert would not be pleased, if I gave this away.",
+    "ko": "이걸 남에게 줘 버리면 커스버트 수사가 언짢아할 거야."
+  },
+  {
+    "key": "K18395",
+    "speaker": "Philip",
+    "scene": "Common_CATHEDRAL",
+    "en": "The best place for the cheese would be the kitchen.",
+    "ko": "치즈는 주방에 두는 게 제일 좋겠어."
+  },
+  {
+    "key": "K18396",
+    "speaker": "Philip",
+    "scene": "Common_CATHEDRAL",
+    "en": "The cloth is useless. At least right now.",
+    "ko": "이 천은 쓸모없어. 적어도 지금은."
+  },
+  {
+    "key": "K18397",
+    "speaker": "Philip",
+    "scene": "Common_CATHEDRAL",
+    "en": "No. They said they hid the key in some crack in the church.",
+    "ko": "아니야. 열쇠를 성당 어느 틈새에 숨겼다고 했어."
+  },
+  {
+    "key": "K18398",
+    "speaker": "Philip",
+    "scene": "Common_CATHEDRAL",
+    "en": "I shouldn't get others involved before I have found the keys. Maybe they aren't there after all.",
+    "ko": "열쇠를 찾기 전에는 남을 끌어들이면 안 돼. 결국 거기 없을지도 모르니까."
+  },
+  {
+    "key": "K18399",
+    "speaker": "Philip",
+    "scene": "Common_CATHEDRAL",
+    "en": "I should try to find out about the noises in the crypt, instead.",
+    "ko": "그보다 지하 묘소에서 나는 소리부터 알아봐야겠어."
+  },
+  {
+    "key": "K18400",
+    "speaker": "Philip",
+    "scene": "Common_CATHEDRAL",
+    "en": "I will have to descend into the crypt myself.",
+    "ko": "내가 직접 지하 묘소로 내려가야겠어."
+  },
+  {
+    "key": "K18401",
+    "speaker": "Philip",
+    "scene": "Common_CATHEDRAL",
+    "en": "There are too many stories, too much superstition around Kingsbridge, already.",
+    "ko": "킹스브리지엔 이미 소문도, 미신도 너무 많아."
+  },
+  {
+    "key": "K18402",
+    "speaker": "Philip",
+    "scene": "Common_CATHEDRAL",
+    "en": "Careful.",
+    "ko": "조심해야지."
+  },
+  {
+    "key": "K18403",
+    "speaker": "Philip",
+    "scene": "Common_CATHEDRAL",
+    "en": "It is the only proof against the earl of Shiring that we have.",
+    "ko": "샤이어링 백작에 맞설 우리의 유일한 증거야."
+  },
+  {
+    "key": "K18404",
+    "speaker": "Philip",
+    "scene": "Common_CATHEDRAL",
+    "en": "I have to give this to the bishop. Better keep it clean.",
+    "ko": "주교께 드려야 하니 깨끗하게 간수해야겠어."
+  },
+  {
+    "key": "K18405",
+    "speaker": "Philip",
+    "scene": "Common_CATHEDRAL",
+    "en": "Francis doesn't seem to be here.",
+    "ko": "프랜시스는 여기 없는 것 같아."
+  },
+  {
+    "key": "K18406",
+    "speaker": "Philip",
+    "scene": "Common_CATHEDRAL",
+    "en": "Maybe someone saw him leaving the cloister.",
+    "ko": "누군가 프랜시스가 회랑을 나가는 걸 봤을지도 몰라."
+  },
+  {
+    "key": "K18407",
+    "speaker": "Philip",
+    "scene": "Common_CATHEDRAL",
+    "en": "I should talk to Francis instead.",
+    "ko": "대신 프랜시스와 이야기해야겠어."
+  },
+  {
+    "key": "K18408",
+    "speaker": "Philip",
+    "scene": "Common_CATHEDRAL",
+    "en": "The knight doesn't seem to be around here.",
+    "ko": "그 기사는 이 근처에 없는 것 같아."
+  },
+  {
+    "key": "K18409",
+    "speaker": "Philip",
+    "scene": "Common_CATHEDRAL",
+    "en": "Maybe Milius or Cuthbert know more about the knight.",
+    "ko": "밀리우스나 커스버트가 그 기사에 대해 더 알지도 몰라."
+  },
+  {
+    "key": "K18410",
+    "speaker": "Philip",
+    "scene": "Common_CATHEDRAL",
+    "en": "No. No sign of the messenger.",
+    "ko": "아니야. 전령은 흔적도 없어."
+  },
+  {
+    "key": "K18411",
+    "speaker": "Philip",
+    "scene": "Common_CATHEDRAL",
+    "en": "The letter is not around here... Brother Remigius might know where it is.",
+    "ko": "편지는 여기 없어... 레미기우스 수사가 어디 있는지 알지도 몰라."
+  },
+  {
+    "key": "K18412",
+    "speaker": "Philip",
+    "scene": "Common_CATHEDRAL",
+    "en": "This will not help to get hold of the letter.",
+    "ko": "이걸로는 편지를 손에 넣을 수 없어."
+  },
+  {
+    "key": "K18413",
+    "speaker": "Philip",
+    "scene": "Common_CATHEDRAL",
+    "en": "No need for a hot stone.",
+    "ko": "뜨거운 돌은 필요 없어."
+  },
+  {
+    "key": "K18414",
+    "speaker": "Philip",
+    "scene": "Common_CATHEDRAL",
+    "en": "That would only cool the stone down.",
+    "ko": "그러면 돌이 식기만 할 거야."
+  },
+  {
+    "key": "K18415",
+    "speaker": "Philip",
+    "scene": "Common_CATHEDRAL",
+    "en": "He doesn't seem to be cold.",
+    "ko": "추워 보이지는 않아."
+  },
+  {
+    "key": "K18416",
+    "speaker": "Philip",
+    "scene": "Common_CATHEDRAL",
+    "en": "They do not look as if they're freezing.",
+    "ko": "다들 추위에 떠는 것 같진 않아."
+  },
+  {
+    "key": "K18417",
+    "speaker": "Philip",
+    "scene": "Common_CATHEDRAL",
+    "en": "The keys will not be of much help.",
+    "ko": "열쇠는 별 도움이 안 될 거야."
+  },
+  {
+    "key": "K18418",
+    "speaker": "Philip",
+    "scene": "Common_CATHEDRAL",
+    "en": "Careful. Brother Cuthbert will get in trouble if I lose them.",
+    "ko": "조심해야지. 내가 잃어버리면 커스버트 수사가 곤란해질 거야."
+  },
+  {
+    "key": "K18419",
+    "speaker": "Philip",
+    "scene": "Common_CATHEDRAL",
+    "en": "I am sure this way is meant to remain open.",
+    "ko": "이 길은 분명 열어 두어야 하는 곳이야."
+  },
+  {
+    "key": "K18420",
+    "speaker": "Philip",
+    "scene": "Common_CATHEDRAL",
+    "en": "I am sure the ladle can still be useful. But not here.",
+    "ko": "국자는 분명 아직 쓸모가 있을 거야. 하지만 여기서는 아니야."
+  },
+  {
+    "key": "K18421",
+    "speaker": "Philip",
+    "scene": "Common_CATHEDRAL",
+    "en": "It's broken and useless. At least here.",
+    "ko": "부서져서 쓸모없어. 적어도 여기선."
+  },
+  {
+    "key": "K18422",
+    "speaker": "Item",
+    "scene": "Common_CATHEDRAL",
+    "en": "”The Lord your God is with you wherever you go.”",
+    "ko": "“네가 어디로 가든지 주 너의 하느님이 너와 함께하신다.”"
+  },
+  {
+    "key": "K18423",
+    "speaker": "Philip",
+    "scene": "Common_CATHEDRAL",
+    "en": "”Your word is a lamp to my feet and a light to my path.”",
+    "ko": "“당신의 말씀은 제 발의 등불이요 제 길의 빛입니다.”"
+  },
+  {
+    "key": "K18424",
+    "speaker": "Philip",
+    "scene": "Common_CATHEDRAL",
+    "en": "”In all your ways acknowledge him, and he will make straight your paths.”",
+    "ko": "“무슨 일을 하든 그분을 인정하라. 그러면 그분이 네 길을 곧게 하시리라.”"
+  },
+  {
+    "key": "K18425",
+    "speaker": "Jack",
+    "scene": "Common_CAVE",
+    "en": "No, it might get dirty.",
+    "ko": "아니, 더러워질지도 몰라."
+  },
+  {
+    "key": "K18426",
+    "speaker": "Jack",
+    "scene": "Common_CAVE",
+    "en": "No, I'm keeping it close.",
+    "ko": "아니, 이건 꼭 지니고 있을 거야."
+  },
+  {
+    "key": "K18427",
+    "speaker": "Jack",
+    "scene": "Common_CAVE",
+    "en": "Why should I put it here?",
+    "ko": "이걸 왜 여기 둬?"
+  },
+  {
+    "key": "K18428",
+    "speaker": "Jack",
+    "scene": "Common_CAVE",
+    "en": "No, I won't abandon him.",
+    "ko": "아니, 그를 버리지 않을 거야."
+  },
+  {
+    "key": "K18429",
+    "speaker": "Jack",
+    "scene": "Common_CAVE",
+    "en": "We are fighting side by side now.",
+    "ko": "이제 우린 함께 싸우는 사이야."
+  },
+  {
+    "key": "K18430",
+    "speaker": "Jack",
+    "scene": "Common_CAVE",
+    "en": "He deserves a worthier enemy.",
+    "ko": "그에겐 더 걸맞은 적이 있어야지."
+  },
+  {
+    "key": "K18431",
+    "speaker": "Jack",
+    "scene": "Common_CAVE",
+    "en": "The noise does not come from here.",
+    "ko": "소리는 여기서 나는 게 아니야."
+  },
+  {
+    "key": "K18432",
+    "speaker": "Jack",
+    "scene": "Common_CAVE",
+    "en": "This won't help.",
+    "ko": "이건 도움이 안 돼."
+  },
+  {
+    "key": "K18433",
+    "speaker": "Jack",
+    "scene": "Common_CAVE",
+    "en": "Some regular wood would be better.",
+    "ko": "그냥 평범한 나무가 더 낫겠어."
+  },
+  {
+    "key": "K18434",
+    "speaker": "Jack",
+    "scene": "Common_INDOORS_STONE_LARGE",
+    "en": "They wouldn't know.",
+    "ko": "그 사람들은 모를 거야."
+  },
+  {
+    "key": "K18435",
+    "speaker": "Jack",
+    "scene": "Common_INDOORS_STONE_LARGE",
+    "en": "A princess does not need something like that.",
+    "ko": "공주님한테 그런 건 필요 없어."
+  },
+  {
+    "key": "K18436",
+    "speaker": "Jack",
+    "scene": "Common_INDOORS_STONE_LARGE",
+    "en": "I wonder what people think about the princess.",
+    "ko": "사람들은 공주님을 어떻게 생각할까."
+  },
+  {
+    "key": "K18437",
+    "speaker": "Jack",
+    "scene": "Common_INDOORS_STONE_LARGE",
+    "en": "No, it's a secret.",
+    "ko": "안 돼, 비밀이야."
+  },
+  {
+    "key": "K18438",
+    "speaker": "Jack",
+    "scene": "Common_INDOORS_STONE_LARGE",
+    "en": "I should tell nobody but Tom.",
+    "ko": "톰 말고는 아무한테도 말하면 안 돼."
+  },
+  {
+    "key": "K18439",
+    "speaker": "Jack",
+    "scene": "Common_INDOORS_STONE_LARGE",
+    "en": "This should impress the knights.",
+    "ko": "이거면 기사들이 감탄하겠지."
+  },
+  {
+    "key": "K18440",
+    "speaker": "Jack",
+    "scene": "Common_INDOORS_STONE_LARGE",
+    "en": "Alfred said he was hungry.",
+    "ko": "앨프리드가 배고프다고 했어."
+  },
+  {
+    "key": "K18441",
+    "speaker": "Jack",
+    "scene": "Common_INDOORS_STONE_LARGE",
+    "en": "The knights said it should be something from the keep.",
+    "ko": "기사들이 성채에 있는 물건이어야 한다고 했어."
+  },
+  {
+    "key": "K18442",
+    "speaker": "Jack",
+    "scene": "Common_INDOORS_STONE_LARGE",
+    "en": "I should tell Tom.",
+    "ko": "톰한테 말해야겠어."
+  },
+  {
+    "key": "K18443",
+    "speaker": "Jack",
+    "scene": "Common_INDOORS_STONE_LARGE",
+    "en": "This isn't broken, is it?",
+    "ko": "이거 부서진 건 아니겠지?"
+  },
+  {
+    "key": "K18444",
+    "speaker": "Jack",
+    "scene": "Common_INDOORS_STONE_LARGE",
+    "en": "This looks good to me.",
+    "ko": "내가 보기엔 괜찮은데."
+  },
+  {
+    "key": "K18445",
+    "speaker": "Philip",
+    "scene": "Common_INDOORS_WOOD_SMALL",
+    "en": "Bishop Henry said Bartholomew is in the jail. Where was that again?",
+    "ko": "헨리 주교가 바살러뮤는 감옥에 있다고 했지. 거기가 어디였더라?"
+  },
+  {
+    "key": "K18446",
+    "speaker": "Philip",
+    "scene": "Common_INDOORS_WOOD_SMALL",
+    "en": "I hope the confession will motivate the king to help Kingsbridge.",
+    "ko": "이 자백으로 왕이 킹스브리지를 도울 마음이 생기면 좋겠는데."
+  },
+  {
+    "key": "K18447",
+    "speaker": "Philip",
+    "scene": "Common_INDOORS_WOOD_SMALL",
+    "en": "I should tell Henry.",
+    "ko": "헨리 주교에게 알려야겠어."
+  },
+  {
+    "key": "K18448",
+    "speaker": "Philip",
+    "scene": "Common_INDOORS_WOOD_SMALL",
+    "en": "No, I should put it back on the table and straighten out the rest of the tableware as well.",
+    "ko": "아니, 탁자에 도로 놓고 나머지 식기도 가지런히 정리해야겠어."
+  },
+  {
+    "key": "K18449",
+    "speaker": "Philip",
+    "scene": "Common_INDOORS_WOOD_SMALL",
+    "en": "I better put it back and tidy up the table.",
+    "ko": "도로 놓고 탁자를 정리하는 게 좋겠어."
+  },
+  {
+    "key": "K18450",
+    "speaker": "Philip",
+    "scene": "Common_INDOORS_WOOD_SMALL",
+    "en": "No. I better put the plate back on the bishop's table.",
+    "ko": "아니. 접시는 주교의 탁자에 도로 갖다 놓는 게 좋겠어."
+  },
+  {
+    "key": "K18451",
+    "speaker": "Philip",
+    "scene": "Common_INDOORS_WOOD_SMALL",
+    "en": "Listening in on some of the folks here might not be such a bad idea.",
+    "ko": "여기 사람들 이야기를 좀 엿들어 보는 것도 나쁘지 않겠어."
+  },
+  {
+    "key": "K18452",
+    "speaker": "Philip",
+    "scene": "Common_INDOORS_WOOD_SMALL",
+    "en": "This can't be it...",
+    "ko": "이럴 리가 없어..."
+  },
+  {
+    "key": "K18453",
+    "speaker": "Philip",
+    "scene": "Common_INDOORS_WOOD_SMALL",
+    "en": "I can't let anyone know what Waleran and Henry tried to do.",
+    "ko": "월러런과 헨리가 무슨 짓을 하려 했는지 아무도 알게 해선 안 돼."
+  },
+  {
+    "key": "K18454",
+    "speaker": "Philip",
+    "scene": "Common_INDOORS_WOOD_SMALL",
+    "en": "I doubt anyone would even be surprised. What a fool I was.",
+    "ko": "아무도 놀라지도 않겠지. 내가 얼마나 어리석었던지."
+  },
+  {
+    "key": "K18455",
+    "speaker": "Philip",
+    "scene": "Common_standardtext_iApples_default_c0_1.opus#s#421#00817#",
+    "en": "That's not a good use for these apples. Maybe I should not have taken them at all!",
+    "ko": "사과를 이렇게 쓰는 건 좋지 않아. 애초에 가져오지 말았어야 했나 봐!"
+  },
+  {
+    "key": "K18456",
+    "speaker": "Philip",
+    "scene": "Common_standardtext_iApples_default_c1_1.opus#s#421#00819#",
+    "en": "I will keep them. Bad enough that I took them.",
+    "ko": "갖고 있어야겠어. 가져온 것만으로도 충분히 잘못이야."
+  },
+  {
+    "key": "K18457",
+    "speaker": "Philip",
+    "scene": "Common_standardtext_iBread1_default_c0_.opus#s#421#00825#",
+    "en": "It is for the refugees.",
+    "ko": "이건 피란민들 몫이야."
+  },
+  {
+    "key": "K18458",
+    "speaker": "Philip",
+    "scene": "Common_standardtext_iHay_default_c0_1.opus#s#421#00821#",
+    "en": "It is bad enough that I took the bishop's hay. I should feed my pony and just leave.",
+    "ko": "주교의 건초를 가져온 것만도 잘못인데. 조랑말에게 먹이고 그냥 떠나야겠어."
+  },
+  {
+    "key": "K18459",
+    "speaker": "Philip",
+    "scene": "Common_standardtext_iHay_default_c1_1.opus#s#421#00823#",
+    "en": "And not feed my pony instead? I don't think so.",
+    "ko": "그럼 조랑말은 안 먹이고? 그건 아니지."
+  },
+  {
+    "key": "K18460",
+    "speaker": "Jack",
+    "scene": "Common_standardtext_iMeds_default_c0_1.opus#s#180#00054#",
+    "en": "I'm supposed to give them to Paul.",
+    "ko": "이건 폴 수사님께 갖다 드려야 해."
+  },
+  {
+    "key": "K18461",
+    "speaker": "Jack",
+    "scene": "Common_standardtext_iSlingshot_default_c0_1.opus#s#421#00005#",
+    "en": "I caused enough harm.",
+    "ko": "이미 피해를 줄 만큼 줬어."
+  },
+  {
+    "key": "K18462",
+    "speaker": "Jack",
+    "scene": "Common_standardtext_iSlingshot_default_c1_1.opus#s#421#00007#",
+    "en": "No, I—I could hurt someone.",
+    "ko": "안 돼, 누—누굴 다치게 할 수도 있어."
+  },
+  {
+    "key": "K18463",
+    "speaker": "Jack",
+    "scene": "Common_standardtext_iSlingshot_default_c2_1.opus#s#421#00009#",
+    "en": "I'd rather not use it for a while.",
+    "ko": "당분간은 안 쓰는 게 좋겠어."
+  },
+  {
+    "key": "K18464",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_declineAliena_defaultB3_c2_1.opus#s#421#01381#",
+    "en": "That's not going to help.",
+    "ko": "그건 도움이 안 돼."
+  },
+  {
+    "key": "K18465",
+    "speaker": "Clue/Note",
+    "scene": "Common_standardtexts_declineAliena_defaultB4_c1_1.opus#s#057#00038#",
+    "en": "Not now...",
+    "ko": "지금은 안 돼..."
+  },
+  {
+    "key": "K18466",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_declineAllieyoung_defaultB2_c1_1.opus#s#421#01378#",
+    "en": "I don't have time for that.",
+    "ko": "그럴 시간 없어."
+  },
+  {
+    "key": "K18467",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_declineJack_defaultB3_c0_1.opus#s#421#01226#",
+    "en": "No, that wouldn't be a good idea.",
+    "ko": "아니, 그건 좋은 생각이 아니야."
+  },
+  {
+    "key": "K18468",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_declineJack_defaultB3_c1_1.opus#s#421#01236#",
+    "en": "Sometimes I have strange ideas...",
+    "ko": "가끔 난 이상한 생각을 한다니까..."
+  },
+  {
+    "key": "K18469",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_declineJack_defaultB3_c4_1.opus#s#421#01266#",
+    "en": "Mh... Better not.",
+    "ko": "음... 안 하는 게 낫겠어."
+  },
+  {
+    "key": "K18470",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iAlienaB301_objects_c0_1.opus#s#421#01581#",
+    "en": "Aliena doesn't seem to be around here.",
+    "ko": "알리에나는 여기 없는 것 같아."
+  },
+  {
+    "key": "K18471",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iAlienaB301_objects_c1_1.opus#s#421#01583#",
+    "en": "That won't help me find Aliena.",
+    "ko": "이걸로는 알리에나를 찾을 수 없어."
+  },
+  {
+    "key": "K18472",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iAlienaB301_people_c0_1.opus#s#421#01561#",
+    "en": "I should try to find Aliena instead. It's been too long since I saw her...",
+    "ko": "대신 알리에나를 찾아야 해. 얼굴 못 본 지 너무 오래됐어..."
+  },
+  {
+    "key": "K18473",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iAlienaB301_people_c1_1.opus#s#421#01579#",
+    "en": "No. I need to see Aliena. I need to tell her something important.",
+    "ko": "아니. 알리에나를 만나야 해. 중요한 할 말이 있어."
+  },
+  {
+    "key": "K18474",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iAmores1B301_objects_c0_1.opus#s#421#01701#",
+    "en": "I doubt there's a copy of Ovid's work hidden around here.",
+    "ko": "여기 오비디우스의 책 사본이 숨겨져 있을 리 없지."
+  },
+  {
+    "key": "K18475",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iAmores1B301_objects_c1_1.opus#s#421#01703#",
+    "en": "No, no Ovid here.",
+    "ko": "아니, 여기 오비디우스는 없어."
+  },
+  {
+    "key": "K18476",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iAmores1B301_people_c0_1.opus#s#421#01649#",
+    "en": "I should ask someone who knows about books, instead.",
+    "ko": "대신 책을 잘 아는 사람에게 물어봐야겠어."
+  },
+  {
+    "key": "K18477",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iAmores2B301_objects_c0_1.opus#s#421#01669#",
+    "en": "That won't help get the book from Winchester. I'm sure Allie will know what to do!",
+    "ko": "이걸로는 윈체스터에서 책을 가져올 수 없어. 앨리라면 어떻게 할지 알 거야!"
+  },
+  {
+    "key": "K18478",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iAmores2B301_people_c0_1.opus#s#421#01659#",
+    "en": "No. I should tell Aliena about the book instead!",
+    "ko": "아니. 대신 알리에나한테 책 얘기를 해야겠어!"
+  },
+  {
+    "key": "K18479",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iAntsB301_objects_c0_1.opus#s#421#01621#",
+    "en": "I'll keep them for now.",
+    "ko": "일단 갖고 있을래."
+  },
+  {
+    "key": "K18480",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iAntsB301_objects_c1_1.opus#s#421#01623#",
+    "en": "No, these ants stay in my pocket. At least I hope they do. Busy little creatures.",
+    "ko": "아니, 이 개미들은 내 주머니에 있어야 해. 적어도 그러길 바라. 부지런한 녀석들."
+  },
+  {
+    "key": "K18481",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iAntsB301_people_c0_1.opus#s#421#01601#",
+    "en": "No, these are MY ants.",
+    "ko": "안 돼, 이건 내 개미들이라고."
+  },
+  {
+    "key": "K18482",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iAntsB301_people_c1_1.opus#s#421#01603#",
+    "en": "No, I can only think of one person that deserves to have ants crawling down his shirt.",
+    "ko": "아니, 셔츠 속으로 개미가 기어 들어가도 싼 사람은 딱 한 명뿐이야."
+  },
+  {
+    "key": "K18483",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iAppleB605_objects_c0_1.opus#s#421#02051#",
+    "en": "I'm keeping it.",
+    "ko": "이건 갖고 있을래."
+  },
+  {
+    "key": "K18484",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iAppleB605_person_c0_1.opus#s#421#02055#",
+    "en": "That would be kind.",
+    "ko": "그러면 친절한 일이겠지."
+  },
+  {
+    "key": "K18485",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iAppleB605_person_c0_2.opus#s#421#02059#",
+    "en": "But it would also draw attention to me. So I'd rather not.",
+    "ko": "하지만 그러면 눈에 띌 거야. 그러니 안 하는 게 낫겠어."
+  },
+  {
+    "key": "K18486",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iAppleB605_person_c1_1.opus#s#421#02057#",
+    "en": "I shouldn't draw attention to myself.",
+    "ko": "눈에 띄면 안 돼."
+  },
+  {
+    "key": "K18487",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iBaby2B503_default_c0_1.opus#s#421#02138#",
+    "en": "I should try to keep him calm.",
+    "ko": "아이를 진정시켜야 해."
+  },
+  {
+    "key": "K18488",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iBaby2B503_default_c1_1.opus#s#421#02140#",
+    "en": "Maybe he'll fall asleep soon.",
+    "ko": "곧 잠들지도 몰라."
+  },
+  {
+    "key": "K18489",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iBaby3B503_default_c0_1.opus#s#421#02116#",
+    "en": "He's sleeping. I mustn't wake him.",
+    "ko": "자고 있어. 깨우면 안 돼."
+  },
+  {
+    "key": "K18490",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iBaby3B503_default_c1_1.opus#s#421#02118#",
+    "en": "Better let him rest.",
+    "ko": "쉬게 두는 게 좋겠어."
+  },
+  {
+    "key": "K18491",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iBaby4B503_default_c1_1.opus#s#421#02132#",
+    "en": "Would you like a home like that?",
+    "ko": "너도 저런 집에서 살고 싶니?"
+  },
+  {
+    "key": "K18492",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iBabyB501_default_c0_1.opus#s#421#01159#",
+    "en": "He just fell asleep.",
+    "ko": "막 잠들었어."
+  },
+  {
+    "key": "K18493",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iBabyB501_default_c1_1.opus#s#421#01161#",
+    "en": "I don't want to stress him too much.",
+    "ko": "너무 힘들게 하고 싶지 않아."
+  },
+  {
+    "key": "K18494",
+    "speaker": "B501 Baby",
+    "scene": "Common_standardtexts_iBabyB501_default_c2_1.opus#s#421#01167#",
+    "en": "(happy sound)",
+    "ko": "(기분 좋은 소리)"
+  },
+  {
+    "key": "K18495",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iBabyB501_default_c2_2.opus#s#421#01163#",
+    "en": "Oh, you think that's interesting?",
+    "ko": "어머, 그게 재밌니?"
+  },
+  {
+    "key": "K18496",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iBabyB501_default_c2_3.opus#s#421#01165#",
+    "en": "You take just after your father.",
+    "ko": "넌 꼭 네 아빠를 닮았구나."
+  },
+  {
+    "key": "K18497",
+    "speaker": "B501 Baby",
+    "scene": "Common_standardtexts_iBabyB501_default_c6_1.opus#s#421#01175#",
+    "en": "(babbles)",
+    "ko": "(옹알이)"
+  },
+  {
+    "key": "K18498",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iBelt1B202_default_c0_1.opus#s#421#00979#",
+    "en": "No. That priest must still have the money.",
+    "ko": "아니. 그 사제가 아직 돈을 갖고 있을 거야."
+  },
+  {
+    "key": "K18499",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iBelt1B202_default_c1_1.opus#s#421#00981#",
+    "en": "No. We need to get Father's money belt back.",
+    "ko": "아니. 아버지의 전대를 되찾아야 해."
+  },
+  {
+    "key": "K18500",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iBelt2B202_default_c0_1.opus#s#421#00991#",
+    "en": "We'll keep it!",
+    "ko": "이건 갖고 있을 거야!"
+  },
+  {
+    "key": "K18501",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iBelt2B202_default_c1_1.opus#s#421#00993#",
+    "en": "No. This is all we have.",
+    "ko": "안 돼. 이게 우리가 가진 전부야."
+  },
+  {
+    "key": "K18502",
+    "speaker": "Philip",
+    "scene": "Common_standardtexts_iBibleB401_default_c0_1.opus#s#421#01414#",
+    "en": "That won't do any good.",
+    "ko": "그래 봐야 소용없어."
+  },
+  {
+    "key": "K18503",
+    "speaker": "Philip",
+    "scene": "Common_standardtexts_iBibleB401_default_c2_1.opus#s#421#01418#",
+    "en": "Not now!",
+    "ko": "지금은 안 돼!"
+  },
+  {
+    "key": "K18504",
+    "speaker": "Philip",
+    "scene": "Common_standardtexts_iBibleB505_default_c0_1.opus#s#416#00170#",
+    "en": "What is in this book will not help me more than the answers I can find in my own heart.",
+    "ko": "이 책에 담긴 것도 내 마음속에서 찾을 수 있는 답보다 나를 더 돕지는 못할 거야."
+  },
+  {
+    "key": "K18505",
+    "speaker": "Philip",
+    "scene": "Common_standardtexts_iBibleB505_default_c1_1.opus#s#416#00172#",
+    "en": "There is much to contemplate. But not now.",
+    "ko": "생각할 게 많아. 하지만 지금은 아니야."
+  },
+  {
+    "key": "K18506",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iBlanketB601_default_c0_1.opus#s#421#01111#",
+    "en": "It's already dirty. I don't want to make it worse.",
+    "ko": "이미 더러워. 더 더럽히고 싶지 않아."
+  },
+  {
+    "key": "K18507",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iBlanketB601_default_c2_1.opus#s#421#01115#",
+    "en": "I should be more careful what I do in here. I'm being watched.",
+    "ko": "여기선 더 조심해야 해. 누가 지켜보고 있어."
+  },
+  {
+    "key": "K18508",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iBoatB504_default_c0_1.opus#s#421#01099#",
+    "en": "We need to help that man first.",
+    "ko": "저 사람부터 도와야 해."
+  },
+  {
+    "key": "K18509",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iBoatB504_default_c1_1.opus#s#421#01101#",
+    "en": "We shouldn't leave them to tear that man apart.",
+    "ko": "저들이 저 사람을 갈기갈기 찢게 내버려 둘 순 없어."
+  },
+  {
+    "key": "K18510",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iBoatB504_default_c2_1.opus#s#421#01103#",
+    "en": "We should help that jongleur first.",
+    "ko": "저 유랑 예인부터 도와야 해."
+  },
+  {
+    "key": "K18511",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iBook1B501_objects_c0_1.opus#s#421#00843#",
+    "en": "I don't want to leave it behind just like that.",
+    "ko": "이렇게 그냥 두고 가고 싶지 않아."
+  },
+  {
+    "key": "K18512",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iBook1B501_person_c0_1.opus#s#421#01145#",
+    "en": "I doubt if anyone cares for this book around here.",
+    "ko": "여기선 이 책에 관심 있는 사람이 없을 거야."
+  },
+  {
+    "key": "K18513",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iBook3B503_objects_c0_2.opus#s#421#02102#",
+    "en": "It's too valuable to me.",
+    "ko": "나한텐 너무 소중한 거야."
+  },
+  {
+    "key": "K18514",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iBook3B503_person_c0_1.opus#s#421#02108#",
+    "en": "I doubt anyone wants this book around here.",
+    "ko": "여기선 이 책을 원하는 사람이 없을 거야."
+  },
+  {
+    "key": "K18515",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iBook3B503_person_c1_1.opus#s#421#02110#",
+    "en": "I don't think they speak the language.",
+    "ko": "저 사람들은 이 말을 모르는 것 같아."
+  },
+  {
+    "key": "K18516",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iBowlB402_default_c0_1.opus#s#421#01155#",
+    "en": "Tsk. No.",
+    "ko": "쯧. 안 돼."
+  },
+  {
+    "key": "K18517",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iBowlB402_default_c1_1.opus#s#421#01157#",
+    "en": "If I make too much sound someone will come. And I don't want to see anyone.",
+    "ko": "너무 시끄럽게 하면 누가 올 거야. 아무도 보고 싶지 않아."
+  },
+  {
+    "key": "K18518",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iBowlB601_default_c0_1.opus#s#421#01121#",
+    "en": "No. I must be careful with their things. They are watching me.",
+    "ko": "안 돼. 이 사람들 물건은 조심해서 다뤄야 해. 날 지켜보고 있어."
+  },
+  {
+    "key": "K18519",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iBoyB202_default_c0_1.opus#s#421#00949#",
+    "en": "I don't see a stable boy around here.",
+    "ko": "여긴 마구간지기 소년이 안 보여."
+  },
+  {
+    "key": "K18520",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iBreadB201_default_c0_1.opus#s#421#01318#",
+    "en": "The bread may be very hard and dry, but that is still better than being wet and mushy.",
+    "ko": "빵이 아주 딱딱하고 말랐지만, 젖어서 흐물흐물한 것보단 나아."
+  },
+  {
+    "key": "K18521",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iBreadB201_default_c2_1.opus#s#421#01320#",
+    "en": "No. It's still edible.",
+    "ko": "아니. 아직 먹을 만해."
+  },
+  {
+    "key": "K18522",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iBreadB201_INDOORS_STONE_LARGE_c3_1.opus#s#421#01322#",
+    "en": "No, it's our last loaf.",
+    "ko": "안 돼, 이게 마지막 빵 한 덩이야."
+  },
+  {
+    "key": "K18523",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iBreadB201_INDOORS_STONE_LARGE_c5_1.opus#s#421#01324#",
+    "en": "No. I should be more careful.",
+    "ko": "안 돼. 더 조심해야 해."
+  },
+  {
+    "key": "K18524",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iCandleB502_default_c1_1.opus#s#421#01206#",
+    "en": "No, I need the fire elsewhere.",
+    "ko": "아니, 불은 다른 데 써야 해."
+  },
+  {
+    "key": "K18525",
+    "speaker": "Philip",
+    "scene": "Common_standardtexts_iClothesB304_object_c0_1.opus#s#421#01885#",
+    "en": "No. I should tell the king that dressing less conspicuously might be a good idea.",
+    "ko": "아니. 덜 눈에 띄는 옷차림이 좋겠다고 왕께 말씀드려야겠어."
+  },
+  {
+    "key": "K18526",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iConflictB302_object_c1_1.opus#s#421#01941#",
+    "en": "I doubt that would help to stop their quarreling.",
+    "ko": "그런다고 저 사람들 싸움이 멈추진 않을 거야."
+  },
+  {
+    "key": "K18527",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iDaggerB202_default_c0_1.opus#s#421#00849#",
+    "en": "I'd rather not alarm anyone.",
+    "ko": "괜히 사람들을 놀라게 하고 싶지 않아."
+  },
+  {
+    "key": "K18528",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iDaggerB202_default_c1_1.opus#s#421#00851#",
+    "en": "No. But it's good to know I have it.",
+    "ko": "아니. 하지만 이게 있다는 게 든든해."
+  },
+  {
+    "key": "K18529",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iDaggerB202_default_c2_1.opus#s#421#00853#",
+    "en": "I'll keep it. Maybe we have to defend ourselves.",
+    "ko": "갖고 있을래. 우리 몸을 지켜야 할지도 몰라."
+  },
+  {
+    "key": "K18530",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iDaggerB202_people_c1_1.opus#s#421#00867#",
+    "en": "We don't need more trouble.",
+    "ko": "더 이상 말썽은 필요 없어."
+  },
+  {
+    "key": "K18531",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iDaggerB402_default_c1_1.opus#s#421#01149#",
+    "en": "I need to talk to Jack.",
+    "ko": "잭과 이야기해야 해."
+  },
+  {
+    "key": "K18532",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iDaggerB403_default_c0_1.opus#s#421#01075#",
+    "en": "It's only a keepsake now.",
+    "ko": "이제는 그저 기념품일 뿐이야."
+  },
+  {
+    "key": "K18533",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iDaggerB403_default_c1_1.opus#s#421#01077#",
+    "en": "I haven't used it for anything in a while.",
+    "ko": "한동안 이걸 쓸 일이 없었어."
+  },
+  {
+    "key": "K18534",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iDaggerB403_default_c2_1.opus#s#421#01079#",
+    "en": "I won't let go of it.",
+    "ko": "이건 절대 놓지 않을 거야."
+  },
+  {
+    "key": "K18535",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iDaggerB503_default_c0_1.opus#s#421#02170#",
+    "en": "I am glad I never had to use my dagger on my journey.",
+    "ko": "여행하면서 단검을 쓸 일이 없어서 다행이야."
+  },
+  {
+    "key": "K18536",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iDaggerB503_default_c0_2.opus#s#421#02172#",
+    "en": "I'm only keeping it for emergencies.",
+    "ko": "위급할 때를 대비해 갖고 있을 뿐이야."
+  },
+  {
+    "key": "K18537",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iDaggerB503_default_c1_1.opus#s#421#02178#",
+    "en": "I should keep my dagger hidden.",
+    "ko": "단검은 숨겨 두는 게 좋겠어."
+  },
+  {
+    "key": "K18538",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iDaggerB503_default_c1_2.opus#s#421#02180#",
+    "en": "They wouldn't take kindly on a stranger brandishing a dagger in their home.",
+    "ko": "낯선 사람이 자기 집에서 단검을 휘두르면 좋아할 리 없지."
+  },
+  {
+    "key": "K18539",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iDaggerB605_objects_c0_1.opus#s#421#00000#",
+    "en": "I should keep my dagger close. Just in case.",
+    "ko": "단검을 가까이 둬야 해. 만일을 위해서."
+  },
+  {
+    "key": "K18540",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iDaggerB605_objects_c1_1.opus#s#421#00002#",
+    "en": "Now is the time to hold onto it tightly.",
+    "ko": "지금이야말로 꼭 쥐고 있어야 할 때야."
+  },
+  {
+    "key": "K18541",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iDaggerB605_person_c0_1.opus#s#421#02047#",
+    "en": "I'd rather not alarm anyone yet.",
+    "ko": "아직은 사람들을 놀라게 하고 싶지 않아."
+  },
+  {
+    "key": "K18542",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iDaggerB605_person_c1_1.opus#s#421#02049#",
+    "en": "I am not here to kill anyone.",
+    "ko": "난 누굴 죽이러 온 게 아니야."
+  },
+  {
+    "key": "K18543",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iEarlB605_objects_c0_1.opus#s#421#02069#",
+    "en": "Father grew up here. Just as I did.",
+    "ko": "아버지는 여기서 자라셨어. 나처럼."
+  },
+  {
+    "key": "K18544",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iEarlB605_objects_c1_1.opus#s#421#02071#",
+    "en": "It's been so long since we left.",
+    "ko": "떠난 지 정말 오래됐어."
+  },
+  {
+    "key": "K18545",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iEarlB605_person_c0_1.opus#s#421#02073#",
+    "en": "They mustn't realise that I am Bartholomew's daughter.",
+    "ko": "내가 바살러뮤의 딸이라는 걸 들키면 안 돼."
+  },
+  {
+    "key": "K18546",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iEarlB605_person_c1_1.opus#s#421#02075#",
+    "en": "How many of them were once loyal to my father?",
+    "ko": "이 중에 한때 아버지께 충성했던 사람이 얼마나 될까?"
+  },
+  {
+    "key": "K18547",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iEggsB403_default_c0_1.opus#s#421#01081#",
+    "en": "They go into the pot.",
+    "ko": "이건 냄비에 넣어야지."
+  },
+  {
+    "key": "K18548",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iElizabethB605_objects_c0_1.opus#s#421#02061#",
+    "en": "I doubt that she is hiding around here.",
+    "ko": "엘리자베스가 이 근처에 숨어 있을 것 같진 않아."
+  },
+  {
+    "key": "K18549",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iElizabethB605_objects_c1_1.opus#s#421#02063#",
+    "en": "I don't see her here.",
+    "ko": "여기엔 안 보여."
+  },
+  {
+    "key": "K18550",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iElizabethB605_person_c0_1.opus#s#421#02065#",
+    "en": "No, I have to find her on my own.",
+    "ko": "아니, 나 혼자 찾아야 해."
+  },
+  {
+    "key": "K18551",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iElizabethB605_person_c1_1.opus#s#421#02067#",
+    "en": "I shouldn't tell anyone I'm looking for her.",
+    "ko": "엘리자베스를 찾는다는 걸 아무한테도 말하면 안 돼."
+  },
+  {
+    "key": "K18552",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iFather1B202_default_c0_1.opus#s#421#00955#",
+    "en": "I doubt they are keeping him there.",
+    "ko": "아버지를 거기 가둬 두진 않았을 거야."
+  },
+  {
+    "key": "K18553",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iFather1B202_default_c1_1.opus#s#421#00957#",
+    "en": "Father isn't here...",
+    "ko": "아버지는 여기 안 계셔..."
+  },
+  {
+    "key": "K18554",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iFather2B202_default_c0_1.opus#s#421#00967#",
+    "en": "They've put Father in jail.",
+    "ko": "아버지를 감옥에 가뒀대."
+  },
+  {
+    "key": "K18555",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iFather2B202_default_c1_1.opus#s#421#00969#",
+    "en": "“Go left before the gate, to the other side of the yard.“ Is this the right way?",
+    "ko": "“성문 앞에서 왼쪽으로, 마당 건너편으로 가라.” 이 길이 맞나?"
+  },
+  {
+    "key": "K18556",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iFiergesB302_object_c0_1.opus#s#421#01909#",
+    "en": "I don't have time to play.",
+    "ko": "놀 시간 없어."
+  },
+  {
+    "key": "K18557",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iFiergesB302_object_c2_1.opus#s#421#01911#",
+    "en": "No. I'll hold onto this.",
+    "ko": "아니. 이건 갖고 있을래."
+  },
+  {
+    "key": "K18558",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iFiergesB302_person_c0_1.opus#s#421#02017#",
+    "en": "No. This is for the knights.",
+    "ko": "아니. 이건 기사들 거야."
+  },
+  {
+    "key": "K18559",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iFiergesB302_person_c1_1.opus#s#421#02019#",
+    "en": "Mh. I should take it to Richard and Alonso instead.",
+    "ko": "음. 대신 리처드와 알론소에게 가져가야겠어."
+  },
+  {
+    "key": "K18560",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iFiergesB302_person_c2_1.opus#s#421#02021#",
+    "en": "Mh. I should take it to Sir Catface and Alonso instead.",
+    "ko": "음. 대신 캣페이스 경과 알론소에게 가져가야겠어."
+  },
+  {
+    "key": "K18561",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iFinishWorkB301_objects_c0_1.opus#s#421#01841#",
+    "en": "Mhh. I should go back to work soon.",
+    "ko": "음. 곧 일하러 돌아가야 해."
+  },
+  {
+    "key": "K18562",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iFinishWorkB301_objects_c1_1.opus#s#421#01843#",
+    "en": "Mh. I should hurry and go back to work or Tom will get mad at me again.",
+    "ko": "음. 서둘러 일하러 돌아가야 해. 안 그러면 톰이 또 화낼 거야."
+  },
+  {
+    "key": "K18563",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iFinishWorkB301_people_c0_1.opus#s#421#01821#",
+    "en": "I doubt people would want to do my work for me.",
+    "ko": "내 일을 대신 해 주고 싶어 할 사람은 없겠지."
+  },
+  {
+    "key": "K18564",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iFinishWorkB301_people_c1_1.opus#s#421#01823#",
+    "en": "(sighs) I better do it myself.",
+    "ko": "(한숨) 내가 직접 하는 게 낫겠어."
+  },
+  {
+    "key": "K18565",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iFoodB201_default_c1_1.opus#s#421#01276#",
+    "en": "William Hamleigh can eat rocks for all I care.",
+    "ko": "윌리엄 햄리는 돌이나 씹으라지."
+  },
+  {
+    "key": "K18566",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iFoodB201_default_c2_1.opus#s#421#01278#",
+    "en": "Maybe I can just let that beast starve.",
+    "ko": "그 짐승은 그냥 굶겨 버릴까."
+  },
+  {
+    "key": "K18567",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iFoodB302_object_c0_1.opus#s#421#01919#",
+    "en": "I don't want to waste it.",
+    "ko": "낭비하고 싶지 않아."
+  },
+  {
+    "key": "K18568",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iFoodB302_object_c1_1.opus#s#421#01921#",
+    "en": "There must be a better use for this.",
+    "ko": "더 나은 쓸 데가 있을 거야."
+  },
+  {
+    "key": "K18569",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iFoodB302_object_c2_1.opus#s#421#01923#",
+    "en": "No, I'm keeping it for now.",
+    "ko": "아니, 일단 갖고 있을래."
+  },
+  {
+    "key": "K18570",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iFoodB302_person_c3_1_INDOORS_WOOD_LARGE.opus#s#421#01222#",
+    "en": "The taverner gave this to me. I don't want to ruin his business by giving it away for free...",
+    "ko": "주점 주인이 나한테 준 거야. 공짜로 나눠 줘서 장사를 망치고 싶진 않아..."
+  },
+  {
+    "key": "K18571",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iFoodB302_person_c5_1_INDOORS_WOOD_LARGE.opus#s#421#01224#",
+    "en": "If they're hungry, they can order food.",
+    "ko": "배고프면 음식을 주문하면 되지."
+  },
+  {
+    "key": "K18572",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iGameB302_object_c0_1.opus#s#421#01931#",
+    "en": "Mh. No, that's not the kind of game the girl was talking about.",
+    "ko": "음. 아니, 그 여자애가 말한 놀이는 이런 게 아니야."
+  },
+  {
+    "key": "K18573",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iGameB302_object_c1_1.opus#s#421#01933#",
+    "en": "No games here...",
+    "ko": "여긴 놀잇거리가 없어..."
+  },
+  {
+    "key": "K18574",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iGameB302_object_c2_1.opus#s#421#01935#",
+    "en": "This wouldn't work.",
+    "ko": "이건 안 될 거야."
+  },
+  {
+    "key": "K18575",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iGetWeaponsB201_default_c0_1.opus#s#421#01889#",
+    "en": "No, there are no weapons here. And no sign of my red scarf.",
+    "ko": "아니, 여긴 무기가 없어. 내 빨간 스카프도 안 보이고."
+  },
+  {
+    "key": "K18576",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iGetWeaponsB201_default_c1_1.opus#s#421#01891#",
+    "en": "Hm, Matthew must have hidden them somewhere else.",
+    "ko": "흠, 매슈가 다른 데 숨겼나 봐."
+  },
+  {
+    "key": "K18577",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iGetWeaponsB201_default_c2_1.opus#s#421#01893#",
+    "en": "Where is that red scarf, Matthew?",
+    "ko": "그 빨간 스카프는 어디 있는 거야, 매슈?"
+  },
+  {
+    "key": "K18578",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iHammerB201_default_c0_1.opus#s#421#01348#",
+    "en": "I can't make too much noise!",
+    "ko": "너무 시끄럽게 하면 안 돼!"
+  },
+  {
+    "key": "K18579",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iHammerB201_default_c1_1.opus#s#421#01350#",
+    "en": "I can't throw that far.",
+    "ko": "그렇게 멀리는 못 던져."
+  },
+  {
+    "key": "K18580",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iHammerB201_default_c2_1.opus#s#421#01352#",
+    "en": "That would make too much noise!",
+    "ko": "그러면 너무 시끄러울 거야!"
+  },
+  {
+    "key": "K18581",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iHandBalmB301_objects_c0_1.opus#s#421#01801#",
+    "en": "Throw the balm away after all that work? I don't think so.",
+    "ko": "그 고생을 해서 만든 연고를 버리라고? 그건 아니지."
+  },
+  {
+    "key": "K18582",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iHandBalmB301_objects_c1_1.opus#s#421#01803#",
+    "en": "I'll keep it. Of course I'll keep it. That was hard work...all that pestling.",
+    "ko": "갖고 있을래. 당연히 갖고 있어야지. 얼마나 힘들었는데... 그걸 다 빻느라."
+  },
+  {
+    "key": "K18583",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iHandBalmB301_people_c0_1.opus#s#421#01781#",
+    "en": "No balm needed here.",
+    "ko": "여기엔 연고가 필요 없어."
+  },
+  {
+    "key": "K18584",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iHandBalmB301_people_c1_1.opus#s#421#01783#",
+    "en": "No. This balm is for the fullers.",
+    "ko": "안 돼. 이 연고는 축융공들 거야."
+  },
+  {
+    "key": "K18585",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iHandHerbB301_objects_c0_1.opus#s#421#01699#",
+    "en": "I doubt that's how you make a balm.",
+    "ko": "연고를 그렇게 만드는 건 아닐 거야."
+  },
+  {
+    "key": "K18586",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iHandHerbB301_people_c0_1.opus#s#421#01689#",
+    "en": "No, Mother said I should make a balm.",
+    "ko": "아니, 어머니가 연고를 만들라고 하셨어."
+  },
+  {
+    "key": "K18587",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iHandsB301_objects_c0_1.opus#s#421#01679#",
+    "en": "No. That doesn't help against sore hands, does it?",
+    "ko": "아니. 그건 손이 아픈 데 도움이 안 되잖아?"
+  },
+  {
+    "key": "K18588",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iHandsB301_people_c0_1.opus#s#421#01761#",
+    "en": "I don't think that'll help the fullers.",
+    "ko": "그건 축융공들한테 도움이 안 될 것 같아."
+  },
+  {
+    "key": "K18589",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iHandsB301_people_c1_1.opus#s#421#01763#",
+    "en": "I doubt people care about the fullers' hands...except for me, of course.",
+    "ko": "축융공들 손에 신경 쓰는 사람은 없겠지... 물론 나만 빼고."
+  },
+  {
+    "key": "K18590",
+    "speaker": "Philip",
+    "scene": "Common_standardtexts_iHenbaneB401_default_c0_1.opus#s#421#00859#",
+    "en": "No. Either I throw it into the river or I give it to Mary.",
+    "ko": "아니. 강에 던져 버리든지 메리에게 주든지 해야 해."
+  },
+  {
+    "key": "K18591",
+    "speaker": "Philip",
+    "scene": "Common_standardtexts_iHenbaneB401_default_c1_1.opus#s#421#00861#",
+    "en": "What am I doing??",
+    "ko": "내가 뭘 하고 있는 거지??"
+  },
+  {
+    "key": "K18592",
+    "speaker": "Philip",
+    "scene": "Common_standardtexts_iHenbaneB401_default_c2_1.opus#s#421#00863#",
+    "en": "We need to hurry. I have to decide.",
+    "ko": "서둘러야 해. 결정해야 해."
+  },
+  {
+    "key": "K18593",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iHorseB201_default_c0_1.opus#s#421#01288#",
+    "en": "That won't help me calming the horse.",
+    "ko": "이걸로는 말을 진정시킬 수 없어."
+  },
+  {
+    "key": "K18594",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iHorseB201_default_c1_1.opus#s#421#01290#",
+    "en": "No. I need to try something else.",
+    "ko": "아니. 다른 방법을 써 봐야 해."
+  },
+  {
+    "key": "K18595",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iHorseB201_default_c2_1.opus#s#421#01292#",
+    "en": "This is no use.",
+    "ko": "이건 소용없어."
+  },
+  {
+    "key": "K18596",
+    "speaker": "Aliena young poor chained",
+    "scene": "Common_standardtexts_iHorseshoeB201_default_c1_1.opus#s#421#01344#",
+    "en": "No. If I missed, I would lose the horseshoe for good.",
+    "ko": "아니. 빗나가면 편자를 영영 잃어버릴 거야."
+  },
+  {
+    "key": "K18597",
+    "speaker": "Aliena young poor chained",
+    "scene": "Common_standardtexts_iHorseshoeB201_default_c2_1.opus#s#421#01346#",
+    "en": "I need to hold on to the little I have.",
+    "ko": "얼마 안 되는 가진 걸 꼭 지켜야 해."
+  },
+  {
+    "key": "K18598",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iJack1B501_objects_c0_1.opus#s#421#00841#",
+    "en": "Where did you go, Jack?",
+    "ko": "어디 간 거야, 잭?"
+  },
+  {
+    "key": "K18599",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iJack1B501_person_c0_2.opus#s#421#01137#",
+    "en": "Um, oh, never mind.",
+    "ko": "음, 아, 아니에요."
+  },
+  {
+    "key": "K18600",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iJack1B501_person_c1_1.opus#s#421#01139#",
+    "en": "They are speaking a language I don't understand.",
+    "ko": "내가 모르는 말을 하고 있어."
+  },
+  {
+    "key": "K18601",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iJack1B501_person_c2_1.opus#s#421#01141#",
+    "en": "May I ask you something?",
+    "ko": "뭐 좀 여쭤봐도 될까요?"
+  },
+  {
+    "key": "K18602",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iJack1B501_person_c2_2.opus#s#421#01143#",
+    "en": "Maybe they don't understand me.",
+    "ko": "내 말을 못 알아듣나 봐."
+  },
+  {
+    "key": "K18603",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iJack3B503_objects_c0_1.opus#s#421#02086#",
+    "en": "Where are you, Jack?",
+    "ko": "어디 있는 거야, 잭?"
+  },
+  {
+    "key": "K18604",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iJack3B503_objects_c1_1.opus#s#421#02088#",
+    "en": "I must find him...",
+    "ko": "잭을 찾아야 해..."
+  },
+  {
+    "key": "K18605",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iJack3B503_person_c0_1.opus#s#421#02094#",
+    "en": "I already tried that. No one has seen or heard about Jack.",
+    "ko": "이미 해 봤어. 잭을 보거나 소식을 들은 사람이 아무도 없어."
+  },
+  {
+    "key": "K18606",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iJack3B503_person_c1_1.opus#s#421#02096#",
+    "en": "They didn't have any clues for me.",
+    "ko": "아무 단서도 얻지 못했어."
+  },
+  {
+    "key": "K18607",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iJackBibleB301_objects_c0_1.opus#s#421#01501#",
+    "en": "I doubt the Bible has anything to say about that.",
+    "ko": "성경에 그런 얘기가 있을 것 같진 않아."
+  },
+  {
+    "key": "K18608",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iJackBibleB301_objects_c1_1.opus#s#421#01503#",
+    "en": "No. Philip will get mad if I damage the book.",
+    "ko": "안 돼. 책을 망가뜨리면 필립 수도원장님이 화내실 거야."
+  },
+  {
+    "key": "K18609",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iJackBibleB301_people_c0_1.opus#s#421#01483#",
+    "en": "Philip only lent it to me. I can't just give it away.",
+    "ko": "필립 수도원장님이 빌려주신 것뿐이야. 남한테 줘 버릴 순 없어."
+  },
+  {
+    "key": "K18610",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iJackBibleB301_people_c1_1.opus#s#421#01485#",
+    "en": "I'm not in the mood to discuss scripture.",
+    "ko": "성경 얘기를 할 기분이 아니야."
+  },
+  {
+    "key": "K18611",
+    "speaker": "Tom",
+    "scene": "Common_standardtexts_iJackmonkB305_object_c0_1.opus#s#421#01426#",
+    "en": "Jack isn't here.",
+    "ko": "잭은 여기 없어."
+  },
+  {
+    "key": "K18612",
+    "speaker": "Tom",
+    "scene": "Common_standardtexts_iJackmonkB305_person_c0_1.opus#s#421#01434#",
+    "en": "I should try to find Jack instead.",
+    "ko": "대신 잭을 찾아봐야겠어."
+  },
+  {
+    "key": "K18613",
+    "speaker": "Philip",
+    "scene": "Common_standardtexts_iJonathanB401_default_c0_1.opus#s#421#01394#",
+    "en": "He's not here.",
+    "ko": "여기 없어."
+  },
+  {
+    "key": "K18614",
+    "speaker": "Philip",
+    "scene": "Common_standardtexts_iJonathanB401_default_c1_1.opus#s#421#01396#",
+    "en": "Where is Jonathan?",
+    "ko": "조너선은 어디 있지?"
+  },
+  {
+    "key": "K18615",
+    "speaker": "Philip",
+    "scene": "Common_standardtexts_iJonathanB401_default_c2_1.opus#s#421#01398#",
+    "en": "Jonathan?!",
+    "ko": "조너선?!"
+  },
+  {
+    "key": "K18616",
+    "speaker": "Philip",
+    "scene": "Common_standardtexts_iJonathanB401_default_c3_1.opus#s#421#01400#",
+    "en": "Jonathan!!",
+    "ko": "조너선!!"
+  },
+  {
+    "key": "K18617",
+    "speaker": "Philip",
+    "scene": "Common_standardtexts_iJonathanB401_default_c4_1.opus#s#421#01402#",
+    "en": "He's not here!",
+    "ko": "여기 없어!"
+  },
+  {
+    "key": "K18618",
+    "speaker": "Tom",
+    "scene": "Common_standardtexts_iJonathantomB305_object_c0_1.opus#s#421#01123#",
+    "en": "Jonathan is not here.",
+    "ko": "조너선은 여기 없어."
+  },
+  {
+    "key": "K18619",
+    "speaker": "Tom",
+    "scene": "Common_standardtexts_iJonathantomB305_person_c0_1.opus#s#421#01129#",
+    "en": "No, I must find Jonathan.",
+    "ko": "아니, 조너선을 찾아야 해."
+  },
+  {
+    "key": "K18620",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iJug1B202_default_c0_1.opus#s#421#00889#",
+    "en": "No. I need to find water.",
+    "ko": "아니. 물을 찾아야 해."
+  },
+  {
+    "key": "K18621",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iJug2B202_default_c1_1.opus#s#421#00895#",
+    "en": "Father needs water.",
+    "ko": "아버지께 물이 필요해."
+  },
+  {
+    "key": "K18622",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iJug3B202_default_c2_1.opus#s#421#00901#",
+    "en": "No. Father needs water.",
+    "ko": "아니. 아버지께 물이 필요해."
+  },
+  {
+    "key": "K18623",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iKnightB302_object_c0_1.opus#s#421#01979#",
+    "en": "He doesn't seem to be here.",
+    "ko": "여기 없는 것 같아."
+  },
+  {
+    "key": "K18624",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iKnightB302_object_c2_1.opus#s#421#01981#",
+    "en": "No. He's not here...",
+    "ko": "아니. 여기 없어..."
+  },
+  {
+    "key": "K18625",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iKnightB302_person_c0_1.opus#s#421#01971#",
+    "en": "That's not him.",
+    "ko": "그 사람이 아니야."
+  },
+  {
+    "key": "K18626",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iKnightB302_person_c1_1.opus#s#421#01973#",
+    "en": "That's not him either.",
+    "ko": "그 사람도 아니야."
+  },
+  {
+    "key": "K18627",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iKnightB302_person_c3_1_INDOORS_WOOD_LARGE.opus#s#421#01969#",
+    "en": "No. They're right over there. I found them.",
+    "ko": "아니. 저기 있잖아. 찾았어."
+  },
+  {
+    "key": "K18628",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iKnightB302_person_c4_1_INDOORS_WOOD_LARGE.opus#s#421#01967#",
+    "en": "No need to ask—there they are.",
+    "ko": "물어볼 필요 없어—저기 있네."
+  },
+  {
+    "key": "K18629",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iKnockB402_default_c0_1.opus#s#421#01151#",
+    "en": "What sense would that make?",
+    "ko": "그게 무슨 의미가 있겠어?"
+  },
+  {
+    "key": "K18630",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iKnockB402_default_c1_1.opus#s#421#01153#",
+    "en": "Mother said I should find a stone on the floor that will sound hollow.",
+    "ko": "바닥에서 두드리면 속이 빈 소리가 나는 돌을 찾으라고 어머니가 그러셨어."
+  },
+  {
+    "key": "K18631",
+    "speaker": "Aliena",
+    "scene": "Common_standardtexts_iLessayB501_objects_c0_1.opus#s#421#00845#",
+    "en": "No. Maybe I should just get going.",
+    "ko": "아니. 그냥 출발하는 게 좋겠어."
+  },
+  {
+    "key": "K18632",
+    "speaker": "Philip",
+    "scene": "Common_standardtexts_iLicenceB304_object_c0_1.opus#s#421#01861#",
+    "en": "I need a market licence. This won't help.",
+    "ko": "시장 허가가 필요해. 이건 도움이 안 돼."
+  },
+  {
+    "key": "K18633",
+    "speaker": "Philip",
+    "scene": "Common_standardtexts_iLicenceB304_person_c0_1.opus#s#421#01865#",
+    "en": "The king is the only one who can help me now.",
+    "ko": "이제 날 도울 수 있는 사람은 왕뿐이야."
+  },
+  {
+    "key": "K18634",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iMadonnaB502_default_c0_1.opus#s#421#01208#",
+    "en": "She needs to be in a special spot.",
+    "ko": "성모상은 특별한 자리에 있어야 해."
+  },
+  {
+    "key": "K18635",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iMadonnaB502_default_c1_1.opus#s#421#02039#",
+    "en": "This isn't the right place.",
+    "ko": "여긴 알맞은 자리가 아니야."
+  },
+  {
+    "key": "K18636",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iMadonnawarmB504_default_c0_1.opus#s#421#01087#",
+    "en": "She doesn't do anything yet, but if I stood with her where it's colder...",
+    "ko": "아직 아무 변화가 없어. 하지만 성모상을 들고 더 추운 곳에 서 있으면..."
+  },
+  {
+    "key": "K18637",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iMadonnawarmB504_default_c1_1.opus#s#421#01089#",
+    "en": "Only when she cools down again, she will show what she can do.",
+    "ko": "다시 식어야만 성모상이 제 능력을 보여 줄 거야."
+  },
+  {
+    "key": "K18638",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iMadonnawarmB504_default_c2_1.opus#s#421#01091#",
+    "en": "She's all warmed up. Now she needs a cool place.",
+    "ko": "성모상이 다 데워졌어. 이제 시원한 곳이 필요해."
+  },
+  {
+    "key": "K18639",
+    "speaker": "Jack",
+    "scene": "Common_standardtexts_iMadonnaweepB504_default_c0_1.opus#s#421#01093#",
+    "en": "I mustn't fool around now. The tears will dry quickly.",
+    "ko": "지금 장난칠 때가 아니야. 눈물은 금방 마를 거야."
+  }
+]

@@ -1,0 +1,1213 @@
+[
+  {
+    "key": "K06042",
+    "speaker": "Aliena",
+    "scene": "B202_D06_Odo",
+    "en": "Are you the jailer?",
+    "ko": "간수세요?"
+  },
+  {
+    "key": "K06043",
+    "speaker": "Odo",
+    "scene": "B202_D06_Odo",
+    "en": "Yer humble servant. What is it?",
+    "ko": "미천한 종놈이올시다. 무슨 일이야?"
+  },
+  {
+    "key": "K06044",
+    "speaker": "Aliena",
+    "scene": "B202_D06_Odo",
+    "en": "We are—we are here to see our father. He is the earl of Shiring.",
+    "ko": "저희는—저희는 아버지를 뵈러 왔어요. 샤이어링 백작이세요."
+  },
+  {
+    "key": "K06045",
+    "speaker": "Odo",
+    "scene": "B202_D06_Odo",
+    "en": "Is he? Looked like just plain Bartholomew to me.",
+    "ko": "그래? 내가 보기엔 그냥 바살러뮤던데."
+  },
+  {
+    "key": "K06046",
+    "speaker": "Richard",
+    "scene": "B202_D06_Odo",
+    "en": "So he is here?",
+    "ko": "그럼 아버지가 여기 계신 거예요?"
+  },
+  {
+    "key": "K06047",
+    "speaker": "Aliena",
+    "scene": "B202_D06_Odo",
+    "en": "Look at us when we're talking to you!",
+    "ko": "말할 땐 우리를 좀 쳐다봐요!"
+  },
+  {
+    "key": "K06048",
+    "speaker": "Odo",
+    "scene": "B202_D06_Odo",
+    "en": "How much have you got?",
+    "ko": "얼마 있어?"
+  },
+  {
+    "key": "K06049",
+    "speaker": "Aliena",
+    "scene": "B202_D06_Odo",
+    "en": "We have nothing. So don't bother asking for a bribe.",
+    "ko": "아무것도 없어요. 그러니 뇌물 달라는 소리는 하지도 마요."
+  },
+  {
+    "key": "K06050",
+    "speaker": "Odo",
+    "scene": "B202_D06_Odo",
+    "en": "Then you can't see your father.",
+    "ko": "그럼 아버지는 못 만나."
+  },
+  {
+    "key": "K06051",
+    "speaker": "Aliena",
+    "scene": "B202_D06_Odo",
+    "en": "No, we wasted too much time on this vile man already.",
+    "ko": "아니, 이 비열한 사람한테 벌써 시간을 너무 많이 버렸어."
+  },
+  {
+    "key": "K06052",
+    "speaker": "Aliena",
+    "scene": "B202_D06_Odo",
+    "en": "I'll get a penny, and bring it to you as soon as I can. ",
+    "ko": "1페니를 구해서 최대한 빨리 가져다줄게요."
+  },
+  {
+    "key": "K06053",
+    "speaker": "Aliena",
+    "scene": "B202_D06_Odo",
+    "en": "But won't you let us see him now, just for a few moments?",
+    "ko": "그래도 지금 잠깐만, 아주 잠깐만 만나게 해 주면 안 돼요?"
+  },
+  {
+    "key": "K06054",
+    "speaker": "Odo",
+    "scene": "B202_D06_Odo",
+    "en": "Get the penny first.",
+    "ko": "페니부터 가져와."
+  },
+  {
+    "key": "K06055",
+    "speaker": "Odo",
+    "scene": "B202_D06_Odo",
+    "en": "Shouldn't be too hard. One of you must be worth something.",
+    "ko": "어렵진 않을 거다. 너희 둘 중 하나는 값어치가 좀 있겠지."
+  },
+  {
+    "key": "K06056",
+    "speaker": "Aliena",
+    "scene": "B202_D06_Odo",
+    "en": "Please, let us see him now.",
+    "ko": "제발요, 지금 만나게 해 주세요."
+  },
+  {
+    "key": "K06057",
+    "speaker": "Odo",
+    "scene": "B202_D06_Odo",
+    "en": "Sorry, can't make an exception.",
+    "ko": "미안하지만 예외는 없어."
+  },
+  {
+    "key": "K06058",
+    "speaker": "Odo",
+    "scene": "B202_D06_Odo",
+    "en": "Each time someone wants to see someone, they have to pay. That's the rules.",
+    "ko": "누굴 만나고 싶으면 매번 돈을 내야 돼. 그게 규칙이야."
+  },
+  {
+    "key": "K06059",
+    "speaker": "Aliena",
+    "scene": "B202_D06_Odo",
+    "en": "But they're YOUR rules!",
+    "ko": "그건 당신이 만든 규칙이잖아요!"
+  },
+  {
+    "key": "K06060",
+    "speaker": "Odo",
+    "scene": "B202_D06_Odo",
+    "en": "Right, but that doesn't make 'em any less rules-y, does it? ",
+    "ko": "그렇지. 그렇다고 규칙이 덜 규칙스러워지진 않잖아?"
+  },
+  {
+    "key": "K06061",
+    "speaker": "Odo",
+    "scene": "B202_D06_Odo",
+    "en": "Must have been dozens so far, each one slipping me a penny.",
+    "ko": "지금까지 수십 명은 됐을걸. 다들 나한테 한 푼씩 쥐여 줬지."
+  },
+  {
+    "key": "K06062",
+    "speaker": "Odo",
+    "scene": "B202_D06_Odo",
+    "en": "If I let you in for free, the others might think I treated them unevenly—that I am an unjust man.",
+    "ko": "너희만 공짜로 들여보내면 다른 놈들은 내가 차별한다고—불공평한 놈이라고 생각할 거 아냐."
+  },
+  {
+    "key": "K06063",
+    "speaker": "Odo",
+    "scene": "B202_D06_Odo",
+    "en": "Can't have them think that, can I?",
+    "ko": "그렇게 생각하게 둘 순 없지, 안 그래?"
+  },
+  {
+    "key": "K06064",
+    "speaker": "Aliena",
+    "scene": "B202_D06_Odo",
+    "en": "Who was that woman?",
+    "ko": "아까 그 여자는 누구예요?"
+  },
+  {
+    "key": "K06065",
+    "speaker": "Odo",
+    "scene": "B202_D06_Odo",
+    "en": "That'll be two pennies.",
+    "ko": "그건 2페니다."
+  },
+  {
+    "key": "K06066",
+    "speaker": "Odo",
+    "scene": "B202_D06_Odo",
+    "en": "Ah, gotcha.",
+    "ko": "옳지, 받았다."
+  },
+  {
+    "key": "K06067",
+    "speaker": "Odo",
+    "scene": "B202_D06_Odo",
+    "en": "That's Meg. Her husband tried to trick a fellow merchant out of his purse.",
+    "ko": "메그야. 남편이 동료 상인 돈주머니를 사기 쳐서 뺏으려 했거든."
+  },
+  {
+    "key": "K06068",
+    "speaker": "Odo",
+    "scene": "B202_D06_Odo",
+    "en": "Wasn't good at it. Now he's lost everything.",
+    "ko": "솜씨가 영 꽝이었지. 이제 다 잃었어."
+  },
+  {
+    "key": "K06069",
+    "speaker": "Richard",
+    "scene": "B202_D06_Odo",
+    "en": "Then where does she get all her coin?",
+    "ko": "그럼 그 여자는 돈이 다 어디서 나요?"
+  },
+  {
+    "key": "K06070",
+    "speaker": "Odo",
+    "scene": "B202_D06_Odo",
+    "en": "She took over his business. Works as a merchant at the market.",
+    "ko": "남편 장사를 물려받았어. 시장에서 상인 노릇을 하지."
+  },
+  {
+    "key": "K06071",
+    "speaker": "Odo",
+    "scene": "B202_D06_Odo",
+    "en": "Funny that she still cares so much for him. I wouldn't.",
+    "ko": "아직도 남편을 그렇게 챙기다니 우습지. 나라면 안 그래."
+  },
+  {
+    "key": "K06072",
+    "speaker": "Odo",
+    "scene": "B202_D06_Odo",
+    "en": "Well, that's one for you.",
+    "ko": "자, 네 몫은 됐고."
+  },
+  {
+    "key": "K06073",
+    "speaker": "Odo",
+    "scene": "B202_D06_Odo",
+    "en": "It'll be twopence if your brother wants in as well.",
+    "ko": "네 동생까지 들어가려면 2페니다."
+  },
+  {
+    "key": "K06074",
+    "speaker": "Richard",
+    "scene": "B202_D06_Odo",
+    "en": "Are you mad?!",
+    "ko": "미쳤어요?!"
+  },
+  {
+    "key": "K06075",
+    "speaker": "Aliena",
+    "scene": "B202_D06_Odo",
+    "en": "How is he? Just tell me that—please? Is he all right?",
+    "ko": "아버지는 어떠세요? 그것만 말해 줘요—제발요. 괜찮으세요?"
+  },
+  {
+    "key": "K06076",
+    "speaker": "Odo",
+    "scene": "B202_D06_Odo",
+    "en": "No, he's not. He's dying. Now get out of here.",
+    "ko": "아니, 안 괜찮아. 죽어 가고 있어. 이제 꺼져."
+  },
+  {
+    "key": "K06077",
+    "speaker": "Odo",
+    "scene": "B202_D06_Odo",
+    "en": "Bye bye.",
+    "ko": "잘 가라."
+  },
+  {
+    "key": "K06078",
+    "speaker": "Aliena",
+    "scene": "B202_D06_Odo",
+    "en": "That's not what we agreed upon!",
+    "ko": "이건 약속이랑 다르잖아요!"
+  },
+  {
+    "key": "K06079",
+    "speaker": "Odo",
+    "scene": "B202_D06_Odo",
+    "en": "I said one penny for you. We never mentioned your brother.",
+    "ko": "너 하나에 1페니라고 했지. 네 동생 얘긴 한 적 없어."
+  },
+  {
+    "key": "K06080",
+    "speaker": "Aliena",
+    "scene": "B202_D06_Odo",
+    "en": "Meg told us you would try to cheat.",
+    "ko": "당신이 속이려 들 거라고 메그가 그러던데요."
+  },
+  {
+    "key": "K06081",
+    "speaker": "Odo",
+    "scene": "B202_D06_Odo",
+    "en": "I'm not cheating!",
+    "ko": "속이는 거 아니야!"
+  },
+  {
+    "key": "K06082",
+    "speaker": "Aliena",
+    "scene": "B202_D06_Odo",
+    "en": "I didn't expect that from you.",
+    "ko": "당신이 이럴 줄은 몰랐어요."
+  },
+  {
+    "key": "K06083",
+    "speaker": "Odo",
+    "scene": "B202_D06_Odo",
+    "en": "Take your time. I'm here all day.",
+    "ko": "천천히 생각해. 난 하루 종일 여기 있으니까."
+  },
+  {
+    "key": "K06084",
+    "speaker": "Aliena",
+    "scene": "B202_D06_Odo",
+    "en": "I thought you were a decent person.",
+    "ko": "괜찮은 사람인 줄 알았는데."
+  },
+  {
+    "key": "K06085",
+    "speaker": "Odo",
+    "scene": "B202_D06_Odo",
+    "en": "I—I am.",
+    "ko": "나—난 괜찮은 사람이야."
+  },
+  {
+    "key": "K06086",
+    "speaker": "Odo",
+    "scene": "B202_D06_Odo",
+    "en": "But I'm also a very funny bloke. Was just fooling around with you.",
+    "ko": "근데 내가 워낙 웃기는 놈이라서 말이야. 그냥 장난 좀 친 거야."
+  },
+  {
+    "key": "K06087",
+    "speaker": "Odo",
+    "scene": "B202_D06_Odo",
+    "en": "You can get in for free, of course.",
+    "ko": "물론 넌 공짜로 들어가도 돼."
+  },
+  {
+    "key": "K06088",
+    "speaker": "Aliena",
+    "scene": "B202_D06_Odo",
+    "en": "You're worse than your prisoners.",
+    "ko": "당신은 당신이 가둔 죄수들보다 더 나빠요."
+  },
+  {
+    "key": "K06089",
+    "speaker": "Odo",
+    "scene": "B202_D06_Odo",
+    "en": "You don't know the scum rotting away in my jail.",
+    "ko": "내 감옥에서 썩어 가는 쓰레기들을 몰라서 하는 소리야."
+  },
+  {
+    "key": "K06090",
+    "speaker": "Odo",
+    "scene": "B202_D06_Odo",
+    "en": "I'm by far the nicest bloke on this side of the yard.",
+    "ko": "이 안뜰 이쪽에선 내가 단연 제일 착한 놈이라고."
+  },
+  {
+    "key": "K06091",
+    "speaker": "Odo",
+    "scene": "B202_D06_Odo",
+    "en": "Tell you what, you give me a penny for your boy, I'll let you in for free. All knightly like and such.",
+    "ko": "이렇게 하자. 네 동생 몫으로 1페니만 내면 넌 공짜로 들여보내 주지. 기사님처럼 너그럽게 말이야."
+  },
+  {
+    "key": "K06092",
+    "speaker": "Odo",
+    "scene": "B202_D06_Odo",
+    "en": "Have fun seeing your father.",
+    "ko": "아버지랑 좋은 시간 보내라."
+  },
+  {
+    "key": "K06093",
+    "speaker": "Choice",
+    "scene": "B202_D7",
+    "en": "”We are looking for work.”",
+    "ko": "“일자리를 찾고 있어요.”"
+  },
+  {
+    "key": "K06094",
+    "speaker": "Choice",
+    "scene": "B202_D7",
+    "en": "”Could you lend us some money?”",
+    "ko": "“돈을 좀 빌려주실 수 있어요?”"
+  },
+  {
+    "key": "K06095",
+    "speaker": "Choice",
+    "scene": "B202_D7",
+    "en": "”We could work for you!”",
+    "ko": "“저희가 일해 드릴게요!”"
+  },
+  {
+    "key": "K06096",
+    "speaker": "Choice",
+    "scene": "B202_D7",
+    "en": "”What were you doing at the jail?”",
+    "ko": "“감옥에는 무슨 일로 가셨어요?”"
+  },
+  {
+    "key": "K06097",
+    "speaker": "Choice",
+    "scene": "B202_D7",
+    "en": "”Thank you for your time.”",
+    "ko": "“시간 내 주셔서 고마워요.”"
+  },
+  {
+    "key": "K06098",
+    "speaker": "Choice",
+    "scene": "B202_D7",
+    "en": "”Twenty-one.”",
+    "ko": "“스물하나.”"
+  },
+  {
+    "key": "K06099",
+    "speaker": "Choice",
+    "scene": "B202_D7",
+    "en": "”Twenty-two.”",
+    "ko": "“스물둘.”"
+  },
+  {
+    "key": "K06100",
+    "speaker": "Choice",
+    "scene": "B202_D7",
+    "en": "”Twenty-three.”",
+    "ko": "“스물셋.”"
+  },
+  {
+    "key": "K06101",
+    "speaker": "Choice",
+    "scene": "B202_D7",
+    "en": "”Twenty-four.”",
+    "ko": "“스물넷.”"
+  },
+  {
+    "key": "K06102",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "...thirty-two...thirty-three...thirty-four...",
+    "ko": "...서른둘...서른셋...서른넷..."
+  },
+  {
+    "key": "K06103",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "Are you sure this is right?",
+    "ko": "이거 확실히 맞아?"
+  },
+  {
+    "key": "K06104",
+    "speaker": "WoolMerchant",
+    "scene": "B202_D07_Meg",
+    "en": "Don't patronise me, Meg.",
+    "ko": "날 가르치려 들지 말아요, 메그."
+  },
+  {
+    "key": "K06105",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "I just want to be certain.",
+    "ko": "그냥 확실히 해 두려는 거야."
+  },
+  {
+    "key": "K06106",
+    "speaker": "WoolMerchant",
+    "scene": "B202_D07_Meg",
+    "en": "See, you have nothing to worry about. Your business will be in good hands.",
+    "ko": "보세요, 걱정할 거 하나도 없어요. 당신 장사는 믿을 만한 손에 맡겨지는 거예요."
+  },
+  {
+    "key": "K06107",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "Let me see yesterday's list again.",
+    "ko": "어제 목록 다시 보여 줘."
+  },
+  {
+    "key": "K06108",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "M-hm.",
+    "ko": "음-흠."
+  },
+  {
+    "key": "K06109",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "...thirteen...",
+    "ko": "...열셋..."
+  },
+  {
+    "key": "K06110",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "...fifteen...",
+    "ko": "...열다섯..."
+  },
+  {
+    "key": "K06111",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "...twenty-two...",
+    "ko": "...스물둘..."
+  },
+  {
+    "key": "K06112",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "...twenty-eight...",
+    "ko": "...스물여덟..."
+  },
+  {
+    "key": "K06113",
+    "speaker": "Aliena",
+    "scene": "B202_D07_Meg",
+    "en": "Excuse me, mistress.",
+    "ko": "실례합니다, 아주머니."
+  },
+  {
+    "key": "K06114",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "Oh, I've seen you before. You were going to see someone in the jail, right?",
+    "ko": "어, 너 아까 봤는데. 감옥에 누구 만나러 가던 참이었지?"
+  },
+  {
+    "key": "K06115",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "It's the only explanation why they would let you enter the courtyard dressed like that.",
+    "ko": "안 그러면 그런 차림으로 안뜰에 들여보내 줄 리가 없으니까."
+  },
+  {
+    "key": "K06116",
+    "speaker": "WoolMerchant",
+    "scene": "B202_D07_Meg",
+    "en": "That wasn't very nice.",
+    "ko": "그건 좀 심했네요."
+  },
+  {
+    "key": "K06117",
+    "speaker": "Aliena",
+    "scene": "B202_D07_Meg",
+    "en": "The jailer refused to let us see our father unless we paid him. Could you offer us some work?",
+    "ko": "간수가 돈을 안 내면 아버지를 못 만나게 한대요. 저희한테 일거리 좀 주실 수 있어요?"
+  },
+  {
+    "key": "K06118",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "Do you even know what business I'm in?",
+    "ko": "내가 무슨 장사를 하는지는 알고나 하는 소리니?"
+  },
+  {
+    "key": "K06119",
+    "speaker": "Richard",
+    "scene": "B202_D07_Meg",
+    "en": "Wool!",
+    "ko": "양모요!"
+  },
+  {
+    "key": "K06120",
+    "speaker": "Richard",
+    "scene": "B202_D07_Meg",
+    "en": "This is a wool stall, isn't it?",
+    "ko": "여기 양모 가게 맞죠?"
+  },
+  {
+    "key": "K06121",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "And what do wool merchants do?",
+    "ko": "그럼 양모 상인은 뭘 하지?"
+  },
+  {
+    "key": "K06122",
+    "speaker": "Aliena",
+    "scene": "B202_D07_Meg",
+    "en": "Sell wool?",
+    "ko": "양모를 팔아요?"
+  },
+  {
+    "key": "K06123",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "No. ",
+    "ko": "아니."
+  },
+  {
+    "key": "K06124",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "Well, yes, in the end we do. But first we buy it from the peasants.",
+    "ko": "뭐, 결국엔 팔긴 하지. 그 전에 농민들한테서 사들여."
+  },
+  {
+    "key": "K06125",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "The peasants bring the wool and the Flemish take it away. All I have to do is store and transport it and get the prices right.",
+    "ko": "농민들이 양모를 가져오면 플랑드르 사람들이 가져가. 나는 그걸 보관하고 실어 나르고 값만 제대로 매기면 돼."
+  },
+  {
+    "key": "K06126",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "And that is cheaper if it's done alone.",
+    "ko": "그리고 그건 혼자 하는 게 더 싸게 먹히지."
+  },
+  {
+    "key": "K06127",
+    "speaker": "WoolMerchant",
+    "scene": "B202_D07_Meg",
+    "en": "With some minor help from me, that is.",
+    "ko": "물론 저도 조금 돕고 있지만요."
+  },
+  {
+    "key": "K06128",
+    "speaker": "Aliena",
+    "scene": "B202_D07_Meg",
+    "en": "Could you lend us some money?",
+    "ko": "돈을 좀 빌려주실 수 있어요?"
+  },
+  {
+    "key": "K06129",
+    "speaker": "WoolMerchant",
+    "scene": "B202_D07_Meg",
+    "en": "Unlikely.",
+    "ko": "글쎄요."
+  },
+  {
+    "key": "K06130",
+    "speaker": "Richard",
+    "scene": "B202_D07_Meg",
+    "en": "We need to talk to our father. ",
+    "ko": "저흰 아버지와 얘기해야 해요."
+  },
+  {
+    "key": "K06131",
+    "speaker": "Aliena",
+    "scene": "B202_D07_Meg",
+    "en": "He's a prisoner in the castle's jail.",
+    "ko": "성 감옥에 갇혀 계시거든요."
+  },
+  {
+    "key": "K06132",
+    "speaker": "Richard",
+    "scene": "B202_D07_Meg",
+    "en": "And the jailer won't let us see him, until we give him a penny.",
+    "ko": "그런데 간수가 1페니를 안 주면 못 만나게 해요."
+  },
+  {
+    "key": "K06133",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "Once you get back to him it will be two pennies—at least.",
+    "ko": "다시 찾아가면 2페니로 오를 거다—적어도."
+  },
+  {
+    "key": "K06134",
+    "speaker": "WoolMerchant",
+    "scene": "B202_D07_Meg",
+    "en": "Once Odo sees that you really want something, he will start overcharging for it. In the end he's just another businessman.",
+    "ko": "오도는 상대가 뭘 정말 원한다 싶으면 바가지를 씌우기 시작하죠. 결국 그 사람도 장사꾼일 뿐이에요."
+  },
+  {
+    "key": "K06135",
+    "speaker": "Richard",
+    "scene": "B202_D07_Meg",
+    "en": "At this rate we'll never see Father.",
+    "ko": "이러다간 영영 아버지를 못 만나겠어."
+  },
+  {
+    "key": "K06136",
+    "speaker": "Aliena",
+    "scene": "B202_D07_Meg",
+    "en": "Could you help us talk to him?",
+    "ko": "아버지와 얘기할 수 있게 도와주실 수 있어요?"
+  },
+  {
+    "key": "K06137",
+    "speaker": "WoolMerchant",
+    "scene": "B202_D07_Meg",
+    "en": "Sorry, but no.",
+    "ko": "미안하지만 안 돼요."
+  },
+  {
+    "key": "K06138",
+    "speaker": "Aliena",
+    "scene": "B202_D07_Meg",
+    "en": "We could work for you!",
+    "ko": "저희가 일해 드릴게요!"
+  },
+  {
+    "key": "K06139",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "If you don't have anything to say, go somewhere else.",
+    "ko": "할 말이 없으면 딴 데 가 봐."
+  },
+  {
+    "key": "K06140",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "I don't have time for this.",
+    "ko": "이럴 시간 없어."
+  },
+  {
+    "key": "K06141",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "Where was I?",
+    "ko": "어디까지 했더라?"
+  },
+  {
+    "key": "K06142",
+    "speaker": "WoolMerchant",
+    "scene": "B202_D07_Meg",
+    "en": "Yesterday's list.",
+    "ko": "어제 목록이요."
+  },
+  {
+    "key": "K06143",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "Thirty-two...thirty-four...",
+    "ko": "서른둘...서른넷..."
+  },
+  {
+    "key": "K06144",
+    "speaker": "Aliena",
+    "scene": "B202_D07_Meg",
+    "en": "What were you doing at the jail?",
+    "ko": "감옥에는 무슨 일로 가셨어요?"
+  },
+  {
+    "key": "K06145",
+    "speaker": "Aliena",
+    "scene": "B202_D07_Meg",
+    "en": "I am sorry. I didn't mean to pry.",
+    "ko": "죄송해요. 캐물으려던 건 아니었어요."
+  },
+  {
+    "key": "K06146",
+    "speaker": "Aliena",
+    "scene": "B202_D07_Meg",
+    "en": "Well, thank you for your time.",
+    "ko": "그럼, 시간 내 주셔서 고마워요."
+  },
+  {
+    "key": "K06147",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "Wait.",
+    "ko": "잠깐."
+  },
+  {
+    "key": "K06148",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "You know, my husband is a prisoner as well.",
+    "ko": "실은 우리 남편도 갇혀 있어."
+  },
+  {
+    "key": "K06149",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "He used to run this business, but he was caught selling under weight.",
+    "ko": "원래 이 장사를 하던 사람인데, 무게를 속여 팔다가 걸렸지."
+  },
+  {
+    "key": "K06150",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "Now I have to travel to Flanders and tell my husband's agents that they don't need to worry.",
+    "ko": "이제 내가 플랑드르까지 가서 남편 거래처 대리인들한테 걱정 말라고 전해야 해."
+  },
+  {
+    "key": "K06151",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "Leaving my entire business in this man's hands.",
+    "ko": "장사는 통째로 이 남자한테 맡겨 놓고 말이지."
+  },
+  {
+    "key": "K06152",
+    "speaker": "WoolMerchant",
+    "scene": "B202_D07_Meg",
+    "en": "A wise decision.",
+    "ko": "현명한 결정이죠."
+  },
+  {
+    "key": "K06153",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "A man whose calculations leave a lot to be desired.",
+    "ko": "계산 실력이 영 미덥지 않은 남자한테."
+  },
+  {
+    "key": "K06154",
+    "speaker": "WoolMerchant",
+    "scene": "B202_D07_Meg",
+    "en": "Grmph.",
+    "ko": "끄응."
+  },
+  {
+    "key": "K06155",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "I tell you what.",
+    "ko": "이렇게 하자."
+  },
+  {
+    "key": "K06156",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "I will give you enough to pay Odo, if you help us count the fleeces inside.",
+    "ko": "안에 있는 양털 세는 걸 도와주면 오도한테 낼 만큼 돈을 주지."
+  },
+  {
+    "key": "K06157",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "Do you know how to count?",
+    "ko": "셈은 할 줄 아니?"
+  },
+  {
+    "key": "K06158",
+    "speaker": "WoolMerchant",
+    "scene": "B202_D07_Meg",
+    "en": "I told you, my calculations are right. There are twenty-three sacks.",
+    "ko": "말했잖아요, 제 계산은 맞다니까요. 자루는 스물세 개예요."
+  },
+  {
+    "key": "K06159",
+    "speaker": "Aliena",
+    "scene": "B202_D07_Meg",
+    "en": "Yes, we know how to count.",
+    "ko": "네, 셀 줄 알아요."
+  },
+  {
+    "key": "K06160",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "Then go into my stall and tell me how many there are.",
+    "ko": "그럼 가게 안에 들어가서 몇 개인지 세어 와."
+  },
+  {
+    "key": "K06161",
+    "speaker": "Aliena",
+    "scene": "B202_D07_Meg",
+    "en": "Thank you so much.",
+    "ko": "정말 고맙습니다."
+  },
+  {
+    "key": "K06162",
+    "speaker": "Aliena",
+    "scene": "B202_D07_Meg",
+    "en": "Come on, Richard! Let's do this together.",
+    "ko": "가자, 리처드! 같이 하자."
+  },
+  {
+    "key": "K06163",
+    "speaker": "Richard",
+    "scene": "B202_D07_Meg",
+    "en": "We're done.",
+    "ko": "다 셌어요."
+  },
+  {
+    "key": "K06164",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "Good. So tell me.",
+    "ko": "좋아. 그럼 말해 봐."
+  },
+  {
+    "key": "K06165",
+    "speaker": "Aliena",
+    "scene": "B202_D07_Meg",
+    "en": "I counted twenty-one sacks.",
+    "ko": "자루를 스물한 개 셌어요."
+  },
+  {
+    "key": "K06166",
+    "speaker": "Aliena",
+    "scene": "B202_D07_Meg",
+    "en": "All in all there are twenty-two sacks of wool in there.",
+    "ko": "다 해서 양모 자루가 스물두 개 있어요."
+  },
+  {
+    "key": "K06167",
+    "speaker": "Richard",
+    "scene": "B202_D07_Meg",
+    "en": "Allie, are you sure?",
+    "ko": "앨리, 확실해?"
+  },
+  {
+    "key": "K06168",
+    "speaker": "Aliena",
+    "scene": "B202_D07_Meg",
+    "en": "We counted twenty-three sacks.",
+    "ko": "저희가 세 보니 스물세 개였어요."
+  },
+  {
+    "key": "K06169",
+    "speaker": "Aliena",
+    "scene": "B202_D07_Meg",
+    "en": "I counted twenty-four sacks.",
+    "ko": "자루를 스물네 개 셌어요."
+  },
+  {
+    "key": "K06170",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "Tell me again, Aldous, how much did you pay per sack?",
+    "ko": "다시 말해 봐, 올더스. 한 자루에 얼마 줬다고?"
+  },
+  {
+    "key": "K06171",
+    "speaker": "WoolMerchant",
+    "scene": "B202_D07_Meg",
+    "en": "As I said, for mixed quality such as this it was one pound average.",
+    "ko": "말했듯이, 이렇게 품질이 섞인 건 평균 1파운드였어요."
+  },
+  {
+    "key": "K06172",
+    "speaker": "Richard",
+    "scene": "B202_D07_Meg",
+    "en": "One pound per sack?",
+    "ko": "한 자루에 1파운드요?"
+  },
+  {
+    "key": "K06173",
+    "speaker": "WoolMerchant",
+    "scene": "B202_D07_Meg",
+    "en": "Yes. Selling wool is good business.",
+    "ko": "그래. 양모 장사는 남는 장사거든."
+  },
+  {
+    "key": "K06174",
+    "speaker": "WoolMerchant",
+    "scene": "B202_D07_Meg",
+    "en": "With the coin you have here, this means...",
+    "ko": "여기 있는 돈으로 따져 보면, 그러니까..."
+  },
+  {
+    "key": "K06175",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "...we're two sacks short.",
+    "ko": "...두 자루가 모자란다는 거지."
+  },
+  {
+    "key": "K06176",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "...I'm right. We are one sack short.",
+    "ko": "...내 말이 맞네. 한 자루가 모자라."
+  },
+  {
+    "key": "K06177",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "...your calculation is correct and mine is wrong.",
+    "ko": "...당신 계산이 맞고 내 계산이 틀렸다는 거네."
+  },
+  {
+    "key": "K06178",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "...that someone gave you one sack for free.",
+    "ko": "...누가 당신한테 한 자루를 공짜로 줬다는 거고."
+  },
+  {
+    "key": "K06179",
+    "speaker": "WoolMerchant",
+    "scene": "B202_D07_Meg",
+    "en": "The children miscounted.",
+    "ko": "애들이 잘못 센 거예요."
+  },
+  {
+    "key": "K06180",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "It seems everyone miscounts apart from you.",
+    "ko": "당신 빼고는 다들 잘못 세나 보네."
+  },
+  {
+    "key": "K06181",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "Here is your penny, girl.",
+    "ko": "여기 1페니다, 얘야."
+  },
+  {
+    "key": "K06182",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "Here's your coin, girl.",
+    "ko": "여기 돈이다, 얘야."
+  },
+  {
+    "key": "K06183",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "You confirmed my own calculation, so I'm giving you more than what you asked for.",
+    "ko": "내 계산이 맞다는 걸 확인해 줬으니 달라는 것보다 더 줄게."
+  },
+  {
+    "key": "K06184",
+    "speaker": "WoolMerchant",
+    "scene": "B202_D07_Meg",
+    "en": "I told you. Everything's well.",
+    "ko": "말했잖아요. 다 괜찮다니까요."
+  },
+  {
+    "key": "K06185",
+    "speaker": "WoolMerchant",
+    "scene": "B202_D07_Meg",
+    "en": "You don't need to worry. I will take good care of everything while you're gone.",
+    "ko": "걱정 마세요. 안 계시는 동안 제가 다 잘 챙길게요."
+  },
+  {
+    "key": "K06186",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "We'll see.",
+    "ko": "두고 보면 알겠지."
+  },
+  {
+    "key": "K06187",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "If you're smart you'll find out what Odo wants more than money - then he might not ask for so much.",
+    "ko": "똑똑하다면 오도가 돈보다 더 원하는 게 뭔지 알아내 봐. 그럼 그렇게 많이 달라고 하진 않을 거야."
+  },
+  {
+    "key": "K06188",
+    "speaker": "Aliena",
+    "scene": "B202_D07_Meg",
+    "en": "What would that be?",
+    "ko": "그게 뭔데요?"
+  },
+  {
+    "key": "K06189",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "Let's just say, he likes to feel like a good person every once in a while.",
+    "ko": "뭐랄까, 가끔은 자기가 좋은 사람이라고 느끼고 싶어 하거든."
+  },
+  {
+    "key": "K06190",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "It makes him feel less like the monster his job has made him.",
+    "ko": "그래야 일 때문에 괴물이 돼 버렸다는 기분이 좀 덜하니까."
+  },
+  {
+    "key": "K06191",
+    "speaker": "Richard",
+    "scene": "B202_D07_Meg",
+    "en": "Thank you!",
+    "ko": "고맙습니다!"
+  },
+  {
+    "key": "K06192",
+    "speaker": "Aliena",
+    "scene": "B202_D07_Meg",
+    "en": "Yes, thank you very much!",
+    "ko": "네, 정말 고맙습니다!"
+  },
+  {
+    "key": "K06193",
+    "speaker": "Aliena",
+    "scene": "B202_D07_Meg",
+    "en": "And good luck in Flanders.",
+    "ko": "플랑드르 가시는 길도 잘 풀리길 바라요."
+  },
+  {
+    "key": "K06194",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "It'll be all right.",
+    "ko": "잘될 거야."
+  },
+  {
+    "key": "K06195",
+    "speaker": "WoolMerchant",
+    "scene": "B202_D07_Meg",
+    "en": "You really gave them money?",
+    "ko": "정말 쟤들한테 돈을 준 거예요?"
+  },
+  {
+    "key": "K06196",
+    "speaker": "Meg",
+    "scene": "B202_D07_Meg",
+    "en": "I can do with my coin whatever I like. Unlike you. So don't follow my example.",
+    "ko": "내 돈은 내 맘대로 써도 돼. 당신은 아니고. 그러니 날 따라 할 생각은 마."
+  },
+  {
+    "key": "K06197",
+    "speaker": "Choice",
+    "scene": "B202_D8",
+    "en": "(Knock)",
+    "ko": "(문을 두드린다)"
+  },
+  {
+    "key": "K06198",
+    "speaker": "Richard 401",
+    "scene": "B202_D08_Winchester_Night_Richa",
+    "en": "Allie, there's someone here! Maybe it's Father!",
+    "ko": "앨리, 여기 누가 있어! 아버지일지도 몰라!"
+  },
+  {
+    "key": "K06199",
+    "speaker": "Aliena 401",
+    "scene": "B202_D08_Winchester_Night_Richa",
+    "en": "Do you think so?",
+    "ko": "그럴까?"
+  },
+  {
+    "key": "K06200",
+    "speaker": "Richard 401",
+    "scene": "B202_D08_Winchester_Night_Richa",
+    "en": "Well, they must have put him somewhere.",
+    "ko": "그야, 어딘가에는 모셔 뒀을 거 아냐."
+  },
+  {
+    "key": "K06201",
+    "speaker": "Aliena",
+    "scene": "B202_D08_Winchester_Night_Richa",
+    "en": "It's Percy Hamleigh! Hide!",
+    "ko": "퍼시 햄리야! 숨어!"
+  },
+  {
+    "key": "K06202",
+    "speaker": "bubble percy",
+    "scene": "B202_D08_Winchester_Night_Richa",
+    "en": "What? (scoffs)",
+    "ko": "뭐야? (코웃음)"
+  },
+  {
+    "key": "K06203",
+    "speaker": "bubble percy",
+    "scene": "B202_D08_Winchester_Night_Richa",
+    "en": "I'm going to chop off your hand if I find you, bastard!",
+    "ko": "잡히기만 해 봐라, 손모가지를 잘라 버릴 테니, 이 개자식아!"
+  },
+  {
+    "key": "K06204",
+    "speaker": "bubble regan",
+    "scene": "B202_D08_Winchester_Night_Richa",
+    "en": "Get back inside! Now!",
+    "ko": "안으로 들어와요! 당장!"
+  },
+  {
+    "key": "K06205",
+    "speaker": "bubble regan",
+    "scene": "B202_D08_Winchester_Night_Richa",
+    "en": "Don't ever let anyone see you lose your temper like that.",
+    "ko": "다시는 그렇게 성질부리는 모습을 남한테 보이지 말아요."
+  },
+  {
+    "key": "K06206",
+    "speaker": "bubble regan",
+    "scene": "B202_D08_Winchester_Night_Richa",
+    "en": "We don't know who's part of the court yet. So be careful. Be polite. Make an impression.",
+    "ko": "아직 누가 궁정 사람인지도 모르잖아요. 그러니 조심해요. 예의 바르게. 좋은 인상을 남겨요."
+  },
+  {
+    "key": "K06207",
+    "speaker": "bubble regan",
+    "scene": "B202_D08_Winchester_Night_Richa",
+    "en": "They all need to see you dance with the king—every day until he's made you an earl.",
+    "ko": "다들 당신이 왕과 춤추는 걸 봐야 해요—왕이 당신을 백작으로 삼을 때까지 매일요."
+  },
+  {
+    "key": "K06208",
+    "speaker": "bubble percy",
+    "scene": "B202_D08_Winchester_Night_Richa",
+    "en": "I saved him from Bartholomew's rebellion. Shouldn't that be enough?",
+    "ko": "내가 바살러뮤의 반란에서 왕을 구했잖소. 그거면 충분하지 않소?"
+  },
+  {
+    "key": "K06209",
+    "speaker": "bubble regan",
+    "scene": "B202_D08_Winchester_Night_Richa",
+    "en": "Give them a reason and they won't make you earl! That cannot happen!",
+    "ko": "빌미를 주면 당신을 백작으로 안 삼을 거예요! 그런 일은 절대 안 돼요!"
+  },
+  {
+    "key": "K06210",
+    "speaker": "Richard 401",
+    "scene": "B202_D08_Winchester_Night_Richa",
+    "en": "They took our house! They really took our house!",
+    "ko": "우리 집을 뺏어 갔어! 진짜로 우리 집을 뺏어 갔다고!"
+  },
+  {
+    "key": "K06211",
+    "speaker": "Aliena",
+    "scene": "B202_D08_Winchester_Night_Richa",
+    "en": "We will have to sleep somewhere else, then. ",
+    "ko": "그럼 다른 데서 자야겠네."
+  },
+  {
+    "key": "K06212",
+    "speaker": "Richard 401",
+    "scene": "B202_D08_Winchester_Night_Richa",
+    "en": "I can't believe it...",
+    "ko": "믿을 수가 없어..."
+  },
+  {
+    "key": "K06213",
+    "speaker": "Aliena",
+    "scene": "B202_D08_Winchester_Night_Richa",
+    "en": "Come now, before anyone sees us here!",
+    "ko": "어서 와, 누가 보기 전에!"
+  },
+  {
+    "key": "K06214",
+    "speaker": "Aliena",
+    "scene": "B202_D08_Winchester_Night_Richa",
+    "en": "I have a bad feeling about this.",
+    "ko": "느낌이 안 좋아."
+  }
+]

@@ -1,0 +1,6119 @@
+{
+  "videos": {
+    "video.vv233": {
+      "label": "B001_01_HD",
+      "size_bytes": 17448073,
+      "eng_track_id": 3,
+      "chi_track_id": 9,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv233_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv233_chi.ass",
+      "key_count": 2,
+      "keys": [
+        "VID_0001",
+        "VID_0002"
+      ]
+    },
+    "video.vv234": {
+      "label": "B001_04_HD",
+      "size_bytes": 8999957,
+      "eng_track_id": 5,
+      "chi_track_id": 3,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv234_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv234_chi.ass",
+      "key_count": 1,
+      "keys": [
+        "VID_0003"
+      ]
+    },
+    "video.vv235": {
+      "label": "B001_05_HD",
+      "size_bytes": 4826542,
+      "eng_track_id": 5,
+      "chi_track_id": 3,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv235_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv235_chi.ass",
+      "key_count": 2,
+      "keys": [
+        "VID_0004",
+        "VID_0005"
+      ]
+    },
+    "video.vv238": {
+      "label": "B101_sc01_01_HD",
+      "size_bytes": 5449319,
+      "eng_track_id": 5,
+      "chi_track_id": 3,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv238_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv238_chi.ass",
+      "key_count": 1,
+      "keys": [
+        "VID_0006"
+      ]
+    },
+    "video.vv239": {
+      "label": "B102_02_a_HD",
+      "size_bytes": 7482982,
+      "eng_track_id": 5,
+      "chi_track_id": 3,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv239_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv239_chi.ass",
+      "key_count": 3,
+      "keys": [
+        "VID_0007",
+        "VID_0008",
+        "VID_0009"
+      ]
+    },
+    "video.vv240": {
+      "label": "B102_02_b_HD",
+      "size_bytes": 8001271,
+      "eng_track_id": 3,
+      "chi_track_id": 9,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv240_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv240_chi.ass",
+      "key_count": 2,
+      "keys": [
+        "VID_0010",
+        "VID_0011"
+      ]
+    },
+    "video.vv241": {
+      "label": "B104_01_HD",
+      "size_bytes": 3338547,
+      "eng_track_id": 5,
+      "chi_track_id": 3,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv241_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv241_chi.ass",
+      "key_count": 1,
+      "keys": [
+        "VID_0012"
+      ]
+    },
+    "video.vv242": {
+      "label": "B105_01_02_HD",
+      "size_bytes": 41451694,
+      "eng_track_id": 5,
+      "chi_track_id": 3,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv242_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv242_chi.ass",
+      "key_count": 6,
+      "keys": [
+        "VID_0013",
+        "VID_0014",
+        "VID_0015",
+        "VID_0016",
+        "VID_0017",
+        "VID_0018"
+      ]
+    },
+    "video.vv243": {
+      "label": "B105_03_HD",
+      "size_bytes": 29474938,
+      "eng_track_id": 3,
+      "chi_track_id": 4,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv243_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv243_chi.ass",
+      "key_count": 18,
+      "keys": [
+        "VID_0019",
+        "VID_0020",
+        "VID_0021",
+        "VID_0022",
+        "VID_0023",
+        "VID_0024",
+        "VID_0025",
+        "VID_0026",
+        "VID_0027",
+        "VID_0028",
+        "VID_0029",
+        "VID_0030",
+        "VID_0031",
+        "VID_0032",
+        "VID_0033",
+        "VID_0034",
+        "VID_0035",
+        "VID_0036"
+      ]
+    },
+    "video.vv277": {
+      "label": "B107_10_HD",
+      "size_bytes": 53115920,
+      "eng_track_id": 3,
+      "chi_track_id": 9,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv277_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv277_chi.ass",
+      "key_count": 8,
+      "keys": [
+        "VID_0037",
+        "VID_0038",
+        "VID_0039",
+        "VID_0040",
+        "VID_0041",
+        "VID_0042",
+        "VID_0043",
+        "VID_0044"
+      ]
+    },
+    "video.vv244": {
+      "label": "B107_sc03_a_01_HD",
+      "size_bytes": 35839412,
+      "eng_track_id": 3,
+      "chi_track_id": 9,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv244_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv244_chi.ass",
+      "key_count": 9,
+      "keys": [
+        "VID_0045",
+        "VID_0046",
+        "VID_0047",
+        "VID_0048",
+        "VID_0049",
+        "VID_0050",
+        "VID_0051",
+        "VID_0052",
+        "VID_0053"
+      ]
+    },
+    "video.vv245": {
+      "label": "B107_sc06_02_HD",
+      "size_bytes": 10618697,
+      "eng_track_id": 5,
+      "chi_track_id": 3,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv245_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv245_chi.ass",
+      "key_count": 2,
+      "keys": [
+        "VID_0054",
+        "VID_0055"
+      ]
+    },
+    "video.vv003": {
+      "label": "B201_sc01_03_HD",
+      "size_bytes": 46014152,
+      "eng_track_id": 3,
+      "chi_track_id": 1,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv003_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv003_chi.ass",
+      "key_count": 20,
+      "keys": [
+        "VID_0056",
+        "VID_0057",
+        "VID_0058",
+        "VID_0059",
+        "VID_0060",
+        "VID_0061",
+        "VID_0062",
+        "VID_0063",
+        "VID_0064",
+        "VID_0065",
+        "VID_0066",
+        "VID_0067",
+        "VID_0068",
+        "VID_0069",
+        "VID_0070",
+        "VID_0071",
+        "VID_0072",
+        "VID_0073",
+        "VID_0074",
+        "VID_0075"
+      ]
+    },
+    "video.vv248": {
+      "label": "B202_sc07_02_HD",
+      "size_bytes": 5293229,
+      "eng_track_id": 5,
+      "chi_track_id": 4,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv248_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv248_chi.ass",
+      "key_count": 3,
+      "keys": [
+        "VID_0076",
+        "VID_0077",
+        "VID_0078"
+      ]
+    },
+    "video.vv249": {
+      "label": "B203_sc01_HD",
+      "size_bytes": 15540316,
+      "eng_track_id": 3,
+      "chi_track_id": 9,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv249_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv249_chi.ass",
+      "key_count": 7,
+      "keys": [
+        "VID_0079",
+        "VID_0080",
+        "VID_0081",
+        "VID_0082",
+        "VID_0083",
+        "VID_0084",
+        "VID_0085"
+      ]
+    },
+    "video.vv193": {
+      "label": "B205_04_preview_Ep2_HD",
+      "size_bytes": 19547744,
+      "eng_track_id": 3,
+      "chi_track_id": 9,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv193_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv193_chi.ass",
+      "key_count": 5,
+      "keys": [
+        "VID_0086",
+        "VID_0087",
+        "VID_0088",
+        "VID_0089",
+        "VID_0090"
+      ]
+    },
+    "video.vv194": {
+      "label": "B205_sc02_Waleran_Fire_HD",
+      "size_bytes": 33067697,
+      "eng_track_id": 3,
+      "chi_track_id": 9,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv194_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv194_chi.ass",
+      "key_count": 5,
+      "keys": [
+        "VID_0091",
+        "VID_0092",
+        "VID_0093",
+        "VID_0094",
+        "VID_0095"
+      ]
+    },
+    "video.vv292": {
+      "label": "B301_01_02_HD",
+      "size_bytes": 49540185,
+      "eng_track_id": 5,
+      "chi_track_id": 4,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv292_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv292_chi.ass",
+      "key_count": 16,
+      "keys": [
+        "VID_0096",
+        "VID_0097",
+        "VID_0098",
+        "VID_0099",
+        "VID_0100",
+        "VID_0101",
+        "VID_0102",
+        "VID_0103",
+        "VID_0104",
+        "VID_0105",
+        "VID_0106",
+        "VID_0107",
+        "VID_0108",
+        "VID_0109",
+        "VID_0110",
+        "VID_0111"
+      ]
+    },
+    "video.vv402": {
+      "label": "B301_08_HD",
+      "size_bytes": 27687528,
+      "eng_track_id": 5,
+      "chi_track_id": 4,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv402_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv402_chi.ass",
+      "key_count": 11,
+      "keys": [
+        "VID_0112",
+        "VID_0113",
+        "VID_0114",
+        "VID_0115",
+        "VID_0116",
+        "VID_0117",
+        "VID_0118",
+        "VID_0119",
+        "VID_0120",
+        "VID_0121",
+        "VID_0122"
+      ]
+    },
+    "video.vv012": {
+      "label": "B302_01_a_HD",
+      "size_bytes": 18558997,
+      "eng_track_id": 3,
+      "chi_track_id": 10,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv012_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv012_chi.ass",
+      "key_count": 9,
+      "keys": [
+        "VID_0123",
+        "VID_0124",
+        "VID_0125",
+        "VID_0126",
+        "VID_0127",
+        "VID_0128",
+        "VID_0129",
+        "VID_0130",
+        "VID_0131"
+      ]
+    },
+    "video.vv013": {
+      "label": "B302_01_b_HD",
+      "size_bytes": 18398032,
+      "eng_track_id": 5,
+      "chi_track_id": 3,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv013_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv013_chi.ass",
+      "key_count": 9,
+      "keys": [
+        "VID_0132",
+        "VID_0133",
+        "VID_0134",
+        "VID_0135",
+        "VID_0136",
+        "VID_0137",
+        "VID_0138",
+        "VID_0139",
+        "VID_0140"
+      ]
+    },
+    "video.vv251": {
+      "label": "B303_03_a_HD",
+      "size_bytes": 5182044,
+      "eng_track_id": 5,
+      "chi_track_id": 4,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv251_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv251_chi.ass",
+      "key_count": 1,
+      "keys": [
+        "VID_0141"
+      ]
+    },
+    "video.vv253": {
+      "label": "B304_auto2_06a_HD",
+      "size_bytes": 23437363,
+      "eng_track_id": 5,
+      "chi_track_id": 4,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv253_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv253_chi.ass",
+      "key_count": 8,
+      "keys": [
+        "VID_0142",
+        "VID_0143",
+        "VID_0144",
+        "VID_0145",
+        "VID_0146",
+        "VID_0147",
+        "VID_0148",
+        "VID_0149"
+      ]
+    },
+    "video.vv254": {
+      "label": "B304_auto2_06b_HD",
+      "size_bytes": 23669858,
+      "eng_track_id": 5,
+      "chi_track_id": 4,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv254_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv254_chi.ass",
+      "key_count": 8,
+      "keys": [
+        "VID_0150",
+        "VID_0151",
+        "VID_0152",
+        "VID_0153",
+        "VID_0154",
+        "VID_0155",
+        "VID_0156",
+        "VID_0157"
+      ]
+    },
+    "video.vv255": {
+      "label": "B304_auto3_0708_HD",
+      "size_bytes": 18836442,
+      "eng_track_id": 5,
+      "chi_track_id": 4,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv255_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv255_chi.ass",
+      "key_count": 9,
+      "keys": [
+        "VID_0158",
+        "VID_0159",
+        "VID_0160",
+        "VID_0161",
+        "VID_0162",
+        "VID_0163",
+        "VID_0164",
+        "VID_0165",
+        "VID_0166"
+      ]
+    },
+    "video.vv256": {
+      "label": "B304_auto4_01a_HD",
+      "size_bytes": 31669573,
+      "eng_track_id": 4,
+      "chi_track_id": 11,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv256_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv256_chi.ass",
+      "key_count": 8,
+      "keys": [
+        "VID_0167",
+        "VID_0168",
+        "VID_0169",
+        "VID_0170",
+        "VID_0171",
+        "VID_0172",
+        "VID_0173",
+        "VID_0174"
+      ]
+    },
+    "video.vv257": {
+      "label": "B304_auto5_01b_HD",
+      "size_bytes": 32546706,
+      "eng_track_id": 4,
+      "chi_track_id": 11,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv257_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv257_chi.ass",
+      "key_count": 9,
+      "keys": [
+        "VID_0175",
+        "VID_0176",
+        "VID_0177",
+        "VID_0178",
+        "VID_0179",
+        "VID_0180",
+        "VID_0181",
+        "VID_0182",
+        "VID_0183"
+      ]
+    },
+    "video.vv007": {
+      "label": "B305_01_HD",
+      "size_bytes": 5737499,
+      "eng_track_id": 5,
+      "chi_track_id": 4,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv007_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv007_chi.ass",
+      "key_count": 3,
+      "keys": [
+        "VID_0184",
+        "VID_0185",
+        "VID_0186"
+      ]
+    },
+    "video.vv006": {
+      "label": "B305_02_HD",
+      "size_bytes": 3811869,
+      "eng_track_id": 5,
+      "chi_track_id": 4,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv006_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv006_chi.ass",
+      "key_count": 1,
+      "keys": [
+        "VID_0187"
+      ]
+    },
+    "video.vv293": {
+      "label": "B305_03a_HD",
+      "size_bytes": 86200647,
+      "eng_track_id": 5,
+      "chi_track_id": 4,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv293_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv293_chi.ass",
+      "key_count": 5,
+      "keys": [
+        "VID_0188",
+        "VID_0189",
+        "VID_0190",
+        "VID_0191",
+        "VID_0192"
+      ]
+    },
+    "video.vv008": {
+      "label": "B401_01_02_HD",
+      "size_bytes": 14815049,
+      "eng_track_id": 3,
+      "chi_track_id": 2,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv008_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv008_chi.ass",
+      "key_count": 4,
+      "keys": [
+        "VID_0193",
+        "VID_0194",
+        "VID_0195",
+        "VID_0196"
+      ]
+    },
+    "video.vv390": {
+      "label": "B401_03a_HD",
+      "size_bytes": 8182413,
+      "eng_track_id": 5,
+      "chi_track_id": 4,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv390_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv390_chi.ass",
+      "key_count": 4,
+      "keys": [
+        "VID_0197",
+        "VID_0198",
+        "VID_0199",
+        "VID_0200"
+      ]
+    },
+    "video.vv391": {
+      "label": "B401_03b_HD",
+      "size_bytes": 7541679,
+      "eng_track_id": 5,
+      "chi_track_id": 4,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv391_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv391_chi.ass",
+      "key_count": 4,
+      "keys": [
+        "VID_0201",
+        "VID_0202",
+        "VID_0203",
+        "VID_0204"
+      ]
+    },
+    "video.vv260": {
+      "label": "B401_04_fail1_HD",
+      "size_bytes": 11634713,
+      "eng_track_id": 5,
+      "chi_track_id": 4,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv260_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv260_chi.ass",
+      "key_count": 1,
+      "keys": [
+        "VID_0205"
+      ]
+    },
+    "video.vv261": {
+      "label": "B401_04_fail2_HD",
+      "size_bytes": 13063210,
+      "eng_track_id": 5,
+      "chi_track_id": 4,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv261_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv261_chi.ass",
+      "key_count": 2,
+      "keys": [
+        "VID_0206",
+        "VID_0207"
+      ]
+    },
+    "video.vv262": {
+      "label": "B401_04_QTE_HD",
+      "size_bytes": 4797747,
+      "eng_track_id": 5,
+      "chi_track_id": 4,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv262_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv262_chi.ass",
+      "key_count": 1,
+      "keys": [
+        "VID_0208"
+      ]
+    },
+    "video.vv259": {
+      "label": "B401_04_start_HD",
+      "size_bytes": 24623663,
+      "eng_track_id": 5,
+      "chi_track_id": 4,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv259_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv259_chi.ass",
+      "key_count": 12,
+      "keys": [
+        "VID_0209",
+        "VID_0210",
+        "VID_0211",
+        "VID_0212",
+        "VID_0213",
+        "VID_0214",
+        "VID_0215",
+        "VID_0216",
+        "VID_0217",
+        "VID_0218",
+        "VID_0219",
+        "VID_0220"
+      ]
+    },
+    "video.vv263": {
+      "label": "B401_04_win_HD",
+      "size_bytes": 15002368,
+      "eng_track_id": 5,
+      "chi_track_id": 4,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv263_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv263_chi.ass",
+      "key_count": 3,
+      "keys": [
+        "VID_0221",
+        "VID_0222",
+        "VID_0223"
+      ]
+    },
+    "video.vv011": {
+      "label": "B401_05_HD",
+      "size_bytes": 32433440,
+      "eng_track_id": 3,
+      "chi_track_id": 2,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv011_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv011_chi.ass",
+      "key_count": 20,
+      "keys": [
+        "VID_0224",
+        "VID_0225",
+        "VID_0226",
+        "VID_0227",
+        "VID_0228",
+        "VID_0229",
+        "VID_0230",
+        "VID_0231",
+        "VID_0232",
+        "VID_0233",
+        "VID_0234",
+        "VID_0235",
+        "VID_0236",
+        "VID_0237",
+        "VID_0238",
+        "VID_0239",
+        "VID_0240",
+        "VID_0241",
+        "VID_0242",
+        "VID_0243"
+      ]
+    },
+    "video.vv394": {
+      "label": "B401_06_HD",
+      "size_bytes": 18124547,
+      "eng_track_id": 5,
+      "chi_track_id": 4,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv394_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv394_chi.ass",
+      "key_count": 9,
+      "keys": [
+        "VID_0244",
+        "VID_0245",
+        "VID_0246",
+        "VID_0247",
+        "VID_0248",
+        "VID_0249",
+        "VID_0250",
+        "VID_0251",
+        "VID_0252"
+      ]
+    },
+    "video.vv321": {
+      "label": "B402_04_05_HD",
+      "size_bytes": 20424461,
+      "eng_track_id": 3,
+      "chi_track_id": 2,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv321_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv321_chi.ass",
+      "key_count": 13,
+      "keys": [
+        "VID_0253",
+        "VID_0254",
+        "VID_0255",
+        "VID_0256",
+        "VID_0257",
+        "VID_0258",
+        "VID_0259",
+        "VID_0260",
+        "VID_0261",
+        "VID_0262",
+        "VID_0263",
+        "VID_0264",
+        "VID_0265"
+      ]
+    },
+    "video.vv453": {
+      "label": "B402_06_HD",
+      "size_bytes": 7312359,
+      "eng_track_id": 5,
+      "chi_track_id": 3,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv453_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv453_chi.ass",
+      "key_count": 4,
+      "keys": [
+        "VID_0266",
+        "VID_0267",
+        "VID_0268",
+        "VID_0269"
+      ]
+    },
+    "video.vv264": {
+      "label": "B402_07_HD",
+      "size_bytes": 27826736,
+      "eng_track_id": 3,
+      "chi_track_id": 2,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv264_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv264_chi.ass",
+      "key_count": 9,
+      "keys": [
+        "VID_0270",
+        "VID_0271",
+        "VID_0272",
+        "VID_0273",
+        "VID_0274",
+        "VID_0275",
+        "VID_0276",
+        "VID_0277",
+        "VID_0278"
+      ]
+    },
+    "video.vv501": {
+      "label": "B402_08_09_08_B506_02_04_05_HD",
+      "size_bytes": 174704075,
+      "eng_track_id": 3,
+      "chi_track_id": 1,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv501_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv501_chi.ass",
+      "key_count": 34,
+      "keys": [
+        "VID_0279",
+        "VID_0280",
+        "VID_0281",
+        "VID_0282",
+        "VID_0283",
+        "VID_0284",
+        "VID_0285",
+        "VID_0286",
+        "VID_0287",
+        "VID_0288",
+        "VID_0289",
+        "VID_0290",
+        "VID_0291",
+        "VID_0292",
+        "VID_0293",
+        "VID_0294",
+        "VID_0295",
+        "VID_0296",
+        "VID_0297",
+        "VID_0298",
+        "VID_0299",
+        "VID_0300",
+        "VID_0301",
+        "VID_0302",
+        "VID_0303",
+        "VID_0304",
+        "VID_0305",
+        "VID_0306",
+        "VID_0307",
+        "VID_0308",
+        "VID_0309",
+        "VID_0310",
+        "VID_0311",
+        "VID_0312"
+      ]
+    },
+    "video.vv265": {
+      "label": "B402_10_HD",
+      "size_bytes": 21839512,
+      "eng_track_id": 5,
+      "chi_track_id": 4,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv265_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv265_chi.ass",
+      "key_count": 12,
+      "keys": [
+        "VID_0313",
+        "VID_0314",
+        "VID_0315",
+        "VID_0316",
+        "VID_0317",
+        "VID_0318",
+        "VID_0319",
+        "VID_0320",
+        "VID_0321",
+        "VID_0322",
+        "VID_0323",
+        "VID_0324"
+      ]
+    },
+    "video.vv405": {
+      "label": "B403_08_HD",
+      "size_bytes": 42140395,
+      "eng_track_id": 5,
+      "chi_track_id": 3,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv405_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv405_chi.ass",
+      "key_count": 8,
+      "keys": [
+        "VID_0325",
+        "VID_0326",
+        "VID_0327",
+        "VID_0328",
+        "VID_0329",
+        "VID_0330",
+        "VID_0331",
+        "VID_0332"
+      ]
+    },
+    "video.vv367": {
+      "label": "B403_09_10_HD",
+      "size_bytes": 96332520,
+      "eng_track_id": 3,
+      "chi_track_id": 9,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv367_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv367_chi.ass",
+      "key_count": 13,
+      "keys": [
+        "VID_0333",
+        "VID_0334",
+        "VID_0335",
+        "VID_0336",
+        "VID_0337",
+        "VID_0338",
+        "VID_0339",
+        "VID_0340",
+        "VID_0341",
+        "VID_0342",
+        "VID_0343",
+        "VID_0344",
+        "VID_0345"
+      ]
+    },
+    "video.vv010": {
+      "label": "B501_01_02_HD",
+      "size_bytes": 101109062,
+      "eng_track_id": 3,
+      "chi_track_id": 1,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv010_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv010_chi.ass",
+      "key_count": 10,
+      "keys": [
+        "VID_0346",
+        "VID_0347",
+        "VID_0348",
+        "VID_0349",
+        "VID_0350",
+        "VID_0351",
+        "VID_0352",
+        "VID_0353",
+        "VID_0354",
+        "VID_0355"
+      ]
+    },
+    "video.vv304": {
+      "label": "B503_01_02_03_HD",
+      "size_bytes": 78757548,
+      "eng_track_id": 3,
+      "chi_track_id": 1,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv304_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv304_chi.ass",
+      "key_count": 15,
+      "keys": [
+        "VID_0356",
+        "VID_0357",
+        "VID_0358",
+        "VID_0359",
+        "VID_0360",
+        "VID_0361",
+        "VID_0362",
+        "VID_0363",
+        "VID_0364",
+        "VID_0365",
+        "VID_0366",
+        "VID_0367",
+        "VID_0368",
+        "VID_0369",
+        "VID_0370"
+      ]
+    },
+    "video.vv435": {
+      "label": "B503_03_HD",
+      "size_bytes": 19549637,
+      "eng_track_id": null,
+      "chi_track_id": 3,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv435_chi.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv435_chi.ass",
+      "key_count": 1,
+      "keys": [
+        "VID_0371"
+      ]
+    },
+    "video.vv437": {
+      "label": "B504_03_02_HD",
+      "size_bytes": 60670778,
+      "eng_track_id": 10,
+      "chi_track_id": 3,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv437_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv437_chi.ass",
+      "key_count": 0,
+      "keys": []
+    },
+    "video.vv434": {
+      "label": "B505_03_HD",
+      "size_bytes": 14270484,
+      "eng_track_id": 5,
+      "chi_track_id": 3,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv434_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv434_chi.ass",
+      "key_count": 5,
+      "keys": [
+        "VID_0372",
+        "VID_0373",
+        "VID_0374",
+        "VID_0375",
+        "VID_0376"
+      ]
+    },
+    "video.vv456": {
+      "label": "B506_03_SH1_catface_HD",
+      "size_bytes": 5879704,
+      "eng_track_id": 5,
+      "chi_track_id": 3,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv456_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv456_chi.ass",
+      "key_count": 2,
+      "keys": [
+        "VID_0377",
+        "VID_0378"
+      ]
+    },
+    "video.vv457": {
+      "label": "B506_03_SH1_richard_HD",
+      "size_bytes": 5864510,
+      "eng_track_id": 5,
+      "chi_track_id": 3,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv457_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv457_chi.ass",
+      "key_count": 2,
+      "keys": [
+        "VID_0379",
+        "VID_0380"
+      ]
+    },
+    "video.vv458": {
+      "label": "B506_03_SH2_catface_HD",
+      "size_bytes": 17058408,
+      "eng_track_id": 5,
+      "chi_track_id": 3,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv458_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv458_chi.ass",
+      "key_count": 10,
+      "keys": [
+        "VID_0381",
+        "VID_0382",
+        "VID_0383",
+        "VID_0384",
+        "VID_0385",
+        "VID_0386",
+        "VID_0387",
+        "VID_0388",
+        "VID_0389",
+        "VID_0390"
+      ]
+    },
+    "video.vv459": {
+      "label": "B506_03_SH2_richard_HD",
+      "size_bytes": 16688835,
+      "eng_track_id": 5,
+      "chi_track_id": 3,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv459_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv459_chi.ass",
+      "key_count": 10,
+      "keys": [
+        "VID_0391",
+        "VID_0392",
+        "VID_0393",
+        "VID_0394",
+        "VID_0395",
+        "VID_0396",
+        "VID_0397",
+        "VID_0398",
+        "VID_0399",
+        "VID_0400"
+      ]
+    },
+    "video.vv460": {
+      "label": "B506_03_SH3_catface_HD",
+      "size_bytes": 7000269,
+      "eng_track_id": 5,
+      "chi_track_id": 3,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv460_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv460_chi.ass",
+      "key_count": 2,
+      "keys": [
+        "VID_0401",
+        "VID_0402"
+      ]
+    },
+    "video.vv461": {
+      "label": "B506_03_SH3_richard_HD",
+      "size_bytes": 5926074,
+      "eng_track_id": 5,
+      "chi_track_id": 3,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv461_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv461_chi.ass",
+      "key_count": 2,
+      "keys": [
+        "VID_0403",
+        "VID_0404"
+      ]
+    },
+    "video.vv009": {
+      "label": "B602_02_HD",
+      "size_bytes": 4828832,
+      "eng_track_id": 3,
+      "chi_track_id": 1,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv009_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv009_chi.ass",
+      "key_count": 1,
+      "keys": [
+        "VID_0405"
+      ]
+    },
+    "video.vv420": {
+      "label": "B606_09_HD",
+      "size_bytes": 15261628,
+      "eng_track_id": 3,
+      "chi_track_id": 1,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv420_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv420_chi.ass",
+      "key_count": 3,
+      "keys": [
+        "VID_0406",
+        "VID_0407",
+        "VID_0408"
+      ]
+    },
+    "video.vv463": {
+      "label": "B606_10_11_12_HD",
+      "size_bytes": 47690022,
+      "eng_track_id": 1,
+      "chi_track_id": 3,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv463_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv463_chi.ass",
+      "key_count": 9,
+      "keys": [
+        "VID_0409",
+        "VID_0410",
+        "VID_0411",
+        "VID_0412",
+        "VID_0413",
+        "VID_0414",
+        "VID_0415",
+        "VID_0416",
+        "VID_0417"
+      ]
+    },
+    "video.vv465": {
+      "label": "B606_12_13_HD",
+      "size_bytes": 228604022,
+      "eng_track_id": 3,
+      "chi_track_id": 5,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv465_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv465_chi.ass",
+      "key_count": 38,
+      "keys": [
+        "VID_0418",
+        "VID_0419",
+        "VID_0420",
+        "VID_0421",
+        "VID_0422",
+        "VID_0423",
+        "VID_0424",
+        "VID_0425",
+        "VID_0426",
+        "VID_0427",
+        "VID_0428",
+        "VID_0429",
+        "VID_0430",
+        "VID_0431",
+        "VID_0432",
+        "VID_0433",
+        "VID_0434",
+        "VID_0435",
+        "VID_0436",
+        "VID_0437",
+        "VID_0438",
+        "VID_0439",
+        "VID_0440",
+        "VID_0441",
+        "VID_0442",
+        "VID_0443",
+        "VID_0444",
+        "VID_0445",
+        "VID_0446",
+        "VID_0447",
+        "VID_0448",
+        "VID_0449",
+        "VID_0450",
+        "VID_0451",
+        "VID_0452",
+        "VID_0453",
+        "VID_0454",
+        "VID_0455"
+      ]
+    },
+    "video.vv464": {
+      "label": "B607_02_03a_HD",
+      "size_bytes": 320645622,
+      "eng_track_id": 1,
+      "chi_track_id": 3,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv464_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv464_chi.ass",
+      "key_count": 44,
+      "keys": [
+        "VID_0456",
+        "VID_0457",
+        "VID_0458",
+        "VID_0459",
+        "VID_0460",
+        "VID_0461",
+        "VID_0462",
+        "VID_0463",
+        "VID_0464",
+        "VID_0465",
+        "VID_0466",
+        "VID_0467",
+        "VID_0468",
+        "VID_0469",
+        "VID_0470",
+        "VID_0471",
+        "VID_0472",
+        "VID_0473",
+        "VID_0474",
+        "VID_0475",
+        "VID_0476",
+        "VID_0477",
+        "VID_0478",
+        "VID_0479",
+        "VID_0480",
+        "VID_0481",
+        "VID_0482",
+        "VID_0483",
+        "VID_0484",
+        "VID_0485",
+        "VID_0486",
+        "VID_0487",
+        "VID_0488",
+        "VID_0489",
+        "VID_0490",
+        "VID_0491",
+        "VID_0492",
+        "VID_0493",
+        "VID_0494",
+        "VID_0495",
+        "VID_0496",
+        "VID_0497",
+        "VID_0498",
+        "VID_0499"
+      ]
+    },
+    "video.vv503": {
+      "label": "B607_02_03b_HD",
+      "size_bytes": 317418659,
+      "eng_track_id": 1,
+      "chi_track_id": 3,
+      "eng_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv503_eng.ass",
+      "chi_ass": "C:\\pillars-ko\\extracted\\video_subs\\video.vv503_chi.ass",
+      "key_count": 42,
+      "keys": [
+        "VID_0500",
+        "VID_0501",
+        "VID_0502",
+        "VID_0503",
+        "VID_0504",
+        "VID_0505",
+        "VID_0506",
+        "VID_0507",
+        "VID_0508",
+        "VID_0509",
+        "VID_0510",
+        "VID_0511",
+        "VID_0512",
+        "VID_0513",
+        "VID_0514",
+        "VID_0515",
+        "VID_0516",
+        "VID_0517",
+        "VID_0518",
+        "VID_0519",
+        "VID_0520",
+        "VID_0521",
+        "VID_0522",
+        "VID_0523",
+        "VID_0524",
+        "VID_0525",
+        "VID_0526",
+        "VID_0527",
+        "VID_0528",
+        "VID_0529",
+        "VID_0530",
+        "VID_0531",
+        "VID_0532",
+        "VID_0533",
+        "VID_0534",
+        "VID_0535",
+        "VID_0536",
+        "VID_0537",
+        "VID_0538",
+        "VID_0539",
+        "VID_0540",
+        "VID_0541"
+      ]
+    }
+  },
+  "keys": {
+    "VID_0001": {
+      "video": "video.vv233",
+      "scene": "video.vv233 (B001_01_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:19.90",
+      "end": "0:00:20.75",
+      "en": "TOM!",
+      "raw_ass_text": "TOM!"
+    },
+    "VID_0002": {
+      "video": "video.vv233",
+      "scene": "video.vv233 (B001_01_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:20.76",
+      "end": "0:00:22.80",
+      "en": "WHAT'S KEEPING YOU?",
+      "raw_ass_text": "WHAT'S KEEPING YOU?"
+    },
+    "VID_0003": {
+      "video": "video.vv234",
+      "scene": "video.vv234 (B001_04_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:02.00",
+      "end": "0:00:09.00",
+      "en": "(groans)",
+      "raw_ass_text": "(groans)"
+    },
+    "VID_0004": {
+      "video": "video.vv235",
+      "scene": "video.vv235 (B001_05_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:01.68",
+      "end": "0:00:03.15",
+      "en": "It looks horrible!",
+      "raw_ass_text": "It looks horrible!"
+    },
+    "VID_0005": {
+      "video": "video.vv235",
+      "scene": "video.vv235 (B001_05_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:04.00",
+      "end": "0:00:07.00",
+      "en": "He's perfect. A perfect boy.",
+      "raw_ass_text": "He's perfect. A perfect boy."
+    },
+    "VID_0006": {
+      "video": "video.vv238",
+      "scene": "video.vv238 (B101_sc01_01_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:05.69",
+      "end": "0:00:08.03",
+      "en": "The devil has come to Kingsbridge?",
+      "raw_ass_text": "The devil has come to Kingsbridge?"
+    },
+    "VID_0007": {
+      "video": "video.vv239",
+      "scene": "video.vv239 (B102_02_a_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:00.33",
+      "end": "0:00:02.25",
+      "en": "Good, he hasn't seen you.",
+      "raw_ass_text": "Good, he hasn't seen you."
+    },
+    "VID_0008": {
+      "video": "video.vv239",
+      "scene": "video.vv239 (B102_02_a_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:03.37",
+      "end": "0:00:04.27",
+      "en": "Who is he?",
+      "raw_ass_text": "Who is he?"
+    },
+    "VID_0009": {
+      "video": "video.vv239",
+      "scene": "video.vv239 (B102_02_a_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:04.94",
+      "end": "0:00:07.25",
+      "en": "A whip, that's what he is.",
+      "raw_ass_text": "A whip, that's what he is."
+    },
+    "VID_0010": {
+      "video": "video.vv240",
+      "scene": "video.vv240 (B102_02_b_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:04.00",
+      "end": "0:00:05.50",
+      "en": "I'm going to follow him.",
+      "raw_ass_text": "I'm going to follow him."
+    },
+    "VID_0011": {
+      "video": "video.vv240",
+      "scene": "video.vv240 (B102_02_b_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:05.51",
+      "end": "0:00:08.00",
+      "en": "You go home and wait for me, little cub.",
+      "raw_ass_text": "You go home and wait for me, little cub."
+    },
+    "VID_0012": {
+      "video": "video.vv241",
+      "scene": "video.vv241 (B104_01_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:05.00",
+      "end": "0:00:07.50",
+      "en": "Watch your step, you little twit.",
+      "raw_ass_text": "Watch your step, you little twit."
+    },
+    "VID_0013": {
+      "video": "video.vv242",
+      "scene": "video.vv242 (B105_01_02_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:00.00",
+      "end": "0:00:01.90",
+      "en": "What was my father's name?",
+      "raw_ass_text": "What was my father's name?"
+    },
+    "VID_0014": {
+      "video": "video.vv242",
+      "scene": "video.vv242 (B105_01_02_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:01.91",
+      "end": "0:00:07.00",
+      "en": "Jack, the same as you. They called him Jack Shareburg.",
+      "raw_ass_text": "Jack, the same as you. They called him Jack Shareburg."
+    },
+    "VID_0015": {
+      "video": "video.vv242",
+      "scene": "video.vv242 (B105_01_02_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:07.01",
+      "end": "0:00:11.61",
+      "en": "So, if there's another Jack, I can tell people that I'm Jack Jackson.",
+      "raw_ass_text": "So, if there's another Jack, I can tell people that I'm Jack Jackson."
+    },
+    "VID_0016": {
+      "video": "video.vv242",
+      "scene": "video.vv242 (B105_01_02_HD)",
+      "ass_line_no": 16,
+      "start": "0:00:11.62",
+      "end": "0:00:17.00",
+      "en": "You can. People don't always call you what you want them to, but you can try.",
+      "raw_ass_text": "You can. People don't always call you what you want them to, but you can try."
+    },
+    "VID_0017": {
+      "video": "video.vv242",
+      "scene": "video.vv242 (B105_01_02_HD)",
+      "ass_line_no": 17,
+      "start": "0:00:18.98",
+      "end": "0:00:20.24",
+      "en": "What is that?",
+      "raw_ass_text": "What is that?"
+    },
+    "VID_0018": {
+      "video": "video.vv242",
+      "scene": "video.vv242 (B105_01_02_HD)",
+      "ass_line_no": 18,
+      "start": "0:00:22.30",
+      "end": "0:00:26.52",
+      "en": "Jack. Find the others. Then hide and don't come out 'til I tell you.",
+      "raw_ass_text": "Jack. Find the others. Then hide and don't come out 'til I tell you."
+    },
+    "VID_0019": {
+      "video": "video.vv243",
+      "scene": "video.vv243 (B105_03_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:00.50",
+      "end": "0:00:03.40",
+      "en": "In humbleness I stand before you.",
+      "raw_ass_text": "In humbleness I stand before you."
+    },
+    "VID_0020": {
+      "video": "video.vv243",
+      "scene": "video.vv243 (B105_03_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:03.41",
+      "end": "0:00:06.10",
+      "en": "Most humbled by your trust.",
+      "raw_ass_text": "Most humbled by your trust."
+    },
+    "VID_0021": {
+      "video": "video.vv243",
+      "scene": "video.vv243 (B105_03_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:06.11",
+      "end": "0:00:09.00",
+      "en": "And humbled by the great tasks ahead of us.",
+      "raw_ass_text": "And humbled by the great tasks ahead of us."
+    },
+    "VID_0022": {
+      "video": "video.vv243",
+      "scene": "video.vv243 (B105_03_HD)",
+      "ass_line_no": 16,
+      "start": "0:00:09.01",
+      "end": "0:00:15.86",
+      "en": "We must restore Kingsbridge to do justice to the glory of God and to his mercy.",
+      "raw_ass_text": "We must restore Kingsbridge to do justice to the glory of God and to his mercy."
+    },
+    "VID_0023": {
+      "video": "video.vv243",
+      "scene": "video.vv243 (B105_03_HD)",
+      "ass_line_no": 17,
+      "start": "0:00:15.87",
+      "end": "0:00:20.70",
+      "en": "The desperate and the hopeless everywhere shall hear our bells.",
+      "raw_ass_text": "The desperate and the hopeless everywhere shall hear our bells."
+    },
+    "VID_0024": {
+      "video": "video.vv243",
+      "scene": "video.vv243 (B105_03_HD)",
+      "ass_line_no": 18,
+      "start": "0:00:20.71",
+      "end": "0:00:27.42",
+      "en": "They shall see our towering cathedral. Our great church will become a guiding light.",
+      "raw_ass_text": "They shall see our towering cathedral. Our great church will become a guiding light."
+    },
+    "VID_0025": {
+      "video": "video.vv243",
+      "scene": "video.vv243 (B105_03_HD)",
+      "ass_line_no": 19,
+      "start": "0:00:27.43",
+      "end": "0:00:34.90",
+      "en": "But first and foremost through our actions and our faith we ourselves shall be such a light.",
+      "raw_ass_text": "But first and foremost through our actions and our faith we ourselves shall be such a light."
+    },
+    "VID_0026": {
+      "video": "video.vv243",
+      "scene": "video.vv243 (B105_03_HD)",
+      "ass_line_no": 20,
+      "start": "0:00:34.91",
+      "end": "0:00:43.23",
+      "en": "A light to the lost, the hurt and the suffering on their path to God.",
+      "raw_ass_text": "A light to the lost, the hurt and the suffering on their path to God."
+    },
+    "VID_0027": {
+      "video": "video.vv243",
+      "scene": "video.vv243 (B105_03_HD)",
+      "ass_line_no": 21,
+      "start": "0:00:43.24",
+      "end": "0:00:46.64",
+      "en": "The earl of Shiring is not in attendance, it seems?",
+      "raw_ass_text": "The earl of Shiring is not in attendance, it seems?"
+    },
+    "VID_0028": {
+      "video": "video.vv243",
+      "scene": "video.vv243 (B105_03_HD)",
+      "ass_line_no": 22,
+      "start": "0:00:47.00",
+      "end": "0:00:48.00",
+      "en": "He is not.",
+      "raw_ass_text": "He is not."
+    },
+    "VID_0029": {
+      "video": "video.vv243",
+      "scene": "video.vv243 (B105_03_HD)",
+      "ass_line_no": 23,
+      "start": "0:00:48.30",
+      "end": "0:00:53.00",
+      "en": "Shameful. He is busy preparing his siege on Winchester.",
+      "raw_ass_text": "Shameful. He is busy preparing his siege on Winchester."
+    },
+    "VID_0030": {
+      "video": "video.vv243",
+      "scene": "video.vv243 (B105_03_HD)",
+      "ass_line_no": 24,
+      "start": "0:00:53.60",
+      "end": "0:00:58.47",
+      "en": "I trust he does not know we are about to foil his plans, Percy?",
+      "raw_ass_text": "I trust he does not know we are about to foil his plans, Percy?"
+    },
+    "VID_0031": {
+      "video": "video.vv243",
+      "scene": "video.vv243 (B105_03_HD)",
+      "ass_line_no": 25,
+      "start": "0:00:59.38",
+      "end": "0:01:01.25",
+      "en": "Answer the bishop, my husband.",
+      "raw_ass_text": "Answer the bishop, my husband."
+    },
+    "VID_0032": {
+      "video": "video.vv243",
+      "scene": "video.vv243 (B105_03_HD)",
+      "ass_line_no": 26,
+      "start": "0:01:01.53",
+      "end": "0:01:04.51",
+      "en": "No! No, he does not expect us. Not at all.",
+      "raw_ass_text": "No! No, he does not expect us. Not at all."
+    },
+    "VID_0033": {
+      "video": "video.vv243",
+      "scene": "video.vv243 (B105_03_HD)",
+      "ass_line_no": 27,
+      "start": "0:01:05.46",
+      "end": "0:01:06.63",
+      "en": "My men are ready.",
+      "raw_ass_text": "My men are ready."
+    },
+    "VID_0034": {
+      "video": "video.vv243",
+      "scene": "video.vv243 (B105_03_HD)",
+      "ass_line_no": 28,
+      "start": "0:01:07.00",
+      "end": "0:01:08.56",
+      "en": "So is our son.",
+      "raw_ass_text": "So is our son."
+    },
+    "VID_0035": {
+      "video": "video.vv243",
+      "scene": "video.vv243 (B105_03_HD)",
+      "ass_line_no": 29,
+      "start": "0:01:09.73",
+      "end": "0:01:10.98",
+      "en": "Excellent.",
+      "raw_ass_text": "Excellent."
+    },
+    "VID_0036": {
+      "video": "video.vv243",
+      "scene": "video.vv243 (B105_03_HD)",
+      "ass_line_no": 30,
+      "start": "0:01:15.36",
+      "end": "0:01:16.80",
+      "en": "Excellent.",
+      "raw_ass_text": "Excellent."
+    },
+    "VID_0037": {
+      "video": "video.vv277",
+      "scene": "video.vv277 (B107_10_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:01.00",
+      "end": "0:00:07.50",
+      "en": "A lark, caught in a hunter’s net",
+      "raw_ass_text": "A lark, caught in a hunter’s net"
+    },
+    "VID_0038": {
+      "video": "video.vv277",
+      "scene": "video.vv277 (B107_10_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:07.51",
+      "end": "0:00:13.68",
+      "en": "Sang sweeter then than ever,",
+      "raw_ass_text": "Sang sweeter then than ever,"
+    },
+    "VID_0039": {
+      "video": "video.vv277",
+      "scene": "video.vv277 (B107_10_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:14.45",
+      "end": "0:00:21.07",
+      "en": "As if the falling melody",
+      "raw_ass_text": "As if the falling melody"
+    },
+    "VID_0040": {
+      "video": "video.vv277",
+      "scene": "video.vv277 (B107_10_HD)",
+      "ass_line_no": 16,
+      "start": "0:00:21.08",
+      "end": "0:00:27.20",
+      "en": "Might wing and net dissever.",
+      "raw_ass_text": "Might wing and net dissever."
+    },
+    "VID_0041": {
+      "video": "video.vv277",
+      "scene": "video.vv277 (B107_10_HD)",
+      "ass_line_no": 17,
+      "start": "0:00:27.90",
+      "end": "0:00:34.67",
+      "en": "At dusk the hunter took his prey,",
+      "raw_ass_text": "At dusk the hunter took his prey,"
+    },
+    "VID_0042": {
+      "video": "video.vv277",
+      "scene": "video.vv277 (B107_10_HD)",
+      "ass_line_no": 18,
+      "start": "0:00:34.68",
+      "end": "0:00:41.00",
+      "en": "The lark his freedom never.",
+      "raw_ass_text": "The lark his freedom never."
+    },
+    "VID_0043": {
+      "video": "video.vv277",
+      "scene": "video.vv277 (B107_10_HD)",
+      "ass_line_no": 19,
+      "start": "0:00:41.30",
+      "end": "0:00:48.07",
+      "en": "All birds and men are sure to die",
+      "raw_ass_text": "All birds and men are sure to die"
+    },
+    "VID_0044": {
+      "video": "video.vv277",
+      "scene": "video.vv277 (B107_10_HD)",
+      "ass_line_no": 20,
+      "start": "0:00:48.08",
+      "end": "0:00:54.99",
+      "en": "But songs may live forever.",
+      "raw_ass_text": "But songs may live forever."
+    },
+    "VID_0045": {
+      "video": "video.vv244",
+      "scene": "video.vv244 (B107_sc03_a_01_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:00.00",
+      "end": "0:00:04.41",
+      "en": "Peccavi in cogitatione, in locutione, in opere.",
+      "raw_ass_text": "Peccavi in cogitatione, in locutione, in opere."
+    },
+    "VID_0046": {
+      "video": "video.vv244",
+      "scene": "video.vv244 (B107_sc03_a_01_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:04.42",
+      "end": "0:00:07.45",
+      "en": "You! I know you!",
+      "raw_ass_text": "You! I know you!"
+    },
+    "VID_0047": {
+      "video": "video.vv244",
+      "scene": "video.vv244 (B107_sc03_a_01_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:08.26",
+      "end": "0:00:10.65",
+      "en": "Mea maxima culpa-",
+      "raw_ass_text": "Mea maxima culpa-"
+    },
+    "VID_0048": {
+      "video": "video.vv244",
+      "scene": "video.vv244 (B107_sc03_a_01_HD)",
+      "ass_line_no": 16,
+      "start": "0:00:10.80",
+      "end": "0:00:16.23",
+      "en": "It is you! By God and the devil!",
+      "raw_ass_text": "It is you! By God and the devil!"
+    },
+    "VID_0049": {
+      "video": "video.vv244",
+      "scene": "video.vv244 (B107_sc03_a_01_HD)",
+      "ass_line_no": 17,
+      "start": "0:00:16.39",
+      "end": "0:00:19.16",
+      "en": "(laughs)",
+      "raw_ass_text": "(laughs)"
+    },
+    "VID_0050": {
+      "video": "video.vv244",
+      "scene": "video.vv244 (B107_sc03_a_01_HD)",
+      "ass_line_no": 18,
+      "start": "0:00:19.78",
+      "end": "0:00:23.00",
+      "en": "They sent you back. To punish me.",
+      "raw_ass_text": "They sent you back. To punish me."
+    },
+    "VID_0051": {
+      "video": "video.vv244",
+      "scene": "video.vv244 (B107_sc03_a_01_HD)",
+      "ass_line_no": 19,
+      "start": "0:00:23.50",
+      "end": "0:00:25.47",
+      "en": "I told them we must repent-",
+      "raw_ass_text": "I told them we must repent-"
+    },
+    "VID_0052": {
+      "video": "video.vv244",
+      "scene": "video.vv244 (B107_sc03_a_01_HD)",
+      "ass_line_no": 20,
+      "start": "0:00:26.30",
+      "end": "0:00:31.10",
+      "en": "For what we did to you. To all of them.",
+      "raw_ass_text": "For what we did to you. To all of them."
+    },
+    "VID_0053": {
+      "video": "video.vv244",
+      "scene": "video.vv244 (B107_sc03_a_01_HD)",
+      "ass_line_no": 21,
+      "start": "0:00:31.84",
+      "end": "0:00:36.23",
+      "en": "For my sins...cast me into the lake of fire.",
+      "raw_ass_text": "For my sins...cast me into the lake of fire."
+    },
+    "VID_0054": {
+      "video": "video.vv245",
+      "scene": "video.vv245 (B107_sc06_02_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:05.95",
+      "end": "0:00:07.30",
+      "en": "I see it.",
+      "raw_ass_text": "I see it."
+    },
+    "VID_0055": {
+      "video": "video.vv245",
+      "scene": "video.vv245 (B107_sc06_02_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:09.00",
+      "end": "0:00:11.19",
+      "en": "I see now.",
+      "raw_ass_text": "I see now."
+    },
+    "VID_0056": {
+      "video": "video.vv003",
+      "scene": "video.vv003 (B201_sc01_03_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:02.70",
+      "end": "0:00:06.80",
+      "en": "You really think you can play your silly games with me?",
+      "raw_ass_text": "You really think you can play your silly games with me?"
+    },
+    "VID_0057": {
+      "video": "video.vv003",
+      "scene": "video.vv003 (B201_sc01_03_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:07.40",
+      "end": "0:00:12.80",
+      "en": "I am still the daughter of the earl, and by the law of the king you are my subject.",
+      "raw_ass_text": "I am still the daughter of the earl, and by the law of the king you are my subject."
+    },
+    "VID_0058": {
+      "video": "video.vv003",
+      "scene": "video.vv003 (B201_sc01_03_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:13.14",
+      "end": "0:00:14.67",
+      "en": "Oh my!",
+      "raw_ass_text": "Oh my!"
+    },
+    "VID_0059": {
+      "video": "video.vv003",
+      "scene": "video.vv003 (B201_sc01_03_HD)",
+      "ass_line_no": 16,
+      "start": "0:00:14.68",
+      "end": "0:00:17.40",
+      "en": "Forget what I said about your arrogance.",
+      "raw_ass_text": "Forget what I said about your arrogance."
+    },
+    "VID_0060": {
+      "video": "video.vv003",
+      "scene": "video.vv003 (B201_sc01_03_HD)",
+      "ass_line_no": 17,
+      "start": "0:00:17.41",
+      "end": "0:00:19.81",
+      "en": "It actually makes you quite pretty!",
+      "raw_ass_text": "It actually makes you quite pretty!"
+    },
+    "VID_0061": {
+      "video": "video.vv003",
+      "scene": "video.vv003 (B201_sc01_03_HD)",
+      "ass_line_no": 18,
+      "start": "0:00:21.50",
+      "end": "0:00:22.07",
+      "en": "Huh?",
+      "raw_ass_text": "Huh?"
+    },
+    "VID_0062": {
+      "video": "video.vv003",
+      "scene": "video.vv003 (B201_sc01_03_HD)",
+      "ass_line_no": 19,
+      "start": "0:00:22.83",
+      "end": "0:00:25.96",
+      "en": "In the name of my father you will die for this!",
+      "raw_ass_text": "In the name of my father you will die for this!"
+    },
+    "VID_0063": {
+      "video": "video.vv003",
+      "scene": "video.vv003 (B201_sc01_03_HD)",
+      "ass_line_no": 20,
+      "start": "0:00:27.00",
+      "end": "0:00:29.68",
+      "en": "Master Richard, don't!",
+      "raw_ass_text": "Master Richard, don't!"
+    },
+    "VID_0064": {
+      "video": "video.vv003",
+      "scene": "video.vv003 (B201_sc01_03_HD)",
+      "ass_line_no": 21,
+      "start": "0:00:29.80",
+      "end": "0:00:31.20",
+      "en": "Ahh! (gurgles)",
+      "raw_ass_text": "Ahh! (gurgles)"
+    },
+    "VID_0065": {
+      "video": "video.vv003",
+      "scene": "video.vv003 (B201_sc01_03_HD)",
+      "ass_line_no": 22,
+      "start": "0:00:36.41",
+      "end": "0:00:38.31",
+      "en": "Stupid boy.",
+      "raw_ass_text": "Stupid boy."
+    },
+    "VID_0066": {
+      "video": "video.vv003",
+      "scene": "video.vv003 (B201_sc01_03_HD)",
+      "ass_line_no": 23,
+      "start": "0:00:39.21",
+      "end": "0:00:42.48",
+      "en": "Almost as stupid as his sister.",
+      "raw_ass_text": "Almost as stupid as his sister."
+    },
+    "VID_0067": {
+      "video": "video.vv003",
+      "scene": "video.vv003 (B201_sc01_03_HD)",
+      "ass_line_no": 24,
+      "start": "0:00:42.97",
+      "end": "0:00:49.89",
+      "en": "I'd rape you, if I could. But you're not my kind of lass.",
+      "raw_ass_text": "I'd rape you, if I could. But you're not my kind of lass."
+    },
+    "VID_0068": {
+      "video": "video.vv003",
+      "scene": "video.vv003 (B201_sc01_03_HD)",
+      "ass_line_no": 25,
+      "start": "0:00:50.64",
+      "end": "0:00:53.15",
+      "en": "What's with her? She dead?",
+      "raw_ass_text": "What's with her? She dead?"
+    },
+    "VID_0069": {
+      "video": "video.vv003",
+      "scene": "video.vv003 (B201_sc01_03_HD)",
+      "ass_line_no": 26,
+      "start": "0:00:53.16",
+      "end": "0:00:54.24",
+      "en": "Leave her.",
+      "raw_ass_text": "Leave her."
+    },
+    "VID_0070": {
+      "video": "video.vv003",
+      "scene": "video.vv003 (B201_sc01_03_HD)",
+      "ass_line_no": 27,
+      "start": "0:00:55.01",
+      "end": "0:00:56.84",
+      "en": "The king has not yet spoken.",
+      "raw_ass_text": "The king has not yet spoken."
+    },
+    "VID_0071": {
+      "video": "video.vv003",
+      "scene": "video.vv003 (B201_sc01_03_HD)",
+      "ass_line_no": 28,
+      "start": "0:00:57.20",
+      "end": "0:01:02.10",
+      "en": "Wait till your father is an earl proper, then you can do with her whatever you want.",
+      "raw_ass_text": "Wait till your father is an earl proper, then you can do with her whatever you want."
+    },
+    "VID_0072": {
+      "video": "video.vv003",
+      "scene": "video.vv003 (B201_sc01_03_HD)",
+      "ass_line_no": 29,
+      "start": "0:01:02.11",
+      "end": "0:01:02.94",
+      "en": "DAMN!",
+      "raw_ass_text": "DAMN!"
+    },
+    "VID_0073": {
+      "video": "video.vv003",
+      "scene": "video.vv003 (B201_sc01_03_HD)",
+      "ass_line_no": 30,
+      "start": "0:01:02.95",
+      "end": "0:01:04.34",
+      "en": "To hell with it!",
+      "raw_ass_text": "To hell with it!"
+    },
+    "VID_0074": {
+      "video": "video.vv003",
+      "scene": "video.vv003 (B201_sc01_03_HD)",
+      "ass_line_no": 31,
+      "start": "0:01:04.88",
+      "end": "0:01:09.16",
+      "en": "She's so ugly, no one would ever want to take her anyway.",
+      "raw_ass_text": "She's so ugly, no one would ever want to take her anyway."
+    },
+    "VID_0075": {
+      "video": "video.vv003",
+      "scene": "video.vv003 (B201_sc01_03_HD)",
+      "ass_line_no": 32,
+      "start": "0:01:09.35",
+      "end": "0:01:11.90",
+      "en": "Put them with the animals, until the king has decided.",
+      "raw_ass_text": "Put them with the animals, until the king has decided."
+    },
+    "VID_0076": {
+      "video": "video.vv248",
+      "scene": "video.vv248 (B202_sc07_02_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:00.00",
+      "end": "0:00:01.33",
+      "en": "(shouts furiously)",
+      "raw_ass_text": "(shouts furiously)"
+    },
+    "VID_0077": {
+      "video": "video.vv248",
+      "scene": "video.vv248 (B202_sc07_02_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:01.34",
+      "end": "0:00:01.95",
+      "en": "Ugh!",
+      "raw_ass_text": "Ugh!"
+    },
+    "VID_0078": {
+      "video": "video.vv248",
+      "scene": "video.vv248 (B202_sc07_02_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:03.62",
+      "end": "0:00:05.38",
+      "en": "(life leaving his body)",
+      "raw_ass_text": "(life leaving his body)"
+    },
+    "VID_0079": {
+      "video": "video.vv249",
+      "scene": "video.vv249 (B203_sc01_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:00.00",
+      "end": "0:00:02.55",
+      "en": "You must be very proud, Lady Hamleigh.",
+      "raw_ass_text": "You must be very proud, Lady Hamleigh."
+    },
+    "VID_0080": {
+      "video": "video.vv249",
+      "scene": "video.vv249 (B203_sc01_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:02.92",
+      "end": "0:00:03.88",
+      "en": "Of course.",
+      "raw_ass_text": "Of course."
+    },
+    "VID_0081": {
+      "video": "video.vv249",
+      "scene": "video.vv249 (B203_sc01_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:03.89",
+      "end": "0:00:07.34",
+      "en": "Father Philip has been very understanding in all this.",
+      "raw_ass_text": "Father Philip has been very understanding in all this."
+    },
+    "VID_0082": {
+      "video": "video.vv249",
+      "scene": "video.vv249 (B203_sc01_HD)",
+      "ass_line_no": 16,
+      "start": "0:00:07.35",
+      "end": "0:00:11.24",
+      "en": "Yes. He is remarkable - very remarkable.",
+      "raw_ass_text": "Yes. He is remarkable - very remarkable."
+    },
+    "VID_0083": {
+      "video": "video.vv249",
+      "scene": "video.vv249 (B203_sc01_HD)",
+      "ass_line_no": 17,
+      "start": "0:00:11.25",
+      "end": "0:00:15.50",
+      "en": "My husband and I were terrified when we heard about the fire in Kingsbridge.",
+      "raw_ass_text": "My husband and I were terrified when we heard about the fire in Kingsbridge."
+    },
+    "VID_0084": {
+      "video": "video.vv249",
+      "scene": "video.vv249 (B203_sc01_HD)",
+      "ass_line_no": 18,
+      "start": "0:00:15.51",
+      "end": "0:00:19.49",
+      "en": "It is a blessing that we can help him and his priory now.",
+      "raw_ass_text": "It is a blessing that we can help him and his priory now."
+    },
+    "VID_0085": {
+      "video": "video.vv249",
+      "scene": "video.vv249 (B203_sc01_HD)",
+      "ass_line_no": 19,
+      "start": "0:00:19.77",
+      "end": "0:00:22.46",
+      "en": "You sowed the wind, Philip.",
+      "raw_ass_text": "You sowed the wind, Philip."
+    },
+    "VID_0086": {
+      "video": "video.vv193",
+      "scene": "video.vv193 (B205_04_preview_Ep2_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:00.35",
+      "end": "0:00:02.50",
+      "en": "Next time on 'The Pillars of the Earth':",
+      "raw_ass_text": "Next time on 'The Pillars of the Earth':"
+    },
+    "VID_0087": {
+      "video": "video.vv193",
+      "scene": "video.vv193 (B205_04_preview_Ep2_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:03.07",
+      "end": "0:00:08.20",
+      "en": "Find out what happened to me and my brother Richard after the siege of our father's castle.",
+      "raw_ass_text": "Find out what happened to me and my brother Richard after the siege of our father's castle."
+    },
+    "VID_0088": {
+      "video": "video.vv193",
+      "scene": "video.vv193 (B205_04_preview_Ep2_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:08.45",
+      "end": "0:00:11.20",
+      "en": "What does the future hold for Kingsbridge?!",
+      "raw_ass_text": "What does the future hold for Kingsbridge?!"
+    },
+    "VID_0089": {
+      "video": "video.vv193",
+      "scene": "video.vv193 (B205_04_preview_Ep2_HD)",
+      "ass_line_no": 16,
+      "start": "0:00:11.97",
+      "end": "0:00:13.70",
+      "en": "The Pillars of the Earth.",
+      "raw_ass_text": "The Pillars of the Earth."
+    },
+    "VID_0090": {
+      "video": "video.vv193",
+      "scene": "video.vv193 (B205_04_preview_Ep2_HD)",
+      "ass_line_no": 17,
+      "start": "0:00:14.03",
+      "end": "0:00:16.15",
+      "en": "Sowing the Wind.",
+      "raw_ass_text": "Sowing the Wind."
+    },
+    "VID_0091": {
+      "video": "video.vv194",
+      "scene": "video.vv194 (B205_sc02_Waleran_Fire_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:15.00",
+      "end": "0:00:17.00",
+      "en": "My bishop...",
+      "raw_ass_text": "My bishop..."
+    },
+    "VID_0092": {
+      "video": "video.vv194",
+      "scene": "video.vv194 (B205_sc02_Waleran_Fire_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:17.01",
+      "end": "0:00:19.90",
+      "en": "William Hamleigh has returned.",
+      "raw_ass_text": "William Hamleigh has returned."
+    },
+    "VID_0093": {
+      "video": "video.vv194",
+      "scene": "video.vv194 (B205_sc02_Waleran_Fire_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:19.91",
+      "end": "0:00:21.43",
+      "en": "To see you.",
+      "raw_ass_text": "To see you."
+    },
+    "VID_0094": {
+      "video": "video.vv194",
+      "scene": "video.vv194 (B205_sc02_Waleran_Fire_HD)",
+      "ass_line_no": 16,
+      "start": "0:00:22.17",
+      "end": "0:00:24.00",
+      "en": "Send him in, Timothy.",
+      "raw_ass_text": "Send him in, Timothy."
+    },
+    "VID_0095": {
+      "video": "video.vv194",
+      "scene": "video.vv194 (B205_sc02_Waleran_Fire_HD)",
+      "ass_line_no": 17,
+      "start": "0:00:24.61",
+      "end": "0:00:27.67",
+      "en": "We have much to discuss.",
+      "raw_ass_text": "We have much to discuss."
+    },
+    "VID_0096": {
+      "video": "video.vv292",
+      "scene": "video.vv292 (B301_01_02_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:00.00",
+      "end": "0:00:03.38",
+      "en": "So you have returned from Rome, Bishop Waleran!",
+      "raw_ass_text": "So you have returned from Rome, Bishop Waleran!"
+    },
+    "VID_0097": {
+      "video": "video.vv292",
+      "scene": "video.vv292 (B301_01_02_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:03.41",
+      "end": "0:00:06.34",
+      "en": "Yes... It was a very—illuminating time.",
+      "raw_ass_text": "Yes... It was a very—illuminating time."
+    },
+    "VID_0098": {
+      "video": "video.vv292",
+      "scene": "video.vv292 (B301_01_02_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:07.50",
+      "end": "0:00:08.50",
+      "en": "What do you want?",
+      "raw_ass_text": "What do you want?"
+    },
+    "VID_0099": {
+      "video": "video.vv292",
+      "scene": "video.vv292 (B301_01_02_HD)",
+      "ass_line_no": 16,
+      "start": "0:00:08.53",
+      "end": "0:00:14.81",
+      "en": "The Pope was very pleased to hear how I—and you—have worked together in the past to support our king.",
+      "raw_ass_text": "The Pope was very pleased to hear how I—and you—have worked together in the past to support our king."
+    },
+    "VID_0100": {
+      "video": "video.vv292",
+      "scene": "video.vv292 (B301_01_02_HD)",
+      "ass_line_no": 17,
+      "start": "0:00:16.00",
+      "end": "0:00:18.30",
+      "en": "We did not do it for your church!",
+      "raw_ass_text": "We did not do it for your church!"
+    },
+    "VID_0101": {
+      "video": "video.vv292",
+      "scene": "video.vv292 (B301_01_02_HD)",
+      "ass_line_no": 18,
+      "start": "0:00:18.31",
+      "end": "0:00:23.53",
+      "en": "He was less pleased, however, to hear about the bargain you struck with the prior of Kingsbridge.",
+      "raw_ass_text": "He was less pleased, however, to hear about the bargain you struck with the prior of Kingsbridge."
+    },
+    "VID_0102": {
+      "video": "video.vv292",
+      "scene": "video.vv292 (B301_01_02_HD)",
+      "ass_line_no": 19,
+      "start": "0:00:24.00",
+      "end": "0:00:25.46",
+      "en": "Why should he care?!",
+      "raw_ass_text": "Why should he care?!"
+    },
+    "VID_0103": {
+      "video": "video.vv292",
+      "scene": "video.vv292 (B301_01_02_HD)",
+      "ass_line_no": 20,
+      "start": "0:00:25.47",
+      "end": "0:00:30.18",
+      "en": "Once and for all: We will not support you in your personal quarrels.",
+      "raw_ass_text": "Once and for all: We will not support you in your personal quarrels."
+    },
+    "VID_0104": {
+      "video": "video.vv292",
+      "scene": "video.vv292 (B301_01_02_HD)",
+      "ass_line_no": 21,
+      "start": "0:00:30.19",
+      "end": "0:00:34.50",
+      "en": "The deal we made with the priory of Kingsbridge has the blessing of the King!",
+      "raw_ass_text": "The deal we made with the priory of Kingsbridge has the blessing of the King!"
+    },
+    "VID_0105": {
+      "video": "video.vv292",
+      "scene": "video.vv292 (B301_01_02_HD)",
+      "ass_line_no": 22,
+      "start": "0:00:35.10",
+      "end": "0:00:36.27",
+      "en": "Of course.",
+      "raw_ass_text": "Of course."
+    },
+    "VID_0106": {
+      "video": "video.vv292",
+      "scene": "video.vv292 (B301_01_02_HD)",
+      "ass_line_no": 23,
+      "start": "0:00:36.28",
+      "end": "0:00:39.05",
+      "en": "And you would never change your mind on that matter.",
+      "raw_ass_text": "And you would never change your mind on that matter."
+    },
+    "VID_0107": {
+      "video": "video.vv292",
+      "scene": "video.vv292 (B301_01_02_HD)",
+      "ass_line_no": 24,
+      "start": "0:00:40.55",
+      "end": "0:00:44.00",
+      "en": "Tell me, has your son returned from the Holy Land yet?",
+      "raw_ass_text": "Tell me, has your son returned from the Holy Land yet?"
+    },
+    "VID_0108": {
+      "video": "video.vv292",
+      "scene": "video.vv292 (B301_01_02_HD)",
+      "ass_line_no": 25,
+      "start": "0:00:44.74",
+      "end": "0:00:49.30",
+      "en": "We have not heard from him, ever since he set out to join that crusade of yours!",
+      "raw_ass_text": "We have not heard from him, ever since he set out to join that crusade of yours!"
+    },
+    "VID_0109": {
+      "video": "video.vv292",
+      "scene": "video.vv292 (B301_01_02_HD)",
+      "ass_line_no": 26,
+      "start": "0:00:50.10",
+      "end": "0:00:53.43",
+      "en": "If he dies, your church will be responsible!",
+      "raw_ass_text": "If he dies, your church will be responsible!"
+    },
+    "VID_0110": {
+      "video": "video.vv292",
+      "scene": "video.vv292 (B301_01_02_HD)",
+      "ass_line_no": 27,
+      "start": "0:00:53.85",
+      "end": "0:00:56.92",
+      "en": "Do not underestimate your son, Lady Hamleigh.",
+      "raw_ass_text": "Do not underestimate your son, Lady Hamleigh."
+    },
+    "VID_0111": {
+      "video": "video.vv292",
+      "scene": "video.vv292 (B301_01_02_HD)",
+      "ass_line_no": 28,
+      "start": "0:00:57.90",
+      "end": "0:01:00.45",
+      "en": "That would be a great mistake.",
+      "raw_ass_text": "That would be a great mistake."
+    },
+    "VID_0112": {
+      "video": "video.vv402",
+      "scene": "video.vv402 (B301_08_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:00.00",
+      "end": "0:00:03.00",
+      "en": "Don't you know how close we are to shutting down the construction?",
+      "raw_ass_text": "Don't you know how close we are to shutting down the construction?"
+    },
+    "VID_0113": {
+      "video": "video.vv402",
+      "scene": "video.vv402 (B301_08_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:06.21",
+      "end": "0:00:09.10",
+      "en": "If I had not planned ahead it would all be over now.",
+      "raw_ass_text": "If I had not planned ahead it would all be over now."
+    },
+    "VID_0114": {
+      "video": "video.vv402",
+      "scene": "video.vv402 (B301_08_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:10.41",
+      "end": "0:00:13.10",
+      "en": "But how am I to plan ahead if I cannot rely on you, Jack?",
+      "raw_ass_text": "But how am I to plan ahead if I cannot rely on you, Jack?"
+    },
+    "VID_0115": {
+      "video": "video.vv402",
+      "scene": "video.vv402 (B301_08_HD)",
+      "ass_line_no": 16,
+      "start": "0:00:13.58",
+      "end": "0:00:14.21",
+      "en": "What...",
+      "raw_ass_text": "What..."
+    },
+    "VID_0116": {
+      "video": "video.vv402",
+      "scene": "video.vv402 (B301_08_HD)",
+      "ass_line_no": 17,
+      "start": "0:00:14.22",
+      "end": "0:00:15.00",
+      "en": "Watch out!!",
+      "raw_ass_text": "Watch out!!"
+    },
+    "VID_0117": {
+      "video": "video.vv402",
+      "scene": "video.vv402 (B301_08_HD)",
+      "ass_line_no": 18,
+      "start": "0:00:16.39",
+      "end": "0:00:16.91",
+      "en": "Whoa!",
+      "raw_ass_text": "Whoa!"
+    },
+    "VID_0118": {
+      "video": "video.vv402",
+      "scene": "video.vv402 (B301_08_HD)",
+      "ass_line_no": 19,
+      "start": "0:00:16.92",
+      "end": "0:00:18.14",
+      "en": "(grunts)",
+      "raw_ass_text": "(grunts)"
+    },
+    "VID_0119": {
+      "video": "video.vv402",
+      "scene": "video.vv402 (B301_08_HD)",
+      "ass_line_no": 20,
+      "start": "0:00:18.50",
+      "end": "0:00:19.47",
+      "en": "Are you all right?",
+      "raw_ass_text": "Are you all right?"
+    },
+    "VID_0120": {
+      "video": "video.vv402",
+      "scene": "video.vv402 (B301_08_HD)",
+      "ass_line_no": 21,
+      "start": "0:00:19.47",
+      "end": "0:00:20.13",
+      "en": "Yes.",
+      "raw_ass_text": "Yes."
+    },
+    "VID_0121": {
+      "video": "video.vv402",
+      "scene": "video.vv402 (B301_08_HD)",
+      "ass_line_no": 22,
+      "start": "0:00:20.14",
+      "end": "0:00:21.02",
+      "en": "Up here!",
+      "raw_ass_text": "Up here!"
+    },
+    "VID_0122": {
+      "video": "video.vv402",
+      "scene": "video.vv402 (B301_08_HD)",
+      "ass_line_no": 23,
+      "start": "0:00:21.03",
+      "end": "0:00:22.38",
+      "en": "Hey, hurry up! Quick!",
+      "raw_ass_text": "Hey, hurry up! Quick!"
+    },
+    "VID_0123": {
+      "video": "video.vv012",
+      "scene": "video.vv012 (B302_01_a_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:01.43",
+      "end": "0:00:03.81",
+      "en": "No, don't do it.",
+      "raw_ass_text": "No, don't do it."
+    },
+    "VID_0124": {
+      "video": "video.vv012",
+      "scene": "video.vv012 (B302_01_a_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:04.21",
+      "end": "0:00:09.20",
+      "en": "Please, have mercy. By God, please.",
+      "raw_ass_text": "Please, have mercy. By God, please."
+    },
+    "VID_0125": {
+      "video": "video.vv012",
+      "scene": "video.vv012 (B302_01_a_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:09.21",
+      "end": "0:00:10.12",
+      "en": "Shhhhh.",
+      "raw_ass_text": "Shhhhh."
+    },
+    "VID_0126": {
+      "video": "video.vv012",
+      "scene": "video.vv012 (B302_01_a_HD)",
+      "ass_line_no": 16,
+      "start": "0:00:10.13",
+      "end": "0:00:11.02",
+      "en": "Don't—",
+      "raw_ass_text": "Don't—"
+    },
+    "VID_0127": {
+      "video": "video.vv012",
+      "scene": "video.vv012 (B302_01_a_HD)",
+      "ass_line_no": 17,
+      "start": "0:00:11.62",
+      "end": "0:00:14.69",
+      "en": "(chokes)",
+      "raw_ass_text": "(chokes)"
+    },
+    "VID_0128": {
+      "video": "video.vv012",
+      "scene": "video.vv012 (B302_01_a_HD)",
+      "ass_line_no": 18,
+      "start": "0:00:15.96",
+      "end": "0:00:18.23",
+      "en": "And then King Stephen called out his name.",
+      "raw_ass_text": "And then King Stephen called out his name."
+    },
+    "VID_0129": {
+      "video": "video.vv012",
+      "scene": "video.vv012 (B302_01_a_HD)",
+      "ass_line_no": 19,
+      "start": "0:00:18.96",
+      "end": "0:00:19.91",
+      "en": "William Hamleigh!",
+      "raw_ass_text": "William Hamleigh!"
+    },
+    "VID_0130": {
+      "video": "video.vv012",
+      "scene": "video.vv012 (B302_01_a_HD)",
+      "ass_line_no": 20,
+      "start": "0:00:20.15",
+      "end": "0:00:21.40",
+      "en": "Join me!",
+      "raw_ass_text": "Join me!"
+    },
+    "VID_0131": {
+      "video": "video.vv012",
+      "scene": "video.vv012 (B302_01_a_HD)",
+      "ass_line_no": 21,
+      "start": "0:00:21.41",
+      "end": "0:00:22.40",
+      "en": "We ride!",
+      "raw_ass_text": "We ride!"
+    },
+    "VID_0132": {
+      "video": "video.vv013",
+      "scene": "video.vv013 (B302_01_b_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:01.43",
+      "end": "0:00:03.81",
+      "en": "No, don't do it.",
+      "raw_ass_text": "No, don't do it."
+    },
+    "VID_0133": {
+      "video": "video.vv013",
+      "scene": "video.vv013 (B302_01_b_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:04.21",
+      "end": "0:00:09.20",
+      "en": "Please, have mercy. By God, please.",
+      "raw_ass_text": "Please, have mercy. By God, please."
+    },
+    "VID_0134": {
+      "video": "video.vv013",
+      "scene": "video.vv013 (B302_01_b_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:09.21",
+      "end": "0:00:10.12",
+      "en": "Shhhhh.",
+      "raw_ass_text": "Shhhhh."
+    },
+    "VID_0135": {
+      "video": "video.vv013",
+      "scene": "video.vv013 (B302_01_b_HD)",
+      "ass_line_no": 16,
+      "start": "0:00:10.13",
+      "end": "0:00:11.02",
+      "en": "Don't—",
+      "raw_ass_text": "Don't—"
+    },
+    "VID_0136": {
+      "video": "video.vv013",
+      "scene": "video.vv013 (B302_01_b_HD)",
+      "ass_line_no": 17,
+      "start": "0:00:11.62",
+      "end": "0:00:14.69",
+      "en": "(chokes)",
+      "raw_ass_text": "(chokes)"
+    },
+    "VID_0137": {
+      "video": "video.vv013",
+      "scene": "video.vv013 (B302_01_b_HD)",
+      "ass_line_no": 18,
+      "start": "0:00:15.96",
+      "end": "0:00:18.23",
+      "en": "Then I heard our king calling out his name.",
+      "raw_ass_text": "Then I heard our king calling out his name."
+    },
+    "VID_0138": {
+      "video": "video.vv013",
+      "scene": "video.vv013 (B302_01_b_HD)",
+      "ass_line_no": 19,
+      "start": "0:00:18.96",
+      "end": "0:00:19.91",
+      "en": "William Hamleigh!",
+      "raw_ass_text": "William Hamleigh!"
+    },
+    "VID_0139": {
+      "video": "video.vv013",
+      "scene": "video.vv013 (B302_01_b_HD)",
+      "ass_line_no": 20,
+      "start": "0:00:20.15",
+      "end": "0:00:21.40",
+      "en": "Join me!",
+      "raw_ass_text": "Join me!"
+    },
+    "VID_0140": {
+      "video": "video.vv013",
+      "scene": "video.vv013 (B302_01_b_HD)",
+      "ass_line_no": 21,
+      "start": "0:00:21.41",
+      "end": "0:00:22.40",
+      "en": "We ride!",
+      "raw_ass_text": "We ride!"
+    },
+    "VID_0141": {
+      "video": "video.vv251",
+      "scene": "video.vv251 (B303_03_a_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:01.59",
+      "end": "0:00:02.44",
+      "en": "Mother!",
+      "raw_ass_text": "Mother!"
+    },
+    "VID_0142": {
+      "video": "video.vv253",
+      "scene": "video.vv253 (B304_auto2_06a_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:01.59",
+      "end": "0:00:02.92",
+      "en": "Look at that.",
+      "raw_ass_text": "Look at that."
+    },
+    "VID_0143": {
+      "video": "video.vv253",
+      "scene": "video.vv253 (B304_auto2_06a_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:03.30",
+      "end": "0:00:03.98",
+      "en": "Told you.",
+      "raw_ass_text": "Told you."
+    },
+    "VID_0144": {
+      "video": "video.vv253",
+      "scene": "video.vv253 (B304_auto2_06a_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:08.55",
+      "end": "0:00:11.69",
+      "en": "I hope Philip and Catface are all right.",
+      "raw_ass_text": "I hope Philip and Catface are all right."
+    },
+    "VID_0145": {
+      "video": "video.vv253",
+      "scene": "video.vv253 (B304_auto2_06a_HD)",
+      "ass_line_no": 16,
+      "start": "0:00:11.70",
+      "end": "0:00:12.35",
+      "en": "Me too.",
+      "raw_ass_text": "Me too."
+    },
+    "VID_0146": {
+      "video": "video.vv253",
+      "scene": "video.vv253 (B304_auto2_06a_HD)",
+      "ass_line_no": 17,
+      "start": "0:00:18.43",
+      "end": "0:00:19.35",
+      "en": "Say, Jack.",
+      "raw_ass_text": "Say, Jack."
+    },
+    "VID_0147": {
+      "video": "video.vv253",
+      "scene": "video.vv253 (B304_auto2_06a_HD)",
+      "ass_line_no": 18,
+      "start": "0:00:19.70",
+      "end": "0:00:21.12",
+      "en": "Have you read our book?",
+      "raw_ass_text": "Have you read our book?"
+    },
+    "VID_0148": {
+      "video": "video.vv253",
+      "scene": "video.vv253 (B304_auto2_06a_HD)",
+      "ass_line_no": 19,
+      "start": "0:00:24.80",
+      "end": "0:00:27.91",
+      "en": "What about you? What did you think?",
+      "raw_ass_text": "What about you? What did you think?"
+    },
+    "VID_0149": {
+      "video": "video.vv253",
+      "scene": "video.vv253 (B304_auto2_06a_HD)",
+      "ass_line_no": 20,
+      "start": "0:00:30.35",
+      "end": "0:00:35.33",
+      "en": "(whispers)",
+      "raw_ass_text": "(whispers)"
+    },
+    "VID_0150": {
+      "video": "video.vv254",
+      "scene": "video.vv254 (B304_auto2_06b_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:01.59",
+      "end": "0:00:02.92",
+      "en": "Look at that.",
+      "raw_ass_text": "Look at that."
+    },
+    "VID_0151": {
+      "video": "video.vv254",
+      "scene": "video.vv254 (B304_auto2_06b_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:03.30",
+      "end": "0:00:03.98",
+      "en": "Told you.",
+      "raw_ass_text": "Told you."
+    },
+    "VID_0152": {
+      "video": "video.vv254",
+      "scene": "video.vv254 (B304_auto2_06b_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:08.55",
+      "end": "0:00:11.61",
+      "en": "I hope Philip and Richard are all right.",
+      "raw_ass_text": "I hope Philip and Richard are all right."
+    },
+    "VID_0153": {
+      "video": "video.vv254",
+      "scene": "video.vv254 (B304_auto2_06b_HD)",
+      "ass_line_no": 16,
+      "start": "0:00:11.70",
+      "end": "0:00:12.35",
+      "en": "Me too.",
+      "raw_ass_text": "Me too."
+    },
+    "VID_0154": {
+      "video": "video.vv254",
+      "scene": "video.vv254 (B304_auto2_06b_HD)",
+      "ass_line_no": 17,
+      "start": "0:00:18.43",
+      "end": "0:00:19.35",
+      "en": "Say, Jack.",
+      "raw_ass_text": "Say, Jack."
+    },
+    "VID_0155": {
+      "video": "video.vv254",
+      "scene": "video.vv254 (B304_auto2_06b_HD)",
+      "ass_line_no": 18,
+      "start": "0:00:19.70",
+      "end": "0:00:21.12",
+      "en": "Have you read our book?",
+      "raw_ass_text": "Have you read our book?"
+    },
+    "VID_0156": {
+      "video": "video.vv254",
+      "scene": "video.vv254 (B304_auto2_06b_HD)",
+      "ass_line_no": 19,
+      "start": "0:00:24.80",
+      "end": "0:00:27.91",
+      "en": "What about you? What did you think?",
+      "raw_ass_text": "What about you? What did you think?"
+    },
+    "VID_0157": {
+      "video": "video.vv254",
+      "scene": "video.vv254 (B304_auto2_06b_HD)",
+      "ass_line_no": 20,
+      "start": "0:00:30.35",
+      "end": "0:00:35.33",
+      "en": "(whispers)",
+      "raw_ass_text": "(whispers)"
+    },
+    "VID_0158": {
+      "video": "video.vv255",
+      "scene": "video.vv255 (B304_auto3_0708_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:00.60",
+      "end": "0:00:01.46",
+      "en": "(sighs)",
+      "raw_ass_text": "(sighs)"
+    },
+    "VID_0159": {
+      "video": "video.vv255",
+      "scene": "video.vv255 (B304_auto3_0708_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:01.85",
+      "end": "0:00:02.65",
+      "en": "(breathes)",
+      "raw_ass_text": "(breathes)"
+    },
+    "VID_0160": {
+      "video": "video.vv255",
+      "scene": "video.vv255 (B304_auto3_0708_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:02.82",
+      "end": "0:00:04.15",
+      "en": "(sighs)",
+      "raw_ass_text": "(sighs)"
+    },
+    "VID_0161": {
+      "video": "video.vv255",
+      "scene": "video.vv255 (B304_auto3_0708_HD)",
+      "ass_line_no": 16,
+      "start": "0:00:04.16",
+      "end": "0:00:05.29",
+      "en": "(laughs)",
+      "raw_ass_text": "(laughs)"
+    },
+    "VID_0162": {
+      "video": "video.vv255",
+      "scene": "video.vv255 (B304_auto3_0708_HD)",
+      "ass_line_no": 17,
+      "start": "0:00:05.30",
+      "end": "0:00:06.50",
+      "en": "(laughs)",
+      "raw_ass_text": "(laughs)"
+    },
+    "VID_0163": {
+      "video": "video.vv255",
+      "scene": "video.vv255 (B304_auto3_0708_HD)",
+      "ass_line_no": 18,
+      "start": "0:00:13.97",
+      "end": "0:00:16.57",
+      "en": "Did you hear something?",
+      "raw_ass_text": "Did you hear something?"
+    },
+    "VID_0164": {
+      "video": "video.vv255",
+      "scene": "video.vv255 (B304_auto3_0708_HD)",
+      "ass_line_no": 19,
+      "start": "0:00:17.48",
+      "end": "0:00:18.11",
+      "en": "No.",
+      "raw_ass_text": "No."
+    },
+    "VID_0165": {
+      "video": "video.vv255",
+      "scene": "video.vv255 (B304_auto3_0708_HD)",
+      "ass_line_no": 20,
+      "start": "0:00:27.40",
+      "end": "0:00:28.87",
+      "en": "It's only us, Jack.",
+      "raw_ass_text": "It's only us, Jack."
+    },
+    "VID_0166": {
+      "video": "video.vv255",
+      "scene": "video.vv255 (B304_auto3_0708_HD)",
+      "ass_line_no": 21,
+      "start": "0:00:29.29",
+      "end": "0:00:30.50",
+      "en": "You and me.",
+      "raw_ass_text": "You and me."
+    },
+    "VID_0167": {
+      "video": "video.vv256",
+      "scene": "video.vv256 (B304_auto4_01a_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:00.65",
+      "end": "0:00:03.86",
+      "en": "Of course, that's why all those archers are up there!",
+      "raw_ass_text": "Of course, that's why all those archers are up there!"
+    },
+    "VID_0168": {
+      "video": "video.vv256",
+      "scene": "video.vv256 (B304_auto4_01a_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:03.87",
+      "end": "0:00:09.63",
+      "en": "Robert of Gloucester is not attacking in two days! He's attacking today!",
+      "raw_ass_text": "Robert of Gloucester is not attacking in two days! He's attacking today!"
+    },
+    "VID_0169": {
+      "video": "video.vv256",
+      "scene": "video.vv256 (B304_auto4_01a_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:09.64",
+      "end": "0:00:10.56",
+      "en": "To arms!",
+      "raw_ass_text": "To arms!"
+    },
+    "VID_0170": {
+      "video": "video.vv256",
+      "scene": "video.vv256 (B304_auto4_01a_HD)",
+      "ass_line_no": 16,
+      "start": "0:00:10.57",
+      "end": "0:00:14.23",
+      "en": "It's an ambush! Do not use the front entrance!",
+      "raw_ass_text": "It's an ambush! Do not use the front entrance!"
+    },
+    "VID_0171": {
+      "video": "video.vv256",
+      "scene": "video.vv256 (B304_auto4_01a_HD)",
+      "ass_line_no": 17,
+      "start": "0:00:14.24",
+      "end": "0:00:14.77",
+      "en": "Urgh!",
+      "raw_ass_text": "Urgh!"
+    },
+    "VID_0172": {
+      "video": "video.vv256",
+      "scene": "video.vv256 (B304_auto4_01a_HD)",
+      "ass_line_no": 18,
+      "start": "0:00:15.20",
+      "end": "0:00:15.40",
+      "en": "Argh!",
+      "raw_ass_text": "Argh!"
+    },
+    "VID_0173": {
+      "video": "video.vv256",
+      "scene": "video.vv256 (B304_auto4_01a_HD)",
+      "ass_line_no": 19,
+      "start": "0:00:15.41",
+      "end": "0:00:16.76",
+      "en": "They knew that would draw us out.",
+      "raw_ass_text": "They knew that would draw us out."
+    },
+    "VID_0174": {
+      "video": "video.vv256",
+      "scene": "video.vv256 (B304_auto4_01a_HD)",
+      "ass_line_no": 20,
+      "start": "0:00:16.77",
+      "end": "0:00:18.01",
+      "en": "I need my horse!",
+      "raw_ass_text": "I need my horse!"
+    },
+    "VID_0175": {
+      "video": "video.vv257",
+      "scene": "video.vv257 (B304_auto5_01b_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:00.65",
+      "end": "0:00:03.86",
+      "en": "Of course, that's why all those archers are up there!",
+      "raw_ass_text": "Of course, that's why all those archers are up there!"
+    },
+    "VID_0176": {
+      "video": "video.vv257",
+      "scene": "video.vv257 (B304_auto5_01b_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:03.87",
+      "end": "0:00:09.63",
+      "en": "Robert of Gloucester is not attacking in two days! He's attacking today!",
+      "raw_ass_text": "Robert of Gloucester is not attacking in two days! He's attacking today!"
+    },
+    "VID_0177": {
+      "video": "video.vv257",
+      "scene": "video.vv257 (B304_auto5_01b_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:09.64",
+      "end": "0:00:10.56",
+      "en": "To arms!",
+      "raw_ass_text": "To arms!"
+    },
+    "VID_0178": {
+      "video": "video.vv257",
+      "scene": "video.vv257 (B304_auto5_01b_HD)",
+      "ass_line_no": 16,
+      "start": "0:00:10.57",
+      "end": "0:00:13.72",
+      "en": "It's an ambush! Do not use the front entrance!",
+      "raw_ass_text": "It's an ambush! Do not use the front entrance!"
+    },
+    "VID_0179": {
+      "video": "video.vv257",
+      "scene": "video.vv257 (B304_auto5_01b_HD)",
+      "ass_line_no": 17,
+      "start": "0:00:13.73",
+      "end": "0:00:14.36",
+      "en": "Urgh!",
+      "raw_ass_text": "Urgh!"
+    },
+    "VID_0180": {
+      "video": "video.vv257",
+      "scene": "video.vv257 (B304_auto5_01b_HD)",
+      "ass_line_no": 18,
+      "start": "0:00:14.37",
+      "end": "0:00:15.00",
+      "en": "Argh!",
+      "raw_ass_text": "Argh!"
+    },
+    "VID_0181": {
+      "video": "video.vv257",
+      "scene": "video.vv257 (B304_auto5_01b_HD)",
+      "ass_line_no": 19,
+      "start": "0:00:15.35",
+      "end": "0:00:16.76",
+      "en": "They knew that would draw us out.",
+      "raw_ass_text": "They knew that would draw us out."
+    },
+    "VID_0182": {
+      "video": "video.vv257",
+      "scene": "video.vv257 (B304_auto5_01b_HD)",
+      "ass_line_no": 20,
+      "start": "0:00:16.77",
+      "end": "0:00:17.59",
+      "en": "Get my clothes!",
+      "raw_ass_text": "Get my clothes!"
+    },
+    "VID_0183": {
+      "video": "video.vv257",
+      "scene": "video.vv257 (B304_auto5_01b_HD)",
+      "ass_line_no": 21,
+      "start": "0:00:17.60",
+      "end": "0:00:18.97",
+      "en": "I need my horse!",
+      "raw_ass_text": "I need my horse!"
+    },
+    "VID_0184": {
+      "video": "video.vv007",
+      "scene": "video.vv007 (B305_01_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:00.45",
+      "end": "0:00:01.67",
+      "en": "(giggles)",
+      "raw_ass_text": "(giggles)"
+    },
+    "VID_0185": {
+      "video": "video.vv007",
+      "scene": "video.vv007 (B305_01_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:03.32",
+      "end": "0:00:04.20",
+      "en": "(giggles)",
+      "raw_ass_text": "(giggles)"
+    },
+    "VID_0186": {
+      "video": "video.vv007",
+      "scene": "video.vv007 (B305_01_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:04.21",
+      "end": "0:00:06.48",
+      "en": "So, this is it then.",
+      "raw_ass_text": "So, this is it then."
+    },
+    "VID_0187": {
+      "video": "video.vv006",
+      "scene": "video.vv006 (B305_02_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:00.38",
+      "end": "0:00:03.48",
+      "en": "I am the earl of Shiring, boy.",
+      "raw_ass_text": "I am the earl of Shiring, boy."
+    },
+    "VID_0188": {
+      "video": "video.vv293",
+      "scene": "video.vv293 (B305_03a_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:26.81",
+      "end": "0:00:28.49",
+      "en": "I am sorry, my love.",
+      "raw_ass_text": "I am sorry, my love."
+    },
+    "VID_0189": {
+      "video": "video.vv293",
+      "scene": "video.vv293 (B305_03a_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:28.80",
+      "end": "0:00:30.71",
+      "en": "I am so sorry.",
+      "raw_ass_text": "I am so sorry."
+    },
+    "VID_0190": {
+      "video": "video.vv293",
+      "scene": "video.vv293 (B305_03a_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:32.59",
+      "end": "0:00:34.60",
+      "en": "All is well, my husband.",
+      "raw_ass_text": "All is well, my husband."
+    },
+    "VID_0191": {
+      "video": "video.vv293",
+      "scene": "video.vv293 (B305_03a_HD)",
+      "ass_line_no": 16,
+      "start": "0:00:35.49",
+      "end": "0:00:36.74",
+      "en": "Rest now.",
+      "raw_ass_text": "Rest now."
+    },
+    "VID_0192": {
+      "video": "video.vv293",
+      "scene": "video.vv293 (B305_03a_HD)",
+      "ass_line_no": 17,
+      "start": "0:00:37.30",
+      "end": "0:00:38.60",
+      "en": "Rest.",
+      "raw_ass_text": "Rest."
+    },
+    "VID_0193": {
+      "video": "video.vv008",
+      "scene": "video.vv008 (B401_01_02_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:03.03",
+      "end": "0:00:04.99",
+      "en": "Return our saint...",
+      "raw_ass_text": "Return our saint..."
+    },
+    "VID_0194": {
+      "video": "video.vv008",
+      "scene": "video.vv008 (B401_01_02_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:05.43",
+      "end": "0:00:07.75",
+      "en": "...or you will go to hell.",
+      "raw_ass_text": "...or you will go to hell."
+    },
+    "VID_0195": {
+      "video": "video.vv008",
+      "scene": "video.vv008 (B401_01_02_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:09.42",
+      "end": "0:00:10.09",
+      "en": "No.",
+      "raw_ass_text": "No."
+    },
+    "VID_0196": {
+      "video": "video.vv008",
+      "scene": "video.vv008 (B401_01_02_HD)",
+      "ass_line_no": 16,
+      "start": "0:00:10.67",
+      "end": "0:00:11.85",
+      "en": "You go.",
+      "raw_ass_text": "You go."
+    },
+    "VID_0197": {
+      "video": "video.vv390",
+      "scene": "video.vv390 (B401_03a_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:00.62",
+      "end": "0:00:01.38",
+      "en": "Tom.",
+      "raw_ass_text": "Tom."
+    },
+    "VID_0198": {
+      "video": "video.vv390",
+      "scene": "video.vv390 (B401_03a_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:02.61",
+      "end": "0:00:03.95",
+      "en": "Oh God.",
+      "raw_ass_text": "Oh God."
+    },
+    "VID_0199": {
+      "video": "video.vv390",
+      "scene": "video.vv390 (B401_03a_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:03.96",
+      "end": "0:00:05.74",
+      "en": "(sobs)",
+      "raw_ass_text": "(sobs)"
+    },
+    "VID_0200": {
+      "video": "video.vv390",
+      "scene": "video.vv390 (B401_03a_HD)",
+      "ass_line_no": 16,
+      "start": "0:00:07.15",
+      "end": "0:00:08.40",
+      "en": "No.",
+      "raw_ass_text": "No."
+    },
+    "VID_0201": {
+      "video": "video.vv391",
+      "scene": "video.vv391 (B401_03b_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:00.20",
+      "end": "0:00:01.34",
+      "en": "Tom.",
+      "raw_ass_text": "Tom."
+    },
+    "VID_0202": {
+      "video": "video.vv391",
+      "scene": "video.vv391 (B401_03b_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:01.35",
+      "end": "0:00:03.09",
+      "en": "(sobs)",
+      "raw_ass_text": "(sobs)"
+    },
+    "VID_0203": {
+      "video": "video.vv391",
+      "scene": "video.vv391 (B401_03b_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:03.10",
+      "end": "0:00:04.72",
+      "en": "You are alive.",
+      "raw_ass_text": "You are alive."
+    },
+    "VID_0204": {
+      "video": "video.vv391",
+      "scene": "video.vv391 (B401_03b_HD)",
+      "ass_line_no": 16,
+      "start": "0:00:04.73",
+      "end": "0:00:06.88",
+      "en": "Thank God.",
+      "raw_ass_text": "Thank God."
+    },
+    "VID_0205": {
+      "video": "video.vv260",
+      "scene": "video.vv260 (B401_04_fail1_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:00.70",
+      "end": "0:00:08.32",
+      "en": "(wails)",
+      "raw_ass_text": "(wails)"
+    },
+    "VID_0206": {
+      "video": "video.vv261",
+      "scene": "video.vv261 (B401_04_fail2_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:00.00",
+      "end": "0:00:05.95",
+      "en": "Sounds like there's a little birdie sitting in the bushes...",
+      "raw_ass_text": "Sounds like there's a little birdie sitting in the bushes..."
+    },
+    "VID_0207": {
+      "video": "video.vv261",
+      "scene": "video.vv261 (B401_04_fail2_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:06.89",
+      "end": "0:00:08.84",
+      "en": "There you are.",
+      "raw_ass_text": "There you are."
+    },
+    "VID_0208": {
+      "video": "video.vv262",
+      "scene": "video.vv262 (B401_04_QTE_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:00.00",
+      "end": "0:00:03.08",
+      "en": "(whines)",
+      "raw_ass_text": "(whines)"
+    },
+    "VID_0209": {
+      "video": "video.vv259",
+      "scene": "video.vv259 (B401_04_start_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:00.00",
+      "end": "0:00:01.93",
+      "en": "It makes no sense.",
+      "raw_ass_text": "It makes no sense."
+    },
+    "VID_0210": {
+      "video": "video.vv259",
+      "scene": "video.vv259 (B401_04_start_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:02.37",
+      "end": "0:00:04.62",
+      "en": "Why would the earl of Shiring do this?",
+      "raw_ass_text": "Why would the earl of Shiring do this?"
+    },
+    "VID_0211": {
+      "video": "video.vv259",
+      "scene": "video.vv259 (B401_04_start_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:04.63",
+      "end": "0:00:07.47",
+      "en": "Shut up, or they will kill us all!",
+      "raw_ass_text": "Shut up, or they will kill us all!"
+    },
+    "VID_0212": {
+      "video": "video.vv259",
+      "scene": "video.vv259 (B401_04_start_HD)",
+      "ass_line_no": 16,
+      "start": "0:00:08.17",
+      "end": "0:00:08.70",
+      "en": "It's them...",
+      "raw_ass_text": "It's them..."
+    },
+    "VID_0213": {
+      "video": "video.vv259",
+      "scene": "video.vv259 (B401_04_start_HD)",
+      "ass_line_no": 17,
+      "start": "0:00:08.71",
+      "end": "0:00:09.98",
+      "en": "(whines)",
+      "raw_ass_text": "(whines)"
+    },
+    "VID_0214": {
+      "video": "video.vv259",
+      "scene": "video.vv259 (B401_04_start_HD)",
+      "ass_line_no": 18,
+      "start": "0:00:09.99",
+      "end": "0:00:10.78",
+      "en": "Shhh!",
+      "raw_ass_text": "Shhh!"
+    },
+    "VID_0215": {
+      "video": "video.vv259",
+      "scene": "video.vv259 (B401_04_start_HD)",
+      "ass_line_no": 19,
+      "start": "0:00:10.79",
+      "end": "0:00:12.98",
+      "en": "(whines)",
+      "raw_ass_text": "(whines)"
+    },
+    "VID_0216": {
+      "video": "video.vv259",
+      "scene": "video.vv259 (B401_04_start_HD)",
+      "ass_line_no": 20,
+      "start": "0:00:12.99",
+      "end": "0:00:13.80",
+      "en": "Shhh!",
+      "raw_ass_text": "Shhh!"
+    },
+    "VID_0217": {
+      "video": "video.vv259",
+      "scene": "video.vv259 (B401_04_start_HD)",
+      "ass_line_no": 21,
+      "start": "0:00:13.81",
+      "end": "0:00:15.63",
+      "en": "(whines)",
+      "raw_ass_text": "(whines)"
+    },
+    "VID_0218": {
+      "video": "video.vv259",
+      "scene": "video.vv259 (B401_04_start_HD)",
+      "ass_line_no": 22,
+      "start": "0:00:15.64",
+      "end": "0:00:16.82",
+      "en": "Shhh!",
+      "raw_ass_text": "Shhh!"
+    },
+    "VID_0219": {
+      "video": "video.vv259",
+      "scene": "video.vv259 (B401_04_start_HD)",
+      "ass_line_no": 23,
+      "start": "0:00:16.83",
+      "end": "0:00:19.99",
+      "en": "(whines)",
+      "raw_ass_text": "(whines)"
+    },
+    "VID_0220": {
+      "video": "video.vv259",
+      "scene": "video.vv259 (B401_04_start_HD)",
+      "ass_line_no": 24,
+      "start": "0:00:20.00",
+      "end": "0:00:21.57",
+      "en": "Be quiet. Please.",
+      "raw_ass_text": "Be quiet. Please."
+    },
+    "VID_0221": {
+      "video": "video.vv263",
+      "scene": "video.vv263 (B401_04_win_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:00.00",
+      "end": "0:00:03.03",
+      "en": "Walter, why do I get the feeling you are upset?",
+      "raw_ass_text": "Walter, why do I get the feeling you are upset?"
+    },
+    "VID_0222": {
+      "video": "video.vv263",
+      "scene": "video.vv263 (B401_04_win_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:03.04",
+      "end": "0:00:06.33",
+      "en": "We didn't have to do this. We came for the saint.",
+      "raw_ass_text": "We didn't have to do this. We came for the saint."
+    },
+    "VID_0223": {
+      "video": "video.vv263",
+      "scene": "video.vv263 (B401_04_win_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:06.34",
+      "end": "0:00:10.40",
+      "en": "They deserved it. Like this ugly bastard.",
+      "raw_ass_text": "They deserved it. Like this ugly bastard."
+    },
+    "VID_0224": {
+      "video": "video.vv011",
+      "scene": "video.vv011 (B401_05_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:00.71",
+      "end": "0:00:03.01",
+      "en": "You will burn in hell for this!",
+      "raw_ass_text": "You will burn in hell for this!"
+    },
+    "VID_0225": {
+      "video": "video.vv011",
+      "scene": "video.vv011 (B401_05_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:03.02",
+      "end": "0:00:03.58",
+      "en": "What?",
+      "raw_ass_text": "What?"
+    },
+    "VID_0226": {
+      "video": "video.vv011",
+      "scene": "video.vv011 (B401_05_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:03.59",
+      "end": "0:00:07.48",
+      "en": "I defeated your greatest enemy! It was a holy mission!",
+      "raw_ass_text": "I defeated your greatest enemy! It was a holy mission!"
+    },
+    "VID_0227": {
+      "video": "video.vv011",
+      "scene": "video.vv011 (B401_05_HD)",
+      "ass_line_no": 16,
+      "start": "0:00:07.49",
+      "end": "0:00:09.82",
+      "en": "It's not up to you to decide that.",
+      "raw_ass_text": "It's not up to you to decide that."
+    },
+    "VID_0228": {
+      "video": "video.vv011",
+      "scene": "video.vv011 (B401_05_HD)",
+      "ass_line_no": 17,
+      "start": "0:00:09.83",
+      "end": "0:00:13.13",
+      "en": "Even your father would not have been that foolish!",
+      "raw_ass_text": "Even your father would not have been that foolish!"
+    },
+    "VID_0229": {
+      "video": "video.vv011",
+      "scene": "video.vv011 (B401_05_HD)",
+      "ass_line_no": 18,
+      "start": "0:00:13.37",
+      "end": "0:00:15.42",
+      "en": "I am not my father!",
+      "raw_ass_text": "I am not my father!"
+    },
+    "VID_0230": {
+      "video": "video.vv011",
+      "scene": "video.vv011 (B401_05_HD)",
+      "ass_line_no": 19,
+      "start": "0:00:15.43",
+      "end": "0:00:16.95",
+      "en": "They saw you.",
+      "raw_ass_text": "They saw you."
+    },
+    "VID_0231": {
+      "video": "video.vv011",
+      "scene": "video.vv011 (B401_05_HD)",
+      "ass_line_no": 20,
+      "start": "0:00:17.74",
+      "end": "0:00:20.53",
+      "en": "They know that the earl of Shiring is a murderer!",
+      "raw_ass_text": "They know that the earl of Shiring is a murderer!"
+    },
+    "VID_0232": {
+      "video": "video.vv011",
+      "scene": "video.vv011 (B401_05_HD)",
+      "ass_line_no": 21,
+      "start": "0:00:20.54",
+      "end": "0:00:24.08",
+      "en": "What if my allies in Kingsbridge were hurt? What then?",
+      "raw_ass_text": "What if my allies in Kingsbridge were hurt? What then?"
+    },
+    "VID_0233": {
+      "video": "video.vv011",
+      "scene": "video.vv011 (B401_05_HD)",
+      "ass_line_no": 22,
+      "start": "0:00:24.87",
+      "end": "0:00:26.33",
+      "en": "Absolve my sins.",
+      "raw_ass_text": "Absolve my sins."
+    },
+    "VID_0234": {
+      "video": "video.vv011",
+      "scene": "video.vv011 (B401_05_HD)",
+      "ass_line_no": 23,
+      "start": "0:00:26.34",
+      "end": "0:00:27.43",
+      "en": "(scoffs)",
+      "raw_ass_text": "(scoffs)"
+    },
+    "VID_0235": {
+      "video": "video.vv011",
+      "scene": "video.vv011 (B401_05_HD)",
+      "ass_line_no": 24,
+      "start": "0:00:27.74",
+      "end": "0:00:31.34",
+      "en": "Only if you announce your loyalty to King Stephen.",
+      "raw_ass_text": "Only if you announce your loyalty to King Stephen."
+    },
+    "VID_0236": {
+      "video": "video.vv011",
+      "scene": "video.vv011 (B401_05_HD)",
+      "ass_line_no": 25,
+      "start": "0:00:31.35",
+      "end": "0:00:34.61",
+      "en": "No! Stephen lost. He is weak.",
+      "raw_ass_text": "No! Stephen lost. He is weak."
+    },
+    "VID_0237": {
+      "video": "video.vv011",
+      "scene": "video.vv011 (B401_05_HD)",
+      "ass_line_no": 26,
+      "start": "0:00:35.15",
+      "end": "0:00:41.74",
+      "en": "Bishop Henry will not approve of me giving absolution to a supporter of Empress Maud.",
+      "raw_ass_text": "Bishop Henry will not approve of me giving absolution to a supporter of Empress Maud."
+    },
+    "VID_0238": {
+      "video": "video.vv011",
+      "scene": "video.vv011 (B401_05_HD)",
+      "ass_line_no": 27,
+      "start": "0:00:41.75",
+      "end": "0:00:43.88",
+      "en": "Are you a man of the church, or not?",
+      "raw_ass_text": "Are you a man of the church, or not?"
+    },
+    "VID_0239": {
+      "video": "video.vv011",
+      "scene": "video.vv011 (B401_05_HD)",
+      "ass_line_no": 28,
+      "start": "0:00:43.89",
+      "end": "0:00:44.49",
+      "en": "I am.",
+      "raw_ass_text": "I am."
+    },
+    "VID_0240": {
+      "video": "video.vv011",
+      "scene": "video.vv011 (B401_05_HD)",
+      "ass_line_no": 29,
+      "start": "0:00:45.00",
+      "end": "0:00:46.95",
+      "en": "Then do as you are told.",
+      "raw_ass_text": "Then do as you are told."
+    },
+    "VID_0241": {
+      "video": "video.vv011",
+      "scene": "video.vv011 (B401_05_HD)",
+      "ass_line_no": 30,
+      "start": "0:00:47.48",
+      "end": "0:00:50.06",
+      "en": "And never defy me again.",
+      "raw_ass_text": "And never defy me again."
+    },
+    "VID_0242": {
+      "video": "video.vv011",
+      "scene": "video.vv011 (B401_05_HD)",
+      "ass_line_no": 31,
+      "start": "0:00:50.07",
+      "end": "0:00:52.22",
+      "en": "Is that understood?",
+      "raw_ass_text": "Is that understood?"
+    },
+    "VID_0243": {
+      "video": "video.vv011",
+      "scene": "video.vv011 (B401_05_HD)",
+      "ass_line_no": 32,
+      "start": "0:00:52.48",
+      "end": "0:00:54.65",
+      "en": "Yes, my bishop.",
+      "raw_ass_text": "Yes, my bishop."
+    },
+    "VID_0244": {
+      "video": "video.vv394",
+      "scene": "video.vv394 (B401_06_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:00.46",
+      "end": "0:00:02.89",
+      "en": "Mother hasn't moved from his side for days.",
+      "raw_ass_text": "Mother hasn't moved from his side for days."
+    },
+    "VID_0245": {
+      "video": "video.vv394",
+      "scene": "video.vv394 (B401_06_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:03.68",
+      "end": "0:00:05.94",
+      "en": "It will take time for him to heal.",
+      "raw_ass_text": "It will take time for him to heal."
+    },
+    "VID_0246": {
+      "video": "video.vv394",
+      "scene": "video.vv394 (B401_06_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:05.95",
+      "end": "0:00:09.87",
+      "en": "You know, this wasn't the first time someone wanted to kill him—",
+      "raw_ass_text": "You know, this wasn't the first time someone wanted to kill him—"
+    },
+    "VID_0247": {
+      "video": "video.vv394",
+      "scene": "video.vv394 (B401_06_HD)",
+      "ass_line_no": 16,
+      "start": "0:00:10.28",
+      "end": "0:00:14.88",
+      "en": "If we hadn't scared off that monk in black, I'm sure Tom wouldn't be with us anymore.",
+      "raw_ass_text": "If we hadn't scared off that monk in black, I'm sure Tom wouldn't be with us anymore."
+    },
+    "VID_0248": {
+      "video": "video.vv394",
+      "scene": "video.vv394 (B401_06_HD)",
+      "ass_line_no": 17,
+      "start": "0:00:15.67",
+      "end": "0:00:18.49",
+      "en": "Did you ever find out who he was?",
+      "raw_ass_text": "Did you ever find out who he was?"
+    },
+    "VID_0249": {
+      "video": "video.vv394",
+      "scene": "video.vv394 (B401_06_HD)",
+      "ass_line_no": 18,
+      "start": "0:00:20.52",
+      "end": "0:00:21.73",
+      "en": "I have no idea.",
+      "raw_ass_text": "I have no idea."
+    },
+    "VID_0250": {
+      "video": "video.vv394",
+      "scene": "video.vv394 (B401_06_HD)",
+      "ass_line_no": 19,
+      "start": "0:00:21.74",
+      "end": "0:00:24.08",
+      "en": "It was Bishop Waleran's servant.",
+      "raw_ass_text": "It was Bishop Waleran's servant."
+    },
+    "VID_0251": {
+      "video": "video.vv394",
+      "scene": "video.vv394 (B401_06_HD)",
+      "ass_line_no": 20,
+      "start": "0:00:24.67",
+      "end": "0:00:25.22",
+      "en": "What?",
+      "raw_ass_text": "What?"
+    },
+    "VID_0252": {
+      "video": "video.vv394",
+      "scene": "video.vv394 (B401_06_HD)",
+      "ass_line_no": 21,
+      "start": "0:00:25.45",
+      "end": "0:00:26.54",
+      "en": "Waleran—",
+      "raw_ass_text": "Waleran—"
+    },
+    "VID_0253": {
+      "video": "video.vv321",
+      "scene": "video.vv321 (B402_04_05_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:00.00",
+      "end": "0:00:00.80",
+      "en": "Jack!",
+      "raw_ass_text": "Jack!"
+    },
+    "VID_0254": {
+      "video": "video.vv321",
+      "scene": "video.vv321 (B402_04_05_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:00.81",
+      "end": "0:00:01.58",
+      "en": "Jack, no!",
+      "raw_ass_text": "Jack, no!"
+    },
+    "VID_0255": {
+      "video": "video.vv321",
+      "scene": "video.vv321 (B402_04_05_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:01.59",
+      "end": "0:00:02.88",
+      "en": "This is not what we do!",
+      "raw_ass_text": "This is not what we do!"
+    },
+    "VID_0256": {
+      "video": "video.vv321",
+      "scene": "video.vv321 (B402_04_05_HD)",
+      "ass_line_no": 16,
+      "start": "0:00:02.89",
+      "end": "0:00:03.63",
+      "en": "(struggles)",
+      "raw_ass_text": "(struggles)"
+    },
+    "VID_0257": {
+      "video": "video.vv321",
+      "scene": "video.vv321 (B402_04_05_HD)",
+      "ass_line_no": 17,
+      "start": "0:00:03.64",
+      "end": "0:00:05.17",
+      "en": "Get off of me, you freak.",
+      "raw_ass_text": "Get off of me, you freak."
+    },
+    "VID_0258": {
+      "video": "video.vv321",
+      "scene": "video.vv321 (B402_04_05_HD)",
+      "ass_line_no": 18,
+      "start": "0:00:05.26",
+      "end": "0:00:05.59",
+      "en": "Argh!",
+      "raw_ass_text": "Argh!"
+    },
+    "VID_0259": {
+      "video": "video.vv321",
+      "scene": "video.vv321 (B402_04_05_HD)",
+      "ass_line_no": 19,
+      "start": "0:00:05.60",
+      "end": "0:00:06.18",
+      "en": "No!",
+      "raw_ass_text": "No!"
+    },
+    "VID_0260": {
+      "video": "video.vv321",
+      "scene": "video.vv321 (B402_04_05_HD)",
+      "ass_line_no": 20,
+      "start": "0:00:07.90",
+      "end": "0:00:08.85",
+      "en": "Urgh.",
+      "raw_ass_text": "Urgh."
+    },
+    "VID_0261": {
+      "video": "video.vv321",
+      "scene": "video.vv321 (B402_04_05_HD)",
+      "ass_line_no": 21,
+      "start": "0:00:08.86",
+      "end": "0:00:11.38",
+      "en": "(breathes)",
+      "raw_ass_text": "(breathes)"
+    },
+    "VID_0262": {
+      "video": "video.vv321",
+      "scene": "video.vv321 (B402_04_05_HD)",
+      "ass_line_no": 22,
+      "start": "0:00:11.39",
+      "end": "0:00:14.45",
+      "en": "(sobs)",
+      "raw_ass_text": "(sobs)"
+    },
+    "VID_0263": {
+      "video": "video.vv321",
+      "scene": "video.vv321 (B402_04_05_HD)",
+      "ass_line_no": 23,
+      "start": "0:00:14.46",
+      "end": "0:00:15.16",
+      "en": "Jack!",
+      "raw_ass_text": "Jack!"
+    },
+    "VID_0264": {
+      "video": "video.vv321",
+      "scene": "video.vv321 (B402_04_05_HD)",
+      "ass_line_no": 24,
+      "start": "0:00:15.68",
+      "end": "0:00:16.54",
+      "en": "Take him away!",
+      "raw_ass_text": "Take him away!"
+    },
+    "VID_0265": {
+      "video": "video.vv321",
+      "scene": "video.vv321 (B402_04_05_HD)",
+      "ass_line_no": 25,
+      "start": "0:00:17.09",
+      "end": "0:00:17.92",
+      "en": "Lock him up!",
+      "raw_ass_text": "Lock him up!"
+    },
+    "VID_0266": {
+      "video": "video.vv453",
+      "scene": "video.vv453 (B402_06_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:01.02",
+      "end": "0:00:03.73",
+      "en": "I heard the story and had to find out what he looked like.",
+      "raw_ass_text": "I heard the story and had to find out what he looked like."
+    },
+    "VID_0267": {
+      "video": "video.vv453",
+      "scene": "video.vv453 (B402_06_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:04.46",
+      "end": "0:00:05.13",
+      "en": "He told me his name.",
+      "raw_ass_text": "He told me his name."
+    },
+    "VID_0268": {
+      "video": "video.vv453",
+      "scene": "video.vv453 (B402_06_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:06.15",
+      "end": "0:00:07.26",
+      "en": "I fell in love.",
+      "raw_ass_text": "I fell in love."
+    },
+    "VID_0269": {
+      "video": "video.vv453",
+      "scene": "video.vv453 (B402_06_HD)",
+      "ass_line_no": 16,
+      "start": "0:00:07.61",
+      "end": "0:00:09.13",
+      "en": "I helped him escape.",
+      "raw_ass_text": "I helped him escape."
+    },
+    "VID_0270": {
+      "video": "video.vv264",
+      "scene": "video.vv264 (B402_07_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:01.35",
+      "end": "0:00:03.04",
+      "en": "It was like a game to them.",
+      "raw_ass_text": "It was like a game to them."
+    },
+    "VID_0271": {
+      "video": "video.vv264",
+      "scene": "video.vv264 (B402_07_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:03.05",
+      "end": "0:00:05.78",
+      "en": "They said he had stolen that cup from the priory.",
+      "raw_ass_text": "They said he had stolen that cup from the priory."
+    },
+    "VID_0272": {
+      "video": "video.vv264",
+      "scene": "video.vv264 (B402_07_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:05.79",
+      "end": "0:00:07.33",
+      "en": "Who said that?",
+      "raw_ass_text": "Who said that?"
+    },
+    "VID_0273": {
+      "video": "video.vv264",
+      "scene": "video.vv264 (B402_07_HD)",
+      "ass_line_no": 16,
+      "start": "0:00:07.34",
+      "end": "0:00:08.69",
+      "en": "Three men.",
+      "raw_ass_text": "Three men."
+    },
+    "VID_0274": {
+      "video": "video.vv264",
+      "scene": "video.vv264 (B402_07_HD)",
+      "ass_line_no": 17,
+      "start": "0:00:09.03",
+      "end": "0:00:12.98",
+      "en": "He managed to escape the way you did, but they caught up with him.",
+      "raw_ass_text": "He managed to escape the way you did, but they caught up with him."
+    },
+    "VID_0275": {
+      "video": "video.vv264",
+      "scene": "video.vv264 (B402_07_HD)",
+      "ass_line_no": 18,
+      "start": "0:00:14.09",
+      "end": "0:00:16.44",
+      "en": "They hanged him in Shiring.",
+      "raw_ass_text": "They hanged him in Shiring."
+    },
+    "VID_0276": {
+      "video": "video.vv264",
+      "scene": "video.vv264 (B402_07_HD)",
+      "ass_line_no": 19,
+      "start": "0:00:17.00",
+      "end": "0:00:18.87",
+      "en": "Who were those men?",
+      "raw_ass_text": "Who were those men?"
+    },
+    "VID_0277": {
+      "video": "video.vv264",
+      "scene": "video.vv264 (B402_07_HD)",
+      "ass_line_no": 20,
+      "start": "0:00:18.88",
+      "end": "0:00:20.30",
+      "en": "It does not matter.",
+      "raw_ass_text": "It does not matter."
+    },
+    "VID_0278": {
+      "video": "video.vv264",
+      "scene": "video.vv264 (B402_07_HD)",
+      "ass_line_no": 21,
+      "start": "0:00:22.21",
+      "end": "0:00:24.25",
+      "en": "It is all in the past now.",
+      "raw_ass_text": "It is all in the past now."
+    },
+    "VID_0279": {
+      "video": "video.vv501",
+      "scene": "video.vv501 (B402_08_09_08_B506_02_04_05_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:01.33",
+      "end": "0:00:02.40",
+      "en": "I was there.",
+      "raw_ass_text": "I was there."
+    },
+    "VID_0280": {
+      "video": "video.vv501",
+      "scene": "video.vv501 (B402_08_09_08_B506_02_04_05_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:03.08",
+      "end": "0:00:06.71",
+      "en": "And you were there, Jack, but you weren't born yet.",
+      "raw_ass_text": "And you were there, Jack, but you weren't born yet."
+    },
+    "VID_0281": {
+      "video": "video.vv501",
+      "scene": "video.vv501 (B402_08_09_08_B506_02_04_05_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:08.15",
+      "end": "0:00:09.77",
+      "en": "He was led to the gallows.",
+      "raw_ass_text": "He was led to the gallows."
+    },
+    "VID_0282": {
+      "video": "video.vv501",
+      "scene": "video.vv501 (B402_08_09_08_B506_02_04_05_HD)",
+      "ass_line_no": 16,
+      "start": "0:00:09.78",
+      "end": "0:00:11.49",
+      "en": "Everyone was quiet.",
+      "raw_ass_text": "Everyone was quiet."
+    },
+    "VID_0283": {
+      "video": "video.vv501",
+      "scene": "video.vv501 (B402_08_09_08_B506_02_04_05_HD)",
+      "ass_line_no": 17,
+      "start": "0:00:11.90",
+      "end": "0:00:14.67",
+      "en": "The people somehow knew he was not a thief.",
+      "raw_ass_text": "The people somehow knew he was not a thief."
+    },
+    "VID_0284": {
+      "video": "video.vv501",
+      "scene": "video.vv501 (B402_08_09_08_B506_02_04_05_HD)",
+      "ass_line_no": 18,
+      "start": "0:00:15.32",
+      "end": "0:00:18.37",
+      "en": "But I knew for sure. He told me.",
+      "raw_ass_text": "But I knew for sure. He told me."
+    },
+    "VID_0285": {
+      "video": "video.vv501",
+      "scene": "video.vv501 (B402_08_09_08_B506_02_04_05_HD)",
+      "ass_line_no": 19,
+      "start": "0:00:20.20",
+      "end": "0:00:21.59",
+      "en": "He was so afraid.",
+      "raw_ass_text": "He was so afraid."
+    },
+    "VID_0286": {
+      "video": "video.vv501",
+      "scene": "video.vv501 (B402_08_09_08_B506_02_04_05_HD)",
+      "ass_line_no": 20,
+      "start": "0:00:21.79",
+      "end": "0:00:23.16",
+      "en": "He didn't want to die.",
+      "raw_ass_text": "He didn't want to die."
+    },
+    "VID_0287": {
+      "video": "video.vv501",
+      "scene": "video.vv501 (B402_08_09_08_B506_02_04_05_HD)",
+      "ass_line_no": 21,
+      "start": "0:00:23.89",
+      "end": "0:00:25.78",
+      "en": "I didn't want him to die.",
+      "raw_ass_text": "I didn't want him to die."
+    },
+    "VID_0288": {
+      "video": "video.vv501",
+      "scene": "video.vv501 (B402_08_09_08_B506_02_04_05_HD)",
+      "ass_line_no": 22,
+      "start": "0:00:26.42",
+      "end": "0:00:27.72",
+      "en": "And I prayed.",
+      "raw_ass_text": "And I prayed."
+    },
+    "VID_0289": {
+      "video": "video.vv501",
+      "scene": "video.vv501 (B402_08_09_08_B506_02_04_05_HD)",
+      "ass_line_no": 23,
+      "start": "0:00:30.16",
+      "end": "0:00:31.67",
+      "en": "Then I heard his voice.",
+      "raw_ass_text": "Then I heard his voice."
+    },
+    "VID_0290": {
+      "video": "video.vv501",
+      "scene": "video.vv501 (B402_08_09_08_B506_02_04_05_HD)",
+      "ass_line_no": 24,
+      "start": "0:00:32.17",
+      "end": "0:00:33.01",
+      "en": "Quiet.",
+      "raw_ass_text": "Quiet."
+    },
+    "VID_0291": {
+      "video": "video.vv501",
+      "scene": "video.vv501 (B402_08_09_08_B506_02_04_05_HD)",
+      "ass_line_no": 25,
+      "start": "0:00:34.64",
+      "end": "0:00:40.40",
+      "en": "Sang sweeter then than ever,",
+      "raw_ass_text": "Sang sweeter then than ever,"
+    },
+    "VID_0292": {
+      "video": "video.vv501",
+      "scene": "video.vv501 (B402_08_09_08_B506_02_04_05_HD)",
+      "ass_line_no": 26,
+      "start": "0:00:40.53",
+      "end": "0:00:46.75",
+      "en": "As if the falling melody",
+      "raw_ass_text": "As if the falling melody"
+    },
+    "VID_0293": {
+      "video": "video.vv501",
+      "scene": "video.vv501 (B402_08_09_08_B506_02_04_05_HD)",
+      "ass_line_no": 27,
+      "start": "0:00:47.25",
+      "end": "0:00:53.39",
+      "en": "Might wing and net dissever.",
+      "raw_ass_text": "Might wing and net dissever."
+    },
+    "VID_0294": {
+      "video": "video.vv501",
+      "scene": "video.vv501 (B402_08_09_08_B506_02_04_05_HD)",
+      "ass_line_no": 28,
+      "start": "0:00:53.84",
+      "end": "0:01:01.13",
+      "en": "At dusk the hunter took his prey,",
+      "raw_ass_text": "At dusk the hunter took his prey,"
+    },
+    "VID_0295": {
+      "video": "video.vv501",
+      "scene": "video.vv501 (B402_08_09_08_B506_02_04_05_HD)",
+      "ass_line_no": 29,
+      "start": "0:01:01.25",
+      "end": "0:01:06.01",
+      "en": "The lark his freedom nev-",
+      "raw_ass_text": "The lark his freedom nev-"
+    },
+    "VID_0296": {
+      "video": "video.vv501",
+      "scene": "video.vv501 (B402_08_09_08_B506_02_04_05_HD)",
+      "ass_line_no": 30,
+      "start": "0:01:06.02",
+      "end": "0:01:07.10",
+      "en": "(voice breaks off)",
+      "raw_ass_text": "(voice breaks off)"
+    },
+    "VID_0297": {
+      "video": "video.vv501",
+      "scene": "video.vv501 (B402_08_09_08_B506_02_04_05_HD)",
+      "ass_line_no": 31,
+      "start": "0:01:07.93",
+      "end": "0:01:08.85",
+      "en": "Nooo!",
+      "raw_ass_text": "Nooo!"
+    },
+    "VID_0298": {
+      "video": "video.vv501",
+      "scene": "video.vv501 (B402_08_09_08_B506_02_04_05_HD)",
+      "ass_line_no": 32,
+      "start": "0:01:09.53",
+      "end": "0:01:10.52",
+      "en": "Nooo.",
+      "raw_ass_text": "Nooo."
+    },
+    "VID_0299": {
+      "video": "video.vv501",
+      "scene": "video.vv501 (B402_08_09_08_B506_02_04_05_HD)",
+      "ass_line_no": 33,
+      "start": "0:01:10.90",
+      "end": "0:01:14.06",
+      "en": "(sobs)",
+      "raw_ass_text": "(sobs)"
+    },
+    "VID_0300": {
+      "video": "video.vv501",
+      "scene": "video.vv501 (B402_08_09_08_B506_02_04_05_HD)",
+      "ass_line_no": 34,
+      "start": "0:01:16.01",
+      "end": "0:01:19.33",
+      "en": "You said that three men were responsible for Father's death.",
+      "raw_ass_text": "You said that three men were responsible for Father's death."
+    },
+    "VID_0301": {
+      "video": "video.vv501",
+      "scene": "video.vv501 (B402_08_09_08_B506_02_04_05_HD)",
+      "ass_line_no": 35,
+      "start": "0:01:19.68",
+      "end": "0:01:20.83",
+      "en": "Who were they?",
+      "raw_ass_text": "Who were they?"
+    },
+    "VID_0302": {
+      "video": "video.vv501",
+      "scene": "video.vv501 (B402_08_09_08_B506_02_04_05_HD)",
+      "ass_line_no": 36,
+      "start": "0:01:22.36",
+      "end": "0:01:25.37",
+      "en": "The sheriff of Shiring. Percy Hamleigh.",
+      "raw_ass_text": "The sheriff of Shiring. Percy Hamleigh."
+    },
+    "VID_0303": {
+      "video": "video.vv501",
+      "scene": "video.vv501 (B402_08_09_08_B506_02_04_05_HD)",
+      "ass_line_no": 37,
+      "start": "0:01:25.83",
+      "end": "0:01:27.84",
+      "en": "Prior James of Kingsbridge.",
+      "raw_ass_text": "Prior James of Kingsbridge."
+    },
+    "VID_0304": {
+      "video": "video.vv501",
+      "scene": "video.vv501 (B402_08_09_08_B506_02_04_05_HD)",
+      "ass_line_no": 38,
+      "start": "0:01:28.26",
+      "end": "0:01:31.25",
+      "en": "And archdeacon Waleran Bigod!",
+      "raw_ass_text": "And archdeacon Waleran Bigod!"
+    },
+    "VID_0305": {
+      "video": "video.vv501",
+      "scene": "video.vv501 (B402_08_09_08_B506_02_04_05_HD)",
+      "ass_line_no": 39,
+      "start": "0:01:31.92",
+      "end": "0:01:33.65",
+      "en": "They showed no mercy.",
+      "raw_ass_text": "They showed no mercy."
+    },
+    "VID_0306": {
+      "video": "video.vv501",
+      "scene": "video.vv501 (B402_08_09_08_B506_02_04_05_HD)",
+      "ass_line_no": 40,
+      "start": "0:01:34.32",
+      "end": "0:01:35.44",
+      "en": "Neither did I.",
+      "raw_ass_text": "Neither did I."
+    },
+    "VID_0307": {
+      "video": "video.vv501",
+      "scene": "video.vv501 (B402_08_09_08_B506_02_04_05_HD)",
+      "ass_line_no": 41,
+      "start": "0:01:36.79",
+      "end": "0:01:40.24",
+      "en": "I curse you!! All of you!",
+      "raw_ass_text": "I curse you!! All of you!"
+    },
+    "VID_0308": {
+      "video": "video.vv501",
+      "scene": "video.vv501 (B402_08_09_08_B506_02_04_05_HD)",
+      "ass_line_no": 42,
+      "start": "0:01:40.25",
+      "end": "0:01:43.25",
+      "en": "He will return to haunt you!",
+      "raw_ass_text": "He will return to haunt you!"
+    },
+    "VID_0309": {
+      "video": "video.vv501",
+      "scene": "video.vv501 (B402_08_09_08_B506_02_04_05_HD)",
+      "ass_line_no": 43,
+      "start": "0:01:43.94",
+      "end": "0:01:47.05",
+      "en": "One day you will be judged for what you did!",
+      "raw_ass_text": "One day you will be judged for what you did!"
+    },
+    "VID_0310": {
+      "video": "video.vv501",
+      "scene": "video.vv501 (B402_08_09_08_B506_02_04_05_HD)",
+      "ass_line_no": 44,
+      "start": "0:01:47.22",
+      "end": "0:01:50.90",
+      "en": "Your houses shall be consumed by fire!",
+      "raw_ass_text": "Your houses shall be consumed by fire!"
+    },
+    "VID_0311": {
+      "video": "video.vv501",
+      "scene": "video.vv501 (B402_08_09_08_B506_02_04_05_HD)",
+      "ass_line_no": 45,
+      "start": "0:01:51.65",
+      "end": "0:01:55.83",
+      "en": "Your life shall end in pain and agony!",
+      "raw_ass_text": "Your life shall end in pain and agony!"
+    },
+    "VID_0312": {
+      "video": "video.vv501",
+      "scene": "video.vv501 (B402_08_09_08_B506_02_04_05_HD)",
+      "ass_line_no": 46,
+      "start": "0:01:56.08",
+      "end": "0:02:00.63",
+      "en": "You shall grow old in sadness and regret!",
+      "raw_ass_text": "You shall grow old in sadness and regret!"
+    },
+    "VID_0313": {
+      "video": "video.vv265",
+      "scene": "video.vv265 (B402_10_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:02.21",
+      "end": "0:00:04.38",
+      "en": "Waleran disrespects you.",
+      "raw_ass_text": "Waleran disrespects you."
+    },
+    "VID_0314": {
+      "video": "video.vv265",
+      "scene": "video.vv265 (B402_10_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:04.39",
+      "end": "0:00:05.13",
+      "en": "(grunts)",
+      "raw_ass_text": "(grunts)"
+    },
+    "VID_0315": {
+      "video": "video.vv265",
+      "scene": "video.vv265 (B402_10_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:05.14",
+      "end": "0:00:07.25",
+      "en": "After all I have done for him.",
+      "raw_ass_text": "After all I have done for him."
+    },
+    "VID_0316": {
+      "video": "video.vv265",
+      "scene": "video.vv265 (B402_10_HD)",
+      "ass_line_no": 16,
+      "start": "0:00:08.86",
+      "end": "0:00:11.28",
+      "en": "Why rely on him for salvation?",
+      "raw_ass_text": "Why rely on him for salvation?"
+    },
+    "VID_0317": {
+      "video": "video.vv265",
+      "scene": "video.vv265 (B402_10_HD)",
+      "ass_line_no": 17,
+      "start": "0:00:11.29",
+      "end": "0:00:13.65",
+      "en": "There are many priests, many bishops.",
+      "raw_ass_text": "There are many priests, many bishops."
+    },
+    "VID_0318": {
+      "video": "video.vv265",
+      "scene": "video.vv265 (B402_10_HD)",
+      "ass_line_no": 18,
+      "start": "0:00:14.00",
+      "end": "0:00:14.72",
+      "en": "Maybe.",
+      "raw_ass_text": "Maybe."
+    },
+    "VID_0319": {
+      "video": "video.vv265",
+      "scene": "video.vv265 (B402_10_HD)",
+      "ass_line_no": 19,
+      "start": "0:00:15.65",
+      "end": "0:00:19.34",
+      "en": "But you are not making decisions for me either, Walter. No one is.",
+      "raw_ass_text": "But you are not making decisions for me either, Walter. No one is."
+    },
+    "VID_0320": {
+      "video": "video.vv265",
+      "scene": "video.vv265 (B402_10_HD)",
+      "ass_line_no": 20,
+      "start": "0:00:22.10",
+      "end": "0:00:24.45",
+      "en": "If the Lord wants me to support Waleran...",
+      "raw_ass_text": "If the Lord wants me to support Waleran..."
+    },
+    "VID_0321": {
+      "video": "video.vv265",
+      "scene": "video.vv265 (B402_10_HD)",
+      "ass_line_no": 21,
+      "start": "0:00:24.46",
+      "end": "0:00:26.02",
+      "en": "He will let me know.",
+      "raw_ass_text": "He will let me know."
+    },
+    "VID_0322": {
+      "video": "video.vv265",
+      "scene": "video.vv265 (B402_10_HD)",
+      "ass_line_no": 22,
+      "start": "0:00:26.10",
+      "end": "0:00:28.87",
+      "en": "What if he does not? What then?",
+      "raw_ass_text": "What if he does not? What then?"
+    },
+    "VID_0323": {
+      "video": "video.vv265",
+      "scene": "video.vv265 (B402_10_HD)",
+      "ass_line_no": 23,
+      "start": "0:00:28.88",
+      "end": "0:00:31.70",
+      "en": "Will you allow Waleran to order you around?",
+      "raw_ass_text": "Will you allow Waleran to order you around?"
+    },
+    "VID_0324": {
+      "video": "video.vv265",
+      "scene": "video.vv265 (B402_10_HD)",
+      "ass_line_no": 24,
+      "start": "0:00:32.62",
+      "end": "0:00:35.67",
+      "en": "(moans)",
+      "raw_ass_text": "(moans)"
+    },
+    "VID_0325": {
+      "video": "video.vv405",
+      "scene": "video.vv405 (B403_08_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:00.74",
+      "end": "0:00:03.55",
+      "en": "Next time on 'The Pillars of the Earth':",
+      "raw_ass_text": "Next time on 'The Pillars of the Earth':"
+    },
+    "VID_0326": {
+      "video": "video.vv405",
+      "scene": "video.vv405 (B403_08_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:03.56",
+      "end": "0:00:06.71",
+      "en": "Witness the climactic final part of the series!",
+      "raw_ass_text": "Witness the climactic final part of the series!"
+    },
+    "VID_0327": {
+      "video": "video.vv405",
+      "scene": "video.vv405 (B403_08_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:07.06",
+      "end": "0:00:10.19",
+      "en": "It is time we take back what was taken from us.",
+      "raw_ass_text": "It is time we take back what was taken from us."
+    },
+    "VID_0328": {
+      "video": "video.vv405",
+      "scene": "video.vv405 (B403_08_HD)",
+      "ass_line_no": 16,
+      "start": "0:00:10.40",
+      "end": "0:00:12.61",
+      "en": "It is time to face our enemies.",
+      "raw_ass_text": "It is time to face our enemies."
+    },
+    "VID_0329": {
+      "video": "video.vv405",
+      "scene": "video.vv405 (B403_08_HD)",
+      "ass_line_no": 17,
+      "start": "0:00:13.06",
+      "end": "0:00:17.08",
+      "en": "It is time to make a stand for what we believe in.",
+      "raw_ass_text": "It is time to make a stand for what we believe in."
+    },
+    "VID_0330": {
+      "video": "video.vv405",
+      "scene": "video.vv405 (B403_08_HD)",
+      "ass_line_no": 18,
+      "start": "0:00:18.17",
+      "end": "0:00:19.91",
+      "en": "The Pillars of the Earth.",
+      "raw_ass_text": "The Pillars of the Earth."
+    },
+    "VID_0331": {
+      "video": "video.vv405",
+      "scene": "video.vv405 (B403_08_HD)",
+      "ass_line_no": 19,
+      "start": "0:00:20.36",
+      "end": "0:00:21.61",
+      "en": "Book Three.",
+      "raw_ass_text": "Book Three."
+    },
+    "VID_0332": {
+      "video": "video.vv405",
+      "scene": "video.vv405 (B403_08_HD)",
+      "ass_line_no": 20,
+      "start": "0:00:22.07",
+      "end": "0:00:24.20",
+      "en": "The Eye of the Storm.",
+      "raw_ass_text": "The Eye of the Storm."
+    },
+    "VID_0333": {
+      "video": "video.vv367",
+      "scene": "video.vv367 (B403_09_10_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:04.35",
+      "end": "0:00:06.10",
+      "en": "We will build a cathedral.",
+      "raw_ass_text": "We will build a cathedral."
+    },
+    "VID_0334": {
+      "video": "video.vv367",
+      "scene": "video.vv367 (B403_09_10_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:06.62",
+      "end": "0:00:07.95",
+      "en": "Right here!",
+      "raw_ass_text": "Right here!"
+    },
+    "VID_0335": {
+      "video": "video.vv367",
+      "scene": "video.vv367 (B403_09_10_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:07.96",
+      "end": "0:00:10.56",
+      "en": "Towering high above Shiring.",
+      "raw_ass_text": "Towering high above Shiring."
+    },
+    "VID_0336": {
+      "video": "video.vv367",
+      "scene": "video.vv367 (B403_09_10_HD)",
+      "ass_line_no": 16,
+      "start": "0:00:12.14",
+      "end": "0:00:15.14",
+      "en": "But it will not be a cheap undertaking!",
+      "raw_ass_text": "But it will not be a cheap undertaking!"
+    },
+    "VID_0337": {
+      "video": "video.vv367",
+      "scene": "video.vv367 (B403_09_10_HD)",
+      "ass_line_no": 17,
+      "start": "0:00:15.15",
+      "end": "0:00:16.57",
+      "en": "Money is no object.",
+      "raw_ass_text": "Money is no object."
+    },
+    "VID_0338": {
+      "video": "video.vv367",
+      "scene": "video.vv367 (B403_09_10_HD)",
+      "ass_line_no": 18,
+      "start": "0:00:18.91",
+      "end": "0:00:22.26",
+      "en": "I shall build it for our Lord. And my mother.",
+      "raw_ass_text": "I shall build it for our Lord. And my mother."
+    },
+    "VID_0339": {
+      "video": "video.vv367",
+      "scene": "video.vv367 (B403_09_10_HD)",
+      "ass_line_no": 19,
+      "start": "0:00:24.39",
+      "end": "0:00:26.85",
+      "en": "So that the Lord will heal her.",
+      "raw_ass_text": "So that the Lord will heal her."
+    },
+    "VID_0340": {
+      "video": "video.vv367",
+      "scene": "video.vv367 (B403_09_10_HD)",
+      "ass_line_no": 20,
+      "start": "0:00:26.86",
+      "end": "0:00:28.75",
+      "en": "I am sure he will.",
+      "raw_ass_text": "I am sure he will."
+    },
+    "VID_0341": {
+      "video": "video.vv367",
+      "scene": "video.vv367 (B403_09_10_HD)",
+      "ass_line_no": 21,
+      "start": "0:00:30.30",
+      "end": "0:00:32.45",
+      "en": "Ah, yes. There he is.",
+      "raw_ass_text": "Ah, yes. There he is."
+    },
+    "VID_0342": {
+      "video": "video.vv367",
+      "scene": "video.vv367 (B403_09_10_HD)",
+      "ass_line_no": 22,
+      "start": "0:00:32.46",
+      "end": "0:00:33.04",
+      "en": "Who?",
+      "raw_ass_text": "Who?"
+    },
+    "VID_0343": {
+      "video": "video.vv367",
+      "scene": "video.vv367 (B403_09_10_HD)",
+      "ass_line_no": 23,
+      "start": "0:00:33.77",
+      "end": "0:00:35.55",
+      "en": "We will need a master builder.",
+      "raw_ass_text": "We will need a master builder."
+    },
+    "VID_0344": {
+      "video": "video.vv367",
+      "scene": "video.vv367 (B403_09_10_HD)",
+      "ass_line_no": 24,
+      "start": "0:00:35.96",
+      "end": "0:00:39.45",
+      "en": "My bishop, I think I have the right man.",
+      "raw_ass_text": "My bishop, I think I have the right man."
+    },
+    "VID_0345": {
+      "video": "video.vv367",
+      "scene": "video.vv367 (B403_09_10_HD)",
+      "ass_line_no": 25,
+      "start": "0:00:44.77",
+      "end": "0:00:48.19",
+      "en": "My bishop. My name is Alfred Builder.",
+      "raw_ass_text": "My bishop. My name is Alfred Builder."
+    },
+    "VID_0346": {
+      "video": "video.vv010",
+      "scene": "video.vv010 (B501_01_02_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:00.00",
+      "end": "0:00:01.52",
+      "en": "The White Ship.",
+      "raw_ass_text": "The White Ship."
+    },
+    "VID_0347": {
+      "video": "video.vv010",
+      "scene": "video.vv010 (B501_01_02_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:02.00",
+      "end": "0:00:05.52",
+      "en": "She was one of the fastest vessels that was ever built.",
+      "raw_ass_text": "She was one of the fastest vessels that was ever built."
+    },
+    "VID_0348": {
+      "video": "video.vv010",
+      "scene": "video.vv010 (B501_01_02_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:05.80",
+      "end": "0:00:12.50",
+      "en": "The man who should be king of the English now, the son of King Henry, was on board when she sailed off.",
+      "raw_ass_text": "The man who should be king of the English now, the son of King Henry, was on board when she sailed off."
+    },
+    "VID_0349": {
+      "video": "video.vv010",
+      "scene": "video.vv010 (B501_01_02_HD)",
+      "ass_line_no": 16,
+      "start": "0:00:12.51",
+      "end": "0:00:21.14",
+      "en": "And with the prince, there were 140 knights and many nobles. All on their way from Normandy to England.",
+      "raw_ass_text": "And with the prince, there were 140 knights and many nobles. All on their way from Normandy to England."
+    },
+    "VID_0350": {
+      "video": "video.vv010",
+      "scene": "video.vv010 (B501_01_02_HD)",
+      "ass_line_no": 17,
+      "start": "0:00:21.15",
+      "end": "0:00:23.47",
+      "en": "They say the ship hit the rocks...",
+      "raw_ass_text": "They say the ship hit the rocks..."
+    },
+    "VID_0351": {
+      "video": "video.vv010",
+      "scene": "video.vv010 (B501_01_02_HD)",
+      "ass_line_no": 18,
+      "start": "0:00:23.63",
+      "end": "0:00:25.72",
+      "en": "And then a fire broke out.",
+      "raw_ass_text": "And then a fire broke out."
+    },
+    "VID_0352": {
+      "video": "video.vv010",
+      "scene": "video.vv010 (B501_01_02_HD)",
+      "ass_line_no": 19,
+      "start": "0:00:25.90",
+      "end": "0:00:31.97",
+      "en": "Even before the White Ship had departed, the prince and his men had begun to drink and get violent.",
+      "raw_ass_text": "Even before the White Ship had departed, the prince and his men had begun to drink and get violent."
+    },
+    "VID_0353": {
+      "video": "video.vv010",
+      "scene": "video.vv010 (B501_01_02_HD)",
+      "ass_line_no": 20,
+      "start": "0:00:32.00",
+      "end": "0:00:36.96",
+      "en": "Monks that were meant to bless the voyage were then forced to disembark.",
+      "raw_ass_text": "Monks that were meant to bless the voyage were then forced to disembark."
+    },
+    "VID_0354": {
+      "video": "video.vv010",
+      "scene": "video.vv010 (B501_01_02_HD)",
+      "ass_line_no": 21,
+      "start": "0:00:37.00",
+      "end": "0:00:40.27",
+      "en": "Some say the ship had been cursed.",
+      "raw_ass_text": "Some say the ship had been cursed."
+    },
+    "VID_0355": {
+      "video": "video.vv010",
+      "scene": "video.vv010 (B501_01_02_HD)",
+      "ass_line_no": 22,
+      "start": "0:00:40.60",
+      "end": "0:00:48.00",
+      "en": "The king's son and many of his family were pulled down into the black sea that night.",
+      "raw_ass_text": "The king's son and many of his family were pulled down into the black sea that night."
+    },
+    "VID_0356": {
+      "video": "video.vv304",
+      "scene": "video.vv304 (B503_01_02_03_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:01.52",
+      "end": "0:00:02.38",
+      "en": "Allie?",
+      "raw_ass_text": "Allie?"
+    },
+    "VID_0357": {
+      "video": "video.vv304",
+      "scene": "video.vv304 (B503_01_02_03_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:03.60",
+      "end": "0:00:05.64",
+      "en": "We came to see you, Jack.",
+      "raw_ass_text": "We came to see you, Jack."
+    },
+    "VID_0358": {
+      "video": "video.vv304",
+      "scene": "video.vv304 (B503_01_02_03_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:06.64",
+      "end": "0:00:07.30",
+      "en": "We?",
+      "raw_ass_text": "We?"
+    },
+    "VID_0359": {
+      "video": "video.vv304",
+      "scene": "video.vv304 (B503_01_02_03_HD)",
+      "ass_line_no": 16,
+      "start": "0:00:08.00",
+      "end": "0:00:09.91",
+      "en": "Is he—",
+      "raw_ass_text": "Is he—"
+    },
+    "VID_0360": {
+      "video": "video.vv304",
+      "scene": "video.vv304 (B503_01_02_03_HD)",
+      "ass_line_no": 17,
+      "start": "0:00:10.81",
+      "end": "0:00:12.76",
+      "en": "He is your son.",
+      "raw_ass_text": "He is your son."
+    },
+    "VID_0361": {
+      "video": "video.vv304",
+      "scene": "video.vv304 (B503_01_02_03_HD)",
+      "ass_line_no": 18,
+      "start": "0:00:17.28",
+      "end": "0:00:19.43",
+      "en": "My son.",
+      "raw_ass_text": "My son."
+    },
+    "VID_0362": {
+      "video": "video.vv304",
+      "scene": "video.vv304 (B503_01_02_03_HD)",
+      "ass_line_no": 19,
+      "start": "0:00:24.35",
+      "end": "0:00:25.86",
+      "en": "I'm sorry.",
+      "raw_ass_text": "I'm sorry."
+    },
+    "VID_0363": {
+      "video": "video.vv304",
+      "scene": "video.vv304 (B503_01_02_03_HD)",
+      "ass_line_no": 20,
+      "start": "0:00:26.00",
+      "end": "0:00:28.04",
+      "en": "It's not your fault.",
+      "raw_ass_text": "It's not your fault."
+    },
+    "VID_0364": {
+      "video": "video.vv304",
+      "scene": "video.vv304 (B503_01_02_03_HD)",
+      "ass_line_no": 21,
+      "start": "0:00:30.48",
+      "end": "0:00:33.03",
+      "en": "Allie, where do we go from here?",
+      "raw_ass_text": "Allie, where do we go from here?"
+    },
+    "VID_0365": {
+      "video": "video.vv304",
+      "scene": "video.vv304 (B503_01_02_03_HD)",
+      "ass_line_no": 22,
+      "start": "0:00:33.66",
+      "end": "0:00:35.22",
+      "en": "Wherever we go.",
+      "raw_ass_text": "Wherever we go."
+    },
+    "VID_0366": {
+      "video": "video.vv304",
+      "scene": "video.vv304 (B503_01_02_03_HD)",
+      "ass_line_no": 23,
+      "start": "0:00:36.66",
+      "end": "0:00:38.69",
+      "en": "I want to go with you.",
+      "raw_ass_text": "I want to go with you."
+    },
+    "VID_0367": {
+      "video": "video.vv304",
+      "scene": "video.vv304 (B503_01_02_03_HD)",
+      "ass_line_no": 24,
+      "start": "0:00:43.12",
+      "end": "0:00:44.50",
+      "en": "Will you marry me?!",
+      "raw_ass_text": "Will you marry me?!"
+    },
+    "VID_0368": {
+      "video": "video.vv304",
+      "scene": "video.vv304 (B503_01_02_03_HD)",
+      "ass_line_no": 25,
+      "start": "0:00:44.60",
+      "end": "0:00:45.90",
+      "en": "(chuckles)",
+      "raw_ass_text": "(chuckles)"
+    },
+    "VID_0369": {
+      "video": "video.vv304",
+      "scene": "video.vv304 (B503_01_02_03_HD)",
+      "ass_line_no": 26,
+      "start": "0:00:45.91",
+      "end": "0:00:47.37",
+      "en": "Both of you!?",
+      "raw_ass_text": "Both of you!?"
+    },
+    "VID_0370": {
+      "video": "video.vv304",
+      "scene": "video.vv304 (B503_01_02_03_HD)",
+      "ass_line_no": 27,
+      "start": "0:00:50.00",
+      "end": "0:00:51.18",
+      "en": "We will.",
+      "raw_ass_text": "We will."
+    },
+    "VID_0371": {
+      "video": "video.vv435",
+      "scene": "video.vv435 (B503_03_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:03.57",
+      "end": "0:00:08.77",
+      "en": "托莱多",
+      "raw_ass_text": "托莱多"
+    },
+    "VID_0372": {
+      "video": "video.vv434",
+      "scene": "video.vv434 (B505_03_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:05.04",
+      "end": "0:00:06.42",
+      "en": "Why are you weeping?",
+      "raw_ass_text": "Why are you weeping?"
+    },
+    "VID_0373": {
+      "video": "video.vv434",
+      "scene": "video.vv434 (B505_03_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:06.43",
+      "end": "0:00:07.37",
+      "en": "She is mute.",
+      "raw_ass_text": "She is mute."
+    },
+    "VID_0374": {
+      "video": "video.vv434",
+      "scene": "video.vv434 (B505_03_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:07.38",
+      "end": "0:00:09.14",
+      "en": "Ever since her husband died.",
+      "raw_ass_text": "Ever since her husband died."
+    },
+    "VID_0375": {
+      "video": "video.vv434",
+      "scene": "video.vv434 (B505_03_HD)",
+      "ass_line_no": 16,
+      "start": "0:00:09.92",
+      "end": "0:00:12.71",
+      "en": "The Madonna has suffered as I have.",
+      "raw_ass_text": "The Madonna has suffered as I have."
+    },
+    "VID_0376": {
+      "video": "video.vv434",
+      "scene": "video.vv434 (B505_03_HD)",
+      "ass_line_no": 17,
+      "start": "0:00:12.72",
+      "end": "0:00:14.79",
+      "en": "She understands.",
+      "raw_ass_text": "She understands."
+    },
+    "VID_0377": {
+      "video": "video.vv456",
+      "scene": "video.vv456 (B506_03_SH1_catface_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:02.15",
+      "end": "0:00:05.22",
+      "en": "My father died by your hands, Waleran!",
+      "raw_ass_text": "My father died by your hands, Waleran!"
+    },
+    "VID_0378": {
+      "video": "video.vv456",
+      "scene": "video.vv456 (B506_03_SH1_catface_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:05.85",
+      "end": "0:00:08.30",
+      "en": "His name was Jacques Cherbourg!",
+      "raw_ass_text": "His name was Jacques Cherbourg!"
+    },
+    "VID_0379": {
+      "video": "video.vv457",
+      "scene": "video.vv457 (B506_03_SH1_richard_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:02.15",
+      "end": "0:00:05.22",
+      "en": "My father died by your hands, Waleran!",
+      "raw_ass_text": "My father died by your hands, Waleran!"
+    },
+    "VID_0380": {
+      "video": "video.vv457",
+      "scene": "video.vv457 (B506_03_SH1_richard_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:05.85",
+      "end": "0:00:08.30",
+      "en": "His name was Jacques Cherbourg!",
+      "raw_ass_text": "His name was Jacques Cherbourg!"
+    },
+    "VID_0381": {
+      "video": "video.vv458",
+      "scene": "video.vv458 (B506_03_SH2_catface_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:00.25",
+      "end": "0:00:01.21",
+      "en": "All of you!",
+      "raw_ass_text": "All of you!"
+    },
+    "VID_0382": {
+      "video": "video.vv458",
+      "scene": "video.vv458 (B506_03_SH2_catface_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:01.41",
+      "end": "0:00:03.18",
+      "en": "Listen to what we have to say!",
+      "raw_ass_text": "Listen to what we have to say!"
+    },
+    "VID_0383": {
+      "video": "video.vv458",
+      "scene": "video.vv458 (B506_03_SH2_catface_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:03.48",
+      "end": "0:00:06.89",
+      "en": "From now on Kingsbridge is protected.",
+      "raw_ass_text": "From now on Kingsbridge is protected."
+    },
+    "VID_0384": {
+      "video": "video.vv458",
+      "scene": "video.vv458 (B506_03_SH2_catface_HD)",
+      "ass_line_no": 16,
+      "start": "0:00:07.57",
+      "end": "0:00:09.25",
+      "en": "By our knights!",
+      "raw_ass_text": "By our knights!"
+    },
+    "VID_0385": {
+      "video": "video.vv458",
+      "scene": "video.vv458 (B506_03_SH2_catface_HD)",
+      "ass_line_no": 17,
+      "start": "0:00:09.58",
+      "end": "0:00:11.19",
+      "en": "By our walls.",
+      "raw_ass_text": "By our walls."
+    },
+    "VID_0386": {
+      "video": "video.vv458",
+      "scene": "video.vv458 (B506_03_SH2_catface_HD)",
+      "ass_line_no": 18,
+      "start": "0:00:11.72",
+      "end": "0:00:14.08",
+      "en": "And the word of the king.",
+      "raw_ass_text": "And the word of the king."
+    },
+    "VID_0387": {
+      "video": "video.vv458",
+      "scene": "video.vv458 (B506_03_SH2_catface_HD)",
+      "ass_line_no": 19,
+      "start": "0:00:14.09",
+      "end": "0:00:15.39",
+      "en": "So whatever you do.",
+      "raw_ass_text": "So whatever you do."
+    },
+    "VID_0388": {
+      "video": "video.vv458",
+      "scene": "video.vv458 (B506_03_SH2_catface_HD)",
+      "ass_line_no": 20,
+      "start": "0:00:15.60",
+      "end": "0:00:17.56",
+      "en": "We will defend our town.",
+      "raw_ass_text": "We will defend our town."
+    },
+    "VID_0389": {
+      "video": "video.vv458",
+      "scene": "video.vv458 (B506_03_SH2_catface_HD)",
+      "ass_line_no": 21,
+      "start": "0:00:18.57",
+      "end": "0:00:20.70",
+      "en": "Our market and fulling mills.",
+      "raw_ass_text": "Our market and fulling mills."
+    },
+    "VID_0390": {
+      "video": "video.vv458",
+      "scene": "video.vv458 (B506_03_SH2_catface_HD)",
+      "ass_line_no": 22,
+      "start": "0:00:21.01",
+      "end": "0:00:25.15",
+      "en": "And our cathedral. Which we shall rebuild!",
+      "raw_ass_text": "And our cathedral. Which we shall rebuild!"
+    },
+    "VID_0391": {
+      "video": "video.vv459",
+      "scene": "video.vv459 (B506_03_SH2_richard_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:00.25",
+      "end": "0:00:01.21",
+      "en": "All of you!",
+      "raw_ass_text": "All of you!"
+    },
+    "VID_0392": {
+      "video": "video.vv459",
+      "scene": "video.vv459 (B506_03_SH2_richard_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:01.41",
+      "end": "0:00:03.18",
+      "en": "Listen to what we have to say!",
+      "raw_ass_text": "Listen to what we have to say!"
+    },
+    "VID_0393": {
+      "video": "video.vv459",
+      "scene": "video.vv459 (B506_03_SH2_richard_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:03.48",
+      "end": "0:00:06.89",
+      "en": "From now on Kingsbridge is protected.",
+      "raw_ass_text": "From now on Kingsbridge is protected."
+    },
+    "VID_0394": {
+      "video": "video.vv459",
+      "scene": "video.vv459 (B506_03_SH2_richard_HD)",
+      "ass_line_no": 16,
+      "start": "0:00:07.56",
+      "end": "0:00:08.96",
+      "en": "By our knights!",
+      "raw_ass_text": "By our knights!"
+    },
+    "VID_0395": {
+      "video": "video.vv459",
+      "scene": "video.vv459 (B506_03_SH2_richard_HD)",
+      "ass_line_no": 17,
+      "start": "0:00:09.20",
+      "end": "0:00:10.64",
+      "en": "By our walls.",
+      "raw_ass_text": "By our walls."
+    },
+    "VID_0396": {
+      "video": "video.vv459",
+      "scene": "video.vv459 (B506_03_SH2_richard_HD)",
+      "ass_line_no": 18,
+      "start": "0:00:11.08",
+      "end": "0:00:13.04",
+      "en": "And by the word of the king.",
+      "raw_ass_text": "And by the word of the king."
+    },
+    "VID_0397": {
+      "video": "video.vv459",
+      "scene": "video.vv459 (B506_03_SH2_richard_HD)",
+      "ass_line_no": 19,
+      "start": "0:00:14.06",
+      "end": "0:00:15.37",
+      "en": "So whatever you do.",
+      "raw_ass_text": "So whatever you do."
+    },
+    "VID_0398": {
+      "video": "video.vv459",
+      "scene": "video.vv459 (B506_03_SH2_richard_HD)",
+      "ass_line_no": 20,
+      "start": "0:00:15.66",
+      "end": "0:00:17.57",
+      "en": "We will defend our town.",
+      "raw_ass_text": "We will defend our town."
+    },
+    "VID_0399": {
+      "video": "video.vv459",
+      "scene": "video.vv459 (B506_03_SH2_richard_HD)",
+      "ass_line_no": 21,
+      "start": "0:00:17.85",
+      "end": "0:00:19.98",
+      "en": "Our market and fulling mills.",
+      "raw_ass_text": "Our market and fulling mills."
+    },
+    "VID_0400": {
+      "video": "video.vv459",
+      "scene": "video.vv459 (B506_03_SH2_richard_HD)",
+      "ass_line_no": 22,
+      "start": "0:00:21.22",
+      "end": "0:00:25.31",
+      "en": "And our cathedral. Which we shall rebuild!",
+      "raw_ass_text": "And our cathedral. Which we shall rebuild!"
+    },
+    "VID_0401": {
+      "video": "video.vv460",
+      "scene": "video.vv460 (B506_03_SH3_catface_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:00.48",
+      "end": "0:00:04.08",
+      "en": "If you so much as try to bring harm to us, bishop...",
+      "raw_ass_text": "If you so much as try to bring harm to us, bishop..."
+    },
+    "VID_0402": {
+      "video": "video.vv460",
+      "scene": "video.vv460 (B506_03_SH3_catface_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:04.76",
+      "end": "0:00:08.86",
+      "en": "We will make sure that you pay for everything you did.",
+      "raw_ass_text": "We will make sure that you pay for everything you did."
+    },
+    "VID_0403": {
+      "video": "video.vv461",
+      "scene": "video.vv461 (B506_03_SH3_richard_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:00.48",
+      "end": "0:00:04.08",
+      "en": "If you so much as try to bring harm to us, bishop...",
+      "raw_ass_text": "If you so much as try to bring harm to us, bishop..."
+    },
+    "VID_0404": {
+      "video": "video.vv461",
+      "scene": "video.vv461 (B506_03_SH3_richard_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:04.76",
+      "end": "0:00:08.86",
+      "en": "We will make sure that you pay for everything you did.",
+      "raw_ass_text": "We will make sure that you pay for everything you did."
+    },
+    "VID_0405": {
+      "video": "video.vv009",
+      "scene": "video.vv009 (B602_02_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:01.62",
+      "end": "0:00:05.81",
+      "en": "It is you! By God and the devil!",
+      "raw_ass_text": "It is you! By God and the devil!"
+    },
+    "VID_0406": {
+      "video": "video.vv420",
+      "scene": "video.vv420 (B606_09_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:04.61",
+      "end": "0:00:06.15",
+      "en": "Why did he do this to you?",
+      "raw_ass_text": "Why did he do this to you?"
+    },
+    "VID_0407": {
+      "video": "video.vv420",
+      "scene": "video.vv420 (B606_09_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:06.65",
+      "end": "0:00:09.38",
+      "en": "I will tell you.",
+      "raw_ass_text": "I will tell you."
+    },
+    "VID_0408": {
+      "video": "video.vv420",
+      "scene": "video.vv420 (B606_09_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:09.85",
+      "end": "0:00:13.75",
+      "en": "I will tell everyone.",
+      "raw_ass_text": "I will tell everyone."
+    },
+    "VID_0409": {
+      "video": "video.vv463",
+      "scene": "video.vv463 (B606_10_11_12_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:00.00",
+      "end": "0:00:05.96",
+      "en": "My brother the king and I accepted the traitor Waleran into our midst.",
+      "raw_ass_text": "My brother the king and I accepted the traitor Waleran into our midst."
+    },
+    "VID_0410": {
+      "video": "video.vv463",
+      "scene": "video.vv463 (B606_10_11_12_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:06.38",
+      "end": "0:00:10.32",
+      "en": "We were fools and sinners, even if we did not know.",
+      "raw_ass_text": "We were fools and sinners, even if we did not know."
+    },
+    "VID_0411": {
+      "video": "video.vv463",
+      "scene": "video.vv463 (B606_10_11_12_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:11.10",
+      "end": "0:00:15.31",
+      "en": "I pray that our Lord will save Philip from these flames—",
+      "raw_ass_text": "I pray that our Lord will save Philip from these flames—"
+    },
+    "VID_0412": {
+      "video": "video.vv463",
+      "scene": "video.vv463 (B606_10_11_12_HD)",
+      "ass_line_no": 16,
+      "start": "0:00:15.70",
+      "end": "0:00:20.77",
+      "en": "For his salvation shall be a salvation for all of us sinners.",
+      "raw_ass_text": "For his salvation shall be a salvation for all of us sinners."
+    },
+    "VID_0413": {
+      "video": "video.vv463",
+      "scene": "video.vv463 (B606_10_11_12_HD)",
+      "ass_line_no": 17,
+      "start": "0:00:20.78",
+      "end": "0:00:27.61",
+      "en": "(prays)",
+      "raw_ass_text": "(prays)"
+    },
+    "VID_0414": {
+      "video": "video.vv463",
+      "scene": "video.vv463 (B606_10_11_12_HD)",
+      "ass_line_no": 18,
+      "start": "0:00:27.70",
+      "end": "0:00:29.30",
+      "en": "Light the pyre!",
+      "raw_ass_text": "Light the pyre!"
+    },
+    "VID_0415": {
+      "video": "video.vv463",
+      "scene": "video.vv463 (B606_10_11_12_HD)",
+      "ass_line_no": 19,
+      "start": "0:00:34.45",
+      "end": "0:00:36.90",
+      "en": "By God, there must be something we can do!",
+      "raw_ass_text": "By God, there must be something we can do!"
+    },
+    "VID_0416": {
+      "video": "video.vv463",
+      "scene": "video.vv463 (B606_10_11_12_HD)",
+      "ass_line_no": 20,
+      "start": "0:00:36.96",
+      "end": "0:00:38.69",
+      "en": "Stop this madness!!",
+      "raw_ass_text": "Stop this madness!!"
+    },
+    "VID_0417": {
+      "video": "video.vv463",
+      "scene": "video.vv463 (B606_10_11_12_HD)",
+      "ass_line_no": 21,
+      "start": "0:00:38.99",
+      "end": "0:00:40.00",
+      "en": "(screams)",
+      "raw_ass_text": "(screams)"
+    },
+    "VID_0418": {
+      "video": "video.vv465",
+      "scene": "video.vv465 (B606_12_13_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:00.00",
+      "end": "0:00:03.81",
+      "en": "(prays)",
+      "raw_ass_text": "(prays)"
+    },
+    "VID_0419": {
+      "video": "video.vv465",
+      "scene": "video.vv465 (B606_12_13_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:03.82",
+      "end": "0:00:06.57",
+      "en": "By God, there must be something we can do!",
+      "raw_ass_text": "By God, there must be something we can do!"
+    },
+    "VID_0420": {
+      "video": "video.vv465",
+      "scene": "video.vv465 (B606_12_13_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:06.58",
+      "end": "0:00:08.29",
+      "en": "Stop this madness!!",
+      "raw_ass_text": "Stop this madness!!"
+    },
+    "VID_0421": {
+      "video": "video.vv465",
+      "scene": "video.vv465 (B606_12_13_HD)",
+      "ass_line_no": 16,
+      "start": "0:00:08.30",
+      "end": "0:00:09.05",
+      "en": "(screams)",
+      "raw_ass_text": "(screams)"
+    },
+    "VID_0422": {
+      "video": "video.vv465",
+      "scene": "video.vv465 (B606_12_13_HD)",
+      "ass_line_no": 17,
+      "start": "0:00:09.06",
+      "end": "0:00:10.23",
+      "en": "Are you blind?",
+      "raw_ass_text": "Are you blind?"
+    },
+    "VID_0423": {
+      "video": "video.vv465",
+      "scene": "video.vv465 (B606_12_13_HD)",
+      "ass_line_no": 18,
+      "start": "0:00:10.61",
+      "end": "0:00:15.93",
+      "en": "Do you not know that a fire will burn any man? No matter who he is?",
+      "raw_ass_text": "Do you not know that a fire will burn any man? No matter who he is?"
+    },
+    "VID_0424": {
+      "video": "video.vv465",
+      "scene": "video.vv465 (B606_12_13_HD)",
+      "ass_line_no": 19,
+      "start": "0:00:17.60",
+      "end": "0:00:20.03",
+      "en": "Why are you doing this?",
+      "raw_ass_text": "Why are you doing this?"
+    },
+    "VID_0425": {
+      "video": "video.vv465",
+      "scene": "video.vv465 (B606_12_13_HD)",
+      "ass_line_no": 20,
+      "start": "0:00:20.40",
+      "end": "0:00:24.49",
+      "en": "After Waleran's words there is doubt in their hearts about my motives.",
+      "raw_ass_text": "After Waleran's words there is doubt in their hearts about my motives."
+    },
+    "VID_0426": {
+      "video": "video.vv465",
+      "scene": "video.vv465 (B606_12_13_HD)",
+      "ass_line_no": 21,
+      "start": "0:00:25.07",
+      "end": "0:00:26.29",
+      "en": "About my brother's.",
+      "raw_ass_text": "About my brother's."
+    },
+    "VID_0427": {
+      "video": "video.vv465",
+      "scene": "video.vv465 (B606_12_13_HD)",
+      "ass_line_no": 22,
+      "start": "0:00:26.71",
+      "end": "0:00:28.98",
+      "en": "No words can erase that doubt.",
+      "raw_ass_text": "No words can erase that doubt."
+    },
+    "VID_0428": {
+      "video": "video.vv465",
+      "scene": "video.vv465 (B606_12_13_HD)",
+      "ass_line_no": 23,
+      "start": "0:00:28.98",
+      "end": "0:00:30.33",
+      "en": "But God can.",
+      "raw_ass_text": "But God can."
+    },
+    "VID_0429": {
+      "video": "video.vv465",
+      "scene": "video.vv465 (B606_12_13_HD)",
+      "ass_line_no": 24,
+      "start": "0:00:30.80",
+      "end": "0:00:32.85",
+      "en": "Our Lord is a cleansing fire.",
+      "raw_ass_text": "Our Lord is a cleansing fire."
+    },
+    "VID_0430": {
+      "video": "video.vv465",
+      "scene": "video.vv465 (B606_12_13_HD)",
+      "ass_line_no": 25,
+      "start": "0:00:41.92",
+      "end": "0:00:44.89",
+      "en": "(laughs)",
+      "raw_ass_text": "(laughs)"
+    },
+    "VID_0431": {
+      "video": "video.vv465",
+      "scene": "video.vv465 (B606_12_13_HD)",
+      "ass_line_no": 26,
+      "start": "0:00:44.90",
+      "end": "0:00:46.64",
+      "en": "He's still alive.",
+      "raw_ass_text": "He's still alive."
+    },
+    "VID_0432": {
+      "video": "video.vv465",
+      "scene": "video.vv465 (B606_12_13_HD)",
+      "ass_line_no": 27,
+      "start": "0:00:46.65",
+      "end": "0:00:49.75",
+      "en": "(laughs)",
+      "raw_ass_text": "(laughs)"
+    },
+    "VID_0433": {
+      "video": "video.vv465",
+      "scene": "video.vv465 (B606_12_13_HD)",
+      "ass_line_no": 28,
+      "start": "0:00:49.76",
+      "end": "0:00:51.09",
+      "en": "It's a miracle!",
+      "raw_ass_text": "It's a miracle!"
+    },
+    "VID_0434": {
+      "video": "video.vv465",
+      "scene": "video.vv465 (B606_12_13_HD)",
+      "ass_line_no": 29,
+      "start": "0:00:51.10",
+      "end": "0:00:51.74",
+      "en": "A miracle!",
+      "raw_ass_text": "A miracle!"
+    },
+    "VID_0435": {
+      "video": "video.vv465",
+      "scene": "video.vv465 (B606_12_13_HD)",
+      "ass_line_no": 30,
+      "start": "0:00:51.75",
+      "end": "0:00:53.39",
+      "en": "He is among us!",
+      "raw_ass_text": "He is among us!"
+    },
+    "VID_0436": {
+      "video": "video.vv465",
+      "scene": "video.vv465 (B606_12_13_HD)",
+      "ass_line_no": 31,
+      "start": "0:00:53.40",
+      "end": "0:00:55.49",
+      "en": "God is here!",
+      "raw_ass_text": "God is here!"
+    },
+    "VID_0437": {
+      "video": "video.vv465",
+      "scene": "video.vv465 (B606_12_13_HD)",
+      "ass_line_no": 32,
+      "start": "0:00:55.50",
+      "end": "0:01:01.09",
+      "en": "(laughs)",
+      "raw_ass_text": "(laughs)"
+    },
+    "VID_0438": {
+      "video": "video.vv465",
+      "scene": "video.vv465 (B606_12_13_HD)",
+      "ass_line_no": 33,
+      "start": "0:01:01.10",
+      "end": "0:01:03.41",
+      "en": "How is this possible?",
+      "raw_ass_text": "How is this possible?"
+    },
+    "VID_0439": {
+      "video": "video.vv465",
+      "scene": "video.vv465 (B606_12_13_HD)",
+      "ass_line_no": 34,
+      "start": "0:01:03.72",
+      "end": "0:01:06.68",
+      "en": "It's all a matter of perspective.",
+      "raw_ass_text": "It's all a matter of perspective."
+    },
+    "VID_0440": {
+      "video": "video.vv465",
+      "scene": "video.vv465 (B606_12_13_HD)",
+      "ass_line_no": 35,
+      "start": "0:01:07.80",
+      "end": "0:01:09.26",
+      "en": "We have to stop this!!",
+      "raw_ass_text": "We have to stop this!!"
+    },
+    "VID_0441": {
+      "video": "video.vv465",
+      "scene": "video.vv465 (B606_12_13_HD)",
+      "ass_line_no": 36,
+      "start": "0:01:09.66",
+      "end": "0:01:10.84",
+      "en": "No, Jack.",
+      "raw_ass_text": "No, Jack."
+    },
+    "VID_0442": {
+      "video": "video.vv465",
+      "scene": "video.vv465 (B606_12_13_HD)",
+      "ass_line_no": 37,
+      "start": "0:01:11.58",
+      "end": "0:01:12.38",
+      "en": "Come.",
+      "raw_ass_text": "Come."
+    },
+    "VID_0443": {
+      "video": "video.vv465",
+      "scene": "video.vv465 (B606_12_13_HD)",
+      "ass_line_no": 38,
+      "start": "0:01:14.50",
+      "end": "0:01:16.26",
+      "en": "(laughs)",
+      "raw_ass_text": "(laughs)"
+    },
+    "VID_0444": {
+      "video": "video.vv465",
+      "scene": "video.vv465 (B606_12_13_HD)",
+      "ass_line_no": 39,
+      "start": "0:01:16.27",
+      "end": "0:01:17.13",
+      "en": "My God.",
+      "raw_ass_text": "My God."
+    },
+    "VID_0445": {
+      "video": "video.vv465",
+      "scene": "video.vv465 (B606_12_13_HD)",
+      "ass_line_no": 40,
+      "start": "0:01:18.30",
+      "end": "0:01:23.95",
+      "en": "No, but that's what they see. That's what they believe.",
+      "raw_ass_text": "No, but that's what they see. That's what they believe."
+    },
+    "VID_0446": {
+      "video": "video.vv465",
+      "scene": "video.vv465 (B606_12_13_HD)",
+      "ass_line_no": 41,
+      "start": "0:01:25.35",
+      "end": "0:01:26.34",
+      "en": "The water.",
+      "raw_ass_text": "The water."
+    },
+    "VID_0447": {
+      "video": "video.vv465",
+      "scene": "video.vv465 (B606_12_13_HD)",
+      "ass_line_no": 42,
+      "start": "0:01:26.80",
+      "end": "0:01:28.97",
+      "en": "It's dowsing the flames.",
+      "raw_ass_text": "It's dowsing the flames."
+    },
+    "VID_0448": {
+      "video": "video.vv465",
+      "scene": "video.vv465 (B606_12_13_HD)",
+      "ass_line_no": 43,
+      "start": "0:01:30.00",
+      "end": "0:01:31.84",
+      "en": "It's a trick.",
+      "raw_ass_text": "It's a trick."
+    },
+    "VID_0449": {
+      "video": "video.vv465",
+      "scene": "video.vv465 (B606_12_13_HD)",
+      "ass_line_no": 44,
+      "start": "0:01:32.06",
+      "end": "0:01:34.46",
+      "en": "To them it's a miracle.",
+      "raw_ass_text": "To them it's a miracle."
+    },
+    "VID_0450": {
+      "video": "video.vv465",
+      "scene": "video.vv465 (B606_12_13_HD)",
+      "ass_line_no": 45,
+      "start": "0:01:35.58",
+      "end": "0:01:38.06",
+      "en": "The justice of our church.",
+      "raw_ass_text": "The justice of our church."
+    },
+    "VID_0451": {
+      "video": "video.vv465",
+      "scene": "video.vv465 (B606_12_13_HD)",
+      "ass_line_no": 46,
+      "start": "0:01:38.59",
+      "end": "0:01:42.83",
+      "en": "I believe Philip understands that now. His book will be destroyed.",
+      "raw_ass_text": "I believe Philip understands that now. His book will be destroyed."
+    },
+    "VID_0452": {
+      "video": "video.vv465",
+      "scene": "video.vv465 (B606_12_13_HD)",
+      "ass_line_no": 47,
+      "start": "0:01:43.63",
+      "end": "0:01:50.18",
+      "en": "If you or your friends ever mention the White Ship again, I promise you will take Prior Philip's place.",
+      "raw_ass_text": "If you or your friends ever mention the White Ship again, I promise you will take Prior Philip's place."
+    },
+    "VID_0453": {
+      "video": "video.vv465",
+      "scene": "video.vv465 (B606_12_13_HD)",
+      "ass_line_no": 48,
+      "start": "0:01:50.52",
+      "end": "0:01:53.19",
+      "en": "And God will not be as forgiving.",
+      "raw_ass_text": "And God will not be as forgiving."
+    },
+    "VID_0454": {
+      "video": "video.vv465",
+      "scene": "video.vv465 (B606_12_13_HD)",
+      "ass_line_no": 49,
+      "start": "0:01:54.80",
+      "end": "0:02:01.83",
+      "en": "Their faith in you and your church is restored. I say it was worth sparing that monk's life.",
+      "raw_ass_text": "Their faith in you and your church is restored. I say it was worth sparing that monk's life."
+    },
+    "VID_0455": {
+      "video": "video.vv465",
+      "scene": "video.vv465 (B606_12_13_HD)",
+      "ass_line_no": 50,
+      "start": "0:02:07.36",
+      "end": "0:02:10.09",
+      "en": "Promise me that Waleran will suffer.",
+      "raw_ass_text": "Promise me that Waleran will suffer."
+    },
+    "VID_0456": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:02.67",
+      "end": "0:00:04.19",
+      "en": "Philip is back!",
+      "raw_ass_text": "Philip is back!"
+    },
+    "VID_0457": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:04.55",
+      "end": "0:00:05.21",
+      "en": "Philip!",
+      "raw_ass_text": "Philip!"
+    },
+    "VID_0458": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:05.22",
+      "end": "0:00:08.47",
+      "en": "Philip! We're glad you are back.",
+      "raw_ass_text": "Philip! We're glad you are back."
+    },
+    "VID_0459": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 16,
+      "start": "0:00:09.49",
+      "end": "0:00:12.00",
+      "en": "Did you walk all the way, again?",
+      "raw_ass_text": "Did you walk all the way, again?"
+    },
+    "VID_0460": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 17,
+      "start": "0:00:12.12",
+      "end": "0:00:14.07",
+      "en": "Just part of it.",
+      "raw_ass_text": "Just part of it."
+    },
+    "VID_0461": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 18,
+      "start": "0:00:14.64",
+      "end": "0:00:16.20",
+      "en": "Old fool.",
+      "raw_ass_text": "Old fool."
+    },
+    "VID_0462": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 19,
+      "start": "0:00:16.66",
+      "end": "0:00:19.06",
+      "en": "Ellen stayed in Kingsbridge.",
+      "raw_ass_text": "Ellen stayed in Kingsbridge."
+    },
+    "VID_0463": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 20,
+      "start": "0:00:20.43",
+      "end": "0:00:22.13",
+      "en": "Together with Tom.",
+      "raw_ass_text": "Together with Tom."
+    },
+    "VID_0464": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 21,
+      "start": "0:00:23.98",
+      "end": "0:00:29.56",
+      "en": "I thought I had lost God. That he did not watch over us.",
+      "raw_ass_text": "I thought I had lost God. That he did not watch over us."
+    },
+    "VID_0465": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 22,
+      "start": "0:00:30.73",
+      "end": "0:00:33.98",
+      "en": "But now I see him every day.",
+      "raw_ass_text": "But now I see him every day."
+    },
+    "VID_0466": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 23,
+      "start": "0:00:35.65",
+      "end": "0:00:42.06",
+      "en": "He is in the good we do. In how we show our love.",
+      "raw_ass_text": "He is in the good we do. In how we show our love."
+    },
+    "VID_0467": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 24,
+      "start": "0:00:47.38",
+      "end": "0:00:52.25",
+      "en": "Jack's hands had become rough, his hair grey.",
+      "raw_ass_text": "Jack's hands had become rough, his hair grey."
+    },
+    "VID_0468": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 25,
+      "start": "0:00:53.20",
+      "end": "0:00:58.56",
+      "en": "But his eyes still burned bright like hot coals.",
+      "raw_ass_text": "But his eyes still burned bright like hot coals."
+    },
+    "VID_0469": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 26,
+      "start": "0:01:00.73",
+      "end": "0:01:02.23",
+      "en": "It is good to see you.",
+      "raw_ass_text": "It is good to see you."
+    },
+    "VID_0470": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 27,
+      "start": "0:01:02.36",
+      "end": "0:01:06.80",
+      "en": "Aliena's gaze could be as stern as her father's had been.",
+      "raw_ass_text": "Aliena's gaze could be as stern as her father's had been."
+    },
+    "VID_0471": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 28,
+      "start": "0:01:07.16",
+      "end": "0:01:12.78",
+      "en": "But her heart and wit made her a leader people did not follow out of fear.",
+      "raw_ass_text": "But her heart and wit made her a leader people did not follow out of fear."
+    },
+    "VID_0472": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 29,
+      "start": "0:01:13.05",
+      "end": "0:01:16.00",
+      "en": "But out of respect and loyalty.",
+      "raw_ass_text": "But out of respect and loyalty."
+    },
+    "VID_0473": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 30,
+      "start": "0:01:17.07",
+      "end": "0:01:20.01",
+      "en": "Jonathan told us you had a visitor.",
+      "raw_ass_text": "Jonathan told us you had a visitor."
+    },
+    "VID_0474": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 31,
+      "start": "0:01:21.23",
+      "end": "0:01:23.24",
+      "en": "Just an old friend.",
+      "raw_ass_text": "Just an old friend."
+    },
+    "VID_0475": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 32,
+      "start": "0:01:24.01",
+      "end": "0:01:25.73",
+      "en": "What do you think of this window?",
+      "raw_ass_text": "What do you think of this window?"
+    },
+    "VID_0476": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 33,
+      "start": "0:01:25.83",
+      "end": "0:01:30.59",
+      "en": "Jonathan came to look more and more like his father Tom.",
+      "raw_ass_text": "Jonathan came to look more and more like his father Tom."
+    },
+    "VID_0477": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 34,
+      "start": "0:01:30.88",
+      "end": "0:01:35.93",
+      "en": "As prior of Kingsbridge he is also a builder of sorts.",
+      "raw_ass_text": "As prior of Kingsbridge he is also a builder of sorts."
+    },
+    "VID_0478": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 35,
+      "start": "0:01:37.01",
+      "end": "0:01:41.45",
+      "en": "I used mostly warm colours. What good are the large windows if it feels cold.",
+      "raw_ass_text": "I used mostly warm colours. What good are the large windows if it feels cold."
+    },
+    "VID_0479": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 36,
+      "start": "0:01:41.58",
+      "end": "0:01:45.87",
+      "en": "Sally is as stubborn and as gifted as her parents.",
+      "raw_ass_text": "Sally is as stubborn and as gifted as her parents."
+    },
+    "VID_0480": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 37,
+      "start": "0:01:46.15",
+      "end": "0:01:50.18",
+      "en": "It is her stained glass windows the light is falling through.",
+      "raw_ass_text": "It is her stained glass windows the light is falling through."
+    },
+    "VID_0481": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 38,
+      "start": "0:01:50.61",
+      "end": "0:01:53.19",
+      "en": "She has children of her own now.",
+      "raw_ass_text": "She has children of her own now."
+    },
+    "VID_0482": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 39,
+      "start": "0:01:54.44",
+      "end": "0:01:57.02",
+      "en": "And I'd like to show you the plans for the new cloister.",
+      "raw_ass_text": "And I'd like to show you the plans for the new cloister."
+    },
+    "VID_0483": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 40,
+      "start": "0:01:57.98",
+      "end": "0:02:04.09",
+      "en": "Tommy will be the next master builder and is as silent as his grandfather was.",
+      "raw_ass_text": "Tommy will be the next master builder and is as silent as his grandfather was."
+    },
+    "VID_0484": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 41,
+      "start": "0:02:04.73",
+      "end": "0:02:09.65",
+      "en": "Once I heard him admonish his father to be more serious at work.",
+      "raw_ass_text": "Once I heard him admonish his father to be more serious at work."
+    },
+    "VID_0485": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 42,
+      "start": "0:02:10.32",
+      "end": "0:02:14.38",
+      "en": "Jack only smiled. He knew Tommy was right.",
+      "raw_ass_text": "Jack only smiled. He knew Tommy was right."
+    },
+    "VID_0486": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 43,
+      "start": "0:02:15.32",
+      "end": "0:02:18.63",
+      "en": "Martha stayed in Kingsbridge as well.",
+      "raw_ass_text": "Martha stayed in Kingsbridge as well."
+    },
+    "VID_0487": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 44,
+      "start": "0:02:19.20",
+      "end": "0:02:23.55",
+      "en": "She was always there. For every one of us.",
+      "raw_ass_text": "She was always there. For every one of us."
+    },
+    "VID_0488": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 45,
+      "start": "0:02:26.15",
+      "end": "0:02:27.72",
+      "en": "(whispers) Is the church done now?",
+      "raw_ass_text": "(whispers) Is the church done now?"
+    },
+    "VID_0489": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 46,
+      "start": "0:02:27.74",
+      "end": "0:02:28.83",
+      "en": "I don't know.",
+      "raw_ass_text": "I don't know."
+    },
+    "VID_0490": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 47,
+      "start": "0:02:28.95",
+      "end": "0:02:30.97",
+      "en": "Why don't you ask him yourself?",
+      "raw_ass_text": "Why don't you ask him yourself?"
+    },
+    "VID_0491": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 48,
+      "start": "0:02:33.31",
+      "end": "0:02:35.16",
+      "en": "Is the church done now?",
+      "raw_ass_text": "Is the church done now?"
+    },
+    "VID_0492": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 49,
+      "start": "0:02:35.88",
+      "end": "0:02:37.39",
+      "en": "It will never be done.",
+      "raw_ass_text": "It will never be done."
+    },
+    "VID_0493": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 50,
+      "start": "0:02:37.68",
+      "end": "0:02:41.19",
+      "en": "Not in my lifetime. Not in yours.",
+      "raw_ass_text": "Not in my lifetime. Not in yours."
+    },
+    "VID_0494": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 51,
+      "start": "0:02:42.88",
+      "end": "0:02:45.13",
+      "en": "Remember us for what we did.",
+      "raw_ass_text": "Remember us for what we did."
+    },
+    "VID_0495": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 52,
+      "start": "0:02:45.78",
+      "end": "0:02:47.18",
+      "en": "For who we were.",
+      "raw_ass_text": "For who we were."
+    },
+    "VID_0496": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 53,
+      "start": "0:02:48.39",
+      "end": "0:02:51.43",
+      "en": "And maybe for what we tried to be.",
+      "raw_ass_text": "And maybe for what we tried to be."
+    },
+    "VID_0497": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 54,
+      "start": "0:02:56.25",
+      "end": "0:02:59.13",
+      "en": "And when you turn your eyes to our cathedral.",
+      "raw_ass_text": "And when you turn your eyes to our cathedral."
+    },
+    "VID_0498": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 55,
+      "start": "0:03:00.48",
+      "end": "0:03:01.27",
+      "en": "Maybe...",
+      "raw_ass_text": "Maybe..."
+    },
+    "VID_0499": {
+      "video": "video.vv464",
+      "scene": "video.vv464 (B607_02_03a_HD)",
+      "ass_line_no": 56,
+      "start": "0:03:02.08",
+      "end": "0:03:06.55",
+      "en": "You will see yourself.",
+      "raw_ass_text": "You will see yourself."
+    },
+    "VID_0500": {
+      "video": "video.vv503",
+      "scene": "video.vv503 (B607_02_03b_HD)",
+      "ass_line_no": 13,
+      "start": "0:00:03.83",
+      "end": "0:00:04.97",
+      "en": "Philip is back!",
+      "raw_ass_text": "Philip is back!"
+    },
+    "VID_0501": {
+      "video": "video.vv503",
+      "scene": "video.vv503 (B607_02_03b_HD)",
+      "ass_line_no": 14,
+      "start": "0:00:04.98",
+      "end": "0:00:06.17",
+      "en": "Philip!",
+      "raw_ass_text": "Philip!"
+    },
+    "VID_0502": {
+      "video": "video.vv503",
+      "scene": "video.vv503 (B607_02_03b_HD)",
+      "ass_line_no": 15,
+      "start": "0:00:10.69",
+      "end": "0:00:13.51",
+      "en": "Did you walk all the way, again?",
+      "raw_ass_text": "Did you walk all the way, again?"
+    },
+    "VID_0503": {
+      "video": "video.vv503",
+      "scene": "video.vv503 (B607_02_03b_HD)",
+      "ass_line_no": 16,
+      "start": "0:00:13.75",
+      "end": "0:00:15.71",
+      "en": "Just part of it.",
+      "raw_ass_text": "Just part of it."
+    },
+    "VID_0504": {
+      "video": "video.vv503",
+      "scene": "video.vv503 (B607_02_03b_HD)",
+      "ass_line_no": 17,
+      "start": "0:00:15.83",
+      "end": "0:00:17.36",
+      "en": "Old fool.",
+      "raw_ass_text": "Old fool."
+    },
+    "VID_0505": {
+      "video": "video.vv503",
+      "scene": "video.vv503 (B607_02_03b_HD)",
+      "ass_line_no": 18,
+      "start": "0:00:18.30",
+      "end": "0:00:20.70",
+      "en": "Ellen stayed in Kingsbridge.",
+      "raw_ass_text": "Ellen stayed in Kingsbridge."
+    },
+    "VID_0506": {
+      "video": "video.vv503",
+      "scene": "video.vv503 (B607_02_03b_HD)",
+      "ass_line_no": 19,
+      "start": "0:00:22.46",
+      "end": "0:00:28.03",
+      "en": "I thought I had lost God. That he did not watch over us.",
+      "raw_ass_text": "I thought I had lost God. That he did not watch over us."
+    },
+    "VID_0507": {
+      "video": "video.vv503",
+      "scene": "video.vv503 (B607_02_03b_HD)",
+      "ass_line_no": 20,
+      "start": "0:00:29.31",
+      "end": "0:00:32.42",
+      "en": "But now I see him every day.",
+      "raw_ass_text": "But now I see him every day."
+    },
+    "VID_0508": {
+      "video": "video.vv503",
+      "scene": "video.vv503 (B607_02_03b_HD)",
+      "ass_line_no": 21,
+      "start": "0:00:34.11",
+      "end": "0:00:40.53",
+      "en": "He is in the good we do. In how we show our love.",
+      "raw_ass_text": "He is in the good we do. In how we show our love."
+    },
+    "VID_0509": {
+      "video": "video.vv503",
+      "scene": "video.vv503 (B607_02_03b_HD)",
+      "ass_line_no": 22,
+      "start": "0:00:45.87",
+      "end": "0:00:50.71",
+      "en": "Jack's hands had become rough, his hair grey.",
+      "raw_ass_text": "Jack's hands had become rough, his hair grey."
+    },
+    "VID_0510": {
+      "video": "video.vv503",
+      "scene": "video.vv503 (B607_02_03b_HD)",
+      "ass_line_no": 23,
+      "start": "0:00:51.68",
+      "end": "0:00:57.00",
+      "en": "But his eyes still burned bright like hot coals.",
+      "raw_ass_text": "But his eyes still burned bright like hot coals."
+    },
+    "VID_0511": {
+      "video": "video.vv503",
+      "scene": "video.vv503 (B607_02_03b_HD)",
+      "ass_line_no": 24,
+      "start": "0:00:59.11",
+      "end": "0:01:00.61",
+      "en": "It is good to see you.",
+      "raw_ass_text": "It is good to see you."
+    },
+    "VID_0512": {
+      "video": "video.vv503",
+      "scene": "video.vv503 (B607_02_03b_HD)",
+      "ass_line_no": 25,
+      "start": "0:01:00.89",
+      "end": "0:01:05.28",
+      "en": "Aliena's gaze could be as stern as her father's had been.",
+      "raw_ass_text": "Aliena's gaze could be as stern as her father's had been."
+    },
+    "VID_0513": {
+      "video": "video.vv503",
+      "scene": "video.vv503 (B607_02_03b_HD)",
+      "ass_line_no": 26,
+      "start": "0:01:05.66",
+      "end": "0:01:11.27",
+      "en": "But her heart and wit made her a leader people did not follow out of fear.",
+      "raw_ass_text": "But her heart and wit made her a leader people did not follow out of fear."
+    },
+    "VID_0514": {
+      "video": "video.vv503",
+      "scene": "video.vv503 (B607_02_03b_HD)",
+      "ass_line_no": 27,
+      "start": "0:01:11.54",
+      "end": "0:01:14.54",
+      "en": "But out of respect and loyalty.",
+      "raw_ass_text": "But out of respect and loyalty."
+    },
+    "VID_0515": {
+      "video": "video.vv503",
+      "scene": "video.vv503 (B607_02_03b_HD)",
+      "ass_line_no": 28,
+      "start": "0:01:15.51",
+      "end": "0:01:18.44",
+      "en": "Jonathan told us you had a visitor.",
+      "raw_ass_text": "Jonathan told us you had a visitor."
+    },
+    "VID_0516": {
+      "video": "video.vv503",
+      "scene": "video.vv503 (B607_02_03b_HD)",
+      "ass_line_no": 29,
+      "start": "0:01:19.82",
+      "end": "0:01:21.88",
+      "en": "Just an old friend.",
+      "raw_ass_text": "Just an old friend."
+    },
+    "VID_0517": {
+      "video": "video.vv503",
+      "scene": "video.vv503 (B607_02_03b_HD)",
+      "ass_line_no": 30,
+      "start": "0:01:22.54",
+      "end": "0:01:24.34",
+      "en": "What do you think of this window?",
+      "raw_ass_text": "What do you think of this window?"
+    },
+    "VID_0518": {
+      "video": "video.vv503",
+      "scene": "video.vv503 (B607_02_03b_HD)",
+      "ass_line_no": 31,
+      "start": "0:01:24.34",
+      "end": "0:01:29.05",
+      "en": "Jonathan came to look more and more like his father Tom.",
+      "raw_ass_text": "Jonathan came to look more and more like his father Tom."
+    },
+    "VID_0519": {
+      "video": "video.vv503",
+      "scene": "video.vv503 (B607_02_03b_HD)",
+      "ass_line_no": 32,
+      "start": "0:01:29.38",
+      "end": "0:01:34.38",
+      "en": "As prior of Kingsbridge he is also a builder of sorts.",
+      "raw_ass_text": "As prior of Kingsbridge he is also a builder of sorts."
+    },
+    "VID_0520": {
+      "video": "video.vv503",
+      "scene": "video.vv503 (B607_02_03b_HD)",
+      "ass_line_no": 33,
+      "start": "0:01:35.51",
+      "end": "0:01:39.90",
+      "en": "I used mostly warm colours. What good are the large windows if it feels cold.",
+      "raw_ass_text": "I used mostly warm colours. What good are the large windows if it feels cold."
+    },
+    "VID_0521": {
+      "video": "video.vv503",
+      "scene": "video.vv503 (B607_02_03b_HD)",
+      "ass_line_no": 34,
+      "start": "0:01:40.05",
+      "end": "0:01:44.31",
+      "en": "Sally is as stubborn and as gifted as her parents.",
+      "raw_ass_text": "Sally is as stubborn and as gifted as her parents."
+    },
+    "VID_0522": {
+      "video": "video.vv503",
+      "scene": "video.vv503 (B607_02_03b_HD)",
+      "ass_line_no": 35,
+      "start": "0:01:44.59",
+      "end": "0:01:48.70",
+      "en": "It is her stained glass windows the light is falling through.",
+      "raw_ass_text": "It is her stained glass windows the light is falling through."
+    },
+    "VID_0523": {
+      "video": "video.vv503",
+      "scene": "video.vv503 (B607_02_03b_HD)",
+      "ass_line_no": 36,
+      "start": "0:01:49.04",
+      "end": "0:01:51.70",
+      "en": "She has children of her own now.",
+      "raw_ass_text": "She has children of her own now."
+    },
+    "VID_0524": {
+      "video": "video.vv503",
+      "scene": "video.vv503 (B607_02_03b_HD)",
+      "ass_line_no": 37,
+      "start": "0:01:52.88",
+      "end": "0:01:55.70",
+      "en": "And I'd like to show you the plans for the new cloister.",
+      "raw_ass_text": "And I'd like to show you the plans for the new cloister."
+    },
+    "VID_0525": {
+      "video": "video.vv503",
+      "scene": "video.vv503 (B607_02_03b_HD)",
+      "ass_line_no": 38,
+      "start": "0:01:56.50",
+      "end": "0:02:02.53",
+      "en": "Tommy will be the next master builder and is as silent as his grandfather was.",
+      "raw_ass_text": "Tommy will be the next master builder and is as silent as his grandfather was."
+    },
+    "VID_0526": {
+      "video": "video.vv503",
+      "scene": "video.vv503 (B607_02_03b_HD)",
+      "ass_line_no": 39,
+      "start": "0:02:03.25",
+      "end": "0:02:08.20",
+      "en": "Once I heard him admonish his father to be more serious at work.",
+      "raw_ass_text": "Once I heard him admonish his father to be more serious at work."
+    },
+    "VID_0527": {
+      "video": "video.vv503",
+      "scene": "video.vv503 (B607_02_03b_HD)",
+      "ass_line_no": 40,
+      "start": "0:02:08.80",
+      "end": "0:02:12.91",
+      "en": "Jack only smiled. He knew Tommy was right.",
+      "raw_ass_text": "Jack only smiled. He knew Tommy was right."
+    },
+    "VID_0528": {
+      "video": "video.vv503",
+      "scene": "video.vv503 (B607_02_03b_HD)",
+      "ass_line_no": 41,
+      "start": "0:02:14.04",
+      "end": "0:02:17.13",
+      "en": "Martha stayed in Kingsbridge as well.",
+      "raw_ass_text": "Martha stayed in Kingsbridge as well."
+    },
+    "VID_0529": {
+      "video": "video.vv503",
+      "scene": "video.vv503 (B607_02_03b_HD)",
+      "ass_line_no": 42,
+      "start": "0:02:17.69",
+      "end": "0:02:22.05",
+      "en": "She was always there. For every one of us.",
+      "raw_ass_text": "She was always there. For every one of us."
+    },
+    "VID_0530": {
+      "video": "video.vv503",
+      "scene": "video.vv503 (B607_02_03b_HD)",
+      "ass_line_no": 43,
+      "start": "0:02:24.64",
+      "end": "0:02:26.24",
+      "en": "(whispers) Is the church done now?",
+      "raw_ass_text": "(whispers) Is the church done now?"
+    },
+    "VID_0531": {
+      "video": "video.vv503",
+      "scene": "video.vv503 (B607_02_03b_HD)",
+      "ass_line_no": 44,
+      "start": "0:02:26.25",
+      "end": "0:02:27.39",
+      "en": "I don't know.",
+      "raw_ass_text": "I don't know."
+    },
+    "VID_0532": {
+      "video": "video.vv503",
+      "scene": "video.vv503 (B607_02_03b_HD)",
+      "ass_line_no": 45,
+      "start": "0:02:27.40",
+      "end": "0:02:29.53",
+      "en": "Why don't you ask him yourself?",
+      "raw_ass_text": "Why don't you ask him yourself?"
+    },
+    "VID_0533": {
+      "video": "video.vv503",
+      "scene": "video.vv503 (B607_02_03b_HD)",
+      "ass_line_no": 46,
+      "start": "0:02:31.79",
+      "end": "0:02:33.46",
+      "en": "Is the church done now?",
+      "raw_ass_text": "Is the church done now?"
+    },
+    "VID_0534": {
+      "video": "video.vv503",
+      "scene": "video.vv503 (B607_02_03b_HD)",
+      "ass_line_no": 47,
+      "start": "0:02:34.43",
+      "end": "0:02:35.92",
+      "en": "It will never be done.",
+      "raw_ass_text": "It will never be done."
+    },
+    "VID_0535": {
+      "video": "video.vv503",
+      "scene": "video.vv503 (B607_02_03b_HD)",
+      "ass_line_no": 48,
+      "start": "0:02:36.14",
+      "end": "0:02:39.82",
+      "en": "Not in my lifetime. Not in yours.",
+      "raw_ass_text": "Not in my lifetime. Not in yours."
+    },
+    "VID_0536": {
+      "video": "video.vv503",
+      "scene": "video.vv503 (B607_02_03b_HD)",
+      "ass_line_no": 49,
+      "start": "0:02:41.34",
+      "end": "0:02:43.61",
+      "en": "Remember us for what we did.",
+      "raw_ass_text": "Remember us for what we did."
+    },
+    "VID_0537": {
+      "video": "video.vv503",
+      "scene": "video.vv503 (B607_02_03b_HD)",
+      "ass_line_no": 50,
+      "start": "0:02:44.28",
+      "end": "0:02:45.61",
+      "en": "For who we were.",
+      "raw_ass_text": "For who we were."
+    },
+    "VID_0538": {
+      "video": "video.vv503",
+      "scene": "video.vv503 (B607_02_03b_HD)",
+      "ass_line_no": 51,
+      "start": "0:02:46.89",
+      "end": "0:02:49.92",
+      "en": "And maybe for what we tried to be.",
+      "raw_ass_text": "And maybe for what we tried to be."
+    },
+    "VID_0539": {
+      "video": "video.vv503",
+      "scene": "video.vv503 (B607_02_03b_HD)",
+      "ass_line_no": 52,
+      "start": "0:02:54.74",
+      "end": "0:02:57.62",
+      "en": "And when you turn your eyes to our cathedral.",
+      "raw_ass_text": "And when you turn your eyes to our cathedral."
+    },
+    "VID_0540": {
+      "video": "video.vv503",
+      "scene": "video.vv503 (B607_02_03b_HD)",
+      "ass_line_no": 53,
+      "start": "0:02:58.96",
+      "end": "0:02:59.79",
+      "en": "Maybe...",
+      "raw_ass_text": "Maybe..."
+    },
+    "VID_0541": {
+      "video": "video.vv503",
+      "scene": "video.vv503 (B607_02_03b_HD)",
+      "ass_line_no": 54,
+      "start": "0:03:00.57",
+      "end": "0:03:05.07",
+      "en": "You will see yourself.",
+      "raw_ass_text": "You will see yourself."
+    }
+  }
+}

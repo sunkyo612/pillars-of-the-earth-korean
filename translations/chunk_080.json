@@ -1,0 +1,1892 @@
+[
+  {
+    "key": "K17189",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "We need a witness.",
+    "ko": "증인이 필요해."
+  },
+  {
+    "key": "K17190",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "What are you doing there?",
+    "ko": "거기서 뭐 해?"
+  },
+  {
+    "key": "K17191",
+    "speaker": "jonathan bodyfront",
+    "scene": "B606_7010_Mystery",
+    "en": "I've seen you draw up plans for a cathedral.",
+    "ko": "대성당 설계도를 그리시는 걸 봤어요."
+  },
+  {
+    "key": "K17192",
+    "speaker": "jonathan bodyfront",
+    "scene": "B606_7010_Mystery",
+    "en": "Maybe we can do something similar to find our witness.",
+    "ko": "비슷한 방법으로 증인을 찾을 수 있을지도 몰라요."
+  },
+  {
+    "key": "K17193",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "He looks just like you.",
+    "ko": "너랑 정말 닮았다."
+  },
+  {
+    "key": "K17194",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "My grandmother said he did.",
+    "ko": "할머니도 그렇게 말씀하셨어."
+  },
+  {
+    "key": "K17195",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "And Bishop Waleran.",
+    "ko": "그리고 월러런 주교도요."
+  },
+  {
+    "key": "K17196",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "What are the connections?",
+    "ko": "서로 어떻게 연결돼 있을까요?"
+  },
+  {
+    "key": "K17197",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "Maybe by exploring them we can find a witness.",
+    "ko": "그걸 파헤치다 보면 증인을 찾을 수 있을지도 몰라요."
+  },
+  {
+    "key": "K17198",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "Good idea.",
+    "ko": "좋은 생각이에요."
+  },
+  {
+    "key": "K17199",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "Philip said that Prior James was an honest man.",
+    "ko": "필립 수도원장님은 제임스 수도원장이 정직한 분이었다고 하셨어."
+  },
+  {
+    "key": "K17200",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "So perhaps Waleran forced him to falsely accuse your father.",
+    "ko": "그렇다면 월러런이 그분을 억지로 시켜 너희 아버지를 모함하게 했을지도 몰라."
+  },
+  {
+    "key": "K17201",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "That might explain why James was guilt-ridden.",
+    "ko": "그래서 제임스 수도원장이 죄책감에 시달렸는지도 몰라."
+  },
+  {
+    "key": "K17202",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "The monks still tell the stories about how James thought the devil was after him.",
+    "ko": "수사들은 아직도 제임스 수도원장이 악마가 자기를 쫓아온다고 믿었다는 이야기를 해."
+  },
+  {
+    "key": "K17203",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "Waleran's face when he saw the chalice. That should have been proof enough.",
+    "ko": "성배를 봤을 때 월러런의 얼굴. 그것만으로도 증거가 됐어야 했는데."
+  },
+  {
+    "key": "K17204",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "We have the chalice. But we need a witness.",
+    "ko": "성배는 손에 넣었어. 하지만 증인이 필요해."
+  },
+  {
+    "key": "K17205",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "So what about Prior James and Waleran?",
+    "ko": "그럼 제임스 수도원장이랑 월러런은?"
+  },
+  {
+    "key": "K17206",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "Waleran was not yet bishop when the hanging took place. He was archdeacon.",
+    "ko": "교수형이 있던 때 월러런은 아직 주교가 아니었어요. 대부제였죠."
+  },
+  {
+    "key": "K17207",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "Philip told me.",
+    "ko": "필립 수도원장님이 말씀해 주셨어요."
+  },
+  {
+    "key": "K17208",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "But James still had to do what Waleran told him to?",
+    "ko": "그래도 제임스 수도원장은 월러런이 시키는 대로 해야 했나요?"
+  },
+  {
+    "key": "K17209",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "I think that's very likely.",
+    "ko": "그랬을 가능성이 아주 높다고 생각해요."
+  },
+  {
+    "key": "K17210",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "Waleran was James' superior.",
+    "ko": "월러런은 제임스 수도원장의 윗사람이었으니까요."
+  },
+  {
+    "key": "K17211",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "Waleran may have ordered James to accuse Jacques Cherbourg of theft.",
+    "ko": "월러런이 제임스 수도원장에게 자크 셰르부르를 도둑으로 고발하라고 명령했을지도 몰라요."
+  },
+  {
+    "key": "K17212",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "Mother says Waleran was behind my father's death.",
+    "ko": "어머니는 월러런이 아버지 죽음의 배후라고 하셨어."
+  },
+  {
+    "key": "K17213",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "And she said he wasn't alone. There were three men responsible for your father's death.",
+    "ko": "그리고 혼자가 아니었다고도 하셨지. 너희 아버지 죽음에 책임이 있는 사람이 셋이었다고."
+  },
+  {
+    "key": "K17214",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "Back then he was the sheriff of Shiring.",
+    "ko": "그 사람은 그때 샤이어링의 주 장관이었어."
+  },
+  {
+    "key": "K17215",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "And Prior James of Kingsbridge.",
+    "ko": "그리고 킹스브리지의 제임스 수도원장."
+  },
+  {
+    "key": "K17216",
+    "speaker": "CU1 Jonathan B6 bodyfront",
+    "scene": "B606_7010_Mystery",
+    "en": "If they were all there, then they were all witnesses.",
+    "ko": "그들이 모두 그 자리에 있었다면 모두 증인이었던 셈이에요."
+  },
+  {
+    "key": "K17217",
+    "speaker": "CU1 Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "And only Waleran's still alive.",
+    "ko": "그리고 살아 있는 건 월러런뿐이지."
+  },
+  {
+    "key": "K17218",
+    "speaker": "CU1 Jonathan B6 bodyfront",
+    "scene": "B606_7010_Mystery",
+    "en": "Hardly a coincidence.",
+    "ko": "우연일 리 없어요."
+  },
+  {
+    "key": "K17219",
+    "speaker": "CU1 Jonathan B6 bodyfront",
+    "scene": "B606_7010_Mystery",
+    "en": "Why would these three men work together to falsely accuse your father?",
+    "ko": "이 세 사람은 왜 손을 잡고 아버님을 모함했을까요?"
+  },
+  {
+    "key": "K17220",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "He was on the White Ship.",
+    "ko": "너희 아버지는 화이트십호에 타고 있었어."
+  },
+  {
+    "key": "K17221",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "No one survived that night. No one lived to tell the story.",
+    "ko": "그날 밤 살아남은 사람은 아무도 없었어. 그 이야기를 전할 사람이 아무도 없었지."
+  },
+  {
+    "key": "K17222",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "Yes. He was the sole survivor.",
+    "ko": "그래. 아버지가 유일한 생존자였어."
+  },
+  {
+    "key": "K17223",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "And then they killed him. But why?",
+    "ko": "그리고 그자들이 아버님을 죽였죠. 그런데 왜일까요?"
+  },
+  {
+    "key": "K17224",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "I wonder if my father ever learned why he was killed.",
+    "ko": "아버지는 자기가 왜 죽는지 알기나 했을까."
+  },
+  {
+    "key": "K17225",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "Waleran, Percy and James were behind the death of Jack's father.",
+    "ko": "월러런, 퍼시, 제임스가 잭의 아버지를 죽게 만들었어."
+  },
+  {
+    "key": "K17226",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "If the White Ship is involved, then it is likely that Waleran was told by King Stephen to murder your father.",
+    "ko": "화이트십호가 얽혀 있다면, 스티븐 왕이 월러런에게 너희 아버지를 죽이라고 시켰을 가능성이 커."
+  },
+  {
+    "key": "K17227",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "But he was not king back then. Why would Waleran listen to him?",
+    "ko": "하지만 그때 스티븐은 왕이 아니었잖아요. 월러런이 왜 그 사람 말을 들었을까요?"
+  },
+  {
+    "key": "K17228",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "He was promised to become bishop.",
+    "ko": "주교 자리를 약속받았던 거예요."
+  },
+  {
+    "key": "K17229",
+    "speaker": "CU1 Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "Remember, Bishop Henry is Stephen's brother and back then he was already one of the most influential clerics in all of England.",
+    "ko": "잊지 마요. 헨리 주교는 스티븐의 동생이고, 그때 이미 잉글랜드에서 손꼽히는 실력자 성직자였어요."
+  },
+  {
+    "key": "K17230",
+    "speaker": "CU1 Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "But if Bishop Henry is in on all this, what chance do we have to turn this trial around?",
+    "ko": "하지만 헨리 주교까지 한패라면, 우리가 무슨 수로 재판을 뒤집어?"
+  },
+  {
+    "key": "K17231",
+    "speaker": "CU1 Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "It is a public trial.",
+    "ko": "공개 재판이잖아."
+  },
+  {
+    "key": "K17232",
+    "speaker": "CU1 Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "All we want is for Philip to go free.",
+    "ko": "우리가 바라는 건 필립 수도원장님이 풀려나는 것뿐이야."
+  },
+  {
+    "key": "K17233",
+    "speaker": "CU1 Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "We find a witness to expose Waleran.",
+    "ko": "증인을 찾아서 월러런의 정체를 밝히는 거야."
+  },
+  {
+    "key": "K17234",
+    "speaker": "CU1 Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "Henry would have to play along to appear innocent.",
+    "ko": "그러면 헨리도 결백해 보이려고 장단을 맞출 수밖에 없어."
+  },
+  {
+    "key": "K17235",
+    "speaker": "CU1 Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "Are you sure that's a good idea?",
+    "ko": "그게 좋은 생각일까?"
+  },
+  {
+    "key": "K17236",
+    "speaker": "CU1 Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "It's our best shot.",
+    "ko": "그게 우리가 쓸 수 있는 최선의 수야."
+  },
+  {
+    "key": "K17237",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "It's possible that King Stephen asked Waleran to kill Jack's father.",
+    "ko": "스티븐 왕이 월러런에게 잭의 아버지를 죽이라고 시켰을 수도 있어."
+  },
+  {
+    "key": "K17238",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "If Stephen is involved then his brother Bishop Henry would be as well.",
+    "ko": "스티븐이 얽혀 있다면 그 동생 헨리 주교도 마찬가지겠지."
+  },
+  {
+    "key": "K17239",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "Percy Hamleigh was poisoned.",
+    "ko": "퍼시 햄리는 독살당했어요."
+  },
+  {
+    "key": "K17240",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "One less witness that knew about Waleran?",
+    "ko": "월러런의 일을 아는 증인이 하나 줄어든 걸까요?"
+  },
+  {
+    "key": "K17241",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "And Waleran probably wanted William to become earl. He was easier to control than his father.",
+    "ko": "그리고 월러런은 아마 윌리엄이 백작이 되길 바랐을 거예요. 아버지보다 다루기 쉬웠으니까요."
+  },
+  {
+    "key": "K17242",
+    "speaker": "CU1 Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "What about Regan Hamleigh? She survived.",
+    "ko": "리건 햄리는? 그 여자는 살아남았잖아."
+  },
+  {
+    "key": "K17243",
+    "speaker": "CU1 Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "She was taken to her townhouse in Winchester. And in her condition, she might not be able to help at all.",
+    "ko": "윈체스터의 저택으로 옮겨졌대. 그리고 그 상태로는 아무 도움도 안 될지 몰라."
+  },
+  {
+    "key": "K17244",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "Percy could not have become earl without Waleran's help.",
+    "ko": "퍼시는 월러런의 도움 없이는 백작이 될 수 없었을 거야."
+  },
+  {
+    "key": "K17245",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "But then he was killed. Maybe he wasn't as useful an earl as Waleran had hoped.",
+    "ko": "그런데 그 뒤에 죽임을 당했지. 월러런이 바란 만큼 쓸모 있는 백작이 아니었나 봐."
+  },
+  {
+    "key": "K17246",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "Maybe Waleran supported Percy to become earl because he helped kill Jack's father.",
+    "ko": "월러런이 퍼시를 백작으로 밀어준 건 퍼시가 잭의 아버지를 죽이는 걸 도왔기 때문인지도 몰라."
+  },
+  {
+    "key": "K17247",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "Do you think Waleran knew about the hidden chamber?",
+    "ko": "월러런이 그 숨겨진 방을 알았을까요?"
+  },
+  {
+    "key": "K17248",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "If he had known, then he wouldn't have been that surprised when he saw the chalice.",
+    "ko": "알았다면 성배를 보고 그렇게 놀라지는 않았겠지."
+  },
+  {
+    "key": "K17249",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "Waleran probably didn't know about the chamber. But then who did?",
+    "ko": "월러런은 아마 그 방을 몰랐을 거야. 그럼 누가 알았을까?"
+  },
+  {
+    "key": "K17250",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "That chamber is important. Waleran didn't know about it.",
+    "ko": "그 방이 중요해. 월러런은 그 방을 몰랐어."
+  },
+  {
+    "key": "K17251",
+    "speaker": "CU1 Jonathan B6 bodyfront",
+    "scene": "B606_7010_Mystery",
+    "en": "Why would Waleran, Percy and James be concerned about the White Ship?",
+    "ko": "월러런, 퍼시, 제임스 수도원장이 왜 화이트십호에 신경을 썼을까요?"
+  },
+  {
+    "key": "K17252",
+    "speaker": "CU1 Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "The son and heir of King Henry was on board. So were other possible heirs and other members of the royal household.",
+    "ko": "헨리 왕의 아들이자 후계자가 그 배에 타고 있었어요. 다른 왕위 계승 후보들과 왕실 사람들도요."
+  },
+  {
+    "key": "K17253",
+    "speaker": "CU1 Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "I heard that Stephen was supposed to be on the ship as well, but became ill.",
+    "ko": "스티븐도 그 배에 탈 예정이었는데 병이 났다고 들었어요."
+  },
+  {
+    "key": "K17254",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "He was the only male heir. The only threats were the king's daughter Maude and her half-brother Earl Robert. And they have been at war ever since.",
+    "ko": "스티븐은 유일한 남자 후계자였어. 위협이 될 사람은 왕의 딸 모드와 그 이복형제 로버트 백작뿐이었고. 그 뒤로 지금까지 전쟁이 이어졌지."
+  },
+  {
+    "key": "K17255",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "And your father Earl Bartholomew. He was a threat.",
+    "ko": "그리고 너희 아버지 바살러뮤 백작도. 그분도 위협이었어."
+  },
+  {
+    "key": "K17256",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "He tried to stop Stephen and paid for that with his life.",
+    "ko": "스티븐을 막으려다 목숨으로 대가를 치르셨지."
+  },
+  {
+    "key": "K17257",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "Maybe my father saw something on the White Ship. Proof that Stephen was involved.",
+    "ko": "아버지가 화이트십호에서 뭔가 봤는지도 몰라. 스티븐이 얽혀 있다는 증거를."
+  },
+  {
+    "key": "K17258",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "Waleran, Percy and James might have been working for those who sunk the White Ship.",
+    "ko": "월러런, 퍼시, 제임스 수도원장은 화이트십호를 침몰시킨 자들 밑에서 일했는지도 몰라."
+  },
+  {
+    "key": "K17259",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "The three people who murdered my father might have worked for someone else. Someone who had an interest in drowning the king's heirs.",
+    "ko": "아버지를 죽인 세 사람은 다른 누군가를 위해 일했는지도 몰라. 왕의 후계자들을 물에 빠뜨려 이득을 볼 누군가를."
+  },
+  {
+    "key": "K17260",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "Waleran is a man who thinks of himself. Not of others.",
+    "ko": "월러런은 자기밖에 모르는 사람이야. 남은 생각 안 해."
+  },
+  {
+    "key": "K17261",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "We must find a witness or Waleran will burn Philip!",
+    "ko": "증인을 찾지 못하면 월러런이 필립 수도원장님을 불태울 거야!"
+  },
+  {
+    "key": "K17262",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "Bishop Waleran is at the centre of all this.",
+    "ko": "이 모든 일의 한가운데에 월러런 주교가 있어."
+  },
+  {
+    "key": "K17263",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "So Waleran and the others claimed your father had stolen a chalice from Kingsbridge Cathedral.",
+    "ko": "그러니까 월러런과 다른 자들은 아버님이 킹스브리지 대성당에서 성배를 훔쳤다고 주장한 거군요."
+  },
+  {
+    "key": "K17264",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "And that he sold it?",
+    "ko": "그리고 그걸 팔았다고요?"
+  },
+  {
+    "key": "K17265",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "We know that's not true, but we need a witness.",
+    "ko": "사실이 아니란 건 알지만, 증인이 필요해."
+  },
+  {
+    "key": "K17266",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "It's the only way to help Philip.",
+    "ko": "그게 필립 수도원장님을 도울 유일한 방법이야."
+  },
+  {
+    "key": "K17267",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "Did he ever even see the chalice that they claim he stole? Perhaps not.",
+    "ko": "그분은 자기가 훔쳤다는 그 성배를 보기라도 했을까? 아마 아닐 거야."
+  },
+  {
+    "key": "K17268",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "Our chalice was used to kill an innocent man.",
+    "ko": "우리 성배가 죄 없는 사람을 죽이는 데 쓰였어."
+  },
+  {
+    "key": "K17269",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "Now they are killing another. We must help Philip!",
+    "ko": "이제 또 한 사람을 죽이려 해. 필립 수도원장님을 도와야 해!"
+  },
+  {
+    "key": "K17270",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "James was the prior of Kingsbridge.",
+    "ko": "제임스는 킹스브리지의 수도원장이었어."
+  },
+  {
+    "key": "K17271",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "That's where they say your father stole the chalice. Melted it and sold it.",
+    "ko": "너희 아버지가 성배를 훔쳤다고들 하는 곳이 거기야. 녹여서 팔았다고."
+  },
+  {
+    "key": "K17272",
+    "speaker": "CU1 Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "But we know that is not true.",
+    "ko": "하지만 그게 사실이 아니란 건 우리가 알지."
+  },
+  {
+    "key": "K17273",
+    "speaker": "CU1 Jonathan B6 bodyfront",
+    "scene": "B606_7010_Mystery",
+    "en": "As we found it.",
+    "ko": "우리가 그걸 찾아냈으니까요."
+  },
+  {
+    "key": "K17274",
+    "speaker": "CU1 Jonathan B6 bodyfront",
+    "scene": "B606_7010_Mystery",
+    "en": "Philip recognised the chalice.",
+    "ko": "필립 수도원장님이 성배를 알아보셨어요."
+  },
+  {
+    "key": "K17275",
+    "speaker": "CU1 Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "But Bishop Henry wants a witness. The chalice is not enough.",
+    "ko": "하지만 헨리 주교는 증인을 원해. 성배만으로는 부족해."
+  },
+  {
+    "key": "K17276",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "But it's an important lead for us.",
+    "ko": "그래도 우리한텐 중요한 실마리야."
+  },
+  {
+    "key": "K17277",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "Your father was locked up in our priory.",
+    "ko": "아버님은 우리 수도원에 갇혀 계셨어요."
+  },
+  {
+    "key": "K17278",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "Maybe someone from our priory, someone other than James, was involved as well.",
+    "ko": "제임스 수도원장 말고도 우리 수도원의 누군가가 얽혀 있었을지도 몰라요."
+  },
+  {
+    "key": "K17279",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "But who?",
+    "ko": "하지만 누가?"
+  },
+  {
+    "key": "K17280",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "If my father had not come to England none of this would have happened.",
+    "ko": "아버지가 잉글랜드에 오지 않았다면 이런 일은 하나도 없었을 텐데."
+  },
+  {
+    "key": "K17281",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "Perhaps.",
+    "ko": "그럴지도."
+  },
+  {
+    "key": "K17282",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "Or maybe it would have happened to someone else.",
+    "ko": "아니면 다른 사람한테 일어났을지도 모르죠."
+  },
+  {
+    "key": "K17283",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "That's true. Waleran would have hurt others. He is responsible for all this.",
+    "ko": "맞아요. 월러런은 다른 사람들을 해쳤을 거예요. 이 모든 게 그자 책임이에요."
+  },
+  {
+    "key": "K17284",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "And we will prove that.",
+    "ko": "그리고 우린 그걸 증명할 거야."
+  },
+  {
+    "key": "K17285",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "My father was younger than I am now when he died. Waleran will pay for what he did to him.",
+    "ko": "아버지는 돌아가실 때 지금의 나보다 젊었어. 월러런은 아버지한테 한 짓의 대가를 치를 거야."
+  },
+  {
+    "key": "K17286",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "Jacques Cherbourg, help us save Philip. Please.",
+    "ko": "자크 셰르부르 님, 필립 수도원장님을 구하게 도와주세요. 제발."
+  },
+  {
+    "key": "K17287",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "If Stephen was responsible for the sinking of the White Ship—",
+    "ko": "스티븐이 화이트십호 침몰의 배후라면—"
+  },
+  {
+    "key": "K17288",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "—then he may have wanted the only witness of what really happened to disappear.",
+    "ko": "—실제로 무슨 일이 있었는지 본 유일한 증인을 없애고 싶었겠지."
+  },
+  {
+    "key": "K17289",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "But he would not have done it himself, of course.",
+    "ko": "물론 직접 손을 쓰진 않았겠지만요."
+  },
+  {
+    "key": "K17290",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "If the king is behind all this, what chance do we have to stop Waleran and save Philip?",
+    "ko": "왕이 이 모든 일의 배후라면, 우리가 무슨 수로 월러런을 막고 필립 수도원장님을 구해?"
+  },
+  {
+    "key": "K17291",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "We must do our best.",
+    "ko": "최선을 다해야지."
+  },
+  {
+    "key": "K17292",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "Is King Stephen behind all this? Then what about his brother, Bishop Henry?",
+    "ko": "스티븐 왕이 이 모든 일의 배후일까? 그럼 그 동생 헨리 주교는?"
+  },
+  {
+    "key": "K17293",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "Percy Hamleigh was the sheriff of Shiring.",
+    "ko": "퍼시 햄리는 샤이어링의 주 장관이었어."
+  },
+  {
+    "key": "K17294",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "He could have ordered your father to be hanged.",
+    "ko": "너희 아버지를 교수형에 처하라고 명령할 수 있었지."
+  },
+  {
+    "key": "K17295",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "But he was arrested and held in Kingsbridge first.",
+    "ko": "하지만 아버지는 먼저 체포돼서 킹스브리지에 갇혀 있었어."
+  },
+  {
+    "key": "K17296",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "Prior James claimed that my father had committed theft.",
+    "ko": "제임스 수도원장이 아버지가 도둑질을 했다고 주장했지."
+  },
+  {
+    "key": "K17297",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "Percy was involved in the hanging here in Shiring. He was the sheriff.",
+    "ko": "퍼시는 여기 샤이어링에서 있었던 교수형에 관여했어. 주 장관이었으니까."
+  },
+  {
+    "key": "K17298",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "Percy ordered Jack's father to be hanged. But he was arrested by Prior James first.",
+    "ko": "퍼시가 잭의 아버지를 교수형에 처하라고 명령했어. 하지만 그 전에 제임스 수도원장이 체포했지."
+  },
+  {
+    "key": "K17299",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "That you found the chalice in Kingsbridge and that it was hidden away proves your father was innocent.",
+    "ko": "네가 킹스브리지에서 성배를 찾았고 그게 숨겨져 있었다는 건 너희 아버지가 결백했다는 증거야."
+  },
+  {
+    "key": "K17300",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "But it doesn't prove that Waleran is behind it.",
+    "ko": "하지만 월러런이 배후라는 증거는 안 돼."
+  },
+  {
+    "key": "K17301",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "The proof that your father was innocent was hidden in our crypt.",
+    "ko": "아버님이 결백하다는 증거가 우리 지하 묘소에 숨겨져 있었어요."
+  },
+  {
+    "key": "K17302",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "The victim did not hide that chalice. But the real thief did. The one who blamed your father.",
+    "ko": "그 성배를 숨긴 건 피해자가 아니야. 진짜 도둑이지. 너희 아버지한테 죄를 뒤집어씌운 자."
+  },
+  {
+    "key": "K17303",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "My father wanted to go to England.",
+    "ko": "아버지는 잉글랜드에 가고 싶어 했어."
+  },
+  {
+    "key": "K17304",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "He was the only one who made it when the White Ship sank.",
+    "ko": "화이트십호가 가라앉았을 때 살아남은 건 아버지뿐이었어."
+  },
+  {
+    "key": "K17305",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "Hardly a coincidence that the king's heirs all died on that ship. Maybe my father knew what happened.",
+    "ko": "왕의 후계자들이 모두 그 배에서 죽은 게 우연일 리 없어. 아버지는 무슨 일이 있었는지 알았는지도 몰라."
+  },
+  {
+    "key": "K17306",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "My father survived the sea. But those that were behind the sinking of the ship caught up with him in the end.",
+    "ko": "아버지는 바다에서 살아남았어. 하지만 배를 침몰시킨 자들이 결국 아버지를 따라잡았지."
+  },
+  {
+    "key": "K17307",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "Jack's father. If he were still with us, he could be our witness.",
+    "ko": "잭의 아버지. 그분이 살아 계셨다면 우리 증인이 되어 주셨을 텐데."
+  },
+  {
+    "key": "K17308",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "Maybe he still can.",
+    "ko": "아직 될 수 있을지도 몰라."
+  },
+  {
+    "key": "K17309",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "The chalice was the reason why your father was hanged in Shiring.",
+    "ko": "아버님이 샤이어링에서 교수형당한 건 그 성배 때문이었어요."
+  },
+  {
+    "key": "K17310",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "But Percy did not arrest him for stealing.",
+    "ko": "하지만 퍼시가 도둑질 혐의로 체포한 건 아니었죠."
+  },
+  {
+    "key": "K17311",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "That was Prior James, right?",
+    "ko": "그건 제임스 수도원장이었죠?"
+  },
+  {
+    "key": "K17312",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "Percy did not hide the chalice.",
+    "ko": "퍼시가 성배를 숨긴 건 아니야."
+  },
+  {
+    "key": "K17313",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "Percy Hamleigh may never have been in contact with the chalice. It never left Kingsbridge, after all.",
+    "ko": "퍼시 햄리는 성배에 손도 대 보지 않았을지 몰라. 어쨌든 성배는 킹스브리지를 떠난 적이 없으니까."
+  },
+  {
+    "key": "K17314",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "How are Prior James and Percy Hamleigh connected?",
+    "ko": "제임스 수도원장과 퍼시 햄리는 어떻게 연결돼 있을까요?"
+  },
+  {
+    "key": "K17315",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "Not at all, I would guess.",
+    "ko": "전혀 상관없을 것 같은데."
+  },
+  {
+    "key": "K17316",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "Except through Bishop Waleran.",
+    "ko": "월러런 주교를 빼면 말이야."
+  },
+  {
+    "key": "K17317",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "Yes. He needed James to arrest my father and Percy Hamleigh to hang him.",
+    "ko": "그래. 월러런은 아버지를 체포할 제임스와 교수형에 처할 퍼시 햄리가 필요했어."
+  },
+  {
+    "key": "K17318",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "Now both of them are dead.",
+    "ko": "이제 두 사람 다 죽었어요."
+  },
+  {
+    "key": "K17319",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "That can't be a coincidence.",
+    "ko": "우연일 리 없어요."
+  },
+  {
+    "key": "K17320",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "Percy and James died under mysterious circumstances and Waleran lives.",
+    "ko": "퍼시와 제임스는 수상하게 죽었고 월러런은 살아 있어."
+  },
+  {
+    "key": "K17321",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "The prior and the sheriff. One called my father a thief, the other hanged him for it.",
+    "ko": "수도원장과 주 장관. 한 사람은 아버지를 도둑이라 불렀고, 다른 한 사람은 그 죄로 아버지를 목매달았어."
+  },
+  {
+    "key": "K17322",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "Do you think Stephen would have approached Percy directly?",
+    "ko": "스티븐이 퍼시한테 직접 접근했을까?"
+  },
+  {
+    "key": "K17323",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "Because of the White Ship? To help him cover up his tracks?",
+    "ko": "화이트십호 때문에요? 자기 흔적을 덮으려고?"
+  },
+  {
+    "key": "K17324",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "I think it is more likely that Waleran contacted Percy.",
+    "ko": "월러런이 퍼시와 연락했을 가능성이 더 커요."
+  },
+  {
+    "key": "K17325",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "Just like he did when he wanted Percy to arrest my father.",
+    "ko": "우리 아버지를 체포하게 하려고 퍼시를 부렸을 때처럼요."
+  },
+  {
+    "key": "K17326",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "I don't think the king was very close with Percy.",
+    "ko": "왕이 퍼시와 그리 가까웠던 것 같진 않아요."
+  },
+  {
+    "key": "K17327",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "Otherwise there would have been many arrests after Percy was poisoned. But the king didn't seem to care.",
+    "ko": "그랬다면 퍼시가 독살당한 뒤에 수많은 사람이 체포됐겠죠. 그런데 왕은 신경도 안 쓰는 것 같았어요."
+  },
+  {
+    "key": "K17328",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "The king made Percy earl of Shiring. Maybe because he was indebted to Percy.",
+    "ko": "왕은 퍼시를 샤이어링 백작으로 삼았어. 퍼시한테 빚이 있었는지도 몰라."
+  },
+  {
+    "key": "K17329",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "And not only because he had arrested Earl Bartholomew.",
+    "ko": "바살러뮤 백작을 체포한 것 때문만이 아니라."
+  },
+  {
+    "key": "K17330",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "Percy Hamleigh was involved in all this.",
+    "ko": "퍼시 햄리도 이 모든 일에 얽혀 있었어."
+  },
+  {
+    "key": "K17331",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "But the dead don't talk.",
+    "ko": "하지만 죽은 자는 말이 없지."
+  },
+  {
+    "key": "K17332",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "True. What we need is a witness. A living one.",
+    "ko": "맞아. 우리한테 필요한 건 증인이야. 살아 있는 증인."
+  },
+  {
+    "key": "K17333",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "Percy and his wife had always lusted for power.",
+    "ko": "퍼시와 그 아내는 늘 권력에 굶주려 있었어."
+  },
+  {
+    "key": "K17334",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "I remember well when the Hamleighs took my father's castle.",
+    "ko": "햄리 가문이 우리 아버지의 성을 차지했을 때가 똑똑히 기억나."
+  },
+  {
+    "key": "K17335",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "I am sure Percy knew that your father was falsely accused.",
+    "ko": "퍼시는 분명 너희 아버지가 누명을 썼다는 걸 알았을 거야."
+  },
+  {
+    "key": "K17336",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "But I doubt he was involved in hiding the chalice.",
+    "ko": "하지만 성배를 숨기는 데까지 관여했을 것 같진 않아."
+  },
+  {
+    "key": "K17337",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "The monks would have noticed if Percy Hamleigh had dug a secret chamber in the crypt of Kingsbridge Cathedral.",
+    "ko": "퍼시 햄리가 킹스브리지 대성당 지하 묘소에 비밀 방을 팠다면 수도사들이 눈치챘을 거야."
+  },
+  {
+    "key": "K17338",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "So someone else hid James and the chalice. Someone who knew his way around the priory.",
+    "ko": "그럼 제임스 수도원장과 성배를 숨긴 건 다른 사람이야. 수도원 지리를 잘 아는 누군가."
+  },
+  {
+    "key": "K17339",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "And who could walk around the priory unnoticed.",
+    "ko": "그리고 수도원 안을 남의 눈에 띄지 않고 돌아다닐 수 있는 사람이요."
+  },
+  {
+    "key": "K17340",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "Percy did not build that chamber.",
+    "ko": "퍼시가 그 방을 만든 게 아니야."
+  },
+  {
+    "key": "K17341",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "Who built that chamber? Someone who could do so unnoticed in the priory.",
+    "ko": "그 방은 누가 만들었을까? 수도원 안에서 남의 눈에 띄지 않고 그럴 수 있었던 사람."
+  },
+  {
+    "key": "K17342",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "William Hamleigh's father.",
+    "ko": "윌리엄 햄리의 아버지."
+  },
+  {
+    "key": "K17343",
+    "speaker": "CU1 Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "James claimed that your father had stolen the chalice and sold it.",
+    "ko": "제임스 수도원장은 너희 아버지가 성배를 훔쳐서 팔았다고 주장했어."
+  },
+  {
+    "key": "K17344",
+    "speaker": "CU1 Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "But instead James himself hid it in Kingsbridge. In the crypt.",
+    "ko": "그런데 사실은 제임스 수도원장이 직접 그걸 킹스브리지에 숨겼어. 지하 묘소에."
+  },
+  {
+    "key": "K17345",
+    "speaker": "CU1 Jonathan B6 bodyfront",
+    "scene": "B606_7010_Mystery",
+    "en": "We found his scourge and a bed down there.",
+    "ko": "거기서 그분의 고행 채찍과 침상을 찾았어요."
+  },
+  {
+    "key": "K17346",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "That secret chamber is important.",
+    "ko": "그 비밀 방이 중요해."
+  },
+  {
+    "key": "K17347",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "Prior James could have stopped the hanging. He had the chalice.",
+    "ko": "제임스 수도원장은 교수형을 막을 수 있었어. 성배를 갖고 있었으니까."
+  },
+  {
+    "key": "K17348",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "But he chose not to.",
+    "ko": "하지만 그러지 않기로 했지."
+  },
+  {
+    "key": "K17349",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "This chalice was meant to bring his flock closer to God.",
+    "ko": "이 성배는 신자들을 하느님께 더 가까이 이끌기 위한 것이었는데."
+  },
+  {
+    "key": "K17350",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "Instead it brought Prior James closer to the devil.",
+    "ko": "오히려 제임스 수도원장을 악마에게 더 가까이 이끌었어."
+  },
+  {
+    "key": "K17351",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "If only James was still with us.",
+    "ko": "제임스 수도원장이 아직 살아 계셨다면."
+  },
+  {
+    "key": "K17352",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "He regretted what he did. Maybe he would have helped us to save Philip.",
+    "ko": "그분은 자기가 한 일을 후회하셨어. 어쩌면 필립 수도원장님을 구하는 걸 도와주셨을지도 몰라요."
+  },
+  {
+    "key": "K17353",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "In a way he is helping us.",
+    "ko": "어떻게 보면 지금 우리를 돕고 있는 셈이야."
+  },
+  {
+    "key": "K17354",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "Without him we would not have found the chalice.",
+    "ko": "그 사람이 아니었으면 성배를 못 찾았을 테니까."
+  },
+  {
+    "key": "K17355",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "I think I understand now why Philip warned us against mixing religion and politics.",
+    "ko": "필립 수도원장님이 왜 종교와 정치를 섞지 말라고 경고하셨는지 이제 알 것 같아요."
+  },
+  {
+    "key": "K17356",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "God'll judge him for his sins.",
+    "ko": "하느님께서 그분의 죄를 심판하실 거야."
+  },
+  {
+    "key": "K17357",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "Do you think the king told James to arrest my father?",
+    "ko": "왕이 제임스한테 아버지를 체포하라고 시켰을까?"
+  },
+  {
+    "key": "K17358",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "I find it much more likely that James was instructed to frame your father by Waleran, his superior.",
+    "ko": "제임스가 윗사람인 월러런의 지시로 너희 아버지를 모함했을 가능성이 훨씬 커."
+  },
+  {
+    "key": "K17359",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "As archdeacon, Waleran was much more involved in politics than James would have been.",
+    "ko": "대부제였던 월러런은 제임스보다 정치에 훨씬 깊이 관여했을 테니까."
+  },
+  {
+    "key": "K17360",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "It is unlikely Prior James ever met the king.",
+    "ko": "제임스 수도원장이 왕을 만났을 가능성은 낮아."
+  },
+  {
+    "key": "K17361",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "The king and Prior James are connected. Not directly, but through Waleran.",
+    "ko": "왕과 제임스 수도원장은 연결돼 있어. 직접은 아니고 월러런을 통해서."
+  },
+  {
+    "key": "K17362",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "Everyone thought Prior James was dead. That he broke into the ice.",
+    "ko": "다들 제임스 수도원장이 죽은 줄 알았어. 얼음이 깨져 빠졌다고."
+  },
+  {
+    "key": "K17363",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "And now we know he was hidden away.",
+    "ko": "그런데 이제 보니 숨겨져 있었던 거야."
+  },
+  {
+    "key": "K17364",
+    "speaker": "CU1 Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "Why did his monks believe he was dead?",
+    "ko": "수사들은 왜 그분이 죽었다고 믿었을까?"
+  },
+  {
+    "key": "K17365",
+    "speaker": "CU1 Jonathan B6 bodyfront",
+    "scene": "B606_7010_Mystery",
+    "en": "Sub-Prior Remigius told everyone he had found James' rosary by the river.",
+    "ko": "레미기우스 부수도원장이 강가에서 제임스 수도원장의 묵주를 찾았다고 모두에게 말했거든요."
+  },
+  {
+    "key": "K17366",
+    "speaker": "CU1 Jonathan B6 bodyfront",
+    "scene": "B606_7010_Mystery",
+    "en": "So everyone thought the body had been washed away. They buried an empty casket.",
+    "ko": "그래서 다들 시신이 떠내려갔다고 생각했어요. 빈 관을 묻었죠."
+  },
+  {
+    "key": "K17367",
+    "speaker": "CU1 Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "But how is Remigius involved?",
+    "ko": "그런데 레미기우스는 어떻게 얽혀 있는 거죠?"
+  },
+  {
+    "key": "K17368",
+    "speaker": "CU1 Jonathan B6 bodyfront",
+    "scene": "B606_7010_Mystery",
+    "en": "Philip told me that Remigius was there when Waleran made Philip prior. Waleran and Remigius knew each other.",
+    "ko": "필립 수도원장님 말씀으로는, 월러런이 필립 수도원장님을 수도원장으로 세울 때 레미기우스가 그 자리에 있었대요. 월러런과 레미기우스는 서로 아는 사이였어요."
+  },
+  {
+    "key": "K17369",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "That explains why Waleran later made Remigius prior of Shiring.",
+    "ko": "그래서 나중에 월러런이 레미기우스를 샤이어링 수도원장으로 삼은 거군요."
+  },
+  {
+    "key": "K17370",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "And Remigius recognised my mother when we arrived in Kingsbridge. He must have been there at the time my father was arrested.",
+    "ko": "그리고 우리가 킹스브리지에 왔을 때 레미기우스는 어머니를 알아봤어. 아버지가 체포될 때 거기 있었던 게 틀림없어."
+  },
+  {
+    "key": "K17371",
+    "speaker": "CU1 Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "And Jonathan!",
+    "ko": "그리고 조너선도!"
+  },
+  {
+    "key": "K17372",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "I think Remigius knows all about this.",
+    "ko": "레미기우스는 이 일을 다 알고 있는 것 같아."
+  },
+  {
+    "key": "K17373",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "It is possible that Waleran told Remigius to make Prior James disappear when James began to talk about what they had done.",
+    "ko": "제임스 수도원장이 자기들이 한 짓을 떠벌리기 시작하자 월러런이 레미기우스에게 그분을 없애라고 시켰을 수도 있어."
+  },
+  {
+    "key": "K17374",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "When James started talking to the devil.",
+    "ko": "제임스 수도원장이 악마랑 이야기하기 시작했을 때 말이지."
+  },
+  {
+    "key": "K17375",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "But for some reason Remigius hid him away. But Waleran never knew.",
+    "ko": "그런데 어째서인지 레미기우스는 그분을 숨겨 두었어. 월러런은 끝내 몰랐고."
+  },
+  {
+    "key": "K17376",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "Yes. That explains why he really didn't believe you, when you said you had seen James in the fire.",
+    "ko": "맞아요. 그래서 불 속에서 제임스 수도원장을 봤다고 했을 때 정말 안 믿었던 거예요."
+  },
+  {
+    "key": "K17377",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "Where James died after all. And Remigius thought no one knew.",
+    "ko": "결국 제임스 수도원장은 거기서 죽었어. 그리고 레미기우스는 아무도 모른다고 생각했지."
+  },
+  {
+    "key": "K17378",
+    "speaker": "CU1 Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "We have to find Remigius. He's our witness.",
+    "ko": "레미기우스를 찾아야 해. 그 사람이 우리 증인이야."
+  },
+  {
+    "key": "K17379",
+    "speaker": "CU1 Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "Let's hurry. It's getting dark already.",
+    "ko": "서두르자. 벌써 어두워지고 있어."
+  },
+  {
+    "key": "K17380",
+    "speaker": "CU1 Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "The trial will continue soon.",
+    "ko": "곧 재판이 다시 열릴 거야."
+  },
+  {
+    "key": "K17381",
+    "speaker": "CU1 Jonathan B6 bodyfront",
+    "scene": "B606_7010_Mystery",
+    "en": "People know you two. You shouldn't walk around Shiring like that.",
+    "ko": "사람들이 두 분 얼굴을 알아요. 그렇게 샤이어링을 돌아다니시면 안 돼요."
+  },
+  {
+    "key": "K17382",
+    "speaker": "CU1 Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "He is right.",
+    "ko": "조너선 말이 맞아."
+  },
+  {
+    "key": "K17383",
+    "speaker": "CU1 Jonathan B6 bodyfront",
+    "scene": "B606_7010_Mystery",
+    "en": "I'll go look for him.",
+    "ko": "제가 찾아볼게요."
+  },
+  {
+    "key": "K17384",
+    "speaker": "CU1 Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "We will talk later. About what was said today. About Tom.",
+    "ko": "나중에 이야기하자. 오늘 나온 이야기. 톰에 대해서."
+  },
+  {
+    "key": "K17385",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "Now what about Prior James?",
+    "ko": "그럼 제임스 수도원장은?"
+  },
+  {
+    "key": "K17386",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "The chalice was used to kill the last survivor of the White Ship.",
+    "ko": "그 성배는 화이트십호의 마지막 생존자를 죽이는 데 쓰였어."
+  },
+  {
+    "key": "K17387",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "The chalice and the ship. Your father is the connection.",
+    "ko": "성배와 배. 그 둘을 잇는 게 너희 아버지야."
+  },
+  {
+    "key": "K17388",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "Stephen always claimed that it had been God's will that he was not on that ship.",
+    "ko": "스티븐은 자기가 그 배에 타지 않은 건 하느님의 뜻이었다고 늘 주장했어."
+  },
+  {
+    "key": "K17389",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "That he remained as the only male heir.",
+    "ko": "자기만 유일한 남자 후계자로 남은 것도."
+  },
+  {
+    "key": "K17390",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "That wasn't God. I bet Stephen had a hand in the sinking of the ship.",
+    "ko": "그건 하느님이 아니었어요. 스티븐이 배를 침몰시키는 데 손을 썼다는 데 걸겠어요."
+  },
+  {
+    "key": "K17391",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "Now imagine what would have happened if he had learned that someone had survived.",
+    "ko": "그런데 누군가 살아남았다는 걸 알았다면 어떻게 됐을지 생각해 봐."
+  },
+  {
+    "key": "K17392",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "Someone who might have seen what really happened that night.",
+    "ko": "그날 밤 실제로 무슨 일이 있었는지 봤을지도 모르는 사람이었으니."
+  },
+  {
+    "key": "K17393",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "The king of the English. A ruthless murderer?",
+    "ko": "잉글랜드의 왕이. 무자비한 살인자라고?"
+  },
+  {
+    "key": "K17394",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "My father was right about Stephen.",
+    "ko": "스티븐에 대해서는 우리 아버지 말이 옳았어."
+  },
+  {
+    "key": "K17395",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "All these years there was proof hidden beneath our cathedral that the sinking of the White Ship was no accident.",
+    "ko": "그 오랜 세월 동안 화이트십호 침몰이 사고가 아니었다는 증거가 우리 대성당 밑에 숨겨져 있었어."
+  },
+  {
+    "key": "K17396",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "Proof that the whole war was started by cowardly men who were after the throne.",
+    "ko": "이 전쟁 전체가 왕좌를 노린 비겁한 자들이 일으킨 거라는 증거가."
+  },
+  {
+    "key": "K17397",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "The sinking created waves that reached all the way to Kingsbridge.",
+    "ko": "그 침몰이 일으킨 파도가 킹스브리지까지 밀려온 거야."
+  },
+  {
+    "key": "K17398",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "We must make sure they become a flood that can wash away all the dirt and lies.",
+    "ko": "그 파도를 홍수로 만들어서 온갖 더러움과 거짓을 쓸어버려야 해."
+  },
+  {
+    "key": "K17399",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "The White Ship.",
+    "ko": "화이트십호."
+  },
+  {
+    "key": "K17400",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "Had those on board survived, there would have been no war, no anarchy.",
+    "ko": "그 배에 탄 사람들이 살아남았다면 전쟁도, 무정부 시대도 없었을 거야."
+  },
+  {
+    "key": "K17401",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "My father might still have been alive.",
+    "ko": "아버지도 아직 살아 계셨을지 몰라."
+  },
+  {
+    "key": "K17402",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "And mine.",
+    "ko": "우리 아버지도."
+  },
+  {
+    "key": "K17403",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "I doubt we would ever be able to prove that the sinking was not an accident.",
+    "ko": "침몰이 사고가 아니었다는 걸 우리가 증명할 수 있을지는 모르겠어."
+  },
+  {
+    "key": "K17404",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "It all started aboard that ship.",
+    "ko": "모든 건 그 배 위에서 시작됐어."
+  },
+  {
+    "key": "K17405",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "And what about the ship?",
+    "ko": "그럼 그 배는요?"
+  },
+  {
+    "key": "K17406",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "Maybe Stephen never came up with the plan to hang your father.",
+    "ko": "너희 아버지를 교수형에 처할 계획을 세운 건 스티븐이 아니었을지도 몰라."
+  },
+  {
+    "key": "K17407",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "You mean Waleran did it because he heard rumours and wanted to get closer to Stephen and Bishop Henry?",
+    "ko": "월러런이 소문을 듣고 스티븐과 헨리 주교한테 잘 보이려고 그랬다는 거야?"
+  },
+  {
+    "key": "K17408",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "Stephen himself probably never set eyes on that chalice.",
+    "ko": "스티븐 본인은 아마 그 성배를 본 적도 없을 거야."
+  },
+  {
+    "key": "K17409",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "Do you really believe the king is involved in all this?",
+    "ko": "정말 왕이 이 모든 일에 얽혀 있다고 생각해요?"
+  },
+  {
+    "key": "K17410",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "That would at least explain why Waleran asked Bishop Henry to be part of this trial.",
+    "ko": "그렇다면 적어도 월러런이 헨리 주교한테 이 재판에 참여해 달라고 한 이유는 설명이 돼."
+  },
+  {
+    "key": "K17411",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "Right. He is Stephen's brother. They seem to have known each other for a long time.",
+    "ko": "맞아. 헨리는 스티븐의 동생이야. 둘은 오래전부터 알던 사이 같아."
+  },
+  {
+    "key": "K17412",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "As a child I thought the king would be a hero. Like Alexander the Great.",
+    "ko": "어릴 땐 왕이 영웅인 줄 알았어. 알렉산드로스 대왕처럼."
+  },
+  {
+    "key": "K17413",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "What kind of man would kill so many for a wooden throne and a crown?",
+    "ko": "나무 왕좌와 왕관 하나 때문에 그 많은 사람을 죽이다니, 대체 어떤 인간일까?"
+  },
+  {
+    "key": "K17414",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "Do you think the king knew about the secret room?",
+    "ko": "왕은 그 비밀 방을 알았을까요?"
+  },
+  {
+    "key": "K17415",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "I'm sure if Waleran didn't know, the king did not know either.",
+    "ko": "월러런이 몰랐다면 왕도 분명 몰랐을 거예요."
+  },
+  {
+    "key": "K17416",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "And Waleran looked genuinely surprised when I mentioned it.",
+    "ko": "그리고 내가 그 얘길 꺼냈을 때 월러런은 진심으로 놀란 얼굴이었어."
+  },
+  {
+    "key": "K17417",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "If the king and Waleran didn't know about the chamber, then who did?",
+    "ko": "왕과 월러런이 그 방을 몰랐다면, 그럼 누가 알았을까?"
+  },
+  {
+    "key": "K17418",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "The king might have known about the alleged theft of the chalice, but not about the chamber.",
+    "ko": "왕은 성배 도난 혐의는 알았을지 몰라도 그 방은 몰랐을 거야."
+  },
+  {
+    "key": "K17419",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "Mh. What about the king.",
+    "ko": "음. 왕은 어떨까."
+  },
+  {
+    "key": "K17420",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "Waleran and James probably thought no one would think twice if they claimed he had stolen such a treasure.",
+    "ko": "월러런과 제임스는 그런 보물을 훔쳤다고 하면 아무도 의심하지 않을 거라고 생각했겠지."
+  },
+  {
+    "key": "K17421",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "They made sure the people would see him as a sinner and demand for him to be hanged.",
+    "ko": "사람들이 그분을 죄인으로 보고 교수형을 요구하게 만든 거야."
+  },
+  {
+    "key": "K17422",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "This chalice was used during mass. To hold the wine of the Eucharist.",
+    "ko": "이 성배는 미사 때 쓰였어. 성찬의 포도주를 담는 데."
+  },
+  {
+    "key": "K17423",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "Why was the chalice hidden?",
+    "ko": "성배는 왜 숨겨져 있었을까?"
+  },
+  {
+    "key": "K17424",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "And by whom?",
+    "ko": "그리고 누가 숨겼지?"
+  },
+  {
+    "key": "K17425",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "You said Prior James was full of regret.",
+    "ko": "제임스 수도원장이 후회로 가득했다고 하셨죠."
+  },
+  {
+    "key": "K17426",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "He probably couldn't just destroy the chalice. Not even after he used it to frame your father.",
+    "ko": "그분은 차마 성배를 부숴 버릴 수 없었을 거예요. 그걸로 아버님을 모함한 뒤에도요."
+  },
+  {
+    "key": "K17427",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "It was the chalice of the Eucharist after all. And a token for what he did.",
+    "ko": "어쨌든 성찬의 성배였으니까요. 그리고 자기가 한 짓의 증표이기도 했고요."
+  },
+  {
+    "key": "K17428",
+    "speaker": "Aliena",
+    "scene": "B606_7010_Mystery",
+    "en": "The chalice was kept in that room. By James?",
+    "ko": "성배는 그 방에 보관돼 있었어. 제임스가 숨긴 걸까?"
+  },
+  {
+    "key": "K17429",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "The chalice was hidden away. Maybe by James.",
+    "ko": "성배는 숨겨져 있었어. 아마 제임스가 숨겼겠지."
+  },
+  {
+    "key": "K17430",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "I think we are getting closer.",
+    "ko": "점점 가까워지는 것 같아요."
+  },
+  {
+    "key": "K17431",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "The secret room was there all these years.",
+    "ko": "그 비밀 방은 그 오랜 세월 동안 거기 있었어."
+  },
+  {
+    "key": "K17432",
+    "speaker": "Jack",
+    "scene": "B606_7010_Mystery",
+    "en": "Almost as if it was lying in wait.",
+    "ko": "마치 때를 기다리고 있었던 것처럼."
+  },
+  {
+    "key": "K17433",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "The cathedral waited for the right moment to give up its secrets.",
+    "ko": "대성당은 비밀을 드러낼 알맞은 때를 기다렸던 거예요."
+  },
+  {
+    "key": "K17434",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "God's ways are inscrutable.",
+    "ko": "하느님의 뜻은 헤아릴 수 없어요."
+  },
+  {
+    "key": "K17435",
+    "speaker": "Object",
+    "scene": "B606_7010_Mystery",
+    "en": "Who dug this chamber?",
+    "ko": "누가 이 방을 팠을까?"
+  },
+  {
+    "key": "K17436",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_7010_Mystery",
+    "en": "We're close.",
+    "ko": "거의 다 왔어."
+  },
+  {
+    "key": "K17437",
+    "speaker": "Clue/Note",
+    "scene": "B606_Clues",
+    "en": "Remigius is our witness. Where is he?",
+    "ko": "레미기우스가 우리 증인이야. 어디 있을까?"
+  },
+  {
+    "key": "K17438",
+    "speaker": "CU5 Henry",
+    "scene": "B606_Cutscenes",
+    "en": "The pope believes we should either burn him or make him bishop of Kingsbridge.",
+    "ko": "교황께서는 그자를 화형에 처하든지 킹스브리지 주교로 삼든지 해야 한다고 보시오."
+  },
+  {
+    "key": "K17439",
+    "speaker": "CU5 Waleran",
+    "scene": "B606_Cutscenes",
+    "en": "I have already taken matters into my own hands.",
+    "ko": "이미 내가 직접 손을 썼소."
+  },
+  {
+    "key": "K17440",
+    "speaker": "CU5 Waleran",
+    "scene": "B606_Cutscenes",
+    "en": "My men arrested him while Kingsbridge was left unguarded.",
+    "ko": "킹스브리지가 무방비로 있을 때 내 부하들이 그자를 체포했소."
+  },
+  {
+    "key": "K17441",
+    "speaker": "CU5 Henry",
+    "scene": "B606_Cutscenes",
+    "en": "While his friends took Earlscastle?",
+    "ko": "그자의 친구들이 얼스캐슬을 차지하는 동안 말이오?"
+  },
+  {
+    "key": "K17442",
+    "speaker": "CU5 Henry",
+    "scene": "B606_Cutscenes",
+    "en": "At least in his death William Hamleigh was of use to you.",
+    "ko": "윌리엄 햄리도 죽어서나마 당신에게 쓸모가 있었구려."
+  },
+  {
+    "key": "K17443",
+    "speaker": "Choice",
+    "scene": "B606_D1",
+    "en": "”I am guilty.”",
+    "ko": "“저는 유죄입니다.”"
+  },
+  {
+    "key": "K17444",
+    "speaker": "Choice",
+    "scene": "B606_D1",
+    "en": "”I am not guilty.”",
+    "ko": "“저는 무죄입니다.”"
+  },
+  {
+    "key": "K17445",
+    "speaker": "Choice",
+    "scene": "B606_D1",
+    "en": "Aliena: (Doubt accusations)",
+    "ko": "알리에나: (고발 내용에 의문을 제기한다)"
+  },
+  {
+    "key": "K17446",
+    "speaker": "Choice",
+    "scene": "B606_D1",
+    "en": "Aliena: (Accuse Waleran himself)",
+    "ko": "알리에나: (월러런을 직접 고발한다)"
+  },
+  {
+    "key": "K17447",
+    "speaker": "Choice",
+    "scene": "B606_D1",
+    "en": "Jonathan: ”Philip has always been like a father to me.”",
+    "ko": "조너선: “필립 수도원장님은 늘 제게 아버지 같은 분이셨습니다.”"
+  },
+  {
+    "key": "K17448",
+    "speaker": "Choice",
+    "scene": "B606_D1",
+    "en": "Jonathan: ”I have no father.”",
+    "ko": "조너선: “저는 아버지가 없습니다.”"
+  },
+  {
+    "key": "K17449",
+    "speaker": "Choice",
+    "scene": "B606_D1",
+    "en": "Jonathan: ”Philip would never lie.”",
+    "ko": "조너선: “필립 수도원장님은 절대 거짓말을 하지 않으십니다.”"
+  },
+  {
+    "key": "K17450",
+    "speaker": "Choice",
+    "scene": "B606_D1",
+    "en": "Jonathan: ”Of course. He could be my father.”",
+    "ko": "조너선: “물론입니다. 제 아버지일 수도 있지요.”"
+  },
+  {
+    "key": "K17451",
+    "speaker": "Choice",
+    "scene": "B606_D1",
+    "en": "Philip: ”My brother found him in the woods.”",
+    "ko": "필립: “제 동생이 숲에서 그 아이를 발견했습니다.”"
+  },
+  {
+    "key": "K17452",
+    "speaker": "Choice",
+    "scene": "B606_D1",
+    "en": "Philip: ”He was abandoned in the woods.”",
+    "ko": "필립: “그 아이는 숲에 버려져 있었습니다.”"
+  },
+  {
+    "key": "K17453",
+    "speaker": "Choice",
+    "scene": "B606_D1",
+    "en": "Aliena: (Forgive Philip)",
+    "ko": "알리에나: (필립을 용서한다)"
+  },
+  {
+    "key": "K17454",
+    "speaker": "Choice",
+    "scene": "B606_D1",
+    "en": "Aliena: (Do not forgive Philip)",
+    "ko": "알리에나: (필립을 용서하지 않는다)"
+  },
+  {
+    "key": "K17455",
+    "speaker": "Choice",
+    "scene": "B606_D1",
+    "en": "Jack: ”My name is Jack Builder.”",
+    "ko": "잭: “제 이름은 잭 빌더입니다.”"
+  },
+  {
+    "key": "K17456",
+    "speaker": "Choice",
+    "scene": "B606_D1",
+    "en": "Jack: ”My name is Jack Jackson.”",
+    "ko": "잭: “제 이름은 잭 잭슨입니다.”"
+  },
+  {
+    "key": "K17457",
+    "speaker": "Choice",
+    "scene": "B606_D1",
+    "en": "Jack: (Show chalice)",
+    "ko": "잭: (성배를 보여 준다)"
+  },
+  {
+    "key": "K17458",
+    "speaker": "Choice",
+    "scene": "B606_D1",
+    "en": "Jack: ”Prior James confessed to me he lied.”",
+    "ko": "잭: “제임스 수도원장이 거짓말을 했다고 제게 고백했습니다.”"
+  }
+]

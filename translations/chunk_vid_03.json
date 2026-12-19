@@ -1,0 +1,296 @@
+[
+  {
+    "key": "VID_0500",
+    "speaker": "Cutscene (0:00:03~0:00:04)",
+    "scene": "video.vv503 (B607_02_03b_HD)",
+    "en": "Philip is back!",
+    "ko": "필립이 돌아왔어!"
+  },
+  {
+    "key": "VID_0501",
+    "speaker": "Cutscene (0:00:04~0:00:06)",
+    "scene": "video.vv503 (B607_02_03b_HD)",
+    "en": "Philip!",
+    "ko": "필립!"
+  },
+  {
+    "key": "VID_0502",
+    "speaker": "Cutscene (0:00:10~0:00:13)",
+    "scene": "video.vv503 (B607_02_03b_HD)",
+    "en": "Did you walk all the way, again?",
+    "ko": "또 내내 걸어오신 거예요?"
+  },
+  {
+    "key": "VID_0503",
+    "speaker": "Cutscene (0:00:13~0:00:15)",
+    "scene": "video.vv503 (B607_02_03b_HD)",
+    "en": "Just part of it.",
+    "ko": "일부만 걸었어요."
+  },
+  {
+    "key": "VID_0504",
+    "speaker": "Cutscene (0:00:15~0:00:17)",
+    "scene": "video.vv503 (B607_02_03b_HD)",
+    "en": "Old fool.",
+    "ko": "이 늙은 바보 같으니."
+  },
+  {
+    "key": "VID_0505",
+    "speaker": "Cutscene (0:00:18~0:00:20)",
+    "scene": "video.vv503 (B607_02_03b_HD)",
+    "en": "Ellen stayed in Kingsbridge.",
+    "ko": "엘런은 킹스브리지에 남았다."
+  },
+  {
+    "key": "VID_0506",
+    "speaker": "Cutscene (0:00:22~0:00:28)",
+    "scene": "video.vv503 (B607_02_03b_HD)",
+    "en": "I thought I had lost God. That he did not watch over us.",
+    "ko": "나는 하느님을 잃었다고 생각했다. 그분이 우리를 지켜보지 않으신다고."
+  },
+  {
+    "key": "VID_0507",
+    "speaker": "Cutscene (0:00:29~0:00:32)",
+    "scene": "video.vv503 (B607_02_03b_HD)",
+    "en": "But now I see him every day.",
+    "ko": "하지만 이제 나는 매일 그분을 본다."
+  },
+  {
+    "key": "VID_0508",
+    "speaker": "Cutscene (0:00:34~0:00:40)",
+    "scene": "video.vv503 (B607_02_03b_HD)",
+    "en": "He is in the good we do. In how we show our love.",
+    "ko": "그분은 우리가 행하는 선함 속에, 우리가 사랑을 보이는 방식 속에 계신다."
+  },
+  {
+    "key": "VID_0509",
+    "speaker": "Cutscene (0:00:45~0:00:50)",
+    "scene": "video.vv503 (B607_02_03b_HD)",
+    "en": "Jack's hands had become rough, his hair grey.",
+    "ko": "잭의 손은 거칠어졌고, 머리는 희어졌다."
+  },
+  {
+    "key": "VID_0510",
+    "speaker": "Cutscene (0:00:51~0:00:57)",
+    "scene": "video.vv503 (B607_02_03b_HD)",
+    "en": "But his eyes still burned bright like hot coals.",
+    "ko": "하지만 그의 눈은 여전히 뜨거운 숯불처럼 밝게 타올랐다."
+  },
+  {
+    "key": "VID_0511",
+    "speaker": "Cutscene (0:00:59~0:01:00)",
+    "scene": "video.vv503 (B607_02_03b_HD)",
+    "en": "It is good to see you.",
+    "ko": "만나서 반가워요."
+  },
+  {
+    "key": "VID_0512",
+    "speaker": "Cutscene (0:01:00~0:01:05)",
+    "scene": "video.vv503 (B607_02_03b_HD)",
+    "en": "Aliena's gaze could be as stern as her father's had been.",
+    "ko": "알리에나의 눈빛은 때로 그녀의 아버지만큼이나 엄격했다."
+  },
+  {
+    "key": "VID_0513",
+    "speaker": "Cutscene (0:01:05~0:01:11)",
+    "scene": "video.vv503 (B607_02_03b_HD)",
+    "en": "But her heart and wit made her a leader people did not follow out of fear.",
+    "ko": "하지만 그녀의 마음과 지혜 덕분에 사람들은 두려움이 아니라,"
+  },
+  {
+    "key": "VID_0514",
+    "speaker": "Cutscene (0:01:11~0:01:14)",
+    "scene": "video.vv503 (B607_02_03b_HD)",
+    "en": "But out of respect and loyalty.",
+    "ko": "존경과 충성으로 그녀를 따랐다."
+  },
+  {
+    "key": "VID_0515",
+    "speaker": "Cutscene (0:01:15~0:01:18)",
+    "scene": "video.vv503 (B607_02_03b_HD)",
+    "en": "Jonathan told us you had a visitor.",
+    "ko": "조너선이 손님이 오셨었다고 하더군요."
+  },
+  {
+    "key": "VID_0516",
+    "speaker": "Cutscene (0:01:19~0:01:21)",
+    "scene": "video.vv503 (B607_02_03b_HD)",
+    "en": "Just an old friend.",
+    "ko": "그저 오랜 친구였어요."
+  },
+  {
+    "key": "VID_0517",
+    "speaker": "Cutscene (0:01:22~0:01:24)",
+    "scene": "video.vv503 (B607_02_03b_HD)",
+    "en": "What do you think of this window?",
+    "ko": "이 창문은 어떠세요?"
+  },
+  {
+    "key": "VID_0518",
+    "speaker": "Cutscene (0:01:24~0:01:29)",
+    "scene": "video.vv503 (B607_02_03b_HD)",
+    "en": "Jonathan came to look more and more like his father Tom.",
+    "ko": "조너선은 갈수록 아버지 톰을 닮아 갔다."
+  },
+  {
+    "key": "VID_0519",
+    "speaker": "Cutscene (0:01:29~0:01:34)",
+    "scene": "video.vv503 (B607_02_03b_HD)",
+    "en": "As prior of Kingsbridge he is also a builder of sorts.",
+    "ko": "킹스브리지의 수도원장으로서 그 역시 일종의 건축가다."
+  },
+  {
+    "key": "VID_0520",
+    "speaker": "Cutscene (0:01:35~0:01:39)",
+    "scene": "video.vv503 (B607_02_03b_HD)",
+    "en": "I used mostly warm colours. What good are the large windows if it feels cold.",
+    "ko": "주로 따뜻한 색을 썼어요. 창이 크면 뭐 해요, 차가워 보이면 소용없잖아요."
+  },
+  {
+    "key": "VID_0521",
+    "speaker": "Cutscene (0:01:40~0:01:44)",
+    "scene": "video.vv503 (B607_02_03b_HD)",
+    "en": "Sally is as stubborn and as gifted as her parents.",
+    "ko": "샐리는 부모님만큼이나 고집이 세고 재능이 넘친다."
+  },
+  {
+    "key": "VID_0522",
+    "speaker": "Cutscene (0:01:44~0:01:48)",
+    "scene": "video.vv503 (B607_02_03b_HD)",
+    "en": "It is her stained glass windows the light is falling through.",
+    "ko": "지금 빛이 쏟아져 들어오는 스테인드글라스 창도 그녀의 작품이다."
+  },
+  {
+    "key": "VID_0523",
+    "speaker": "Cutscene (0:01:49~0:01:51)",
+    "scene": "video.vv503 (B607_02_03b_HD)",
+    "en": "She has children of her own now.",
+    "ko": "이제 그녀에게도 아이들이 생겼다."
+  },
+  {
+    "key": "VID_0524",
+    "speaker": "Cutscene (0:01:52~0:01:55)",
+    "scene": "video.vv503 (B607_02_03b_HD)",
+    "en": "And I'd like to show you the plans for the new cloister.",
+    "ko": "새 회랑 설계도도 보여 드리고 싶어요."
+  },
+  {
+    "key": "VID_0525",
+    "speaker": "Cutscene (0:01:56~0:02:02)",
+    "scene": "video.vv503 (B607_02_03b_HD)",
+    "en": "Tommy will be the next master builder and is as silent as his grandfather was.",
+    "ko": "토미는 다음 건축 장인이 될 것이며, 할아버지처럼 과묵하다."
+  },
+  {
+    "key": "VID_0526",
+    "speaker": "Cutscene (0:02:03~0:02:08)",
+    "scene": "video.vv503 (B607_02_03b_HD)",
+    "en": "Once I heard him admonish his father to be more serious at work.",
+    "ko": "한번은 그가 아버지에게 일을 좀 더 진지하게 하라며 타박하는 걸 들은 적도 있다."
+  },
+  {
+    "key": "VID_0527",
+    "speaker": "Cutscene (0:02:08~0:02:12)",
+    "scene": "video.vv503 (B607_02_03b_HD)",
+    "en": "Jack only smiled. He knew Tommy was right.",
+    "ko": "잭은 그저 미소 지었다. 토미의 말이 옳다는 걸 알았으니까."
+  },
+  {
+    "key": "VID_0528",
+    "speaker": "Cutscene (0:02:14~0:02:17)",
+    "scene": "video.vv503 (B607_02_03b_HD)",
+    "en": "Martha stayed in Kingsbridge as well.",
+    "ko": "마사 역시 킹스브리지에 남았다."
+  },
+  {
+    "key": "VID_0529",
+    "speaker": "Cutscene (0:02:17~0:02:22)",
+    "scene": "video.vv503 (B607_02_03b_HD)",
+    "en": "She was always there. For every one of us.",
+    "ko": "그녀는 언제나 그 자리에 있었다. 우리 모두의 곁에."
+  },
+  {
+    "key": "VID_0530",
+    "speaker": "Cutscene (0:02:24~0:02:26)",
+    "scene": "video.vv503 (B607_02_03b_HD)",
+    "en": "(whispers) Is the church done now?",
+    "ko": "(속삭이며) 성당은 이제 다 지어진 거예요?"
+  },
+  {
+    "key": "VID_0531",
+    "speaker": "Cutscene (0:02:26~0:02:27)",
+    "scene": "video.vv503 (B607_02_03b_HD)",
+    "en": "I don't know.",
+    "ko": "글쎄, 모르겠구나."
+  },
+  {
+    "key": "VID_0532",
+    "speaker": "Cutscene (0:02:27~0:02:29)",
+    "scene": "video.vv503 (B607_02_03b_HD)",
+    "en": "Why don't you ask him yourself?",
+    "ko": "직접 여쭤보지 그러니?"
+  },
+  {
+    "key": "VID_0533",
+    "speaker": "Cutscene (0:02:31~0:02:33)",
+    "scene": "video.vv503 (B607_02_03b_HD)",
+    "en": "Is the church done now?",
+    "ko": "성당은 이제 다 지어진 거예요?"
+  },
+  {
+    "key": "VID_0534",
+    "speaker": "Cutscene (0:02:34~0:02:35)",
+    "scene": "video.vv503 (B607_02_03b_HD)",
+    "en": "It will never be done.",
+    "ko": "결코 끝나지 않을 거란다."
+  },
+  {
+    "key": "VID_0535",
+    "speaker": "Cutscene (0:02:36~0:02:39)",
+    "scene": "video.vv503 (B607_02_03b_HD)",
+    "en": "Not in my lifetime. Not in yours.",
+    "ko": "내 생애에도, 네 생애에도."
+  },
+  {
+    "key": "VID_0536",
+    "speaker": "Cutscene (0:02:41~0:02:43)",
+    "scene": "video.vv503 (B607_02_03b_HD)",
+    "en": "Remember us for what we did.",
+    "ko": "우리가 해낸 일로 우리를 기억해 주기를."
+  },
+  {
+    "key": "VID_0537",
+    "speaker": "Cutscene (0:02:44~0:02:45)",
+    "scene": "video.vv503 (B607_02_03b_HD)",
+    "en": "For who we were.",
+    "ko": "우리가 어떤 사람이었는지로."
+  },
+  {
+    "key": "VID_0538",
+    "speaker": "Cutscene (0:02:46~0:02:49)",
+    "scene": "video.vv503 (B607_02_03b_HD)",
+    "en": "And maybe for what we tried to be.",
+    "ko": "그리고 어쩌면, 우리가 되고자 했던 모습으로."
+  },
+  {
+    "key": "VID_0539",
+    "speaker": "Cutscene (0:02:54~0:02:57)",
+    "scene": "video.vv503 (B607_02_03b_HD)",
+    "en": "And when you turn your eyes to our cathedral.",
+    "ko": "그리하여 우리 대성당을 올려다볼 때면."
+  },
+  {
+    "key": "VID_0540",
+    "speaker": "Cutscene (0:02:58~0:02:59)",
+    "scene": "video.vv503 (B607_02_03b_HD)",
+    "en": "Maybe...",
+    "ko": "어쩌면..."
+  },
+  {
+    "key": "VID_0541",
+    "speaker": "Cutscene (0:03:00~0:03:05)",
+    "scene": "video.vv503 (B607_02_03b_HD)",
+    "en": "You will see yourself.",
+    "ko": "그 안에서 당신 자신의 모습을 보게 될지도 모른다."
+  }
+]

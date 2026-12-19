@@ -1,0 +1,1731 @@
+[
+  {
+    "key": "K17862",
+    "speaker": "NPC",
+    "scene": "line",
+    "en": "And so after seventeen years I finally returned to the place I'd once called home.",
+    "ko": "그렇게 열일곱 해 만에, 나는 한때 집이라 불렀던 곳으로 마침내 돌아왔다."
+  },
+  {
+    "key": "K17863",
+    "speaker": "NPC",
+    "scene": "line",
+    "en": "There was a small army of famished outlaws hiding in the surrounding woods waiting for my signal to attack—",
+    "ko": "주변 숲에는 굶주린 무법자들이 작은 군대를 이루어 숨어서 공격 신호를 기다리고 있었다—"
+  },
+  {
+    "key": "K17864",
+    "speaker": "NPC",
+    "scene": "line",
+    "en": "—led by my loyal knight Sir Catface.",
+    "ko": "—충직한 기사 캣페이스 경이 이끄는 무리였다."
+  },
+  {
+    "key": "K17865",
+    "speaker": "NPC",
+    "scene": "line",
+    "en": "—led by my vengeful brother Richard.",
+    "ko": "—복수심에 불타는 동생 리처드가 이끄는 무리였다."
+  },
+  {
+    "key": "K17866",
+    "speaker": "NPC",
+    "scene": "line",
+    "en": "But first I had to be sure that Elizabeth was safe.",
+    "ko": "하지만 먼저 엘리자베스가 무사한지 확인해야 했다."
+  },
+  {
+    "key": "K17867",
+    "speaker": "NPC",
+    "scene": "line",
+    "en": "The poor girl who in my stead had been doomed to become William Hamleigh's wife.",
+    "ko": "나 대신 윌리엄 햄리의 아내가 될 운명을 떠안은 가엾은 아이였다."
+  },
+  {
+    "key": "K17868",
+    "speaker": "NPC",
+    "scene": "line",
+    "en": "Because I had failed to gain support from the people of Shiring—",
+    "ko": "샤이어링 사람들의 지지를 얻지 못했기에—"
+  },
+  {
+    "key": "K17869",
+    "speaker": "NPC",
+    "scene": "line",
+    "en": "—my only hope now was a deal with William Hamleigh's mother Regan.",
+    "ko": "—이제 남은 희망은 윌리엄 햄리의 어머니 리건과 손잡는 것뿐이었다."
+  },
+  {
+    "key": "K17870",
+    "speaker": "NPC",
+    "scene": "line",
+    "en": "A woman whose possible support was only guaranteed by rumour.",
+    "ko": "그녀가 도와줄지도 모른다는 건 그저 소문일 뿐이었다."
+  },
+  {
+    "key": "K17871",
+    "speaker": "Sheriff Eustace",
+    "scene": "line",
+    "en": "Get in line! And stay in line! ",
+    "ko": "줄 서! 줄에서 벗어나지 말고!"
+  },
+  {
+    "key": "K17872",
+    "speaker": "Sheriff Eustace",
+    "scene": "line",
+    "en": "You'll all get your chance to pay your dues to Lord Hamleigh, you hear?",
+    "ko": "햄리 경께 바칠 몫은 다들 차례대로 내게 될 테니, 알아들었어?"
+  },
+  {
+    "key": "K17873",
+    "speaker": "Sheriff Eustace",
+    "scene": "line",
+    "en": "So no pushing!",
+    "ko": "그러니 밀지 마!"
+  },
+  {
+    "key": "K17874",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "You need to leave!",
+    "ko": "여기서 떠나야 해요!"
+  },
+  {
+    "key": "K17875",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "Don't come any closer. William has me watched.",
+    "ko": "더 가까이 오지 마세요. 윌리엄이 저를 감시하고 있어요."
+  },
+  {
+    "key": "K17876",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "What's taking so long?",
+    "ko": "왜 이렇게 오래 걸려요?"
+  },
+  {
+    "key": "K17877",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "I forgot the pork. I'll be out shortly.",
+    "ko": "돼지고기를 깜빡했어요. 금방 나갈게요."
+  },
+  {
+    "key": "K17878",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "Wait a moment. Then follow me.",
+    "ko": "잠깐 기다렸다가 저를 따라오세요."
+  },
+  {
+    "key": "K17879",
+    "speaker": "William",
+    "scene": "line",
+    "en": "Cut that whore up, Walter.",
+    "ko": "저 창녀를 토막 내, 월터."
+  },
+  {
+    "key": "K17880",
+    "speaker": "Walter",
+    "scene": "line",
+    "en": "No, you brought this on yourself.",
+    "ko": "아니, 자업자득입니다."
+  },
+  {
+    "key": "K17881",
+    "speaker": "William",
+    "scene": "line",
+    "en": "You...you bloody traitor!",
+    "ko": "네놈이... 이 빌어먹을 배신자 놈!"
+  },
+  {
+    "key": "K17882",
+    "speaker": "William",
+    "scene": "line",
+    "en": "SOMEONE! GET UP HERE!",
+    "ko": "누구 없느냐! 당장 올라와!"
+  },
+  {
+    "key": "K17883",
+    "speaker": "William",
+    "scene": "line",
+    "en": "You will pay—you will all pay for this!",
+    "ko": "대가를 치를 거다—너희 모두 대가를 치를 거다!"
+  },
+  {
+    "key": "K17884",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "Is he dead?",
+    "ko": "죽었어요?"
+  },
+  {
+    "key": "K17885",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "William Hamleigh is dead.",
+    "ko": "윌리엄 햄리는 죽었어."
+  },
+  {
+    "key": "K17886",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "Now we tell his men.",
+    "ko": "이제 그의 부하들에게 알리자."
+  },
+  {
+    "key": "K17887",
+    "speaker": "William",
+    "scene": "line",
+    "en": "MEN!!",
+    "ko": "여봐라!!"
+  },
+  {
+    "key": "K17888",
+    "speaker": "Sheriff Eustace",
+    "scene": "line",
+    "en": "You would do perfectly for Lord Hamleigh.",
+    "ko": "햄리 경께 딱 어울리겠는데."
+  },
+  {
+    "key": "K17889",
+    "speaker": "Sheriff Eustace",
+    "scene": "line",
+    "en": "Wait. Do I know you from somewhere?",
+    "ko": "잠깐. 내가 너를 어디서 봤던가?"
+  },
+  {
+    "key": "K17890",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "You're the sheriff. You should know everyone.",
+    "ko": "주 장관이시잖아요. 다들 아셔야죠."
+  },
+  {
+    "key": "K17891",
+    "speaker": "Sheriff Eustace",
+    "scene": "line",
+    "en": "You're the cheeky sort, huh?",
+    "ko": "당돌한 계집이로군?"
+  },
+  {
+    "key": "K17892",
+    "speaker": "Sheriff Eustace",
+    "scene": "line",
+    "en": "Well, our earl is famous for breaking even the most unruly ones.",
+    "ko": "뭐, 우리 백작님은 아무리 드센 년이라도 길들이기로 유명하시지."
+  },
+  {
+    "key": "K17893",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "I've never seen you before.",
+    "ko": "저는 처음 뵙는데요."
+  },
+  {
+    "key": "K17894",
+    "speaker": "Sheriff Eustace",
+    "scene": "line",
+    "en": "No, no, I recognise you. Ha! You can't fool me!",
+    "ko": "아니, 아니, 난 너를 알아. 하! 날 속일 순 없지!"
+  },
+  {
+    "key": "K17895",
+    "speaker": "Sheriff Eustace",
+    "scene": "line",
+    "en": "You're that butcher's daughter, aren't you?",
+    "ko": "그 백정네 딸이지?"
+  },
+  {
+    "key": "K17896",
+    "speaker": "Sheriff Eustace",
+    "scene": "line",
+    "en": "The one who slapped the lord, because he couldn't calm his hands.",
+    "ko": "손버릇 못 고친 나리 뺨을 때렸던 그 계집 말이야."
+  },
+  {
+    "key": "K17897",
+    "speaker": "Sheriff Eustace",
+    "scene": "line",
+    "en": "Bet he'd be glad to see you again.",
+    "ko": "나리께서 다시 보시면 퍽 반가워하시겠군."
+  },
+  {
+    "key": "K17898",
+    "speaker": "Sheriff Eustace",
+    "scene": "line",
+    "en": "Well, whatever.",
+    "ko": "뭐, 아무렴 어때."
+  },
+  {
+    "key": "K17899",
+    "speaker": "Sheriff Eustace",
+    "scene": "line",
+    "en": "You'll walk to the other side of the yard and talk to Walter.",
+    "ko": "마당 반대편으로 가서 월터한테 말해."
+  },
+  {
+    "key": "K17900",
+    "speaker": "Sheriff Eustace",
+    "scene": "line",
+    "en": "He'll get you settled.",
+    "ko": "그가 알아서 자리를 잡아 줄 거다."
+  },
+  {
+    "key": "K17901",
+    "speaker": "Sheriff Eustace",
+    "scene": "line",
+    "en": "And don't you dare stray from the path!",
+    "ko": "길에서 벗어날 생각은 꿈도 꾸지 마!"
+  },
+  {
+    "key": "K17902",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "Leave her! Take me instead.",
+    "ko": "그 사람을 놔줘요! 대신 나를 데려가요."
+  },
+  {
+    "key": "K17903",
+    "speaker": "Woman1",
+    "scene": "line",
+    "en": "I—I—I—",
+    "ko": "저—저—저—"
+  },
+  {
+    "key": "K17904",
+    "speaker": "Sheriff Eustace",
+    "scene": "line",
+    "en": "Stop stammering!",
+    "ko": "말 더듬지 마!"
+  },
+  {
+    "key": "K17905",
+    "speaker": "Sheriff Eustace",
+    "scene": "line",
+    "en": "You all stay here and wait for us.",
+    "ko": "너희는 다 여기서 우릴 기다려."
+  },
+  {
+    "key": "K17906",
+    "speaker": "Sheriff Eustace",
+    "scene": "line",
+    "en": "Ugly, help me get her to Lord Hamleigh.",
+    "ko": "저비스, 이 여자를 햄리 경께 데려가게 도와."
+  },
+  {
+    "key": "K17907",
+    "speaker": "Ugly",
+    "scene": "line",
+    "en": "My pleasure.",
+    "ko": "기꺼이."
+  },
+  {
+    "key": "K17908",
+    "speaker": "Peasant Wife",
+    "scene": "line",
+    "en": "That stupid girl!",
+    "ko": "멍청한 계집애 같으니!"
+  },
+  {
+    "key": "K17909",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "It wasn't her fault. It's them.",
+    "ko": "그 아이 잘못이 아니에요. 저놈들 탓이지."
+  },
+  {
+    "key": "K17910",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "I will make sure that these beasts get what they deserve.",
+    "ko": "저 짐승 같은 놈들이 반드시 대가를 치르게 할게요."
+  },
+  {
+    "key": "K17911",
+    "speaker": "B605Knight2",
+    "scene": "line",
+    "en": "They say Lord Hamleigh might lose Shiring soon.",
+    "ko": "햄리 경이 곧 샤이어링을 잃을지도 모른다던데."
+  },
+  {
+    "key": "K17912",
+    "speaker": "B605Knight2",
+    "scene": "line",
+    "en": "What if the next earl has us all hanged?",
+    "ko": "다음 백작이 우리를 몽땅 목매달면 어쩌지?"
+  },
+  {
+    "key": "K17913",
+    "speaker": "B605Knight1",
+    "scene": "line",
+    "en": "Calm down.",
+    "ko": "진정해."
+  },
+  {
+    "key": "K17914",
+    "speaker": "B605Knight1",
+    "scene": "line",
+    "en": "None of these royals really care about this shitehole.",
+    "ko": "그 왕족 나리들 중에 이 똥통 같은 데를 진짜로 신경 쓰는 사람은 없어."
+  },
+  {
+    "key": "K17915",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "I know those two. They used to fight for Father.",
+    "ko": "저 둘은 알아. 예전에 아버지를 위해 싸우던 자들이야."
+  },
+  {
+    "key": "K17916",
+    "speaker": "B605Knight1",
+    "scene": "line",
+    "en": "You have to agree, life is so much better now.",
+    "ko": "솔직히 지금 사는 게 훨씬 낫잖아."
+  },
+  {
+    "key": "K17917",
+    "speaker": "B605Knight2",
+    "scene": "line",
+    "en": "I'm just worried that it might end soon.",
+    "ko": "그냥 이게 곧 끝날까 봐 걱정돼서 그래."
+  },
+  {
+    "key": "K17918",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "May I interrupt?",
+    "ko": "잠깐 끼어들어도 될까?"
+  },
+  {
+    "key": "K17919",
+    "speaker": "B605Knight2",
+    "scene": "line",
+    "en": "What about Bartholomew's children? There's a lot of bad blood there.",
+    "ko": "바살러뮤의 자식들은 어때? 그쪽엔 원한이 깊잖아."
+  },
+  {
+    "key": "K17920",
+    "speaker": "B605Knight1",
+    "scene": "line",
+    "en": "Well, the boy Richard is dead. Has been for years.",
+    "ko": "글쎄, 그 아들 리처드는 죽었어. 죽은 지 몇 년 됐지."
+  },
+  {
+    "key": "K17921",
+    "speaker": "B605Knight1",
+    "scene": "line",
+    "en": "Well, the boy used to fight for Stephen, but as far as I know, he ran out of coin.",
+    "ko": "글쎄, 그 아들은 스티븐 편에서 싸웠는데, 내가 알기론 돈이 떨어졌대."
+  },
+  {
+    "key": "K17922",
+    "speaker": "B605Knight1",
+    "scene": "line",
+    "en": "Now he's just a good-for-nothing playing watchman for those monks in Kingsbridge.",
+    "ko": "지금은 킹스브리지 수도사들 밑에서 파수꾼 노릇이나 하는 쓸모없는 놈이 됐지."
+  },
+  {
+    "key": "K17923",
+    "speaker": "B605Knight2",
+    "scene": "line",
+    "en": "And the Lady Aliena?",
+    "ko": "알리에나 아가씨는?"
+  },
+  {
+    "key": "K17924",
+    "speaker": "B605Knight1",
+    "scene": "line",
+    "en": "Don't make me laugh.",
+    "ko": "웃기지 마."
+  },
+  {
+    "key": "K17925",
+    "speaker": "B605Knight2",
+    "scene": "line",
+    "en": "I think you underestimate her.",
+    "ko": "자네가 그 여자를 얕보는 것 같은데."
+  },
+  {
+    "key": "K17926",
+    "speaker": "B605Knight2",
+    "scene": "line",
+    "en": "Some years back I heard she almost cut up a priest in Winchester.",
+    "ko": "몇 년 전에 그 여자가 윈체스터에서 사제 하나를 칼로 거의 난도질할 뻔했다더군."
+  },
+  {
+    "key": "K17927",
+    "speaker": "B605Knight2",
+    "scene": "line",
+    "en": "Put a knife to his throat and robbed him dry.",
+    "ko": "목에 칼을 들이대고 탈탈 털어 갔대."
+  },
+  {
+    "key": "K17928",
+    "speaker": "B605Knight2",
+    "scene": "line",
+    "en": "She's a fury.",
+    "ko": "아주 독한 여자야."
+  },
+  {
+    "key": "K17929",
+    "speaker": "B605Knight1",
+    "scene": "line",
+    "en": "And you're a sissy.",
+    "ko": "그리고 자넨 겁쟁이고."
+  },
+  {
+    "key": "K17930",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "Do you remember me?",
+    "ko": "나를 기억하나?"
+  },
+  {
+    "key": "K17931",
+    "speaker": "B605Knight2",
+    "scene": "line",
+    "en": "Dear Lord!",
+    "ko": "맙소사!"
+  },
+  {
+    "key": "K17932",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "How can you fight for someone like William Hamleigh?",
+    "ko": "어떻게 윌리엄 햄리 같은 자를 위해 싸울 수 있지?"
+  },
+  {
+    "key": "K17933",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "My father was nothing like that tyrant.",
+    "ko": "우리 아버지는 그런 폭군과는 전혀 달랐어."
+  },
+  {
+    "key": "K17934",
+    "speaker": "B605Knight2",
+    "scene": "line",
+    "en": "Dear Lord! It's you.",
+    "ko": "맙소사! 아가씨군요."
+  },
+  {
+    "key": "K17935",
+    "speaker": "B605Knight1",
+    "scene": "line",
+    "en": "You always sat in your neat little keep playing hostess to his well-off guests.",
+    "ko": "아가씨는 늘 아담한 성채에 앉아 아버님의 부유한 손님들 시중이나 들었죠."
+  },
+  {
+    "key": "K17936",
+    "speaker": "B605Knight1",
+    "scene": "line",
+    "en": "While the poor snuffed it just as they do now.",
+    "ko": "그동안 가난한 사람들은 지금처럼 픽픽 죽어 나갔고요."
+  },
+  {
+    "key": "K17937",
+    "speaker": "B605Knight2",
+    "scene": "line",
+    "en": "At least William treats us as his equals and not like pawns on a board of nine-men's-morris.",
+    "ko": "적어도 윌리엄은 우리를 나인 멘스 모리스 판의 말처럼 부리지 않고 동등하게 대해 줘요."
+  },
+  {
+    "key": "K17938",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "My father was a good earl!",
+    "ko": "우리 아버지는 좋은 백작이었어!"
+  },
+  {
+    "key": "K17939",
+    "speaker": "B605Knight1",
+    "scene": "line",
+    "en": "Keep on telling yourself that. But that's not our story.",
+    "ko": "계속 그렇게 믿으세요. 하지만 우리가 겪은 건 달라요."
+  },
+  {
+    "key": "K17940",
+    "speaker": "B605Knight2",
+    "scene": "line",
+    "en": "Many knights fighting for him were former outlaws who had nowhere to go anymore.",
+    "ko": "그분 밑에서 싸운 기사 중엔 갈 데가 없어진 무법자 출신이 많았어요."
+  },
+  {
+    "key": "K17941",
+    "speaker": "B605Knight2",
+    "scene": "line",
+    "en": "Your father may have given us food and shelter, but it was no better than what you'd give to the livestock.",
+    "ko": "아버님이 먹을 것과 잘 곳을 주시긴 했지만, 가축한테 주는 것보다 나을 게 없었죠."
+  },
+  {
+    "key": "K17942",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "Was my father really that bad?",
+    "ko": "우리 아버지가 정말 그렇게 나빴나?"
+  },
+  {
+    "key": "K17943",
+    "speaker": "B605Knight2",
+    "scene": "line",
+    "en": "Your mother could've answered that question.",
+    "ko": "어머님이라면 대답해 주셨을 텐데요."
+  },
+  {
+    "key": "K17944",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "He once told me that she was very unhappy when she died.",
+    "ko": "어머니는 돌아가실 때 몹시 불행하셨다고 아버지가 그러셨지."
+  },
+  {
+    "key": "K17945",
+    "speaker": "B605Knight2",
+    "scene": "line",
+    "en": "And you never wondered why?",
+    "ko": "그런데 왜 그랬는지 궁금하지 않으셨어요?"
+  },
+  {
+    "key": "K17946",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "I am looking for Lady Elizabeth Hamleigh.",
+    "ko": "엘리자베스 햄리 부인을 찾고 있어."
+  },
+  {
+    "key": "K17947",
+    "speaker": "B605Knight2",
+    "scene": "line",
+    "en": "She's caring for Lady Regan inside the keep.",
+    "ko": "성채 안에서 리건 부인을 돌보고 계세요."
+  },
+  {
+    "key": "K17948",
+    "speaker": "B605Knight1",
+    "scene": "line",
+    "en": "But only Lord William and Walter are allowed to go there.",
+    "ko": "하지만 거긴 윌리엄 나리와 월터만 들어갈 수 있어요."
+  },
+  {
+    "key": "K17949",
+    "speaker": "B605Knight2",
+    "scene": "line",
+    "en": "And they'll kill you if they find you there.",
+    "ko": "거기서 들키면 아가씨를 죽일 거예요."
+  },
+  {
+    "key": "K17950",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "So you won't help me.",
+    "ko": "그러니까 날 돕지 않겠다는 거군."
+  },
+  {
+    "key": "K17951",
+    "speaker": "B605Knight2",
+    "scene": "line",
+    "en": "We already helped you more than enough by not ratting you out.",
+    "ko": "고자질 안 한 것만으로도 충분히 도와드린 거예요."
+  },
+  {
+    "key": "K17952",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "I'm here to talk to Lady Regan Hamleigh.",
+    "ko": "리건 햄리 부인과 이야기하러 왔어."
+  },
+  {
+    "key": "K17953",
+    "speaker": "B605Knight2",
+    "scene": "line",
+    "en": "She's in the keep.",
+    "ko": "성채 안에 계세요."
+  },
+  {
+    "key": "K17954",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "Don't tell anyone that you saw me.",
+    "ko": "날 봤다고 아무한테도 말하지 마."
+  },
+  {
+    "key": "K17955",
+    "speaker": "B605Knight2",
+    "scene": "line",
+    "en": "We won't, if you promise to leave now.",
+    "ko": "지금 바로 떠나겠다고 약속하시면요."
+  },
+  {
+    "key": "K17956",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "We don't have much time.",
+    "ko": "시간이 별로 없어요."
+  },
+  {
+    "key": "K17957",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "Hugh will look for me any moment now.",
+    "ko": "휴가 곧 저를 찾으러 올 거예요."
+  },
+  {
+    "key": "K17958",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "Why did you come?",
+    "ko": "왜 오셨어요?"
+  },
+  {
+    "key": "K17959",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "There is an army of outlaws hiding in the woods waiting for my signal.",
+    "ko": "숲에 무법자 군대가 숨어서 내 신호를 기다리고 있어."
+  },
+  {
+    "key": "K17960",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "You need to be out of the way when they come.",
+    "ko": "그들이 들이닥칠 때 너는 피해 있어야 해."
+  },
+  {
+    "key": "K17961",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "But I mustn't leave.",
+    "ko": "하지만 전 떠나면 안 돼요."
+  },
+  {
+    "key": "K17962",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "They are very angry at your husband's family and I want you to be safe.",
+    "ko": "다들 네 남편 집안에 몹시 화가 나 있어. 난 네가 무사하길 바라."
+  },
+  {
+    "key": "K17963",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "Will people die?",
+    "ko": "사람들이 죽게 되나요?"
+  },
+  {
+    "key": "K17964",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "King Stephen has declared a truce with Empress Maude.",
+    "ko": "스티븐 왕이 모드 황후와 휴전을 선언했어."
+  },
+  {
+    "key": "K17965",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "William's tyranny is over. This land might finally see peace again.",
+    "ko": "윌리엄의 폭정은 끝났어. 이 땅에도 드디어 평화가 올지 몰라."
+  },
+  {
+    "key": "K17966",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "There's also another reason why I came:",
+    "ko": "내가 온 이유가 하나 더 있어."
+  },
+  {
+    "key": "K17967",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "To talk to Regan Hamleigh, and to get you far away from here until things are settled.",
+    "ko": "리건 햄리와 이야기하고, 일이 정리될 때까지 너를 여기서 멀리 빼내려고."
+  },
+  {
+    "key": "K17968",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "What will become of me then?",
+    "ko": "그럼 저는 어떻게 되는 거예요?"
+  },
+  {
+    "key": "K17969",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "That's why I am here: to talk to his mother.",
+    "ko": "그래서 온 거야. 그의 어머니와 이야기하려고."
+  },
+  {
+    "key": "K17970",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "But if we can't agree upon terms, I am afraid we will have to take Earlscastle by force.",
+    "ko": "하지만 합의가 안 되면, 얼스캐슬을 힘으로 빼앗을 수밖에 없어."
+  },
+  {
+    "key": "K17971",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "And what will become of me?",
+    "ko": "그럼 저는 어떻게 되는데요?"
+  },
+  {
+    "key": "K17972",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "If they see me with you, they will kill me.",
+    "ko": "언니랑 같이 있는 걸 들키면 전 죽어요."
+  },
+  {
+    "key": "K17973",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "Please, you need to leave! Now!",
+    "ko": "제발, 떠나셔야 해요! 지금요!"
+  },
+  {
+    "key": "K17974",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "We don't have much time!",
+    "ko": "시간이 별로 없어요!"
+  },
+  {
+    "key": "K17975",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "Please, just tell me what this is about!",
+    "ko": "제발, 무슨 일인지만 말해 주세요!"
+  },
+  {
+    "key": "K17976",
+    "speaker": "Hugh",
+    "scene": "line",
+    "en": "Hurry up in there!",
+    "ko": "안에서 빨리 좀 해!"
+  },
+  {
+    "key": "K17977",
+    "speaker": "Hugh",
+    "scene": "line",
+    "en": "Or do you want me to come in and pull you out?",
+    "ko": "아니면 내가 들어가서 끌어내 줄까?"
+  },
+  {
+    "key": "K17978",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "I have to go. I'm sorry!",
+    "ko": "가 봐야 해요. 미안해요!"
+  },
+  {
+    "key": "K17979",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "Farewell.",
+    "ko": "안녕히 가세요."
+  },
+  {
+    "key": "K17980",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "My brother will become the next earl, but I would run things alongside him.",
+    "ko": "다음 백작은 내 동생이 되겠지만, 나도 함께 다스릴 거야."
+  },
+  {
+    "key": "K17981",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "At the same time I don't want to give up my wool trade, so you could help me there.",
+    "ko": "그러면서 양모 장사도 그만두고 싶지 않으니, 네가 거기서 도와줄 수 있어."
+  },
+  {
+    "key": "K17982",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "I want to help you. I really do, but I don't know how.",
+    "ko": "돕고 싶어요. 정말이에요. 그런데 어떻게 해야 할지 모르겠어요."
+  },
+  {
+    "key": "K17983",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "I feel so useless.",
+    "ko": "제가 너무 쓸모없는 것 같아요."
+  },
+  {
+    "key": "K17984",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "That is up to you.",
+    "ko": "그건 너 하기에 달렸어."
+  },
+  {
+    "key": "K17985",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "I fought to become a wool merchant. You could, too.",
+    "ko": "나도 싸워서 양모 상인이 됐어. 너도 할 수 있어."
+  },
+  {
+    "key": "K17986",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "I don't think I can be like you.",
+    "ko": "저는 언니처럼 못 될 것 같아요."
+  },
+  {
+    "key": "K17987",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "What is holding you back?",
+    "ko": "뭐가 널 붙잡고 있는데?"
+  },
+  {
+    "key": "K17988",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "Maybe you should talk to Walter. Maybe he can help you.",
+    "ko": "월터와 이야기해 보세요. 그 사람이 도와줄지도 몰라요."
+  },
+  {
+    "key": "K17989",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "Walter?! William's dog?",
+    "ko": "월터?! 윌리엄의 개 말이야?"
+  },
+  {
+    "key": "K17990",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "Don't call him that. He's not as bad as people say he is.",
+    "ko": "그렇게 부르지 마세요. 사람들 말처럼 나쁜 사람은 아니에요."
+  },
+  {
+    "key": "K17991",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "Can you take me to Lady Hamleigh?",
+    "ko": "햄리 부인에게 데려다줄 수 있겠어?"
+  },
+  {
+    "key": "K17992",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "I wouldn't know how.",
+    "ko": "어떻게 해야 할지 모르겠어요."
+  },
+  {
+    "key": "K17993",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "Hugh Axe is watching me. He would never let you through.",
+    "ko": "휴 액스가 저를 지켜보고 있어요. 언니를 절대 들여보내지 않을 거예요."
+  },
+  {
+    "key": "K17994",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "Only Walter and I are allowed inside the keep.",
+    "ko": "성채 안에는 월터와 저만 들어갈 수 있어요."
+  },
+  {
+    "key": "K17995",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "Why—why don't you ask him? Walter.",
+    "ko": "그—그 사람한테 부탁해 보면 어때요? 월터요."
+  },
+  {
+    "key": "K17996",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "Run to Kingsbridge. They'll help you.",
+    "ko": "킹스브리지로 도망쳐. 거기서 도와줄 거야."
+  },
+  {
+    "key": "K17997",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "I—I can't! William's men would see me, if I tried to leave! I tried already!",
+    "ko": "저—저는 못 해요! 떠나려고 하면 윌리엄 부하들 눈에 띌 거예요! 벌써 해 봤어요!"
+  },
+  {
+    "key": "K17998",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "Please, let me stay and help you!",
+    "ko": "제발, 남아서 언니를 돕게 해 주세요!"
+  },
+  {
+    "key": "K17999",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "I will talk to Walter then.",
+    "ko": "그럼 월터와 이야기해 볼게."
+  },
+  {
+    "key": "K18000",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "If you disguise yourself they might not recognise you.",
+    "ko": "변장하면 못 알아볼지도 몰라."
+  },
+  {
+    "key": "K18001",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "Disguise myself?",
+    "ko": "변장이요?"
+  },
+  {
+    "key": "K18002",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "Take one of these sacks here and sneak through.",
+    "ko": "여기 자루 하나를 들고 몰래 빠져나가."
+  },
+  {
+    "key": "K18003",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "I can try.",
+    "ko": "해 볼게요."
+  },
+  {
+    "key": "K18004",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "Just stay calm and determined. I promise, you will get through.",
+    "ko": "침착하게, 마음 단단히 먹어. 약속할게, 무사히 나갈 수 있어."
+  },
+  {
+    "key": "K18005",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "Thank the Lord she made it through.",
+    "ko": "주님, 감사합니다. 무사히 빠져나갔어."
+  },
+  {
+    "key": "K18006",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "Now, I have to find Regan Hamleigh.",
+    "ko": "이제 리건 햄리를 찾아야 해."
+  },
+  {
+    "key": "K18007",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "Yes, people will die.",
+    "ko": "그래, 사람들이 죽을 거야."
+  },
+  {
+    "key": "K18008",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "That's why you have to come with me.",
+    "ko": "그러니까 나랑 같이 가야 해."
+  },
+  {
+    "key": "K18009",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "I—I can't.",
+    "ko": "저—저는 못 가요."
+  },
+  {
+    "key": "K18010",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "Not without Lady Regan!",
+    "ko": "리건 마님 없이는요!"
+  },
+  {
+    "key": "K18011",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "Not if I can prevent it.",
+    "ko": "내가 막을 수 있다면 그런 일은 없을 거야."
+  },
+  {
+    "key": "K18012",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "You need to save Lady Regan first!",
+    "ko": "리건 마님부터 구해 주세요!"
+  },
+  {
+    "key": "K18013",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "Why do you care about Regan Hamleigh?",
+    "ko": "리건 햄리를 왜 그렇게 챙기는 거야?"
+  },
+  {
+    "key": "K18014",
+    "speaker": "Hugh",
+    "scene": "line",
+    "en": "Oi, you still in there?",
+    "ko": "어이, 아직 안에 있어?"
+  },
+  {
+    "key": "K18015",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "She and Walter have been the only kind souls here.",
+    "ko": "여기서 저한테 친절했던 건 마님과 월터뿐이었어요."
+  },
+  {
+    "key": "K18016",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "William won't allow me to talk to him anymore.",
+    "ko": "윌리엄은 이제 제가 월터와 말도 못 하게 해요."
+  },
+  {
+    "key": "K18017",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "Now Lady Regan is all I have left.",
+    "ko": "이제 제게 남은 건 리건 마님뿐이에요."
+  },
+  {
+    "key": "K18018",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "Please, you have to promise that she'll be safe!",
+    "ko": "제발, 마님이 무사할 거라고 약속해 주세요!"
+  },
+  {
+    "key": "K18019",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "I can try, but I can't promise.",
+    "ko": "노력은 해 볼게. 하지만 약속은 못 해."
+  },
+  {
+    "key": "K18020",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "I won't leave until I know she's safe. I am sorry.",
+    "ko": "마님이 무사하다는 걸 알기 전엔 안 떠날 거예요. 미안해요."
+  },
+  {
+    "key": "K18021",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "I will, if you agree to leave right now!",
+    "ko": "약속할게. 네가 지금 당장 떠난다면!"
+  },
+  {
+    "key": "K18022",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "Is that a promise?",
+    "ko": "약속하시는 거죠?"
+  },
+  {
+    "key": "K18023",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "All right. I—",
+    "ko": "알았어요. 저—"
+  },
+  {
+    "key": "K18024",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "I will try to sneak off then.",
+    "ko": "그럼 몰래 빠져나가 볼게요."
+  },
+  {
+    "key": "K18025",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "Maybe Walter can take you to Lady Regan!",
+    "ko": "월터가 리건 마님께 데려다줄지도 몰라요!"
+  },
+  {
+    "key": "K18026",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "Please, please be careful!",
+    "ko": "제발, 제발 조심하세요!"
+  },
+  {
+    "key": "K18027",
+    "speaker": "Hugh",
+    "scene": "line",
+    "en": "Oi, Walter, what's with the girl?",
+    "ko": "어이, 월터, 그 계집은 뭐야?"
+  },
+  {
+    "key": "K18028",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "Don't turn around or you'll die.",
+    "ko": "돌아보지 마. 돌아보면 죽어."
+  },
+  {
+    "key": "K18029",
+    "speaker": "Walter",
+    "scene": "line",
+    "en": "Are you going to stab me?",
+    "ko": "날 찌를 셈인가?"
+  },
+  {
+    "key": "K18030",
+    "speaker": "Walter",
+    "scene": "line",
+    "en": "My men would rip you apart before my body hits the ground.",
+    "ko": "내 몸이 땅에 닿기도 전에 내 부하들이 널 갈기갈기 찢어 놓을 거다."
+  },
+  {
+    "key": "K18031",
+    "speaker": "Hugh",
+    "scene": "line",
+    "en": "What's with the woman? Want me to throw her out?",
+    "ko": "그 여자는 뭐야? 내쫓을까?"
+  },
+  {
+    "key": "K18032",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "Elizabeth claims you aren't such a bad person after all.",
+    "ko": "엘리자베스 말로는 당신이 그렇게 나쁜 사람은 아니라던데."
+  },
+  {
+    "key": "K18033",
+    "speaker": "Walter",
+    "scene": "line",
+    "en": "Am I not?",
+    "ko": "아닌가?"
+  },
+  {
+    "key": "K18034",
+    "speaker": "Walter",
+    "scene": "line",
+    "en": "Have you forgotten that I killed your family's steward?",
+    "ko": "내가 너희 집안 집사를 죽였다는 걸 잊었나?"
+  },
+  {
+    "key": "K18035",
+    "speaker": "Hugh",
+    "scene": "line",
+    "en": "Got problems over there, Walter?",
+    "ko": "거기 무슨 문제 있어, 월터?"
+  },
+  {
+    "key": "K18036",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "I need to talk to the Lady Hamleigh.",
+    "ko": "햄리 부인과 이야기해야 해."
+  },
+  {
+    "key": "K18037",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "I want you to take me to her.",
+    "ko": "그분에게 데려다줘."
+  },
+  {
+    "key": "K18038",
+    "speaker": "Walter",
+    "scene": "line",
+    "en": "You've got guts, I'll give you that.",
+    "ko": "배짱 하나는 인정하지."
+  },
+  {
+    "key": "K18039",
+    "speaker": "Walter",
+    "scene": "line",
+    "en": "But why should I listen to you?",
+    "ko": "그런데 내가 왜 네 말을 들어야 하지?"
+  },
+  {
+    "key": "K18040",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "If you don't do what I tell you, you WILL die.",
+    "ko": "내 말대로 하지 않으면, 당신은 정말로 죽어."
+  },
+  {
+    "key": "K18041",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "I would be a better ruler than my father.",
+    "ko": "나는 우리 아버지보다 나은 통치자가 될 거야."
+  },
+  {
+    "key": "K18042",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "I know my father wasn't always a good and just person. He killed, just as William does.",
+    "ko": "아버지가 늘 선하고 공정한 분이 아니었다는 건 알아. 윌리엄처럼 사람을 죽였지."
+  },
+  {
+    "key": "K18043",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "But I would fight to be better. I would listen to the needs of this land's people.",
+    "ko": "하지만 난 더 나아지려고 싸울 거야. 이 땅 사람들이 무엇을 바라는지 귀 기울일 거야."
+  },
+  {
+    "key": "K18044",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "Tell your guard to stand down.",
+    "ko": "경비병에게 물러서라고 해."
+  },
+  {
+    "key": "K18045",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "Have a heart.",
+    "ko": "인정을 좀 베풀어."
+  },
+  {
+    "key": "K18046",
+    "speaker": "Walter",
+    "scene": "line",
+    "en": "Hugh?",
+    "ko": "휴?"
+  },
+  {
+    "key": "K18047",
+    "speaker": "Walter",
+    "scene": "line",
+    "en": "It's the Lady Aliena.",
+    "ko": "알리에나 아가씨다."
+  },
+  {
+    "key": "K18048",
+    "speaker": "Walter",
+    "scene": "line",
+    "en": "Grab her, before she causes any trouble.",
+    "ko": "말썽 피우기 전에 붙잡아."
+  },
+  {
+    "key": "K18049",
+    "speaker": "Walter",
+    "scene": "line",
+    "en": "So you are threatening me.",
+    "ko": "그러니까 날 협박하겠다?"
+  },
+  {
+    "key": "K18050",
+    "speaker": "Walter",
+    "scene": "line",
+    "en": "So you think I am a nice bloke.",
+    "ko": "그러니까 내가 좋은 놈이라고 생각한다?"
+  },
+  {
+    "key": "K18051",
+    "speaker": "Walter",
+    "scene": "line",
+    "en": "So you want me to help.",
+    "ko": "그러니까 내 도움이 필요하다?"
+  },
+  {
+    "key": "K18052",
+    "speaker": "Walter",
+    "scene": "line",
+    "en": "Yet all you can come up with is a threat.",
+    "ko": "그런데 고작 생각해 낸 게 협박이군."
+  },
+  {
+    "key": "K18053",
+    "speaker": "Walter",
+    "scene": "line",
+    "en": "Yet all you can come up with is an empty threat.",
+    "ko": "그런데 고작 생각해 낸 게 빈 협박이군."
+  },
+  {
+    "key": "K18054",
+    "speaker": "Walter",
+    "scene": "line",
+    "en": "Because deep down you believe I am a nice bloke.",
+    "ko": "속으로는 내가 좋은 놈이라고 믿으니까."
+  },
+  {
+    "key": "K18055",
+    "speaker": "Walter",
+    "scene": "line",
+    "en": "And you think Lady Hamleigh really cares for someone like you.",
+    "ko": "게다가 햄리 부인이 너 같은 사람을 정말 신경 쓸 거라고 생각하고."
+  },
+  {
+    "key": "K18056",
+    "speaker": "Walter",
+    "scene": "line",
+    "en": "And you think this is enough to convince me that you would be a better ruler than anyone who came before you.",
+    "ko": "게다가 그 정도 말로 네가 이전의 누구보다 나은 통치자가 될 거라고 날 설득할 수 있다고 생각하고."
+  },
+  {
+    "key": "K18057",
+    "speaker": "Walter",
+    "scene": "line",
+    "en": "And you give me orders on how to handle my men.",
+    "ko": "게다가 내 부하들을 어떻게 다룰지 나한테 명령까지 하고."
+  },
+  {
+    "key": "K18058",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "If you help me, we might be able to prevent a bloodbath.",
+    "ko": "당신이 도와주면, 피바다를 막을 수 있을지도 몰라."
+  },
+  {
+    "key": "K18059",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "Let us end this in peace.",
+    "ko": "평화롭게 끝내자."
+  },
+  {
+    "key": "K18060",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "I promise once my family is back in charge, things will get better for everyone.",
+    "ko": "우리 집안이 다시 다스리게 되면, 모두의 형편이 나아질 거라고 약속해."
+  },
+  {
+    "key": "K18061",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "Or do you really not care for all the starving people?",
+    "ko": "아니면 굶주리는 사람들은 정말 아무래도 상관없어?"
+  },
+  {
+    "key": "K18062",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "If you help me, I will make sure that Lady Elizabeth is safe.",
+    "ko": "당신이 도와주면, 엘리자베스 부인은 내가 꼭 지켜 줄게."
+  },
+  {
+    "key": "K18063",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "You do care for her, don't you?",
+    "ko": "당신도 그 아이를 아끼잖아, 그렇지?"
+  },
+  {
+    "key": "K18064",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "If you let me go, I promise I will end William Hamleigh's reign.",
+    "ko": "날 보내 주면, 윌리엄 햄리의 통치를 끝내겠다고 약속하지."
+  },
+  {
+    "key": "K18065",
+    "speaker": "Walter",
+    "scene": "line",
+    "en": "But it's not up to me to judge these things.",
+    "ko": "하지만 그런 걸 판단하는 건 내 몫이 아니야."
+  },
+  {
+    "key": "K18066",
+    "speaker": "Walter",
+    "scene": "line",
+    "en": "I'll take you to Lady Hamleigh. She'll decide.",
+    "ko": "햄리 부인께 데려다주지. 판단은 그분이 하실 거다."
+  },
+  {
+    "key": "K18067",
+    "speaker": "Walter",
+    "scene": "line",
+    "en": "Not after what you said before.",
+    "ko": "아까 그런 말을 해 놓고는 안 되지."
+  },
+  {
+    "key": "K18068",
+    "speaker": "Walter",
+    "scene": "line",
+    "en": "She's yours, Hugh.",
+    "ko": "이 여자는 네 몫이다, 휴."
+  },
+  {
+    "key": "K18069",
+    "speaker": "Regan Lame",
+    "scene": "line",
+    "en": "Elizabeth...",
+    "ko": "엘리자베스..."
+  },
+  {
+    "key": "K18070",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "Yes, my lady.",
+    "ko": "네, 마님."
+  },
+  {
+    "key": "K18071",
+    "speaker": "Regan Lame",
+    "scene": "line",
+    "en": "Could you get me some water, dear?",
+    "ko": "물 좀 가져다주겠니, 얘야?"
+  },
+  {
+    "key": "K18072",
+    "speaker": "Elizabeth",
+    "scene": "line",
+    "en": "But first I need you to wake up, my lady. There is someone who wants to see you.",
+    "ko": "그 전에 일어나 보셔야 해요, 마님. 마님을 뵙고 싶어 하는 분이 있어요."
+  },
+  {
+    "key": "K18073",
+    "speaker": "Walter",
+    "scene": "line",
+    "en": "But there's someone else to see you.",
+    "ko": "그런데 마님을 뵈러 온 사람이 또 있습니다."
+  },
+  {
+    "key": "K18074",
+    "speaker": "Walter",
+    "scene": "line",
+    "en": "The Lady Aliena of Shiring.",
+    "ko": "샤이어링의 알리에나 아가씨입니다."
+  },
+  {
+    "key": "K18075",
+    "speaker": "Regan Lame",
+    "scene": "line",
+    "en": "The ”Lady” Aliena...",
+    "ko": "“아가씨” 알리에나라..."
+  },
+  {
+    "key": "K18076",
+    "speaker": "Regan Lame",
+    "scene": "line",
+    "en": "When did that bitch become nobility again?",
+    "ko": "그 년이 언제부터 다시 귀족이 됐지?"
+  },
+  {
+    "key": "K18077",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "You would do well to call me by my proper title.",
+    "ko": "제대로 된 칭호로 부르는 게 좋을 거요."
+  },
+  {
+    "key": "K18078",
+    "speaker": "Regan Lame",
+    "scene": "line",
+    "en": "Why should I?",
+    "ko": "내가 왜?"
+  },
+  {
+    "key": "K18079",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "I am sorry for intruding.",
+    "ko": "불쑥 찾아와서 미안하오."
+  },
+  {
+    "key": "K18080",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "But this is very important.",
+    "ko": "하지만 아주 중요한 일이오."
+  },
+  {
+    "key": "K18081",
+    "speaker": "Regan Lame",
+    "scene": "line",
+    "en": "Important! As if anything you have to say could be of any importance to me.",
+    "ko": "중요하다고! 네가 하는 말이 나한테 중요할 게 뭐가 있다고."
+  },
+  {
+    "key": "K18082",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "I did not know you were so ill.",
+    "ko": "이렇게 편찮으신 줄은 몰랐소."
+  },
+  {
+    "key": "K18083",
+    "speaker": "Regan Lame",
+    "scene": "line",
+    "en": "Oh, don't you dare!",
+    "ko": "흥, 감히!"
+  },
+  {
+    "key": "K18084",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "I am certain you have heard about the treaty the king made with Duke Henry at Wallingford Castle.",
+    "ko": "왕께서 월링퍼드 성에서 헨리 공작과 맺은 조약 소식은 분명 들으셨을 거요."
+  },
+  {
+    "key": "K18085",
+    "speaker": "Regan Lame",
+    "scene": "line",
+    "en": "I have. I have also heard that it's a muddled mess.",
+    "ko": "들었지. 엉망진창이라는 것도 들었고."
+  },
+  {
+    "key": "K18086",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "It is a complicated deal, indeed, but one that will end the war.",
+    "ko": "복잡한 합의인 건 맞소. 하지만 전쟁을 끝낼 합의요."
+  },
+  {
+    "key": "K18087",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "And one that makes my family the rightful owners of this earldom once more.",
+    "ko": "그리고 우리 집안을 다시 이 백작령의 정당한 주인으로 되돌리는 합의이기도 하오."
+  },
+  {
+    "key": "K18088",
+    "speaker": "Regan Lame",
+    "scene": "line",
+    "en": "Only by word.",
+    "ko": "말로만 그렇지."
+  },
+  {
+    "key": "K18089",
+    "speaker": "Regan Lame",
+    "scene": "line",
+    "en": "There is no one who would come to enforce this—not even the king.",
+    "ko": "그걸 집행하러 올 사람은 아무도 없어—왕조차도."
+  },
+  {
+    "key": "K18090",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "Walter, why is she here?",
+    "ko": "월터, 이 여자가 왜 여기 있지?"
+  },
+  {
+    "key": "K18091",
+    "speaker": "Walter",
+    "scene": "line",
+    "en": "Go on and speak up, woman!",
+    "ko": "어서 말해 봐, 여자!"
+  },
+  {
+    "key": "K18092",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "You need to understand that there is great anger among the peasants of Shiring.",
+    "ko": "샤이어링 농민들의 분노가 엄청나다는 걸 아셔야 하오."
+  },
+  {
+    "key": "K18093",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "Anger against your son, against you, even against that poor woman Elizabeth.",
+    "ko": "당신 아들에게, 당신에게, 심지어 그 가엾은 엘리자베스에게까지."
+  },
+  {
+    "key": "K18094",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "If your son does not step down the people will take their land back by force.",
+    "ko": "아드님이 물러나지 않으면 사람들이 힘으로 땅을 되찾을 거요."
+  },
+  {
+    "key": "K18095",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "Don't you see what your son is doing to the land?",
+    "ko": "아드님이 이 땅에 무슨 짓을 하고 있는지 모르시겠소?"
+  },
+  {
+    "key": "K18096",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "Soon there won't be an earldom left to rule for anyone.",
+    "ko": "머잖아 누가 다스리든 백작령이랄 것도 남지 않을 거요."
+  },
+  {
+    "key": "K18097",
+    "speaker": "Regan Lame",
+    "scene": "line",
+    "en": "That's a lie!",
+    "ko": "거짓말이야!"
+  },
+  {
+    "key": "K18098",
+    "speaker": "Regan Lame",
+    "scene": "line",
+    "en": "My William is a better earl than your father ever was.",
+    "ko": "우리 윌리엄은 네 아비보다 훨씬 나은 백작이야."
+  },
+  {
+    "key": "K18099",
+    "speaker": "Regan Lame",
+    "scene": "line",
+    "en": "To think that I once wanted to marry my good William into a family like yours—",
+    "ko": "한때 우리 착한 윌리엄을 너희 같은 집안과 혼인시키려 했다니—"
+  },
+  {
+    "key": "K18100",
+    "speaker": "Regan Lame",
+    "scene": "line",
+    "en": "Not a day goes by when I am not glad that God saved us from that horrible fate.",
+    "ko": "하느님께서 그 끔찍한 운명에서 우릴 구해 주신 걸 하루도 감사하지 않은 날이 없어."
+  },
+  {
+    "key": "K18101",
+    "speaker": "Regan Lame",
+    "scene": "line",
+    "en": "And that he sent that monk to Bishop Waleran to unveil your father's evil plan.",
+    "ko": "그리고 그 수도사를 월러런 주교에게 보내 네 아비의 사악한 음모를 밝혀 주신 것도."
+  },
+  {
+    "key": "K18102",
+    "speaker": "Aliena",
+    "scene": "line",
+    "en": "What monk?",
+    "ko": "어떤 수도사요?"
+  },
+  {
+    "key": "K18103",
+    "speaker": "Regan Lame",
+    "scene": "line",
+    "en": "That prior of Kingsbridge—Philip of Gwynedd.",
+    "ko": "그 킹스브리지 수도원장—귀네드의 필립 말이야."
+  },
+  {
+    "key": "K18104",
+    "speaker": "Regan Lame",
+    "scene": "line",
+    "en": "Where is my Elizabeth? Why is she not here?",
+    "ko": "우리 엘리자베스는 어디 있지? 왜 여기 없는 거야?"
+  },
+  {
+    "key": "K18105",
+    "speaker": "Regan Lame",
+    "scene": "line",
+    "en": "Please, my lady, you need to hear her out.",
+    "ko": "제발요, 마님, 이분 말씀을 들어 보셔야 해요."
+  },
+  {
+    "key": "K18106",
+    "speaker": "Regan Lame",
+    "scene": "line",
+    "en": "Oh, my dear Elizabeth. ",
+    "ko": "아, 우리 엘리자베스."
+  },
+  {
+    "key": "K18107",
+    "speaker": "Regan Lame",
+    "scene": "line",
+    "en": "Don't you see what she is trying to do to us?",
+    "ko": "저 계집이 우리한테 무슨 짓을 하려는지 모르겠니?"
+  },
+  {
+    "key": "K18108",
+    "speaker": "Regan Lame",
+    "scene": "line",
+    "en": "Don't just stand there and say nothing.",
+    "ko": "거기 멍하니 서서 아무 말도 안 하지 말고."
+  }
+]

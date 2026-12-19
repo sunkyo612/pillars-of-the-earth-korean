@@ -1,0 +1,1920 @@
+[
+  {
+    "key": "K17459",
+    "speaker": "Timothy",
+    "scene": "B606_D01_Trial1",
+    "en": "The trial begins!",
+    "ko": "재판을 시작합니다!"
+  },
+  {
+    "key": "K17460",
+    "speaker": "Timothy",
+    "scene": "B606_D01_Trial1",
+    "en": "The judges.",
+    "ko": "재판관들입니다."
+  },
+  {
+    "key": "K17461",
+    "speaker": "Timothy",
+    "scene": "B606_D01_Trial1",
+    "en": "Brother of Stephen, King of the English...",
+    "ko": "잉글랜드의 왕 스티븐의 동생..."
+  },
+  {
+    "key": "K17462",
+    "speaker": "Timothy",
+    "scene": "B606_D01_Trial1",
+    "en": "The Right Reverend Bishop Henry of Winchester.",
+    "ko": "윈체스터의 헨리 주교님."
+  },
+  {
+    "key": "K17463",
+    "speaker": "Timothy",
+    "scene": "B606_D01_Trial1",
+    "en": "Her Highness, the Countess Lady Aliena of Shiring.",
+    "ko": "샤이어링의 백작 부인, 알리에나 님."
+  },
+  {
+    "key": "K17464",
+    "speaker": "Timothy",
+    "scene": "B606_D01_Trial1",
+    "en": "Presiding over the trial...",
+    "ko": "재판을 주재하실 분은..."
+  },
+  {
+    "key": "K17465",
+    "speaker": "Timothy",
+    "scene": "B606_D01_Trial1",
+    "en": "The right reverend bishop of Shiring and Kingsbridge...",
+    "ko": "샤이어링과 킹스브리지의 주교..."
+  },
+  {
+    "key": "K17466",
+    "speaker": "Timothy",
+    "scene": "B606_D01_Trial1",
+    "en": "Waleran Bigod.",
+    "ko": "월러런 비고드 님."
+  },
+  {
+    "key": "K17467",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Please!",
+    "ko": "조용히들 하시오!"
+  },
+  {
+    "key": "K17468",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "The church is not without fault.",
+    "ko": "교회라고 허물이 없는 것은 아니오."
+  },
+  {
+    "key": "K17469",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "We have gathered here today, before the eyes of God...",
+    "ko": "오늘 우리는 하느님께서 지켜보시는 가운데 이 자리에 모였소..."
+  },
+  {
+    "key": "K17470",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "To accuse one of our own.",
+    "ko": "우리 가운데 한 사람을 고발하기 위해서."
+  },
+  {
+    "key": "K17471",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "He wrote in his book that the church and the papacy are not necessary as intercessors between God and man.",
+    "ko": "그는 자기 책에 교회와 교황은 하느님과 인간 사이를 잇는 중재자로서 필요하지 않다고 썼소."
+  },
+  {
+    "key": "K17472",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "That God is in man! That all men are equal. And that each sinner is as close to our Lord as the pope himself!",
+    "ko": "하느님께서 인간 안에 계신다고! 모든 인간은 평등하다고! 죄인 하나하나가 교황만큼이나 주님께 가깝다고!"
+  },
+  {
+    "key": "K17473",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Now we ask God for His judgement.",
+    "ko": "이제 우리는 하느님께 심판을 구하겠소."
+  },
+  {
+    "key": "K17474",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "For His is the kingdom, the power and the glory.",
+    "ko": "나라와 권능과 영광은 하느님의 것이니."
+  },
+  {
+    "key": "K17475",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Not ours.",
+    "ko": "우리 것이 아니오."
+  },
+  {
+    "key": "K17476",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "And not yours.",
+    "ko": "당신 것도 아니고."
+  },
+  {
+    "key": "K17477",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "You stand accused of heresy!",
+    "ko": "당신은 이단 혐의로 고발되었소!"
+  },
+  {
+    "key": "K17478",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "How do you plead?",
+    "ko": "죄를 인정하시오?"
+  },
+  {
+    "key": "K17479",
+    "speaker": "Philip",
+    "scene": "B606_D01_Trial1",
+    "en": "I am guilty.",
+    "ko": "저는 유죄입니다."
+  },
+  {
+    "key": "K17480",
+    "speaker": "B606citizen2",
+    "scene": "B606_D01_Trial1",
+    "en": "Hang him!",
+    "ko": "목을 매달아라!"
+  },
+  {
+    "key": "K17481",
+    "speaker": "B606citizen1",
+    "scene": "B606_D01_Trial1",
+    "en": "Heretic!",
+    "ko": "이단자!"
+  },
+  {
+    "key": "K17482",
+    "speaker": "B606citizen3",
+    "scene": "B606_D01_Trial1",
+    "en": "He admitted his guilt.",
+    "ko": "자기 입으로 죄를 인정했어."
+  },
+  {
+    "key": "K17483",
+    "speaker": "B606citizen4",
+    "scene": "B606_D01_Trial1",
+    "en": "He must be punished!",
+    "ko": "벌을 받아야 해!"
+  },
+  {
+    "key": "K17484",
+    "speaker": "Henry",
+    "scene": "B606_D01_Trial1",
+    "en": "I am deeply saddened.",
+    "ko": "참으로 마음이 아프오."
+  },
+  {
+    "key": "K17485",
+    "speaker": "Henry",
+    "scene": "B606_D01_Trial1",
+    "en": "It may come as a surprise to you but we had hoped to make you bishop of Kingsbridge.",
+    "ko": "놀랄지도 모르겠지만, 우리는 당신을 킹스브리지 주교로 삼으려 했소."
+  },
+  {
+    "key": "K17486",
+    "speaker": "Henry",
+    "scene": "B606_D01_Trial1",
+    "en": "Why has it come to this, Philip?",
+    "ko": "어쩌다 일이 이렇게 되었소, 필립?"
+  },
+  {
+    "key": "K17487",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "In part, I am to blame. I supported Philip in his early years.",
+    "ko": "내게도 책임이 있소. 필립이 젊었을 때 내가 그를 밀어주었으니."
+  },
+  {
+    "key": "K17488",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "I demand that Philip be removed from his position of prior immediately.",
+    "ko": "필립을 당장 수도원장 자리에서 물러나게 할 것을 요구하오."
+  },
+  {
+    "key": "K17489",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "And that he remain in captivity until such time that Shiring and all of England have healed from the poisonous words he has dispersed.",
+    "ko": "그리고 그가 퍼뜨린 독설에서 샤이어링과 온 잉글랜드가 회복될 때까지 그를 가두어 둘 것을 요구하오."
+  },
+  {
+    "key": "K17490",
+    "speaker": "Philip",
+    "scene": "B606_D01_Trial1",
+    "en": "I am not guilty.",
+    "ko": "저는 무죄입니다."
+  },
+  {
+    "key": "K17491",
+    "speaker": "B606citizen2",
+    "scene": "B606_D01_Trial1",
+    "en": "Innocent.",
+    "ko": "무죄래."
+  },
+  {
+    "key": "K17492",
+    "speaker": "B606citizen1",
+    "scene": "B606_D01_Trial1",
+    "en": "He claims he's innocent!",
+    "ko": "자기가 무죄라는군!"
+  },
+  {
+    "key": "K17493",
+    "speaker": "B606citizen3",
+    "scene": "B606_D01_Trial1",
+    "en": "Don't believe him!",
+    "ko": "믿지 마!"
+  },
+  {
+    "key": "K17494",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "(slow and dry laughter)",
+    "ko": "(느리고 메마른 웃음)"
+  },
+  {
+    "key": "K17495",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Your teachings speak another language.",
+    "ko": "당신의 가르침은 다른 말을 하고 있소."
+  },
+  {
+    "key": "K17496",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Guilty, I say!",
+    "ko": "유죄요!"
+  },
+  {
+    "key": "K17497",
+    "speaker": "Choice",
+    "scene": "B606_D01_Trial1",
+    "en": "Answer.",
+    "ko": "대답하십시오."
+  },
+  {
+    "key": "K17498",
+    "speaker": "Choice",
+    "scene": "B606_D01_Trial1",
+    "en": "Prior! Respond to Bishop Waleran.",
+    "ko": "수도원장! 월러런 주교님께 답하십시오."
+  },
+  {
+    "key": "K17499",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "No answer?",
+    "ko": "대답이 없소?"
+  },
+  {
+    "key": "K17500",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Your book and its teachings are answer enough.",
+    "ko": "당신의 책과 그 가르침이 대답으로 충분하오."
+  },
+  {
+    "key": "K17501",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "You are guilty!",
+    "ko": "당신은 유죄요!"
+  },
+  {
+    "key": "K17502",
+    "speaker": "Aliena",
+    "scene": "B606_D01_Trial1",
+    "en": "In what way exactly are Philip's teachings heretical?",
+    "ko": "필립 수도원장님의 가르침이 정확히 어떤 점에서 이단이라는 겁니까?"
+  },
+  {
+    "key": "K17503",
+    "speaker": "Henry",
+    "scene": "B606_D01_Trial1",
+    "en": "Philip of Gwynedd has said that each of us is, in part, of a godly nature, for God has made us in His image.",
+    "ko": "귀네드의 필립은 하느님께서 우리를 당신 모습대로 지으셨으니 우리 모두 어느 정도 신성을 지녔다고 말했소."
+  },
+  {
+    "key": "K17504",
+    "speaker": "Henry",
+    "scene": "B606_D01_Trial1",
+    "en": "Therefore he claims that none of us—not he, not the bishops, not even the pope—is closer to God than any other man or woman.",
+    "ko": "그러니 그 누구도, 자기 자신도, 주교들도, 심지어 교황조차도 다른 어떤 남자나 여자보다 하느님께 더 가깝지 않다는 것이오."
+  },
+  {
+    "key": "K17505",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Heresy!",
+    "ko": "이단이오!"
+  },
+  {
+    "key": "K17506",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Christ made his apostle Peter his first pope.",
+    "ko": "그리스도께서는 사도 베드로를 첫 교황으로 세우셨소."
+  },
+  {
+    "key": "K17507",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "He and us, his church, hold the keys of the kingdom of heaven!",
+    "ko": "베드로와 그분의 교회인 우리가 하늘나라의 열쇠를 쥐고 있소!"
+  },
+  {
+    "key": "K17508",
+    "speaker": "Aliena",
+    "scene": "B606_D01_Trial1",
+    "en": "The Bible also tells us: let a man be known by his actions.",
+    "ko": "성경은 이렇게도 말합니다. 사람은 그 행실로 알 수 있다고."
+  },
+  {
+    "key": "K17509",
+    "speaker": "Aliena",
+    "scene": "B606_D01_Trial1",
+    "en": "Philip made Kingsbridge into a prosperous place for its people and for the church you claim he disrespects.",
+    "ko": "필립 수도원장님은 킹스브리지를 백성에게도, 주교님께서 그가 업신여긴다고 하시는 교회에도 풍요로운 곳으로 만들었습니다."
+  },
+  {
+    "key": "K17510",
+    "speaker": "Henry",
+    "scene": "B606_D01_Trial1",
+    "en": "That is true, Lady Aliena.",
+    "ko": "옳은 말이오, 알리에나 님."
+  },
+  {
+    "key": "K17511",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Let a man be known by his actions.",
+    "ko": "사람은 그 행실로 알 수 있다."
+  },
+  {
+    "key": "K17512",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Call in Remigius.",
+    "ko": "레미기우스를 들이시오."
+  },
+  {
+    "key": "K17513",
+    "speaker": "Timothy",
+    "scene": "B606_D01_Trial1",
+    "en": "The prior of Shiring.",
+    "ko": "샤이어링 수도원장."
+  },
+  {
+    "key": "K17514",
+    "speaker": "Timothy",
+    "scene": "B606_D01_Trial1",
+    "en": "Father Remigius.",
+    "ko": "레미기우스 신부님."
+  },
+  {
+    "key": "K17515",
+    "speaker": "Remigius",
+    "scene": "B606_D01_Trial1",
+    "en": "My bishop.",
+    "ko": "주교님."
+  },
+  {
+    "key": "K17516",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Tell the court, Remigius, what you have told me!",
+    "ko": "레미기우스, 내게 한 이야기를 법정에서 말하시오!"
+  },
+  {
+    "key": "K17517",
+    "speaker": "Remigius",
+    "scene": "B606_D01_Trial1",
+    "en": "For many years I served as sub-prior of Kingsbridge.",
+    "ko": "저는 여러 해 동안 킹스브리지의 부수도원장으로 일했습니다."
+  },
+  {
+    "key": "K17518",
+    "speaker": "Remigius",
+    "scene": "B606_D01_Trial1",
+    "en": "First for Prior James. Then for the accused.",
+    "ko": "처음에는 제임스 수도원장님을, 그다음에는 피고를 모셨지요."
+  },
+  {
+    "key": "K17519",
+    "speaker": "Henry",
+    "scene": "B606_D01_Trial1",
+    "en": "What was your first impression of him?",
+    "ko": "그에 대한 첫인상은 어땠소?"
+  },
+  {
+    "key": "K17520",
+    "speaker": "Remigius",
+    "scene": "B606_D01_Trial1",
+    "en": "I was impressed initially by how he handled the discussions in the chapter house.",
+    "ko": "처음에는 참사회당에서 토론을 이끄는 솜씨에 감탄했습니다."
+  },
+  {
+    "key": "K17521",
+    "speaker": "Remigius",
+    "scene": "B606_D01_Trial1",
+    "en": "I was offended by his bluntness and accusations during the chapter discussions.",
+    "ko": "총회 토론에서 그가 보인 무례함과 비난에 불쾌했습니다."
+  },
+  {
+    "key": "K17522",
+    "speaker": "Henry",
+    "scene": "B606_D01_Trial1",
+    "en": "What else?",
+    "ko": "또 무엇이 있소?"
+  },
+  {
+    "key": "K17523",
+    "speaker": "Remigius",
+    "scene": "B606_D01_Trial1",
+    "en": "Prior Philip did not hesitate to give refuge to the people fleeing Earlscastle in the winter that our king died.",
+    "ko": "필립 수도원장은 우리 왕께서 돌아가신 그해 겨울, 얼스캐슬에서 도망쳐 온 사람들을 망설임 없이 받아들였습니다."
+  },
+  {
+    "key": "K17524",
+    "speaker": "Aliena",
+    "scene": "B606_D01_Trial1",
+    "en": "Is that not a good deed? A true Christian act?",
+    "ko": "그건 선행이 아닙니까? 참된 그리스도인의 행동이잖아요?"
+  },
+  {
+    "key": "K17525",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "You do not know him as well as you think you do, Lady Aliena.",
+    "ko": "당신은 그를 생각만큼 잘 알지 못하오, 알리에나 님."
+  },
+  {
+    "key": "K17526",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Today, that will change!",
+    "ko": "오늘 그것이 바뀔 것이오!"
+  },
+  {
+    "key": "K17527",
+    "speaker": "Remigius",
+    "scene": "B606_D01_Trial1",
+    "en": "Prior Philip did not want to give refuge to the people fleeing Earlscastle. They were in need.",
+    "ko": "필립 수도원장은 얼스캐슬에서 도망쳐 온 사람들을 받아들이려 하지 않았습니다. 그들은 도움이 절실했는데도요."
+  },
+  {
+    "key": "K17528",
+    "speaker": "Aliena",
+    "scene": "B606_D01_Trial1",
+    "en": "Is this true?",
+    "ko": "그게 사실인가요?"
+  },
+  {
+    "key": "K17529",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "He did not want to help those people. Your people, Lady Aliena.",
+    "ko": "그는 그 사람들을 도우려 하지 않았소. 당신의 백성 말이오, 알리에나 님."
+  },
+  {
+    "key": "K17530",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Go on, Remigius.",
+    "ko": "계속하시오, 레미기우스."
+  },
+  {
+    "key": "K17531",
+    "speaker": "Remigius",
+    "scene": "B606_D01_Trial1",
+    "en": "The future master builder of our cathedral and his woman were among those taking refuge.",
+    "ko": "훗날 우리 대성당의 건축 장인이 된 자와 그의 여자도 피난민 틈에 있었습니다."
+  },
+  {
+    "key": "K17532",
+    "speaker": "Remigius",
+    "scene": "B606_D01_Trial1",
+    "en": "They were living in sin. They were unmarried and fornicating!",
+    "ko": "그들은 죄 속에 살고 있었습니다. 혼인도 하지 않고 간음을 저지르고 있었지요!"
+  },
+  {
+    "key": "K17533",
+    "speaker": "Remigius",
+    "scene": "B606_D01_Trial1",
+    "en": "Philip decided they had to get married or she had to leave.",
+    "ko": "필립은 두 사람이 혼인하든지 여자가 떠나든지 해야 한다고 결정했습니다."
+  },
+  {
+    "key": "K17534",
+    "speaker": "Remigius",
+    "scene": "B606_D01_Trial1",
+    "en": "She did not want to marry the man, and so left Kingsbridge.",
+    "ko": "여자는 그 남자와 혼인하기를 원치 않았고, 그래서 킹스브리지를 떠났습니다."
+  },
+  {
+    "key": "K17535",
+    "speaker": "Henry",
+    "scene": "B606_D01_Trial1",
+    "en": "He did what was right.",
+    "ko": "옳은 일을 했군."
+  },
+  {
+    "key": "K17536",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "If only he had been as austere and modest in all his decisions.",
+    "ko": "그가 모든 결정에서 그렇게 엄격하고 검소했다면 좋았을 것을."
+  },
+  {
+    "key": "K17537",
+    "speaker": "Remigius",
+    "scene": "B606_D01_Trial1",
+    "en": "Philip...allowed them to stay.",
+    "ko": "필립은... 그들이 머물도록 허락했습니다."
+  },
+  {
+    "key": "K17538",
+    "speaker": "Remigius",
+    "scene": "B606_D01_Trial1",
+    "en": "I do not know, my bishop.",
+    "ko": "모르겠습니다, 주교님."
+  },
+  {
+    "key": "K17539",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Maybe because he himself was involved in similar affairs? We will see.",
+    "ko": "어쩌면 그 자신도 비슷한 일에 얽혀 있었기 때문 아니겠소? 곧 알게 되겠지."
+  },
+  {
+    "key": "K17540",
+    "speaker": "Remigius",
+    "scene": "B606_D01_Trial1",
+    "en": "Then, on the day of our first fleece fair, we were attacked.",
+    "ko": "그러다 첫 양모 시장이 열리던 날, 우리는 습격을 당했습니다."
+  },
+  {
+    "key": "K17541",
+    "speaker": "Henry",
+    "scene": "B606_D01_Trial1",
+    "en": "I heard. It was terrible.",
+    "ko": "들었소. 끔찍한 일이었지."
+  },
+  {
+    "key": "K17542",
+    "speaker": "Remigius",
+    "scene": "B606_D01_Trial1",
+    "en": "I tried to soothe the woman's pain by reading the scripture to her.",
+    "ko": "저는 한 여인에게 성경을 읽어 주며 고통을 달래 주려 했습니다."
+  },
+  {
+    "key": "K17543",
+    "speaker": "Remigius",
+    "scene": "B606_D01_Trial1",
+    "en": "The builder's woman I have spoken of tried to put a spell on her with poisonous herbs.",
+    "ko": "제가 말씀드린 그 건축가의 여자가 독초로 그 여인에게 주술을 걸려 했습니다."
+  },
+  {
+    "key": "K17544",
+    "speaker": "Remigius",
+    "scene": "B606_D01_Trial1",
+    "en": "Our master builder's wife tried to put a spell on her with poisonous herbs.",
+    "ko": "우리 건축 장인의 아내가 독초로 그 여인에게 주술을 걸려 했습니다."
+  },
+  {
+    "key": "K17545",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "And Philip intervened?",
+    "ko": "그래서 필립이 끼어들었소?"
+  },
+  {
+    "key": "K17546",
+    "speaker": "Remigius",
+    "scene": "B606_D01_Trial1",
+    "en": "He pushed me aside and gave the woman poison!",
+    "ko": "그는 저를 밀치고 그 여인에게 독을 먹였습니다!"
+  },
+  {
+    "key": "K17547",
+    "speaker": "B606citizen1",
+    "scene": "B606_D01_Trial1",
+    "en": "He should hang!",
+    "ko": "목을 매달아야 해!"
+  },
+  {
+    "key": "K17548",
+    "speaker": "B606citizen3",
+    "scene": "B606_D01_Trial1",
+    "en": "A prior supporting a witch.",
+    "ko": "마녀 편을 드는 수도원장이라니."
+  },
+  {
+    "key": "K17549",
+    "speaker": "B606citizen4",
+    "scene": "B606_D01_Trial1",
+    "en": "No, he wouldn't do that.",
+    "ko": "아니야, 그분은 그런 짓을 할 분이 아니야."
+  },
+  {
+    "key": "K17550",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "It is worse than I thought.",
+    "ko": "생각보다 더 심각하군."
+  },
+  {
+    "key": "K17551",
+    "speaker": "Aliena",
+    "scene": "B606_D01_Trial1",
+    "en": "It was no poison.",
+    "ko": "그건 독이 아니었습니다."
+  },
+  {
+    "key": "K17552",
+    "speaker": "Remigius",
+    "scene": "B606_D01_Trial1",
+    "en": "He threw the poisons away.",
+    "ko": "그는 독초를 내다 버렸습니다."
+  },
+  {
+    "key": "K17553",
+    "speaker": "B606citizen3",
+    "scene": "B606_D01_Trial1",
+    "en": "It was the right thing to do.",
+    "ko": "옳은 일을 하신 거지."
+  },
+  {
+    "key": "K17554",
+    "speaker": "B606citizen4",
+    "scene": "B606_D01_Trial1",
+    "en": "He is innocent.",
+    "ko": "그분은 죄가 없어."
+  },
+  {
+    "key": "K17555",
+    "speaker": "B606citizen2",
+    "scene": "B606_D01_Trial1",
+    "en": "Of course he did.",
+    "ko": "당연히 그러셨겠지."
+  },
+  {
+    "key": "K17556",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "One of Philip's wiser decisions!",
+    "ko": "필립이 내린 현명한 결정 가운데 하나로군!"
+  },
+  {
+    "key": "K17557",
+    "speaker": "Aliena",
+    "scene": "B606_D01_Trial1",
+    "en": "One of many.",
+    "ko": "많은 결정 가운데 하나지요."
+  },
+  {
+    "key": "K17558",
+    "speaker": "Remigius",
+    "scene": "B606_D01_Trial1",
+    "en": "And then there was the day the Virgin Mary's statue arrived in Kingsbridge.",
+    "ko": "그리고 성모 마리아상이 킹스브리지에 도착한 날이 있었습니다."
+  },
+  {
+    "key": "K17559",
+    "speaker": "Remigius",
+    "scene": "B606_D01_Trial1",
+    "en": "I did not believe it was a miracle.",
+    "ko": "저는 그것이 기적이라고 믿지 않았습니다."
+  },
+  {
+    "key": "K17560",
+    "speaker": "B606citizen1",
+    "scene": "B606_D01_Trial1",
+    "en": "The Virgin Mary of Kingsbridge!",
+    "ko": "킹스브리지의 성모님!"
+  },
+  {
+    "key": "K17561",
+    "speaker": "B606citizen3",
+    "scene": "B606_D01_Trial1",
+    "en": "Hail Mary!",
+    "ko": "성모 마리아여!"
+  },
+  {
+    "key": "K17562",
+    "speaker": "B606citizen4",
+    "scene": "B606_D01_Trial1",
+    "en": "Of course it's a miracle. The Virgin Mary herself spoke to me!",
+    "ko": "당연히 기적이지. 성모님께서 직접 내게 말씀하셨다고!"
+  },
+  {
+    "key": "K17563",
+    "speaker": "B606citizen1",
+    "scene": "B606_D01_Trial1",
+    "en": "I saw her tears!",
+    "ko": "나는 성모님이 눈물 흘리시는 걸 봤어!"
+  },
+  {
+    "key": "K17564",
+    "speaker": "B606citizen3",
+    "scene": "B606_D01_Trial1",
+    "en": "Me too!",
+    "ko": "나도!"
+  },
+  {
+    "key": "K17565",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Clearly it is a miracle. I hear of many who were healed in Kingsbridge.",
+    "ko": "분명 기적이오. 킹스브리지에서 병이 나은 사람이 많다고 들었소."
+  },
+  {
+    "key": "K17566",
+    "speaker": "B606citizen4",
+    "scene": "B606_D01_Trial1",
+    "en": "Oh Mary, bless us all.",
+    "ko": "오, 성모님, 저희 모두에게 복을 내려 주소서."
+  },
+  {
+    "key": "K17567",
+    "speaker": "Remigius",
+    "scene": "B606_D01_Trial1",
+    "en": "Well, I soon realised it was a true miracle! But Philip did not!",
+    "ko": "그런데 저는 곧 그것이 참된 기적임을 깨달았습니다! 하지만 필립은 그러지 못했지요!"
+  },
+  {
+    "key": "K17568",
+    "speaker": "Remigius",
+    "scene": "B606_D01_Trial1",
+    "en": "He was only after the money people donated at the Virgin's shrine!",
+    "ko": "그는 사람들이 성모님 성소에 바치는 돈만 노렸습니다!"
+  },
+  {
+    "key": "K17569",
+    "speaker": "Remigius",
+    "scene": "B606_D01_Trial1",
+    "en": "That is why I left!",
+    "ko": "그래서 제가 떠난 겁니다!"
+  },
+  {
+    "key": "K17570",
+    "speaker": "B606citizen2",
+    "scene": "B606_D01_Trial1",
+    "en": "He had to!",
+    "ko": "그럴 수밖에 없었지!"
+  },
+  {
+    "key": "K17571",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "I believe there is one more thing you have not told us about.",
+    "ko": "아직 우리에게 말하지 않은 것이 하나 더 있을 텐데."
+  },
+  {
+    "key": "K17572",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Something very important!",
+    "ko": "아주 중요한 것 말이오!"
+  },
+  {
+    "key": "K17573",
+    "speaker": "Remigius",
+    "scene": "B606_D01_Trial1",
+    "en": "Philip has fathered a child.",
+    "ko": "필립에게는 자식이 있습니다."
+  },
+  {
+    "key": "K17574",
+    "speaker": "B606citizen1",
+    "scene": "B606_D01_Trial1",
+    "en": "What!?",
+    "ko": "뭐라고!?"
+  },
+  {
+    "key": "K17575",
+    "speaker": "B606citizen4",
+    "scene": "B606_D01_Trial1",
+    "en": "I knew it.",
+    "ko": "그럴 줄 알았어."
+  },
+  {
+    "key": "K17576",
+    "speaker": "Remigius",
+    "scene": "B606_D01_Trial1",
+    "en": "A son.",
+    "ko": "아들입니다."
+  },
+  {
+    "key": "K17577",
+    "speaker": "Remigius",
+    "scene": "B606_D01_Trial1",
+    "en": "And he raised him in the priory!",
+    "ko": "그리고 그 아이를 수도원에서 길렀습니다!"
+  },
+  {
+    "key": "K17578",
+    "speaker": "B606citizen2",
+    "scene": "B606_D01_Trial1",
+    "en": "He is guilty!",
+    "ko": "그자는 유죄야!"
+  },
+  {
+    "key": "K17579",
+    "speaker": "B606citizen3",
+    "scene": "B606_D01_Trial1",
+    "en": "Not Philip, no.",
+    "ko": "필립 수도원장님이? 아니야."
+  },
+  {
+    "key": "K17580",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Jonathan of Kingsbridge. Step forward!",
+    "ko": "킹스브리지의 조너선. 앞으로 나오너라!"
+  },
+  {
+    "key": "K17581",
+    "speaker": "Henry",
+    "scene": "B606_D01_Trial1",
+    "en": "Is this true? Are you Philip's son?",
+    "ko": "이게 사실이냐? 네가 필립의 아들이냐?"
+  },
+  {
+    "key": "K17582",
+    "speaker": "Aliena",
+    "scene": "B606_D01_Trial1",
+    "en": "You are accusing Philip because he has defied you!",
+    "ko": "필립 수도원장님이 주교님께 맞섰다고 고발하시는 거잖아요!"
+  },
+  {
+    "key": "K17583",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "I made him prior.",
+    "ko": "내가 그를 수도원장으로 세웠소."
+  },
+  {
+    "key": "K17584",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "And grateful he was not.",
+    "ko": "그런데 그는 고마워할 줄 몰랐지."
+  },
+  {
+    "key": "K17585",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "But no! I accuse him, because his teachings are false!",
+    "ko": "하지만 아니오! 내가 그를 고발하는 건 그의 가르침이 거짓이기 때문이오!"
+  },
+  {
+    "key": "K17586",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "And I intend to prove that Philip's decisions have been more than misguided in the past!",
+    "ko": "그리고 필립이 지난날 내린 결정들이 단지 그릇된 정도가 아니었음을 증명하겠소!"
+  },
+  {
+    "key": "K17587",
+    "speaker": "Choice",
+    "scene": "B606_D01_Trial1",
+    "en": "Do you not agree with the church as well, my lady?",
+    "ko": "부인께서도 교회의 뜻에 동의하지 않으십니까?"
+  },
+  {
+    "key": "K17588",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "You have nothing to say, after all?",
+    "ko": "결국 할 말이 없소?"
+  },
+  {
+    "key": "K17589",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Let us ask someone who has.",
+    "ko": "그럼 할 말이 있는 사람에게 물어봅시다."
+  },
+  {
+    "key": "K17590",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_D01_Trial1",
+    "en": "Philip has always been like a father to me.",
+    "ko": "필립 수도원장님은 늘 제게 아버지 같은 분이셨습니다."
+  },
+  {
+    "key": "K17591",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_D01_Trial1",
+    "en": "But he is not my father!",
+    "ko": "하지만 제 아버지는 아닙니다!"
+  },
+  {
+    "key": "K17592",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "How do you know that?",
+    "ko": "그걸 어떻게 아느냐?"
+  },
+  {
+    "key": "K17593",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_D01_Trial1",
+    "en": "He told me.",
+    "ko": "수도원장님께서 말씀해 주셨습니다."
+  },
+  {
+    "key": "K17594",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "And how do you know he spoke the truth?",
+    "ko": "그가 진실을 말했는지는 어떻게 알고?"
+  },
+  {
+    "key": "K17595",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_D01_Trial1",
+    "en": "I have no father.",
+    "ko": "저는 아버지가 없습니다."
+  },
+  {
+    "key": "K17596",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Everyone has a father.",
+    "ko": "아버지 없는 사람은 없다."
+  },
+  {
+    "key": "K17597",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_D01_Trial1",
+    "en": "That may be, but if Philip was my father he would have told me!",
+    "ko": "그럴지도 모르지만, 필립 수도원장님이 제 아버지라면 제게 말씀해 주셨을 겁니다!"
+  },
+  {
+    "key": "K17598",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "How do you know he did not lie to you?",
+    "ko": "그가 네게 거짓말을 하지 않았다는 걸 어떻게 아느냐?"
+  },
+  {
+    "key": "K17599",
+    "speaker": "Choice",
+    "scene": "B606_D01_Trial1",
+    "en": "Answer the question, Jonathan of Kingsbridge.",
+    "ko": "질문에 답하십시오, 킹스브리지의 조너선."
+  },
+  {
+    "key": "K17600",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Are you shy?",
+    "ko": "수줍은 게냐?"
+  },
+  {
+    "key": "K17601",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Or do you not want to tell us the truth, boy?",
+    "ko": "아니면 진실을 말하고 싶지 않은 게냐, 얘야?"
+  },
+  {
+    "key": "K17602",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Philip used to tell a story about how you were found in the woods.",
+    "ko": "필립은 너를 숲에서 발견했다는 이야기를 하곤 했지."
+  },
+  {
+    "key": "K17603",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Isn't that right, Philip?",
+    "ko": "그렇지 않소, 필립?"
+  },
+  {
+    "key": "K17604",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_D01_Trial1",
+    "en": "Philip would never lie.",
+    "ko": "필립 수도원장님은 절대 거짓말을 하지 않으십니다."
+  },
+  {
+    "key": "K17605",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_D01_Trial1",
+    "en": "He told me that I was found in the woods.",
+    "ko": "수도원장님은 제가 숲에서 발견되었다고 말씀하셨습니다."
+  },
+  {
+    "key": "K17606",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_D01_Trial1",
+    "en": "Of course. He could be my father.",
+    "ko": "물론입니다. 제 아버지일 수도 있지요."
+  },
+  {
+    "key": "K17607",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_D01_Trial1",
+    "en": "But he's not.",
+    "ko": "하지만 아닙니다."
+  },
+  {
+    "key": "K17608",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "In the woods.",
+    "ko": "숲에서라."
+  },
+  {
+    "key": "K17609",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Is this true, Philip? Or are you lying?",
+    "ko": "이게 사실이오, 필립? 아니면 거짓말이오?"
+  },
+  {
+    "key": "K17610",
+    "speaker": "Choice",
+    "scene": "B606_D01_Trial1",
+    "en": "Speak.",
+    "ko": "말씀하십시오."
+  },
+  {
+    "key": "K17611",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "You doubt him, don't you?",
+    "ko": "너도 그를 의심하는구나, 그렇지?"
+  },
+  {
+    "key": "K17612",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "And rightfully so.",
+    "ko": "그럴 만도 하지."
+  },
+  {
+    "key": "K17613",
+    "speaker": "Henry",
+    "scene": "B606_D01_Trial1",
+    "en": "Tell us the truth, Philip.",
+    "ko": "진실을 말하시오, 필립."
+  },
+  {
+    "key": "K17614",
+    "speaker": "Henry",
+    "scene": "B606_D01_Trial1",
+    "en": "Are you this boy's father?",
+    "ko": "당신이 이 아이의 아버지요?"
+  },
+  {
+    "key": "K17615",
+    "speaker": "Philip",
+    "scene": "B606_D01_Trial1",
+    "en": "My brother found him.",
+    "ko": "제 동생이 그 아이를 발견했습니다."
+  },
+  {
+    "key": "K17616",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Your brother.",
+    "ko": "당신 동생이라."
+  },
+  {
+    "key": "K17617",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "The brother whose master you betrayed?",
+    "ko": "당신이 그 주인을 배신한 그 동생 말이오?"
+  },
+  {
+    "key": "K17618",
+    "speaker": "Aliena",
+    "scene": "B606_D01_Trial1",
+    "en": "What are you talking about?",
+    "ko": "그게 무슨 말씀이세요?"
+  },
+  {
+    "key": "K17619",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Philip tried to involve me in a conspiracy against his brother's master, Earl Robert of Gloucester.",
+    "ko": "필립은 자기 동생의 주인인 글로스터의 로버트 백작을 해치려는 음모에 나를 끌어들이려 했소."
+  },
+  {
+    "key": "K17620",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Had he not been working for Earl Robert of Gloucester?",
+    "ko": "그 동생은 글로스터의 로버트 백작 밑에서 일하지 않았소?"
+  },
+  {
+    "key": "K17621",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "You have not seen him in a long time now, have you?",
+    "ko": "그를 본 지 꽤 오래되었지, 안 그렇소?"
+  },
+  {
+    "key": "K17622",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Let us ask your brother if your stories are true!",
+    "ko": "당신 이야기가 사실인지 당신 동생에게 물어봅시다!"
+  },
+  {
+    "key": "K17623",
+    "speaker": "Philip",
+    "scene": "B606_D01_Trial1",
+    "en": "Francis.",
+    "ko": "프랜시스."
+  },
+  {
+    "key": "K17624",
+    "speaker": "Philip",
+    "scene": "B606_D01_Trial1",
+    "en": "What happened to you?",
+    "ko": "어쩌다 이렇게 된 거냐?"
+  },
+  {
+    "key": "K17625",
+    "speaker": "Francis",
+    "scene": "B606_D01_Trial1",
+    "en": "This is not your fault.",
+    "ko": "형 잘못이 아니야."
+  },
+  {
+    "key": "K17626",
+    "speaker": "Francis",
+    "scene": "B606_D01_Trial1",
+    "en": "He does this to hurt you.",
+    "ko": "저자는 형을 괴롭히려고 이러는 거야."
+  },
+  {
+    "key": "K17627",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Francis of Gwynedd.",
+    "ko": "귀네드의 프랜시스."
+  },
+  {
+    "key": "K17628",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "He was arrested more than fifteen years ago.",
+    "ko": "그는 15년도 더 전에 체포되었소."
+  },
+  {
+    "key": "K17629",
+    "speaker": "Francis",
+    "scene": "B606_D01_Trial1",
+    "en": "(breathes and grins)",
+    "ko": "(숨을 몰아쉬며 씩 웃는다)"
+  },
+  {
+    "key": "K17630",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "He was arrested for conspiring against his own master, Earl Robert.",
+    "ko": "자기 주인인 로버트 백작을 해치려 음모를 꾸민 죄로 체포되었소."
+  },
+  {
+    "key": "K17631",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Philip told me himself.",
+    "ko": "필립이 직접 내게 말해 주었지."
+  },
+  {
+    "key": "K17632",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "And I told Earl Robert.",
+    "ko": "그리고 나는 로버트 백작에게 알렸소."
+  },
+  {
+    "key": "K17633",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "For God and the church cannot take sides in these conflicts.",
+    "ko": "하느님과 교회는 이런 다툼에서 어느 편도 들 수 없으니."
+  },
+  {
+    "key": "K17634",
+    "speaker": "Timothy",
+    "scene": "B606_D01_Trial1",
+    "en": "Remove the prisoner!",
+    "ko": "죄수를 끌어내라!"
+  },
+  {
+    "key": "K17635",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Only one brother has been tried so far, but both of them conspired against Earl Robert.",
+    "ko": "지금까지는 형제 중 하나만 재판을 받았지만, 둘 다 로버트 백작을 해치려 음모를 꾸몄소."
+  },
+  {
+    "key": "K17636",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "And his ally, Earl Bartholomew. Your father, Lady Aliena!",
+    "ko": "그리고 그의 동맹인 바살러뮤 백작도. 당신 아버지 말이오, 알리에나 님!"
+  },
+  {
+    "key": "K17637",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Philip took in all those refugees years ago, because he was to blame for their fate.",
+    "ko": "필립이 오래전 그 피난민들을 모두 받아들인 건, 그들이 그렇게 된 게 자기 탓이었기 때문이오."
+  },
+  {
+    "key": "K17638",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Philip did not want to take in those refugees, even though he was to blame for their fate!",
+    "ko": "필립은 그 피난민들이 그렇게 된 게 자기 탓이었는데도 그들을 받아들이려 하지 않았소!"
+  },
+  {
+    "key": "K17639",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "As he was for yours, when you lost your father and your earldom!",
+    "ko": "당신이 아버지와 백작령을 잃은 것도 그의 탓이었듯이!"
+  },
+  {
+    "key": "K17640",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "That, Lady Aliena, is the man you are trying to protect.",
+    "ko": "알리에나 님, 당신이 감싸려는 자가 바로 그런 사람이오."
+  },
+  {
+    "key": "K17641",
+    "speaker": "Philip",
+    "scene": "B606_D01_Trial1",
+    "en": "He was abandoned in the woods.",
+    "ko": "그 아이는 숲에 버려져 있었습니다."
+  },
+  {
+    "key": "K17642",
+    "speaker": "Choice",
+    "scene": "B606_D01_Trial1",
+    "en": "You told the story so many times.",
+    "ko": "그 이야기를 몇 번이나 하셨잖습니까."
+  },
+  {
+    "key": "K17643",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "If I remember correctly, your story goes like this:",
+    "ko": "내 기억이 맞다면, 당신 이야기는 이렇소."
+  },
+  {
+    "key": "K17644",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Your brother found the child.",
+    "ko": "당신 동생이 그 아이를 발견했다."
+  },
+  {
+    "key": "K17645",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "The brother whose master you betrayed!",
+    "ko": "당신이 그 주인을 배신한 그 동생이!"
+  },
+  {
+    "key": "K17646",
+    "speaker": "Aliena",
+    "scene": "B606_D01_Trial1",
+    "en": "I know that he is a troubled man.",
+    "ko": "그분이 괴로움을 안고 사는 분이라는 건 압니다."
+  },
+  {
+    "key": "K17647",
+    "speaker": "Aliena",
+    "scene": "B606_D01_Trial1",
+    "en": "We've all had to make hard decisions, decisions that seemed right at the time...",
+    "ko": "우리는 모두 힘든 결정을 내려야 했습니다. 그때는 옳아 보였던 결정을요..."
+  },
+  {
+    "key": "K17648",
+    "speaker": "Aliena",
+    "scene": "B606_D01_Trial1",
+    "en": "When indeed they were terrible mistakes.",
+    "ko": "실은 끔찍한 실수였는데도요."
+  },
+  {
+    "key": "K17649",
+    "speaker": "Aliena",
+    "scene": "B606_D01_Trial1",
+    "en": "I am thankful that I was forgiven when I made a mistake.",
+    "ko": "저는 실수를 했을 때 용서받은 것에 감사합니다."
+  },
+  {
+    "key": "K17650",
+    "speaker": "Aliena",
+    "scene": "B606_D01_Trial1",
+    "en": "Now I forgive him.",
+    "ko": "이제 제가 그분을 용서하겠습니다."
+  },
+  {
+    "key": "K17651",
+    "speaker": "Aliena",
+    "scene": "B606_D01_Trial1",
+    "en": "Let us now return to the problem at hand!",
+    "ko": "이제 눈앞의 문제로 돌아가지요!"
+  },
+  {
+    "key": "K17652",
+    "speaker": "Aliena",
+    "scene": "B606_D01_Trial1",
+    "en": "There is a man who witnessed how Jonathan was found in the forest.",
+    "ko": "조너선이 숲에서 발견되는 것을 본 사람이 있습니다."
+  },
+  {
+    "key": "K17653",
+    "speaker": "Aliena",
+    "scene": "B606_D01_Trial1",
+    "en": "A man who can shed light on who Jonathan's father really is.",
+    "ko": "조너선의 진짜 아버지가 누구인지 밝혀 줄 수 있는 사람이지요."
+  },
+  {
+    "key": "K17654",
+    "speaker": "Henry",
+    "scene": "B606_D01_Trial1",
+    "en": "And who's that?",
+    "ko": "그게 누구요?"
+  },
+  {
+    "key": "K17655",
+    "speaker": "Aliena",
+    "scene": "B606_D01_Trial1",
+    "en": "My husband.",
+    "ko": "제 남편입니다."
+  },
+  {
+    "key": "K17656",
+    "speaker": "Henry",
+    "scene": "B606_D01_Trial1",
+    "en": "Step forward!",
+    "ko": "앞으로 나오시오!"
+  },
+  {
+    "key": "K17657",
+    "speaker": "Henry",
+    "scene": "B606_D01_Trial1",
+    "en": "What is your name?",
+    "ko": "이름이 무엇이오?"
+  },
+  {
+    "key": "K17658",
+    "speaker": "Aliena",
+    "scene": "B606_D01_Trial1",
+    "en": "I cannot forgive Philip.",
+    "ko": "저는 필립 수도원장님을 용서할 수 없습니다."
+  },
+  {
+    "key": "K17659",
+    "speaker": "Aliena",
+    "scene": "B606_D01_Trial1",
+    "en": "I pray that one day I will be strong enough to forgive him.",
+    "ko": "언젠가 그분을 용서할 만큼 강해지기를 기도합니다."
+  },
+  {
+    "key": "K17660",
+    "speaker": "Aliena",
+    "scene": "B606_D01_Trial1",
+    "en": "But today is not that day.",
+    "ko": "하지만 오늘은 아닙니다."
+  },
+  {
+    "key": "K17661",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "I would not know what to say either.",
+    "ko": "나라도 무슨 말을 해야 할지 모르겠소."
+  },
+  {
+    "key": "K17662",
+    "speaker": "Jack",
+    "scene": "B606_D01_Trial1",
+    "en": "I know Philip's story is true!",
+    "ko": "필립 수도원장님의 이야기는 사실입니다!"
+  },
+  {
+    "key": "K17663",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Have you lost your courage?",
+    "ko": "용기를 잃었나?"
+  },
+  {
+    "key": "K17664",
+    "speaker": "Jack",
+    "scene": "B606_D01_Trial1",
+    "en": "You know well why it would be hard for me to face you.",
+    "ko": "제가 왜 주교님을 마주하기 힘든지 잘 아시지 않습니까."
+  },
+  {
+    "key": "K17665",
+    "speaker": "Jack",
+    "scene": "B606_D01_Trial1",
+    "en": "They call me Jack. After my father.",
+    "ko": "다들 저를 잭이라고 부릅니다. 제 아버지 이름을 따서요."
+  },
+  {
+    "key": "K17666",
+    "speaker": "Jack",
+    "scene": "B606_D01_Trial1",
+    "en": "My name is Jack Builder.",
+    "ko": "제 이름은 잭 빌더입니다."
+  },
+  {
+    "key": "K17667",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Yes. We have met before.",
+    "ko": "그렇지. 우리는 전에 만난 적이 있지."
+  },
+  {
+    "key": "K17668",
+    "speaker": "Henry",
+    "scene": "B606_D01_Trial1",
+    "en": "How old were you when you allegedly saw Jonathan as a child in the woods?",
+    "ko": "조너선이 아기일 때 숲에서 봤다고 하는데, 그때 몇 살이었소?"
+  },
+  {
+    "key": "K17669",
+    "speaker": "Jack",
+    "scene": "B606_D01_Trial1",
+    "en": "Twelve, but I know what I saw. Philip told the truth!",
+    "ko": "열두 살이었지만 제가 본 건 확실합니다. 필립 수도원장님은 진실을 말씀하셨습니다!"
+  },
+  {
+    "key": "K17670",
+    "speaker": "Henry",
+    "scene": "B606_D01_Trial1",
+    "en": "Tsk. You were a child.",
+    "ko": "쯧. 어린아이였구먼."
+  },
+  {
+    "key": "K17671",
+    "speaker": "Henry",
+    "scene": "B606_D01_Trial1",
+    "en": "And what were you doing there? In the woods.",
+    "ko": "그리고 거기서 뭘 하고 있었소? 숲에서 말이오."
+  },
+  {
+    "key": "K17672",
+    "speaker": "Jack",
+    "scene": "B606_D01_Trial1",
+    "en": "I was living in the forest. With my mother.",
+    "ko": "숲에서 살고 있었습니다. 어머니와 함께요."
+  },
+  {
+    "key": "K17673",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "They were outlaws!",
+    "ko": "그들은 무법자였소!"
+  },
+  {
+    "key": "K17674",
+    "speaker": "Henry",
+    "scene": "B606_D01_Trial1",
+    "en": "Prior Remigius is the most trustworthy witness we've seen today, and his statement was quite damning to Philip.",
+    "ko": "레미기우스 수도원장은 오늘 나온 증인 가운데 가장 믿을 만하고, 그의 진술은 필립에게 매우 불리했소."
+  },
+  {
+    "key": "K17675",
+    "speaker": "Henry",
+    "scene": "B606_D01_Trial1",
+    "en": "The distant memories of an outlaw child can not convince me otherwise.",
+    "ko": "무법자 아이의 아득한 기억으로는 내 생각을 바꿀 수 없소."
+  },
+  {
+    "key": "K17676",
+    "speaker": "B606citizen2",
+    "scene": "B606_D01_Trial1",
+    "en": "He fathered a child!",
+    "ko": "자식을 봤다잖아!"
+  },
+  {
+    "key": "K17677",
+    "speaker": "B606citizen3",
+    "scene": "B606_D01_Trial1",
+    "en": "Let him go!",
+    "ko": "풀어 줘라!"
+  },
+  {
+    "key": "K17678",
+    "speaker": "B606citizen4",
+    "scene": "B606_D01_Trial1",
+    "en": "No, he would never do that.",
+    "ko": "아니야, 그분은 절대 그런 짓을 하지 않아."
+  },
+  {
+    "key": "K17679",
+    "speaker": "Henry",
+    "scene": "B606_D01_Trial1",
+    "en": "And yet!",
+    "ko": "하지만!"
+  },
+  {
+    "key": "K17680",
+    "speaker": "Henry",
+    "scene": "B606_D01_Trial1",
+    "en": "Lady Aliena is right.",
+    "ko": "알리에나 님 말이 옳소."
+  },
+  {
+    "key": "K17681",
+    "speaker": "Henry",
+    "scene": "B606_D01_Trial1",
+    "en": "We do not know enough to judge him as harshly as you proposed, Bishop Waleran.",
+    "ko": "월러런 주교, 당신이 제안한 만큼 그를 가혹하게 심판하기에는 우리가 아는 것이 부족하오."
+  },
+  {
+    "key": "K17682",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "You are right, Bishop Henry.",
+    "ko": "옳은 말씀이오, 헨리 주교."
+  },
+  {
+    "key": "K17683",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "As I said, it is not up to us to judge this man.",
+    "ko": "말했듯이, 이 사람을 심판하는 것은 우리 몫이 아니오."
+  },
+  {
+    "key": "K17684",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Philip of Gwynedd has admitted part of his guilt. But how guilty is he?",
+    "ko": "귀네드의 필립은 죄를 일부 인정했소. 하지만 그는 얼마나 죄가 있는가?"
+  },
+  {
+    "key": "K17685",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Philip of Gwynedd has pleaded innocent. But how innocent is he?",
+    "ko": "귀네드의 필립은 무죄를 주장했소. 하지만 그는 얼마나 결백한가?"
+  },
+  {
+    "key": "K17686",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "We ask God for His judgement.",
+    "ko": "우리는 하느님께 심판을 구하겠소."
+  },
+  {
+    "key": "K17687",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "As bishop of Kingsbridge and Shiring I demand an ordeal by fire!",
+    "ko": "킹스브리지와 샤이어링의 주교로서 불의 시죄를 요구하오!"
+  },
+  {
+    "key": "K17688",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Philip of Gwynedd will be tried and judged at the stake.",
+    "ko": "귀네드의 필립은 화형대에서 시험받고 심판받을 것이오."
+  },
+  {
+    "key": "K17689",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "If he is innocent, God will save him from the flames!",
+    "ko": "그가 결백하다면 하느님께서 불길에서 그를 구하실 것이오!"
+  },
+  {
+    "key": "K17690",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "If he is not, then he will burn as the heretic and sinner God has declared him to be!",
+    "ko": "그렇지 않다면, 하느님께서 선언하신 대로 이단자이자 죄인으로서 불타게 될 것이오!"
+  },
+  {
+    "key": "K17691",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "It's her...",
+    "ko": "저 여자는..."
+  },
+  {
+    "key": "K17692",
+    "speaker": "Ellen",
+    "scene": "B606_D01_Trial1",
+    "en": "I saw the child and Francis. I was there.",
+    "ko": "나는 그 아이와 프랜시스를 봤어. 그 자리에 있었으니까."
+  },
+  {
+    "key": "K17693",
+    "speaker": "Ellen",
+    "scene": "B606_D01_Trial1",
+    "en": "Philip is not the child's father!",
+    "ko": "필립은 그 아이의 아버지가 아니야!"
+  },
+  {
+    "key": "K17694",
+    "speaker": "Ellen",
+    "scene": "B606_D01_Trial1",
+    "en": "He is a fool. But he is a good man.",
+    "ko": "그 사람은 바보지만, 좋은 사람이야."
+  },
+  {
+    "key": "K17695",
+    "speaker": "Henry",
+    "scene": "B606_D01_Trial1",
+    "en": "Then who is the father?",
+    "ko": "그럼 아버지는 누구요?"
+  },
+  {
+    "key": "K17696",
+    "speaker": "Tom",
+    "scene": "B606_D01_Trial1",
+    "en": "It is me.",
+    "ko": "접니다."
+  },
+  {
+    "key": "K17697",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "They are all in this together!",
+    "ko": "다 한통속이오!"
+  },
+  {
+    "key": "K17698",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "This woman is a witch! And an outlaw!",
+    "ko": "이 여자는 마녀요! 게다가 무법자요!"
+  },
+  {
+    "key": "K17699",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Living in sin with a thief!",
+    "ko": "도둑과 죄 속에 살던 여자란 말이오!"
+  },
+  {
+    "key": "K17700",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "He was hanged in Shiring thirty years ago!",
+    "ko": "그놈은 30년 전에 샤이어링에서 교수형을 당했소!"
+  },
+  {
+    "key": "K17701",
+    "speaker": "Ellen",
+    "scene": "B606_D01_Trial1",
+    "en": "He was not a thief!",
+    "ko": "그 사람은 도둑이 아니었어!"
+  },
+  {
+    "key": "K17702",
+    "speaker": "Ellen",
+    "scene": "B606_D01_Trial1",
+    "en": "He was a good man!",
+    "ko": "좋은 사람이었다고!"
+  },
+  {
+    "key": "K17703",
+    "speaker": "Ellen",
+    "scene": "B606_D01_Trial1",
+    "en": "You murdered him, Waleran Bigod.",
+    "ko": "네가 그 사람을 죽였어, 월러런 비고드."
+  },
+  {
+    "key": "K17704",
+    "speaker": "Henry",
+    "scene": "B606_D01_Trial1",
+    "en": "What is this nonsense!?",
+    "ko": "이게 무슨 해괴한 소리요!?"
+  },
+  {
+    "key": "K17705",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "He was a thief! He stole a golden chalice and melted it down and sold it!",
+    "ko": "그놈은 도둑이었소! 금 성배를 훔쳐서 녹여 팔아넘겼소!"
+  },
+  {
+    "key": "K17706",
+    "speaker": "Henry",
+    "scene": "B606_D01_Trial1",
+    "en": "What chalice?",
+    "ko": "무슨 성배 말이오?"
+  },
+  {
+    "key": "K17707",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "The chalice of the Eucharist!",
+    "ko": "성찬의 성배 말이오!"
+  },
+  {
+    "key": "K17708",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "He stole it from the cathedral of Kingsbridge!",
+    "ko": "그놈이 킹스브리지 대성당에서 그것을 훔쳤소!"
+  },
+  {
+    "key": "K17709",
+    "speaker": "Henry",
+    "scene": "B606_D01_Trial1",
+    "en": "Sacrilege!",
+    "ko": "신성 모독이로군!"
+  },
+  {
+    "key": "K17710",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Yes. Prior James of Kingsbridge caught him red-handed!",
+    "ko": "그렇소. 킹스브리지의 제임스 수도원장이 현장에서 그놈을 붙잡았소!"
+  },
+  {
+    "key": "K17711",
+    "speaker": "Jack",
+    "scene": "B606_D01_Trial1",
+    "en": "My name is Jack Jackson.",
+    "ko": "제 이름은 잭 잭슨입니다."
+  },
+  {
+    "key": "K17712",
+    "speaker": "Choice",
+    "scene": "B606_D01_Trial1",
+    "en": "He is the master builder of Kingsbridge.",
+    "ko": "그는 킹스브리지의 건축 장인입니다."
+  },
+  {
+    "key": "K17713",
+    "speaker": "Choice",
+    "scene": "B606_D01_Trial1",
+    "en": "Is he now?",
+    "ko": "그렇소?"
+  },
+  {
+    "key": "K17714",
+    "speaker": "Henry",
+    "scene": "B606_D01_Trial1",
+    "en": "Is that the chalice? You said it was melted down and sold.",
+    "ko": "이게 그 성배요? 녹여서 팔았다고 하지 않았소."
+  },
+  {
+    "key": "K17715",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Fall not for their lies!",
+    "ko": "저들의 거짓말에 넘어가지 마시오!"
+  },
+  {
+    "key": "K17716",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "That could be any chalice. This does not prove a thing.",
+    "ko": "아무 성배나 될 수 있소. 이걸로는 아무것도 증명되지 않소."
+  },
+  {
+    "key": "K17717",
+    "speaker": "Henry",
+    "scene": "B606_D01_Trial1",
+    "en": "Where did you find this chalice?",
+    "ko": "이 성배를 어디서 찾았느냐?"
+  },
+  {
+    "key": "K17718",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_D01_Trial1",
+    "en": "In a secret chamber.",
+    "ko": "비밀 방에서요."
+  },
+  {
+    "key": "K17719",
+    "speaker": "Jonathan seventeen",
+    "scene": "B606_D01_Trial1",
+    "en": "We believe Prior James hid it. Because he felt guilty for falsely accusing Jack's father.",
+    "ko": "제임스 수도원장이 그걸 숨겼다고 봅니다. 잭의 아버지를 거짓으로 고발한 죄책감 때문에요."
+  },
+  {
+    "key": "K17720",
+    "speaker": "Henry",
+    "scene": "B606_D01_Trial1",
+    "en": "What proof do you have?!",
+    "ko": "증거가 무엇이냐?!"
+  },
+  {
+    "key": "K17721",
+    "speaker": "Jack",
+    "scene": "B606_D01_Trial1",
+    "en": "He told me. The night the cathedral burned down.",
+    "ko": "그분이 제게 말했습니다. 대성당이 불타던 밤에요."
+  },
+  {
+    "key": "K17722",
+    "speaker": "Jack",
+    "scene": "B606_D01_Trial1",
+    "en": "I was there. I saw him.",
+    "ko": "제가 거기 있었습니다. 그분을 봤습니다."
+  },
+  {
+    "key": "K17723",
+    "speaker": "Waleran",
+    "scene": "B606_D01_Trial1",
+    "en": "Prior James died weeks before that!",
+    "ko": "제임스 수도원장은 그보다 몇 주 전에 죽었소!"
+  },
+  {
+    "key": "K17724",
+    "speaker": "Jack",
+    "scene": "B606_D01_Trial1",
+    "en": "No, he did not!",
+    "ko": "아닙니다, 그렇지 않습니다!"
+  },
+  {
+    "key": "K17725",
+    "speaker": "Aliena",
+    "scene": "B606_D01_Trial1",
+    "en": "Bishop Henry, he speaks the truth.",
+    "ko": "헨리 주교님, 이 사람 말은 사실입니다."
+  },
+  {
+    "key": "K17726",
+    "speaker": "Henry",
+    "scene": "B606_D01_Trial1",
+    "en": "Order!",
+    "ko": "정숙!"
+  },
+  {
+    "key": "K17727",
+    "speaker": "Henry",
+    "scene": "B606_D01_Trial1",
+    "en": "I will give you until sunset to produce a witness who can prove your accusations against Bishop Waleran.",
+    "ko": "해 질 녘까지 시간을 주겠소. 월러런 주교에 대한 고발을 입증할 증인을 데려오시오."
+  },
+  {
+    "key": "K17728",
+    "speaker": "Henry",
+    "scene": "B606_D01_Trial1",
+    "en": "Not just this chalice.",
+    "ko": "이 성배만으로는 안 되오."
+  },
+  {
+    "key": "K17729",
+    "speaker": "Henry",
+    "scene": "B606_D01_Trial1",
+    "en": "If you fail to do this, I will make sure you are tried for defamation.",
+    "ko": "그러지 못하면 당신들이 명예 훼손으로 재판을 받게 하겠소."
+  },
+  {
+    "key": "K17730",
+    "speaker": "Henry",
+    "scene": "B606_D01_Trial1",
+    "en": "Philip of Gwynedd. You will stay under arrest.",
+    "ko": "귀네드의 필립. 당신은 계속 구금되오."
+  },
+  {
+    "key": "K17731",
+    "speaker": "Henry",
+    "scene": "B606_D01_Trial1",
+    "en": "The trial recommences at sunset!",
+    "ko": "재판은 해 질 녘에 다시 열리오!"
+  },
+  {
+    "key": "K17732",
+    "speaker": "Jack",
+    "scene": "B606_D01_Trial1",
+    "en": "Prior James confessed to me. The night the cathedral burned down.",
+    "ko": "제임스 수도원장이 제게 고백했습니다. 대성당이 불타던 밤에요."
+  }
+]

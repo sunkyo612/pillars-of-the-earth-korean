@@ -1,0 +1,1745 @@
+[
+  {
+    "key": "K01072",
+    "speaker": "",
+    "scene": "1010_woods_cave",
+    "en": "Follow the noise",
+    "ko": "소리 따라가기"
+  },
+  {
+    "key": "K01073",
+    "speaker": "Object",
+    "scene": "1010_woods_cave",
+    "en": "Castle",
+    "ko": "성"
+  },
+  {
+    "key": "K01074",
+    "speaker": "Object",
+    "scene": "1010_woods_cave",
+    "en": "Hearth",
+    "ko": "화덕"
+  },
+  {
+    "key": "K01075",
+    "speaker": "Object",
+    "scene": "1010_woods_cave",
+    "en": "Sacks",
+    "ko": "자루들"
+  },
+  {
+    "key": "K01076",
+    "speaker": "Object",
+    "scene": "1010_woods_cave",
+    "en": "Venison",
+    "ko": "사슴고기"
+  },
+  {
+    "key": "K01077",
+    "speaker": "Object",
+    "scene": "1010_woods_cave",
+    "en": "Bookshelf",
+    "ko": "책장"
+  },
+  {
+    "key": "K01078",
+    "speaker": "Object",
+    "scene": "1010_woods_cave",
+    "en": "Pile of rocks",
+    "ko": "돌무더기"
+  },
+  {
+    "key": "K01079",
+    "speaker": "Object",
+    "scene": "1010_woods_cave",
+    "en": "(crunches on a nut)",
+    "ko": "(견과를 아작아작 씹는다)"
+  },
+  {
+    "key": "K01080",
+    "speaker": "Object",
+    "scene": "1010_woods_cave",
+    "en": "Logs",
+    "ko": "통나무"
+  },
+  {
+    "key": "K01081",
+    "speaker": "Object",
+    "scene": "1010_woods_cave",
+    "en": "Twigs",
+    "ko": "잔가지"
+  },
+  {
+    "key": "K01082",
+    "speaker": "Object",
+    "scene": "1020_woods_river",
+    "en": "Boar",
+    "ko": "멧돼지"
+  },
+  {
+    "key": "K01083",
+    "speaker": "Object",
+    "scene": "1020_woods_river",
+    "en": "Hoof prints",
+    "ko": "발굽 자국"
+  },
+  {
+    "key": "K01084",
+    "speaker": "Object",
+    "scene": "1020_woods_river",
+    "en": "Deer",
+    "ko": "사슴"
+  },
+  {
+    "key": "K01085",
+    "speaker": "Object",
+    "scene": "1020_woods_river",
+    "en": "Dead deer",
+    "ko": "죽은 사슴"
+  },
+  {
+    "key": "K01086",
+    "speaker": "NPC",
+    "scene": "1020_woods_river",
+    "en": "(calls deer)",
+    "ko": "(사슴을 부른다)"
+  },
+  {
+    "key": "K01087",
+    "speaker": "NPC",
+    "scene": "1020_woods_river",
+    "en": "(twigs breaking) ",
+    "ko": "(나뭇가지가 부러진다)"
+  },
+  {
+    "key": "K01088",
+    "speaker": "Object",
+    "scene": "1030_woods_crossing",
+    "en": "Rock",
+    "ko": "바위"
+  },
+  {
+    "key": "K01089",
+    "speaker": "Object",
+    "scene": "1030_woods_crossing",
+    "en": "Frozen puddle",
+    "ko": "얼어붙은 웅덩이"
+  },
+  {
+    "key": "K01090",
+    "speaker": "Object",
+    "scene": "1030_woods_crossing",
+    "en": "Dirty snow",
+    "ko": "더러운 눈"
+  },
+  {
+    "key": "K01091",
+    "speaker": "",
+    "scene": "1030_woods_crossing",
+    "en": "Go back home",
+    "ko": "집으로 돌아가기"
+  },
+  {
+    "key": "K01092",
+    "speaker": "",
+    "scene": "1030_woods_crossing",
+    "en": "Deeper into the forest",
+    "ko": "숲 더 깊은 곳으로"
+  },
+  {
+    "key": "K01093",
+    "speaker": "",
+    "scene": "1030_woods_crossing",
+    "en": "Walk back",
+    "ko": "돌아가기"
+  },
+  {
+    "key": "K01094",
+    "speaker": "Object",
+    "scene": "1030_woods_crossing",
+    "en": "Crows",
+    "ko": "까마귀들"
+  },
+  {
+    "key": "K01095",
+    "speaker": "",
+    "scene": "1030_woods_crossing",
+    "en": "Thorny bushes",
+    "ko": "가시덤불"
+  },
+  {
+    "key": "K01096",
+    "speaker": "",
+    "scene": "1040_woods_grave",
+    "en": "Back into the forest",
+    "ko": "다시 숲속으로"
+  },
+  {
+    "key": "K01097",
+    "speaker": "Object",
+    "scene": "1040_woods_grave",
+    "en": "Bloody rag",
+    "ko": "피 묻은 헝겊"
+  },
+  {
+    "key": "K01098",
+    "speaker": "Object",
+    "scene": "1040_woods_grave",
+    "en": "Mound",
+    "ko": "흙더미"
+  },
+  {
+    "key": "K01099",
+    "speaker": "Object",
+    "scene": "1040_woods_grave",
+    "en": "Foot",
+    "ko": "발"
+  },
+  {
+    "key": "K01100",
+    "speaker": "",
+    "scene": "1042_woods_grave_CU",
+    "en": "Into the forest",
+    "ko": "숲속으로"
+  },
+  {
+    "key": "K01101",
+    "speaker": "Object",
+    "scene": "1042_woods_grave_CU",
+    "en": "Metal pot",
+    "ko": "쇠솥"
+  },
+  {
+    "key": "K01102",
+    "speaker": "Object",
+    "scene": "1042_woods_grave_CU",
+    "en": "Firewood",
+    "ko": "장작"
+  },
+  {
+    "key": "K01103",
+    "speaker": "Object",
+    "scene": "1042_woods_grave_CU",
+    "en": "Staff",
+    "ko": "지팡이"
+  },
+  {
+    "key": "K01104",
+    "speaker": "Object",
+    "scene": "1043_woods_grave_CU06_Labor",
+    "en": "Cloak",
+    "ko": "망토"
+  },
+  {
+    "key": "K01105",
+    "speaker": "Object",
+    "scene": "1070_woods_deadend",
+    "en": "Snow",
+    "ko": "눈"
+  },
+  {
+    "key": "K01106",
+    "speaker": "Object",
+    "scene": "1070_woods_deadend",
+    "en": "My book",
+    "ko": "내 책"
+  },
+  {
+    "key": "K01107",
+    "speaker": "Object",
+    "scene": "1988_massel_dev",
+    "en": "**Travel10 B501_1 France",
+    "ko": "**Travel10 B501_1 France"
+  },
+  {
+    "key": "K01108",
+    "speaker": "Object",
+    "scene": "1988_massel_dev",
+    "en": "**Travel11 B501_2_Feverdream",
+    "ko": "**Travel11 B501_2_Feverdream"
+  },
+  {
+    "key": "K01109",
+    "speaker": "Object",
+    "scene": "1988_massel_dev",
+    "en": "**Travel20 B503_1 Camino",
+    "ko": "**Travel20 B503_1 Camino"
+  },
+  {
+    "key": "K01110",
+    "speaker": "Object",
+    "scene": "1988_massel_dev",
+    "en": "**Travel21 B503_2 ToledoOneClick",
+    "ko": "**Travel21 B503_2 ToledoOneClick"
+  },
+  {
+    "key": "K01111",
+    "speaker": "Object",
+    "scene": "1988_massel_dev",
+    "en": "**Travel22 B503_3 SaintDenis",
+    "ko": "**Travel22 B503_3 SaintDenis"
+  },
+  {
+    "key": "K01112",
+    "speaker": "Object",
+    "scene": "1988_massel_dev",
+    "en": "**Travel30 B604 Monksfield",
+    "ko": "**Travel30 B604 Monksfield"
+  },
+  {
+    "key": "K01113",
+    "speaker": "Object",
+    "scene": "1988_massel_dev",
+    "en": "**Unlock Honfleur",
+    "ko": "**Unlock Honfleur"
+  },
+  {
+    "key": "K01114",
+    "speaker": "Object",
+    "scene": "1988_massel_dev",
+    "en": "**Unlock Lessay",
+    "ko": "**Unlock Lessay"
+  },
+  {
+    "key": "K01115",
+    "speaker": "Object",
+    "scene": "1988_massel_dev",
+    "en": "**Richard alive?",
+    "ko": "**Richard alive?"
+  },
+  {
+    "key": "K01116",
+    "speaker": "Object",
+    "scene": "1988_massel_dev",
+    "en": "**video play english",
+    "ko": "**video play english"
+  },
+  {
+    "key": "K01117",
+    "speaker": "Object",
+    "scene": "1988_massel_dev",
+    "en": "**travelmap textbox overflow test",
+    "ko": "**travelmap textbox overflow test"
+  },
+  {
+    "key": "K01118",
+    "speaker": "Object",
+    "scene": "1988_massel_dev",
+    "en": "**cool minigame",
+    "ko": "**cool minigame"
+  },
+  {
+    "key": "K01119",
+    "speaker": "",
+    "scene": "2051_kingsbridge_cloister_night",
+    "en": "Nice monk",
+    "ko": "친절한 수도사"
+  },
+  {
+    "key": "K01120",
+    "speaker": "",
+    "scene": "2051_kingsbridge_cloister_night",
+    "en": "Mean monk",
+    "ko": "못된 수도사"
+  },
+  {
+    "key": "K01121",
+    "speaker": "Object",
+    "scene": "2051_kingsbridge_cloister_night",
+    "en": "Pathway",
+    "ko": "길"
+  },
+  {
+    "key": "K01122",
+    "speaker": "Object",
+    "scene": "2081_kingsbridge_prior",
+    "en": "Book",
+    "ko": "책"
+  },
+  {
+    "key": "K01123",
+    "speaker": "Object",
+    "scene": "2081_kingsbridge_prior",
+    "en": "Books",
+    "ko": "책들"
+  },
+  {
+    "key": "K01124",
+    "speaker": "Object",
+    "scene": "2081_kingsbridge_prior",
+    "en": "More books",
+    "ko": "더 많은 책들"
+  },
+  {
+    "key": "K01125",
+    "speaker": "Object",
+    "scene": "2081_kingsbridge_prior",
+    "en": "Bed",
+    "ko": "침대"
+  },
+  {
+    "key": "K01126",
+    "speaker": "Location",
+    "scene": "B100_TravelHeaders",
+    "en": "Barfleur ",
+    "ko": "바르플뢰르"
+  },
+  {
+    "key": "K01127",
+    "speaker": "Location",
+    "scene": "B100_TravelHeaders",
+    "en": "Mont-Saint-Michel",
+    "ko": "몽생미셸"
+  },
+  {
+    "key": "K01128",
+    "speaker": "Location",
+    "scene": "B100_TravelHeaders",
+    "en": "On the Road South",
+    "ko": "남쪽으로 향하는 길"
+  },
+  {
+    "key": "K01129",
+    "speaker": "Location",
+    "scene": "B100_TravelHeaders",
+    "en": "A Guest House in Tours",
+    "ko": "투르의 손님 숙소"
+  },
+  {
+    "key": "K01130",
+    "speaker": "Item",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "”By the breath of God ice is given...”",
+    "ko": "“하느님의 입김으로 얼음이 생겨나고...”"
+  },
+  {
+    "key": "K01131",
+    "speaker": "Item",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "”And the broad waters are frozen fast.”",
+    "ko": "“넓은 물줄기도 단단히 얼어붙느니라.”"
+  },
+  {
+    "key": "K01132",
+    "speaker": "Item",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "This neglect will be a burden on the priory's coffers.",
+    "ko": "이렇게 방치하면 수도원 재정에 큰 부담이 될 텐데."
+  },
+  {
+    "key": "K01133",
+    "speaker": "Item",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "A shameful waste.",
+    "ko": "부끄러운 낭비로군."
+  },
+  {
+    "key": "K01134",
+    "speaker": "Item",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "I look forward to my next sermon at St-John's.",
+    "ko": "성 요한 수도원에서 할 다음 설교가 기대되는군."
+  },
+  {
+    "key": "K01135",
+    "speaker": "Item",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "And to seeing my flock.",
+    "ko": "내 신도들을 다시 만날 날도."
+  },
+  {
+    "key": "K01136",
+    "speaker": "Item",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "It was built for the glory of God.",
+    "ko": "하느님의 영광을 위해 지어진 곳이지."
+  },
+  {
+    "key": "K01137",
+    "speaker": "Item",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "But I fear a priory this size might corrupt even a humble prior's heart.",
+    "ko": "하지만 이토록 큰 수도원은 아무리 겸손한 수도원장의 마음이라도 타락시킬까 두렵군."
+  },
+  {
+    "key": "K01138",
+    "speaker": "Item",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "The monks of Kingsbridge and their servants.",
+    "ko": "킹스브리지의 수도사들과 그 하인들."
+  },
+  {
+    "key": "K01139",
+    "speaker": "Item",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "I wonder which of them led a more pious life.",
+    "ko": "어느 쪽이 더 경건한 삶을 살았을지 궁금하군."
+  },
+  {
+    "key": "K01140",
+    "speaker": "Philip",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "Hello?",
+    "ko": "거기 누구 있어요?"
+  },
+  {
+    "key": "K01141",
+    "speaker": "Jack / Philip",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "Mh.",
+    "ko": "음."
+  },
+  {
+    "key": "K01142",
+    "speaker": "Philip",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "I'm sure there was someone moving behind a window.",
+    "ko": "창문 뒤에서 분명 누군가 움직이는 걸 봤는데."
+  },
+  {
+    "key": "K01143",
+    "speaker": "Philip",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "But most houses are empty.",
+    "ko": "하지만 집들은 대부분 비어 있군."
+  },
+  {
+    "key": "K01144",
+    "speaker": "Item",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "”Order my steps in thy word...”",
+    "ko": "“주의 말씀으로 나의 발걸음을 굳게 세우시고...”"
+  },
+  {
+    "key": "K01145",
+    "speaker": "Item",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "”...and let not any iniquity have dominion over me.”",
+    "ko": "“...어떠한 죄악도 나를 다스리지 못하게 하소서.”"
+  },
+  {
+    "key": "K01146",
+    "speaker": "Item",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "Rest in peace.",
+    "ko": "평안히 잠드시기를."
+  },
+  {
+    "key": "K01147",
+    "speaker": "Philip",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "James...",
+    "ko": "제임스..."
+  },
+  {
+    "key": "K01148",
+    "speaker": "Philip",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "I pray for you, that when you stand before God...",
+    "ko": "당신이 하느님 앞에 서실 때..."
+  },
+  {
+    "key": "K01149",
+    "speaker": "Philip",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "He will look upon you with mercy.",
+    "ko": "그분께서 자비로이 굽어살펴 주시기를 기도합니다."
+  },
+  {
+    "key": "K01150",
+    "speaker": "Item",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "I wonder where Paul is...",
+    "ko": "폴이 어디에 있는 걸까..."
+  },
+  {
+    "key": "K01151",
+    "speaker": "Item",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "Are you studying the Bible, Brother Paul?",
+    "ko": "성경을 공부하고 있어요, 폴 수사?"
+  },
+  {
+    "key": "K01152",
+    "speaker": "Item",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "Me? No.",
+    "ko": "저요? 아니요."
+  },
+  {
+    "key": "K01153",
+    "speaker": "Item",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "I always lose the words when I try to read.",
+    "ko": "읽으려고 하면 자꾸 글자를 놓쳐 버려요."
+  },
+  {
+    "key": "K01154",
+    "speaker": "Item",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "But I listen carefully to what James and Remigius tell us.",
+    "ko": "그래도 제임스와 레미기우스가 해 주는 말씀은 귀 기울여 들어요."
+  },
+  {
+    "key": "K01155",
+    "speaker": "Clue/Note",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "Remigius told me that Brother Andrew might arrange a chapter meeting for me.",
+    "ko": "레미기우스가 말하길, 앤드루 수사가 저를 위해 수도사 총회를 열어 줄 수도 있대요."
+  },
+  {
+    "key": "K01156",
+    "speaker": "Clue/Note",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "He wasn't happy, but I can't just allow the prior's possessions to be burnt.",
+    "ko": "달가워하진 않았지만, 수도원장님의 유품을 그냥 태우게 둘 수는 없어요."
+  },
+  {
+    "key": "K01157",
+    "speaker": "Clue/Note",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "I'd better not get involved. It would anger Remigius.",
+    "ko": "전 끼어들지 않는 게 좋겠어요. 레미기우스가 화를 낼 거예요."
+  },
+  {
+    "key": "K01158",
+    "speaker": "Clue/Note",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "There will be a chapter meeting soon.",
+    "ko": "곧 수도사 총회가 열릴 거예요."
+  },
+  {
+    "key": "K01159",
+    "speaker": "Clue/Note",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "Ah. Thank you for letting me know, Philip.",
+    "ko": "아. 알려 줘서 고마워요, 필립."
+  },
+  {
+    "key": "K01160",
+    "speaker": "Clue/Note",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "Ow, my foot...",
+    "ko": "아이고, 내 발..."
+  },
+  {
+    "key": "K01161",
+    "speaker": "Clue/Note",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "It's too cold for you here...",
+    "ko": "여긴 폴 수사에게 너무 추워요..."
+  },
+  {
+    "key": "K01162",
+    "speaker": "Clue/Note",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "Remember my advice about Remigius!",
+    "ko": "레미기우스에 대해 제가 한 조언을 잊지 마세요!"
+  },
+  {
+    "key": "K01163",
+    "speaker": "Item",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "I will give it to Cuthbert. He's the cellarer.",
+    "ko": "커스버트에게 줘야겠어. 식료 담당 수사니까."
+  },
+  {
+    "key": "K01164",
+    "speaker": "Item",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "Then Paul will get his fair share.",
+    "ko": "그러면 폴도 자기 몫을 공평하게 받겠지."
+  },
+  {
+    "key": "K01165",
+    "speaker": "Item",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "Maybe a hot stone wrapped in a cloth like this might help Paul.",
+    "ko": "이런 천에 뜨거운 돌을 싸서 주면 폴에게 도움이 될지도 모르겠네."
+  },
+  {
+    "key": "K01166",
+    "speaker": "Philip",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "Here, Paul.",
+    "ko": "여기 있어요, 폴."
+  },
+  {
+    "key": "K01167",
+    "speaker": "Monk Brother Paul CU 201",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "Oh, ouch. Hehehe.",
+    "ko": "어이쿠, 뜨거라. 헤헤헤."
+  },
+  {
+    "key": "K01168",
+    "speaker": "Monk Brother Paul CU 201",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "A hot stone.",
+    "ko": "뜨거운 돌이군요."
+  },
+  {
+    "key": "K01169",
+    "speaker": "Monk Brother Paul CU 201",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "Ah! Hehe.",
+    "ko": "아! 헤헤."
+  },
+  {
+    "key": "K01170",
+    "speaker": "Monk Brother Paul CU 201",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "It's a mercy, Philip. Thank you.",
+    "ko": "정말 살 것 같아요, 필립. 고마워요."
+  },
+  {
+    "key": "K01171",
+    "speaker": "Philip",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "Remigius should give you a fire. Or not have you sit here at all.",
+    "ko": "레미기우스가 불을 피워 줘야 할 텐데요. 아예 여기에 앉아 있지 않게 하든가요."
+  },
+  {
+    "key": "K01172",
+    "speaker": "Monk Brother Paul CU 201",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "I don't really mind. Winter is bound to end sometime.",
+    "ko": "전 괜찮아요. 겨울도 언젠가는 끝나기 마련이니까요."
+  },
+  {
+    "key": "K01173",
+    "speaker": "Monk Brother Paul CU 201",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "Philip, if you ever run into trouble with Remigius.",
+    "ko": "필립, 혹시라도 레미기우스와 곤란한 일이 생기면요."
+  },
+  {
+    "key": "K01174",
+    "speaker": "Monk Brother Paul CU 201",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "Be careful to answer him. Do not stay silent!",
+    "ko": "꼭 대답을 하세요. 침묵하면 안 돼요!"
+  },
+  {
+    "key": "K01175",
+    "speaker": "Philip",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "Silent?",
+    "ko": "침묵이요?"
+  },
+  {
+    "key": "K01176",
+    "speaker": "Monk Brother Paul CU 201",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "Nothing makes him angrier than someone who doesn't answer.",
+    "ko": "대답하지 않는 사람만큼 그를 화나게 하는 건 없거든요."
+  },
+  {
+    "key": "K01177",
+    "speaker": "Monk Brother Paul CU 201",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "He becomes weak and defensive.",
+    "ko": "그러면 약해지고 방어적으로 변해요."
+  },
+  {
+    "key": "K01178",
+    "speaker": "Monk Brother Paul CU 201",
+    "scene": "B101_2010_Kingsbridge_Main",
+    "en": "It's not fitting for a sub-prior. Let alone prior.",
+    "ko": "부수도원장에게는 어울리지 않는 모습이지요. 수도원장은 더 말할 것도 없고요."
+  },
+  {
+    "key": "K01179",
+    "speaker": "Philip",
+    "scene": "B101_2020_Kingsbridge_Cathedral",
+    "en": "This priory is so much bigger than our small cell in the forest.",
+    "ko": "이 수도원은 숲속 우리 작은 부속 수도원보다 훨씬 크구나."
+  },
+  {
+    "key": "K01180",
+    "speaker": "Remigius",
+    "scene": "B101_2020_Kingsbridge_Cathedral",
+    "en": "When he opened the sixth seal, I looked, and behold, there was a great earthquake, and the sun became black as sackcloth, the moon became like blood, and the stars of the sky fell to the earth as the fig tree sheds its winter fruit when shaken by a gale.",
+    "ko": "그분께서 여섯째 봉인을 떼실 때 내가 바라보니, 큰 지진이 일어나고 해는 거친 베옷처럼 검어지며 달은 온통 피처럼 붉어졌고, 하늘의 별들은 거센 바람에 흔들리는 무화과나무가 겨울 열매를 떨어뜨리듯 땅으로 쏟아졌느니라."
+  },
+  {
+    "key": "K01181",
+    "speaker": "Item",
+    "scene": "B101_2020_Kingsbridge_Cathedral",
+    "en": "”Pay careful attention...”",
+    "ko": "“각별히 주의하여...”"
+  },
+  {
+    "key": "K01182",
+    "speaker": "Item",
+    "scene": "B101_2020_Kingsbridge_Cathedral",
+    "en": "”...to care for the church of God, which he obtained with his own blood.”",
+    "ko": "“...그분께서 친히 피로 얻으신 하느님의 교회를 돌보라.”"
+  },
+  {
+    "key": "K01183",
+    "speaker": "Philip",
+    "scene": "B101_2020_Kingsbridge_Cathedral",
+    "en": "Mh. Why did they lock it?",
+    "ko": "음. 왜 잠가 둔 거지?"
+  },
+  {
+    "key": "K01184",
+    "speaker": "Philip",
+    "scene": "B101_2020_Kingsbridge_Cathedral",
+    "en": "Maybe the side entrance is open...",
+    "ko": "옆문이 열려 있을지도 모르겠네..."
+  },
+  {
+    "key": "K01185",
+    "speaker": "Item",
+    "scene": "B101_2020_Kingsbridge_Cathedral",
+    "en": "”May my meditation be pleasing to him, for I rejoice in the Lord.”",
+    "ko": "“나의 묵상이 그분께 기쁨이 되기를. 나는 주님 안에서 기뻐하노라.”"
+  },
+  {
+    "key": "K01186",
+    "speaker": "Item",
+    "scene": "B101_2020_Kingsbridge_Cathedral",
+    "en": "”So, whether you eat or drink, or whatever you do...”",
+    "ko": "“그러므로 먹든지 마시든지, 무엇을 하든지...”"
+  },
+  {
+    "key": "K01187",
+    "speaker": "Item",
+    "scene": "B101_2020_Kingsbridge_Cathedral",
+    "en": "”...do all to the glory of God.”",
+    "ko": "“...모든 일을 하느님의 영광을 위하여 하라.”"
+  },
+  {
+    "key": "K01188",
+    "speaker": "Philip",
+    "scene": "B101_2020_Kingsbridge_Cathedral",
+    "en": "Closed.",
+    "ko": "닫혀 있군."
+  },
+  {
+    "key": "K01189",
+    "speaker": "Item",
+    "scene": "B101_2020_Kingsbridge_Cathedral",
+    "en": "”Whoever knows the right thing to do and fails to do it...”",
+    "ko": "“옳은 일을 알고도 행하지 않는 자에게는...”"
+  },
+  {
+    "key": "K01190",
+    "speaker": "Item",
+    "scene": "B101_2020_Kingsbridge_Cathedral",
+    "en": "”...for him it is sin.”",
+    "ko": "“...그것이 곧 죄가 되느니라.”"
+  },
+  {
+    "key": "K01191",
+    "speaker": "Clue/Note",
+    "scene": "B101_2020_Kingsbridge_Cathedral",
+    "en": "I do not think he is in there.",
+    "ko": "저 안에 있을 것 같진 않아."
+  },
+  {
+    "key": "K01192",
+    "speaker": "Item",
+    "scene": "B101_2020_Kingsbridge_Cathedral",
+    "en": "I will not add to the mess.",
+    "ko": "안 그래도 어지러운 곳에 더 보탤 순 없지."
+  },
+  {
+    "key": "K01193",
+    "speaker": "Item",
+    "scene": "B101_2020_Kingsbridge_Cathedral",
+    "en": "”Wash yourselves... Make yourselves clean.”",
+    "ko": "“스스로 씻고... 몸을 깨끗이 하라.”"
+  },
+  {
+    "key": "K01194",
+    "speaker": "Item",
+    "scene": "B101_2020_Kingsbridge_Cathedral",
+    "en": "”Remove the evil of your deeds from before my eyes.”",
+    "ko": "“내 눈앞에서 너희의 악한 행실을 치우라.”"
+  },
+  {
+    "key": "K01195",
+    "speaker": "Clue/Note",
+    "scene": "B101_2020_Kingsbridge_Cathedral",
+    "en": "For his own sake, I hope he is not in there.",
+    "ko": "그 사람을 위해서라도 저 안에 없기를 바라야지."
+  },
+  {
+    "key": "K01196",
+    "speaker": "NPC",
+    "scene": "B101_2020_Kingsbridge_Cathedral",
+    "en": "(coughs)",
+    "ko": "(기침한다)"
+  },
+  {
+    "key": "K01197",
+    "speaker": "Item",
+    "scene": "B101_2020_Kingsbridge_Cathedral",
+    "en": "”Do not neglect to show hospitality to strangers...”",
+    "ko": "“낯선 이들을 환대하기를 게을리하지 말라...”"
+  },
+  {
+    "key": "K01198",
+    "speaker": "Item",
+    "scene": "B101_2020_Kingsbridge_Cathedral",
+    "en": "”...for thereby some have entertained angels unawares.”",
+    "ko": "“...그렇게 하여 자신도 모르는 사이에 천사들을 대접한 이들도 있느니라.”"
+  },
+  {
+    "key": "K01199",
+    "speaker": "Clue/Note",
+    "scene": "B101_2020_Kingsbridge_Cathedral",
+    "en": "There is no one in there.",
+    "ko": "저 안에는 아무도 없어."
+  },
+  {
+    "key": "K01200",
+    "speaker": "Item",
+    "scene": "B101_2020_Kingsbridge_Cathedral",
+    "en": "No need to lock the guesthouse.",
+    "ko": "손님 숙소까지 잠글 필요는 없지."
+  },
+  {
+    "key": "K01201",
+    "speaker": "Item",
+    "scene": "B101_2020_Kingsbridge_Cathedral",
+    "en": "”Whoever is righteous has regard for the life of his beast.”",
+    "ko": "“의로운 자는 제 가축의 생명도 돌보느니라.”"
+  },
+  {
+    "key": "K01202",
+    "speaker": "Item",
+    "scene": "B101_2020_Kingsbridge_Cathedral",
+    "en": "No, she prefers apples.",
+    "ko": "아니, 이 녀석은 사과를 더 좋아해."
+  },
+  {
+    "key": "K01203",
+    "speaker": "Item",
+    "scene": "B101_2020_Kingsbridge_Cathedral",
+    "en": "In that way she is wiser than many of us.",
+    "ko": "그런 점에서는 우리 가운데 많은 이들보다 더 현명하지."
+  },
+  {
+    "key": "K01204",
+    "speaker": "Choirmonk1",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "No, no, no no... I heard it—I'm sure.",
+    "ko": "아뇨, 아뇨, 아뇨... 분명 들었어요—확실해요."
+  },
+  {
+    "key": "K01205",
+    "speaker": "Choirmonk2",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "There was something. He is right.",
+    "ko": "뭔가 있었어요. 이 사람 말이 맞아요."
+  },
+  {
+    "key": "K01206",
+    "speaker": "Cantor",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "Now stop it. Concentrate.",
+    "ko": "그만하게. 집중하게."
+  },
+  {
+    "key": "K01207",
+    "speaker": "Choirmonk1",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "There it was again!",
+    "ko": "방금 또 들렸어요!"
+  },
+  {
+    "key": "K01208",
+    "speaker": "Choirmonk2",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "(gasps)",
+    "ko": "(숨을 들이켠다)"
+  },
+  {
+    "key": "K01209",
+    "speaker": "Item",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "What was that??",
+    "ko": "방금 뭐였죠??"
+  },
+  {
+    "key": "K01210",
+    "speaker": "Cantor",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "No talking. Now we sing.",
+    "ko": "잡담 말게. 이제 성가를 부르세."
+  },
+  {
+    "key": "K01211",
+    "speaker": "Choirmonk2",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "Are you sure you heard something?",
+    "ko": "정말 뭔가를 들은 게 확실해요?"
+  },
+  {
+    "key": "K01212",
+    "speaker": "Choirmonk1",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "Yes. I'm sure!",
+    "ko": "네. 확실해요!"
+  },
+  {
+    "key": "K01213",
+    "speaker": "Cantor",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "It was nothing. Calm down and concentrate.",
+    "ko": "아무것도 아니었네. 진정하고 집중하게."
+  },
+  {
+    "key": "K01214",
+    "speaker": "Choirmonk1",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "Did you not hear it??",
+    "ko": "못 들으셨어요??"
+  },
+  {
+    "key": "K01215",
+    "speaker": "Choirmonk1",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "I think I heard it again!",
+    "ko": "또 들린 것 같아요!"
+  },
+  {
+    "key": "K01216",
+    "speaker": "Choirmonk1",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "Adolphus...",
+    "ko": "아돌푸스..."
+  },
+  {
+    "key": "K01217",
+    "speaker": "Choirmonk2",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "Adolphus!",
+    "ko": "아돌푸스!"
+  },
+  {
+    "key": "K01218",
+    "speaker": "Cantor",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "Silence!",
+    "ko": "조용!"
+  },
+  {
+    "key": "K01219",
+    "speaker": "Choirmonk1",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "There! I heard it!",
+    "ko": "거봐요! 들렸어요!"
+  },
+  {
+    "key": "K01220",
+    "speaker": "Philip",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "”When I am afraid, I put my trust in you.”",
+    "ko": "“내가 두려워할 때면, 당신께 의지하나이다.”"
+  },
+  {
+    "key": "K01221",
+    "speaker": "Philip",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "”In God I trust... I shall not be afraid.”",
+    "ko": "“하느님께 의지하오니... 나는 두려워하지 않으리라.”"
+  },
+  {
+    "key": "K01222",
+    "speaker": "Philip",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "”What can flesh do to me?”",
+    "ko": "“육신을 가진 자가 내게 어찌할 수 있으리요?”"
+  },
+  {
+    "key": "K01223",
+    "speaker": "Choirmonk2",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "But—Adolphus is not of flesh!",
+    "ko": "하지만—아돌푸스는 육신이 아닌걸요!"
+  },
+  {
+    "key": "K01224",
+    "speaker": "Choirmonk1",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "Oh God.",
+    "ko": "오, 하느님."
+  },
+  {
+    "key": "K01225",
+    "speaker": "Philip",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "Brother Andrew has arranged a meeting.",
+    "ko": "앤드루 수사가 총회를 열기로 했어요."
+  },
+  {
+    "key": "K01226",
+    "speaker": "Philip",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "Please come to the chapter house.",
+    "ko": "참사회당으로 와 주세요."
+  },
+  {
+    "key": "K01227",
+    "speaker": "Choirmonk1",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "Yes, we'll come with you!",
+    "ko": "네, 같이 갈게요!"
+  },
+  {
+    "key": "K01228",
+    "speaker": "Cantor",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "No! Not until we have finished!",
+    "ko": "안 되네! 다 마칠 때까지는 못 가네!"
+  },
+  {
+    "key": "K01229",
+    "speaker": "Philip",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "(sighs)",
+    "ko": "(한숨을 쉰다)"
+  },
+  {
+    "key": "K01230",
+    "speaker": "Cantor",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "Yes. Please, go ahead... We will be there in a few minutes.",
+    "ko": "네. 먼저 가 계세요... 몇 분 뒤에 곧 갈게요."
+  },
+  {
+    "key": "K01231",
+    "speaker": "Item",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "No. They should focus on their singing.",
+    "ko": "아니. 지금은 성가에 집중해야지."
+  },
+  {
+    "key": "K01232",
+    "speaker": "Philip",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "I heard about a knight visiting Kingsbridge...",
+    "ko": "킹스브리지에 기사가 찾아왔다는 이야기를 들었는데..."
+  },
+  {
+    "key": "K01233",
+    "speaker": "Cantor",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "I don't know what you're talking about.",
+    "ko": "무슨 말인지 모르겠네요."
+  },
+  {
+    "key": "K01234",
+    "speaker": "Cantor",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "Don't you see I have other problems?",
+    "ko": "지금 다른 문제로 정신없는 게 안 보여요?"
+  },
+  {
+    "key": "K01235",
+    "speaker": "2030cu2 Phil",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "You seem troubled, Brother.",
+    "ko": "무슨 걱정이 있으신가 보군요, 수사님."
+  },
+  {
+    "key": "K01236",
+    "speaker": "2030cu2 Cantor",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "They won't...",
+    "ko": "이들이..."
+  },
+  {
+    "key": "K01237",
+    "speaker": "2030cu2 Cantor",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "They won't sing.",
+    "ko": "성가를 부르려 하지 않아요."
+  },
+  {
+    "key": "K01238",
+    "speaker": "2030cu2 Choirmonk1 talk",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "It's Adolphus!",
+    "ko": "아돌푸스예요!"
+  },
+  {
+    "key": "K01239",
+    "speaker": "2030cu2 Cantor",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "There was nothing! Believe me!",
+    "ko": "아무것도 없었네! 내 말을 믿게!"
+  },
+  {
+    "key": "K01240",
+    "speaker": "2030cu2 Choirmonk1 talk",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "I heard him. Crying. In the crypt!",
+    "ko": "들었어요. 우는 소리였어요. 지하 묘소에서요!"
+  },
+  {
+    "key": "K01241",
+    "speaker": "2030cu2 Choirmonk2 talk",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "I think I heard him too!",
+    "ko": "저도 들은 것 같아요!"
+  },
+  {
+    "key": "K01242",
+    "speaker": "2030cu2 Cantor",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "No. You are mistaken!",
+    "ko": "아니네. 자네가 착각한 걸세!"
+  },
+  {
+    "key": "K01243",
+    "speaker": "2030cu2 Choirmonk1 talk",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "It sounded like a whip! Like he was chastising himself!",
+    "ko": "채찍 소리 같았어요! 스스로를 채찍질하는 것처럼요!"
+  },
+  {
+    "key": "K01244",
+    "speaker": "2030cu2 Choirmonk2 talk",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "It's the end of days!",
+    "ko": "세상의 종말이에요!"
+  },
+  {
+    "key": "K01245",
+    "speaker": "2030cu2 Cantor",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "Brother Philip, please help me. Prove to them that there is nothing and no one down there!",
+    "ko": "필립 수사, 부디 저를 좀 도와주세요. 저 아래에 아무것도, 아무도 없다는 걸 증명해 주세요!"
+  },
+  {
+    "key": "K01246",
+    "speaker": "Philip",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "About the crypt...",
+    "ko": "지하 묘소 말인데요..."
+  },
+  {
+    "key": "K01247",
+    "speaker": "Cantor",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "Please go into the crypt.",
+    "ko": "부디 지하 묘소에 들어가 보세요."
+  },
+  {
+    "key": "K01248",
+    "speaker": "Cantor",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "Then tell them that there is nothing...not a single thing to be afraid of!",
+    "ko": "그러고 나서 아무것도... 두려워할 게 하나도 없다고 전해 주세요!"
+  },
+  {
+    "key": "K01249",
+    "speaker": "Philip",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "I fear the crypt has been locked.",
+    "ko": "아무래도 지하 묘소가 잠겨 있는 것 같아요."
+  },
+  {
+    "key": "K01250",
+    "speaker": "Cantor",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "Then get the key! Brother Cuthbert should have it!",
+    "ko": "그럼 열쇠를 구해 오세요! 커스버트 수사가 갖고 있을 거예요!"
+  },
+  {
+    "key": "K01251",
+    "speaker": "Cantor",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "(harrumphs)",
+    "ko": "(헛기침을 한다)"
+  },
+  {
+    "key": "K01252",
+    "speaker": "2030cu2 Phil",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "There is no need to worry, brothers.",
+    "ko": "걱정할 필요 없어요, 형제들."
+  },
+  {
+    "key": "K01253",
+    "speaker": "2030cu2 Phil",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "Adolphus is resting in peace. It was just an owl.",
+    "ko": "아돌푸스는 평안히 잠들어 있어요. 그저 올빼미 한 마리였을 뿐이에요."
+  },
+  {
+    "key": "K01254",
+    "speaker": "2030cu2 Choirmonk2 talk",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "I told you it was nothing...",
+    "ko": "아무것도 아니라고 했잖아요..."
+  },
+  {
+    "key": "K01255",
+    "speaker": "2030cu2 Cantor",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "God bless you, Brother Philip.",
+    "ko": "하느님의 축복이 함께하기를, 필립 수사."
+  },
+  {
+    "key": "K01256",
+    "speaker": "2030cu2 Choirmonk1 talk",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "I knew I heard something.",
+    "ko": "분명 뭔가를 들었다니까요."
+  },
+  {
+    "key": "K01257",
+    "speaker": "2030cu2 Cantor",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "Now. Be silent. Concentrate. And...",
+    "ko": "이제 조용히 하게. 집중하게. 자..."
+  },
+  {
+    "key": "K01258",
+    "speaker": "Item",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "I wonder, Francis, how much of your work is related to our Lord?",
+    "ko": "궁금한데, 프랜시스, 네 일 중에 주님과 관련된 게 얼마나 되니?"
+  },
+  {
+    "key": "K01259",
+    "speaker": "Item",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "All of it. But Earl Robert is not a pious man.",
+    "ko": "전부 다지. 다만 로버트 백작이 경건한 분이 아닐 뿐이야."
+  },
+  {
+    "key": "K01260",
+    "speaker": "Item",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "I try to guide him as best I can...",
+    "ko": "최선을 다해 그분을 이끌려 노력하고는 있지만..."
+  },
+  {
+    "key": "K01261",
+    "speaker": "Item",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "But I cannot change what he has me writing or reading.",
+    "ko": "그분이 내게 쓰거나 읽으라고 시키는 것까지 바꿀 수는 없어."
+  },
+  {
+    "key": "K01262",
+    "speaker": "Clue/Note",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "The sacrist agreed to a meeting. Today.",
+    "ko": "성물 담당 수사가 총회를 열기로 동의했어. 오늘 말이야."
+  },
+  {
+    "key": "K01263",
+    "speaker": "Clue/Note",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "That way I might be able to get the letter you are looking for.",
+    "ko": "그렇게 하면 네가 찾는 편지를 손에 넣을 수 있을지도 몰라."
+  },
+  {
+    "key": "K01264",
+    "speaker": "Clue/Note",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "Good thinking, Philip!",
+    "ko": "좋은 생각이야, 필립!"
+  },
+  {
+    "key": "K01265",
+    "speaker": "Clue/Note",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "I will attend, of course.",
+    "ko": "당연히 나도 참석할게."
+  },
+  {
+    "key": "K01266",
+    "speaker": "Item",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "Would you like a bit of cheese?",
+    "ko": "치즈 좀 먹을래?"
+  },
+  {
+    "key": "K01267",
+    "speaker": "Item",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "I would. But I'll resist the temptation until we all eat together.",
+    "ko": "먹고 싶긴 한데, 다 같이 식사할 때까지 유혹을 참아야지."
+  },
+  {
+    "key": "K01268",
+    "speaker": "Clue/Note",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "About that knight...",
+    "ko": "그 기사 말인데..."
+  },
+  {
+    "key": "K01269",
+    "speaker": "Clue/Note",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "He was carrying an important document for my master.",
+    "ko": "내 주군께 전할 중요한 문서를 갖고 있었어."
+  },
+  {
+    "key": "K01270",
+    "speaker": "Clue/Note",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "You have to find it.",
+    "ko": "네가 그걸 꼭 찾아야 해."
+  },
+  {
+    "key": "K01271",
+    "speaker": "Clue/Note",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "The knight had an accident. I'm afraid he died.",
+    "ko": "그 기사가 사고를 당했어. 아무래도 죽은 것 같아."
+  },
+  {
+    "key": "K01272",
+    "speaker": "Clue/Note",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "That explains his disappearance.",
+    "ko": "그래서 자취를 감춘 거구나."
+  },
+  {
+    "key": "K01273",
+    "speaker": "Clue/Note",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "Paul told me he was carrying a letter.",
+    "ko": "폴이 그러는데 그 사람이 편지를 갖고 있었대."
+  },
+  {
+    "key": "K01274",
+    "speaker": "Clue/Note",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "It's probably in the prior's room.",
+    "ko": "아마 수도원장 방에 있을 거야."
+  },
+  {
+    "key": "K01275",
+    "speaker": "Clue/Note",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "You have to get it, Philip!",
+    "ko": "꼭 손에 넣어야 해, 필립!"
+  },
+  {
+    "key": "K01276",
+    "speaker": "Clue/Note",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "This letter could change everything!",
+    "ko": "그 편지가 모든 걸 바꿀 수도 있어!"
+  },
+  {
+    "key": "K01277",
+    "speaker": "Clue/Note",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "The letter is probably in the prior's room.",
+    "ko": "편지는 아마 수도원장 방에 있을 거야."
+  },
+  {
+    "key": "K01278",
+    "speaker": "Clue/Note",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "But the sub-prior is going to burn all of James' documents.",
+    "ko": "그런데 부수도원장이 제임스의 문서를 전부 태워 버리려 해."
+  },
+  {
+    "key": "K01279",
+    "speaker": "Clue/Note",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "What??",
+    "ko": "뭐라고??"
+  },
+  {
+    "key": "K01280",
+    "speaker": "Clue/Note",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "We cannot allow that to happen, do you hear?",
+    "ko": "절대 그렇게 두면 안 돼, 알았지?"
+  },
+  {
+    "key": "K01281",
+    "speaker": "Clue/Note",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "Of course not.",
+    "ko": "당연히 안 되지."
+  },
+  {
+    "key": "K01282",
+    "speaker": "Francis",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "I know you think we shouldn't get involved.",
+    "ko": "형은 우리가 끼어들지 말아야 한다고 생각하는 거 알아."
+  },
+  {
+    "key": "K01283",
+    "speaker": "Francis",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "But we have to find Earl Robert's messenger. Trust me.",
+    "ko": "하지만 로버트 백작님의 전령을 꼭 찾아야 해. 날 믿어 줘."
+  },
+  {
+    "key": "K01284",
+    "speaker": "Francis",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "Philip. Have you found something yet?",
+    "ko": "형. 뭐라도 찾았어?"
+  },
+  {
+    "key": "K01285",
+    "speaker": "Philip",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "Not yet. I will see what I can do.",
+    "ko": "아직. 할 수 있는 대로 알아볼게."
+  },
+  {
+    "key": "K01286",
+    "speaker": "Francis",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "Thank you for your help.",
+    "ko": "도와줘서 고마워."
+  },
+  {
+    "key": "K01287",
+    "speaker": "Philip",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "How could I not help you? You're my little brother.",
+    "ko": "내가 어떻게 널 안 돕겠어? 넌 내 동생인데."
+  },
+  {
+    "key": "K01288",
+    "speaker": "NPC",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "(laughs softly)",
+    "ko": "(나직이 웃는다)"
+  },
+  {
+    "key": "K01289",
+    "speaker": "Francis",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "I knew I could rely on you.",
+    "ko": "형을 믿어도 될 줄 알았어."
+  },
+  {
+    "key": "K01290",
+    "speaker": "Item",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "”For this is the will of my Father...”",
+    "ko": "“이는 내 아버지의 뜻이니...”"
+  },
+  {
+    "key": "K01291",
+    "speaker": "Item",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "”That everyone who looks on the Son and believes in him shall have eternal life.”",
+    "ko": "“아들을 보고 그를 믿는 사람은 누구나 영원한 생명을 얻는 것이라.”"
+  },
+  {
+    "key": "K01292",
+    "speaker": "Item",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "”And I will raise him up on the last day.”",
+    "ko": "“그리고 나는 마지막 날에 그를 다시 일으키리라.”"
+  },
+  {
+    "key": "K01293",
+    "speaker": "Item",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "To give a sermon here...",
+    "ko": "이곳에서 설교를 한다면..."
+  },
+  {
+    "key": "K01294",
+    "speaker": "Item",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "On a holy day it could reach so many.",
+    "ko": "축일에는 정말 수많은 사람들에게 닿겠지."
+  },
+  {
+    "key": "K01295",
+    "speaker": "Philip",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "Our Father that art in heaven...",
+    "ko": "하늘에 계신 우리 아버지..."
+  },
+  {
+    "key": "K01296",
+    "speaker": "Philip",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "Hallowed be thy name.",
+    "ko": "당신의 이름이 거룩히 높여지기를."
+  },
+  {
+    "key": "K01297",
+    "speaker": "Philip",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "Thy kingdom come, thy will be done...",
+    "ko": "당신의 나라가 오시며, 당신의 뜻이..."
+  },
+  {
+    "key": "K01298",
+    "speaker": "Philip",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "On earth, as in heaven.",
+    "ko": "하늘에서처럼 땅에서도 이루어지기를."
+  },
+  {
+    "key": "K01299",
+    "speaker": "Philip",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "Give us this day our daily bread, and forgive us our debts...",
+    "ko": "오늘 우리에게 날마다 필요한 양식을 주시고, 우리의 빚을 용서하소서..."
+  },
+  {
+    "key": "K01300",
+    "speaker": "Philip",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "As we forgive our debtors.",
+    "ko": "우리도 우리에게 빚진 이들을 용서하는 것처럼."
+  },
+  {
+    "key": "K01301",
+    "speaker": "Philip",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "And lead us not into temptation, but deliver us from evil.",
+    "ko": "우리를 유혹으로 이끌지 마시고, 악에서 건져 주소서."
+  },
+  {
+    "key": "K01302",
+    "speaker": "Philip",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "Amen.",
+    "ko": "아멘."
+  },
+  {
+    "key": "K01303",
+    "speaker": "Item",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "”And he said to them: I saw Satan fall like lightning from heaven.”",
+    "ko": "“그분께서 그들에게 이르시기를, 나는 사탄이 하늘에서 번개처럼 떨어지는 것을 보았노라.”"
+  },
+  {
+    "key": "K01304",
+    "speaker": "Item",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "Oh God. Is this a sign?",
+    "ko": "오, 하느님. 이건 어떤 징조입니까?"
+  },
+  {
+    "key": "K01305",
+    "speaker": "Item",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "Then where did he fall?",
+    "ko": "그렇다면 사탄은 어디로 떨어진 걸까?"
+  },
+  {
+    "key": "K01306",
+    "speaker": "Philip",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "The novice said he hid the keys in here.",
+    "ko": "수련 수사가 열쇠를 여기 숨겼다고 했지."
+  },
+  {
+    "key": "K01307",
+    "speaker": "Philip",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "They're here. I have them.",
+    "ko": "여기 있군. 찾았어."
+  },
+  {
+    "key": "K01308",
+    "speaker": "Philip",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "This brother Marcus really did steal Cuthbert's keys.",
+    "ko": "마커스 수사가 정말 커스버트의 열쇠를 훔쳤군."
+  },
+  {
+    "key": "K01309",
+    "speaker": "Philip",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "My hand would fit in there.",
+    "ko": "내 손이 들어갈 만한 틈이네."
+  },
+  {
+    "key": "K01310",
+    "speaker": "Philip",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "But why should I soil my sleeve. Reaching in there will not repair these walls.",
+    "ko": "하지만 괜히 소매를 더럽힐 필요가 있나. 저 안에 손을 넣는다고 벽이 고쳐지는 것도 아닌데."
+  },
+  {
+    "key": "K01311",
+    "speaker": "Item",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "The bishop must know scripture very well...",
+    "ko": "주교님은 성경을 아주 잘 아시겠지..."
+  },
+  {
+    "key": "K01312",
+    "speaker": "Item",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "To discuss the word of God with him...",
+    "ko": "그분과 하느님의 말씀을 나눌 수 있다면..."
+  },
+  {
+    "key": "K01313",
+    "speaker": "Philip",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "The cathedra—it is not for me to take that seat.",
+    "ko": "주교의 의자—내가 앉을 자리가 아니야."
+  },
+  {
+    "key": "K01314",
+    "speaker": "Item",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "The Lord is my light.",
+    "ko": "주님은 나의 빛이시다."
+  },
+  {
+    "key": "K01315",
+    "speaker": "Item",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "I believe the tasks that lie ahead of me are down here. Near the ground.",
+    "ko": "내 앞에 놓인 일은 여기 아래에 있는 것 같아. 땅에 가까운 곳에."
+  },
+  {
+    "key": "K01316",
+    "speaker": "Item",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "No. I'll stay down here.",
+    "ko": "아니. 여기 아래에 있겠어."
+  },
+  {
+    "key": "K01317",
+    "speaker": "Item",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "I am not good with heights.",
+    "ko": "높은 곳은 영 약하거든."
+  },
+  {
+    "key": "K01318",
+    "speaker": "Item",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "The flock uses holy water as if it could cure any illness.",
+    "ko": "신도들은 성수를 마치 모든 병을 고치는 약처럼 쓰곤 해."
+  },
+  {
+    "key": "K01319",
+    "speaker": "Item",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "The scripture only mentions it as a means to find out if a woman lay with a man that is not her husband.",
+    "ko": "성경에서는 그저 아내가 남편 아닌 남자와 동침했는지 가려내는 수단으로만 언급할 뿐인데."
+  },
+  {
+    "key": "K01320",
+    "speaker": "Item",
+    "scene": "B101_2030_Kingsbridge_Cathedral",
+    "en": "But the water gives people hope. And faith. Who could argue with that.",
+    "ko": "그래도 그 물이 사람들에게 희망과 믿음을 주잖아. 누가 그걸 탓할 수 있겠어."
+  }
+]

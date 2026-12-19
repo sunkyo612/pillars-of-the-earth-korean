@@ -1,0 +1,1598 @@
+[
+  {
+    "key": "K02974",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "Philip of Gwynedd.",
+    "ko": "귀네드의 필립."
+  },
+  {
+    "key": "K02975",
+    "speaker": "Timothy",
+    "scene": "B103_D02_Waleran",
+    "en": "The Right Reverend Bishop Waleran Bigod.",
+    "ko": "월러런 비고드 주교 예하이십니다."
+  },
+  {
+    "key": "K02976",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "And what is your name, Brother?",
+    "ko": "자네 이름은 무엇인가, 수사?"
+  },
+  {
+    "key": "K02977",
+    "speaker": "Philip",
+    "scene": "B103_D02_Waleran",
+    "en": "(takes a short breath)",
+    "ko": "(짧게 숨을 들이켠다)"
+  },
+  {
+    "key": "K02978",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "Please, sit down.",
+    "ko": "부디 앉게."
+  },
+  {
+    "key": "K02979",
+    "speaker": "Philip",
+    "scene": "B103_D02_Waleran",
+    "en": "Thank you Right Reverend.",
+    "ko": "감사합니다, 주교 예하."
+  },
+  {
+    "key": "K02980",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "Please. Call me Waleran.",
+    "ko": "부디, 그냥 월러런이라 부르게."
+  },
+  {
+    "key": "K02981",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "It seems you were a little...impatient?",
+    "ko": "조금... 성급했던 모양이군?"
+  },
+  {
+    "key": "K02982",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "But of course, there is nothing wrong with eagerness.",
+    "ko": "물론 열의가 넘쳐서 나쁠 건 없지."
+  },
+  {
+    "key": "K02983",
+    "speaker": "NPC",
+    "scene": "B103_D02_Waleran",
+    "en": "(coughs nervously)",
+    "ko": "(긴장해서 헛기침을 한다)"
+  },
+  {
+    "key": "K02984",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "Timothy informed me you are the prior of...",
+    "ko": "티머시에게 듣기로 자네가 어느 곳의 수도원장이라던데..."
+  },
+  {
+    "key": "K02985",
+    "speaker": "Timothy",
+    "scene": "B103_D02_Waleran",
+    "en": "St-John-in-the-Forest, Right Reverend.",
+    "ko": "숲속의 성 요한 수도원입니다, 주교 예하."
+  },
+  {
+    "key": "K02986",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "Then you must be—Philip of Gwynedd.",
+    "ko": "그렇다면 자네가 바로—귀네드의 필립이겠군."
+  },
+  {
+    "key": "K02987",
+    "speaker": "Philip",
+    "scene": "B103_D02_Waleran",
+    "en": "I’m surprised you know my name.",
+    "ko": "제 이름을 알고 계시다니 놀랍습니다."
+  },
+  {
+    "key": "K02988",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "So you are Philip of Gwynedd.",
+    "ko": "자네가 귀네드의 필립이로군."
+  },
+  {
+    "key": "K02989",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "I hear you’ve done good work at that little cell in the forest.",
+    "ko": "숲속의 그 작은 부속 수도원에서 아주 잘해 냈다고 들었네."
+  },
+  {
+    "key": "K02990",
+    "speaker": "Philip",
+    "scene": "B103_D02_Waleran",
+    "en": "I’m surprised you know about it.",
+    "ko": "그곳을 알고 계시다니 놀랍습니다."
+  },
+  {
+    "key": "K02991",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "As bishop I am the ex officio abbot of Kingsbridge.",
+    "ko": "주교로서 나는 킹스브리지의 당연직 대수도원장이네."
+  },
+  {
+    "key": "K02992",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "So I am bound to take an interest.",
+    "ko": "그러니 관심을 갖지 않을 수 없지."
+  },
+  {
+    "key": "K02993",
+    "speaker": "Philip",
+    "scene": "B103_D02_Waleran",
+    "en": "Well, God has blessed us in St-John.",
+    "ko": "하느님께서 성 요한 수도원에 축복을 내려 주신 덕분입니다."
+  },
+  {
+    "key": "K02994",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "I wish God would confer similar blessings on Kingsbridge Priory.",
+    "ko": "하느님께서 킹스브리지 수도원에도 그와 같은 축복을 내려 주시면 좋으련만."
+  },
+  {
+    "key": "K02995",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "Tell me, Prior Philip, what brings you here at such a late hour?",
+    "ko": "말해 보게, 필립 수도원장. 이토록 늦은 밤에 무슨 일로 찾아왔는가?"
+  },
+  {
+    "key": "K02996",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "Timothy said that you will only tell me?",
+    "ko": "티머시 말로는 나에게만 말하겠다고 했다던데?"
+  },
+  {
+    "key": "K02997",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "Timothy said you were talking about a—a war?",
+    "ko": "티머시 말로는—전쟁 이야기를 했다던데?"
+  },
+  {
+    "key": "K02998",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "Did you not understand me?",
+    "ko": "내 말을 못 알아들었는가?"
+  },
+  {
+    "key": "K02999",
+    "speaker": "Timothy",
+    "scene": "B103_D02_Waleran",
+    "en": "Answer the bishop.",
+    "ko": "주교님께 대답하십시오."
+  },
+  {
+    "key": "K03000",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "No, Timothy. We should give our guest all the time he needs.",
+    "ko": "아니, 티머시. 손님께 필요한 만큼 시간을 드려야지."
+  },
+  {
+    "key": "K03001",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "Please, I hope you are not nervous.",
+    "ko": "부디 긴장하지 말게."
+  },
+  {
+    "key": "K03002",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "Take all the time you need.",
+    "ko": "필요한 만큼 천천히 생각하게."
+  },
+  {
+    "key": "K03003",
+    "speaker": "Philip",
+    "scene": "B103_D02_Waleran",
+    "en": "Thank you...",
+    "ko": "감사합니다..."
+  },
+  {
+    "key": "K03004",
+    "speaker": "NPC",
+    "scene": "B103_D02_Waleran",
+    "en": "(coughs hard)",
+    "ko": "(크게 기침을 한다)"
+  },
+  {
+    "key": "K03005",
+    "speaker": "Philip",
+    "scene": "B103_D02_Waleran",
+    "en": "Earl Bartholomew of Shiring—do you know him well?",
+    "ko": "샤이어링의 바살러뮤 백작을—잘 알고 계십니까?"
+  },
+  {
+    "key": "K03006",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "As bishop I am much involved in politics.",
+    "ko": "주교로서 나는 정치에 깊이 관여하고 있네."
+  },
+  {
+    "key": "K03007",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "Though of course the Church can never be involved enough.",
+    "ko": "물론 교회가 아무리 깊이 관여해도 지나칠 건 없지."
+  },
+  {
+    "key": "K03008",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "Bartholomew is a stubborn man.",
+    "ko": "바살러뮤는 고집불통인 사내지."
+  },
+  {
+    "key": "K03009",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "He is opposed to any suggestions from me. And I am his bishop.",
+    "ko": "내 제안이라면 뭐든 반대하거든. 내가 그의 주교인데도 말이지."
+  },
+  {
+    "key": "K03010",
+    "speaker": "Philip",
+    "scene": "B103_D02_Waleran",
+    "en": "I heard the same about the earl of Gloucester.",
+    "ko": "글로스터 백작에 대해서도 같은 이야기를 들었습니다."
+  },
+  {
+    "key": "K03011",
+    "speaker": "Philip",
+    "scene": "B103_D02_Waleran",
+    "en": "I expect you know that Stephen of Blois has claimed the throne of England.",
+    "ko": "블루아의 스티븐이 잉글랜드 왕좌를 차지했다는 사실은 알고 계실 줄 압니다."
+  },
+  {
+    "key": "K03012",
+    "speaker": "Philip",
+    "scene": "B103_D02_Waleran",
+    "en": "With the blessing of the Church.",
+    "ko": "교회의 축복 속에 말입니다."
+  },
+  {
+    "key": "K03013",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "Already!",
+    "ko": "벌써!"
+  },
+  {
+    "key": "K03014",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "I had heard of plans and of aspirations.",
+    "ko": "그런 계획과 야심이 있다는 얘기는 들었네만."
+  },
+  {
+    "key": "K03015",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "This is very good. I have met Stephen.",
+    "ko": "아주 잘된 일이군. 나도 스티븐을 만난 적이 있네."
+  },
+  {
+    "key": "K03016",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "Of course the Church can never be involved enough.",
+    "ko": "물론 교회가 아무리 깊이 관여해도 지나칠 건 없지."
+  },
+  {
+    "key": "K03017",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "Now—",
+    "ko": "그런데—"
+  },
+  {
+    "key": "K03018",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "How do you know of this?",
+    "ko": "자네는 이걸 어떻게 알았는가?"
+  },
+  {
+    "key": "K03019",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "Ah. Your brother Francis is working for Earl Robert of Gloucester, is he not? Did he tell you?",
+    "ko": "아. 자네 동생 프랜시스가 글로스터의 로버트 백작 밑에서 일하지 않던가? 그가 말해 줬는가?"
+  },
+  {
+    "key": "K03020",
+    "speaker": "Philip",
+    "scene": "B103_D02_Waleran",
+    "en": "Excuse me.",
+    "ko": "실례합니다."
+  },
+  {
+    "key": "K03021",
+    "speaker": "Philip",
+    "scene": "B103_D02_Waleran",
+    "en": "(takes a breath)",
+    "ko": "(숨을 들이켠다)"
+  },
+  {
+    "key": "K03022",
+    "speaker": "Philip",
+    "scene": "B103_D02_Waleran",
+    "en": "Yes. Francis mentioned this to me.",
+    "ko": "예. 프랜시스가 제게 이야기해 주었습니다."
+  },
+  {
+    "key": "K03023",
+    "speaker": "Philip",
+    "scene": "B103_D02_Waleran",
+    "en": "He is indeed working for the earl of Gloucester.",
+    "ko": "과연 글로스터 백작 밑에서 일하고 있습니다."
+  },
+  {
+    "key": "K03024",
+    "speaker": "Philip",
+    "scene": "B103_D02_Waleran",
+    "en": "No. I heard at a guesthouse on my way to Kingsbridge.",
+    "ko": "아닙니다. 킹스브리지로 오는 길에 들른 손님 숙소에서 들었습니다."
+  },
+  {
+    "key": "K03025",
+    "speaker": "Philip",
+    "scene": "B103_D02_Waleran",
+    "en": "Unfortunately I rarely see my brother.",
+    "ko": "안타깝게도 동생과는 좀처럼 만날 일이 없습니다."
+  },
+  {
+    "key": "K03026",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "You both must be very busy indeed.",
+    "ko": "두 사람 다 참으로 바쁜 모양이군."
+  },
+  {
+    "key": "K03027",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "But why are you bringing up politics?",
+    "ko": "그런데 정치 이야기는 왜 꺼낸 건가?"
+  },
+  {
+    "key": "K03028",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "Tell me, Philip. Why are you here?",
+    "ko": "말해 보게, 필립. 무슨 일로 여기 왔는가?"
+  },
+  {
+    "key": "K03029",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "You mentioned a war—",
+    "ko": "전쟁 이야기를 꺼냈지—"
+  },
+  {
+    "key": "K03030",
+    "speaker": "Philip",
+    "scene": "B103_D02_Waleran",
+    "en": "(stressed sigh)",
+    "ko": "(긴장된 한숨을 쉰다)"
+  },
+  {
+    "key": "K03031",
+    "speaker": "Philip",
+    "scene": "B103_D02_Waleran",
+    "en": "Was I wrong to come to you, my bishop?",
+    "ko": "주교님을 찾아온 것이 제 잘못이었습니까?"
+  },
+  {
+    "key": "K03032",
+    "speaker": "Philip",
+    "scene": "B103_D02_Waleran",
+    "en": "Maybe I should have taken the letter to the sheriff of Shiring?",
+    "ko": "차라리 샤이어링의 주 장관에게 이 편지를 가져갔어야 했을까요?"
+  },
+  {
+    "key": "K03033",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "Eustace is ungodly, arrogant, grasping and corrupt. So are all sheriffs.",
+    "ko": "유스터스는 불경하고 오만하며 탐욕스럽고 부패한 자야. 모든 주 장관이 그렇지."
+  },
+  {
+    "key": "K03034",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "How did you get this letter?",
+    "ko": "이 편지는 어떻게 손에 넣었는가?"
+  },
+  {
+    "key": "K03035",
+    "speaker": "Philip",
+    "scene": "B103_D02_Waleran",
+    "en": "I found it among Prior James' documents in Kingsbridge.",
+    "ko": "킹스브리지에 있던 제임스 수도원장의 문서들 사이에서 찾았습니다."
+  },
+  {
+    "key": "K03036",
+    "speaker": "Philip",
+    "scene": "B103_D02_Waleran",
+    "en": "I am staying there for a few days.",
+    "ko": "며칠간 그곳에 머물고 있습니다."
+  },
+  {
+    "key": "K03037",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "Prior James.",
+    "ko": "제임스 수도원장."
+  },
+  {
+    "key": "K03038",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "May he rest in peace.",
+    "ko": "평안히 영면하시기를."
+  },
+  {
+    "key": "K03039",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "Did he not order everything to be burned?",
+    "ko": "그가 모든 문서를 불태우라고 명하지 않았던가?"
+  },
+  {
+    "key": "K03040",
+    "speaker": "Philip",
+    "scene": "B103_D02_Waleran",
+    "en": "You know about this?",
+    "ko": "그 일을 알고 계십니까?"
+  },
+  {
+    "key": "K03041",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "Sub-Prior Remigius mentioned it once.",
+    "ko": "레미기우스 부수도원장이 한 번 언급한 적이 있네."
+  },
+  {
+    "key": "K03042",
+    "speaker": "Philip",
+    "scene": "B103_D02_Waleran",
+    "en": "I asked them not to burn James' books. The brothers agreed.",
+    "ko": "제임스의 책들을 태우지 말아 달라고 부탁드렸고, 형제들이 동의했습니다."
+  },
+  {
+    "key": "K03043",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "Well... And there you found the letter?",
+    "ko": "그래... 거기서 그 편지를 찾았단 말인가?"
+  },
+  {
+    "key": "K03044",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "Timothy. Leave us.",
+    "ko": "티머시. 자리를 비켜라."
+  },
+  {
+    "key": "K03045",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "And did you find anything else?",
+    "ko": "다른 건 더 찾지 않았는가?"
+  },
+  {
+    "key": "K03046",
+    "speaker": "Philip",
+    "scene": "B103_D02_Waleran",
+    "en": "No. Just the letter.",
+    "ko": "아닙니다. 편지뿐이었습니다."
+  },
+  {
+    "key": "K03047",
+    "speaker": "Philip",
+    "scene": "B103_D02_Waleran",
+    "en": "The messenger carrying it had an accident and died near Kingsbridge.",
+    "ko": "이 편지를 나르던 전령이 킹스브리지 근처에서 사고로 숨졌습니다."
+  },
+  {
+    "key": "K03048",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "And your brother Francis told you about it?",
+    "ko": "그리고 자네 동생 프랜시스가 그 얘기를 해 줬단 말인가?"
+  },
+  {
+    "key": "K03049",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "Philip, you already told me you have talked with him about this.",
+    "ko": "필립, 이미 동생과 이 일에 대해 이야기했다고 말하지 않았는가."
+  },
+  {
+    "key": "K03050",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "From the letter I see the messenger was employed by your brother's master.",
+    "ko": "편지를 보니 그 전령은 자네 동생의 주군 밑에서 일하던 자로군."
+  },
+  {
+    "key": "K03051",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "That is why it is understandable that you would want to protect him!",
+    "ko": "그러니 동생을 감싸고 싶은 마음도 이해하네!"
+  },
+  {
+    "key": "K03052",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "But there is no need to lie to me.",
+    "ko": "하지만 내 앞에서 거짓말할 필요는 없네."
+  },
+  {
+    "key": "K03053",
+    "speaker": "Philip",
+    "scene": "B103_D02_Waleran",
+    "en": "A war would cost so—so many lives.",
+    "ko": "전쟁이 나면 너무—너무나 많은 목숨이 희생될 것입니다."
+  },
+  {
+    "key": "K03054",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "”God thunders wondrously with his voice.”",
+    "ko": "“하느님께서는 그 목소리로 경이로운 천둥을 울리시느니라.”"
+  },
+  {
+    "key": "K03055",
+    "speaker": "Philip",
+    "scene": "B103_D02_Waleran",
+    "en": "”He does great things that we cannot comprehend.”",
+    "ko": "“그분께서는 우리가 헤아릴 수 없는 위대한 일들을 행하시느니라.”"
+  },
+  {
+    "key": "K03056",
+    "speaker": "Philip",
+    "scene": "B103_D02_Waleran",
+    "en": "The book of Job.",
+    "ko": "욥기입니다."
+  },
+  {
+    "key": "K03057",
+    "speaker": "Philip",
+    "scene": "B103_D02_Waleran",
+    "en": "But—this is not the work of God, but of Earl Bartholomew.",
+    "ko": "하지만—이것은 하느님의 일이 아니라 바살러뮤 백작의 소행입니다."
+  },
+  {
+    "key": "K03058",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "You are truly the man I have heard so much about.",
+    "ko": "자네는 과연 내가 익히 들은 그대로의 인물이군."
+  },
+  {
+    "key": "K03059",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "I will call on friends of mine.",
+    "ko": "내 벗들에게 도움을 청하겠네."
+  },
+  {
+    "key": "K03060",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "Pray for us that we can put an end to Bartholomew's plan before it is too late.",
+    "ko": "너무 늦기 전에 우리가 바살러뮤의 계획을 저지할 수 있도록 기도해 주게."
+  },
+  {
+    "key": "K03061",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "You did a brave thing for our church, Brother Philip.",
+    "ko": "우리 교회를 위해 용감한 일을 해냈네, 필립 수사."
+  },
+  {
+    "key": "K03062",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "A brave thing indeed.",
+    "ko": "참으로 용감한 일이야."
+  },
+  {
+    "key": "K03063",
+    "speaker": "Philip",
+    "scene": "B103_D02_Waleran",
+    "en": "(relieved breath)",
+    "ko": "(안도의 숨을 내쉰다)"
+  },
+  {
+    "key": "K03064",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "You’ll go back to Kingsbridge Priory now, and forget about the sheriff, won’t you.",
+    "ko": "이제 킹스브리지 수도원으로 돌아가게. 주 장관 일은 잊고 말일세, 알겠지."
+  },
+  {
+    "key": "K03065",
+    "speaker": "Philip",
+    "scene": "B103_D02_Waleran",
+    "en": "I will.",
+    "ko": "그렇게 하겠습니다."
+  },
+  {
+    "key": "K03066",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "And don’t speak of this to anyone there.",
+    "ko": "그리고 그곳의 누구에게도 이 일은 입 밖에 내지 말게."
+  },
+  {
+    "key": "K03067",
+    "speaker": "Philip",
+    "scene": "B103_D02_Waleran",
+    "en": "I shan’t.",
+    "ko": "그러지 않겠습니다."
+  },
+  {
+    "key": "K03068",
+    "speaker": "Philip",
+    "scene": "B103_D02_Waleran",
+    "en": "My brother Francis heard he disappeared there.",
+    "ko": "제 동생 프랜시스가 전령이 그곳에서 실종됐다는 소식을 들었습니다."
+  },
+  {
+    "key": "K03069",
+    "speaker": "Philip",
+    "scene": "B103_D02_Waleran",
+    "en": "It was his idea to look for the letter.",
+    "ko": "편지를 찾아보자는 건 동생의 생각이었습니다."
+  },
+  {
+    "key": "K03070",
+    "speaker": "Philip",
+    "scene": "B103_D02_Waleran",
+    "en": "He wants to protect the king. And our church.",
+    "ko": "동생은 왕과 우리 교회를 지키고 싶어 합니다."
+  },
+  {
+    "key": "K03071",
+    "speaker": "Philip",
+    "scene": "B103_D02_Waleran",
+    "en": "Even if that means going against his own master.",
+    "ko": "설령 자신의 주군을 거스르는 일이라 해도 말입니다."
+  },
+  {
+    "key": "K03072",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "Robert of Gloucester.",
+    "ko": "글로스터의 로버트."
+  },
+  {
+    "key": "K03073",
+    "speaker": "Waleran",
+    "scene": "B103_D02_Waleran",
+    "en": "You and your brother have done the right thing!",
+    "ko": "자네와 자네 동생이 옳은 일을 했네!"
+  },
+  {
+    "key": "K03074",
+    "speaker": "Choice",
+    "scene": "B103_D3",
+    "en": "(Take apples)",
+    "ko": "(사과 챙기기)"
+  },
+  {
+    "key": "K03075",
+    "speaker": "Choice",
+    "scene": "B103_D3",
+    "en": "(Do not take apples)",
+    "ko": "(사과 챙기지 않기)"
+  },
+  {
+    "key": "K03076",
+    "speaker": "Choice",
+    "scene": "B103_D3",
+    "en": "(Take handful of hay)",
+    "ko": "(건초 한 줌 챙기기)"
+  },
+  {
+    "key": "K03077",
+    "speaker": "Choice",
+    "scene": "B103_D3",
+    "en": "(Do not take hay)",
+    "ko": "(건초 챙기지 않기)"
+  },
+  {
+    "key": "K03078",
+    "speaker": "Choice",
+    "scene": "B103_D3",
+    "en": "(Do not leave before feeding pony)",
+    "ko": "(조랑말에게 먹이를 주기 전에는 떠나지 않기)"
+  },
+  {
+    "key": "K03079",
+    "speaker": "Choice",
+    "scene": "B103_D3",
+    "en": "(Leave without feeding pony)",
+    "ko": "(조랑말에게 먹이를 주지 않고 떠나기)"
+  },
+  {
+    "key": "K03080",
+    "speaker": "Philip",
+    "scene": "B103_D03_Food",
+    "en": "I will take just a couple.",
+    "ko": "두어 개만 챙겨야지."
+  },
+  {
+    "key": "K03081",
+    "speaker": "Philip",
+    "scene": "B103_D03_Food",
+    "en": "I think I'd better not take any of these.",
+    "ko": "이건 아무것도 가져가지 않는 게 좋겠어."
+  },
+  {
+    "key": "K03082",
+    "speaker": "Philip",
+    "scene": "B103_D03_Food",
+    "en": "I can have my pony fed when I'm back in Kingsbridge.",
+    "ko": "킹스브리지로 돌아가서 조랑말에게 먹이를 줘도 돼."
+  },
+  {
+    "key": "K03083",
+    "speaker": "Philip",
+    "scene": "B103_D03_Food",
+    "en": "My pony needs to be fed.",
+    "ko": "조랑말에게 먹이를 줘야 해."
+  },
+  {
+    "key": "K03084",
+    "speaker": "Philip",
+    "scene": "B103_D03_Food",
+    "en": "Better not.",
+    "ko": "그만두는 게 낫겠어."
+  },
+  {
+    "key": "K03085",
+    "speaker": "Philip",
+    "scene": "B103_D03_Food",
+    "en": "This is the bishop's hay.",
+    "ko": "이건 주교의 건초야."
+  },
+  {
+    "key": "K03086",
+    "speaker": "Philip",
+    "scene": "B103_D03_Food",
+    "en": "I'd better feed her before we leave.",
+    "ko": "떠나기 전에 먹이를 주는 게 좋겠어."
+  },
+  {
+    "key": "K03087",
+    "speaker": "Philip",
+    "scene": "B103_D03_Food",
+    "en": "I'd better leave. I shouldn't push my luck.",
+    "ko": "이제 떠나는 게 좋겠어. 괜히 화를 자초하지 말아야지."
+  },
+  {
+    "key": "K03088",
+    "speaker": "Philip",
+    "scene": "B103_D03_Food",
+    "en": "We will find you something to eat on the way, old girl.",
+    "ko": "가는 길에 먹을 걸 찾아 줄게, 착한 녀석."
+  },
+  {
+    "key": "K03089",
+    "speaker": "Item",
+    "scene": "B103_Items",
+    "en": "A couple of apples.",
+    "ko": "사과 몇 알."
+  },
+  {
+    "key": "K03090",
+    "speaker": "Item",
+    "scene": "B103_Items",
+    "en": "Hay. A bit wet from the cold.",
+    "ko": "건초. 추위 때문에 살짝 젖었군."
+  },
+  {
+    "key": "K03091",
+    "speaker": "",
+    "scene": "B103_kingsbridge",
+    "en": "Return to Kingsbridge.",
+    "ko": "킹스브리지로 돌아가기"
+  },
+  {
+    "key": "K03092",
+    "speaker": "Ellen",
+    "scene": "B104_1010_Woods_Cave",
+    "en": "You are a mason, too, right?",
+    "ko": "너도 석공이지, 맞지?"
+  },
+  {
+    "key": "K03093",
+    "speaker": "Ellen",
+    "scene": "B104_1010_Woods_Cave",
+    "en": "So, what have you built so far? I am sure Jack would love to hear about your work.",
+    "ko": "지금까지 뭘 지어 봤어? 잭도 네 일 이야기를 들으면 좋아할 거야."
+  },
+  {
+    "key": "K03094",
+    "speaker": "Alfred",
+    "scene": "B104_1010_Woods_Cave",
+    "en": "Houses.",
+    "ko": "집이요."
+  },
+  {
+    "key": "K03095",
+    "speaker": "Alfred",
+    "scene": "B104_1010_Woods_Cave",
+    "en": "I mostly carve rocks. I haven't built much, yet.",
+    "ko": "주로 돌을 깎아요. 아직 많이 지어 보진 않았어요."
+  },
+  {
+    "key": "K03096",
+    "speaker": "Ellen",
+    "scene": "B104_1010_Woods_Cave",
+    "en": "That must be hard work.",
+    "ko": "힘든 일이겠구나."
+  },
+  {
+    "key": "K03097",
+    "speaker": "Ellen",
+    "scene": "B104_1010_Woods_Cave",
+    "en": "Tell me, how are you getting along?",
+    "ko": "그래서, 좀 지낼 만해?"
+  },
+  {
+    "key": "K03098",
+    "speaker": "Alfred",
+    "scene": "B104_1010_Woods_Cave",
+    "en": "Fine.",
+    "ko": "괜찮아요."
+  },
+  {
+    "key": "K03099",
+    "speaker": "Ellen",
+    "scene": "B104_1010_Woods_Cave",
+    "en": "You know, you don't have to be afraid of me.",
+    "ko": "있잖아, 날 무서워할 필요는 없어."
+  },
+  {
+    "key": "K03100",
+    "speaker": "Alfred",
+    "scene": "B104_1010_Woods_Cave",
+    "en": "I'm not afraid!",
+    "ko": "안 무서워요!"
+  },
+  {
+    "key": "K03101",
+    "speaker": "Alfred",
+    "scene": "B104_1010_Woods_Cave",
+    "en": "I, er, think I'll go and look for Tom.",
+    "ko": "저, 어, 톰 찾아보러 갈게요."
+  },
+  {
+    "key": "K03102",
+    "speaker": "Item",
+    "scene": "B104_1010_Woods_Cave",
+    "en": "You're taking him with you?",
+    "ko": "걔도 데려가려고?"
+  },
+  {
+    "key": "K03103",
+    "speaker": "Item",
+    "scene": "B104_1010_Woods_Cave",
+    "en": "I am sure Martha would love to play with him, too.",
+    "ko": "마사도 걔랑 같이 놀면 분명 좋아할 거야."
+  },
+  {
+    "key": "K03104",
+    "speaker": "Ellen",
+    "scene": "B104_1010_Woods_Cave",
+    "en": "Don't worry. I'm sure we'll get along with them.",
+    "ko": "걱정 마. 그 사람들과도 잘 지낼 수 있을 거야."
+  },
+  {
+    "key": "K03105",
+    "speaker": "Ellen",
+    "scene": "B104_1010_Woods_Cave",
+    "en": "Did you get everything you need from the cave?",
+    "ko": "동굴에서 필요한 건 다 챙겼니?"
+  },
+  {
+    "key": "K03106",
+    "speaker": "Jack",
+    "scene": "B104_1010_Woods_Cave",
+    "en": "She's in the cave. But she doesn't want to come out.",
+    "ko": "동굴 안에 있어. 그런데 밖으로 나오려 하지 않네."
+  },
+  {
+    "key": "K03107",
+    "speaker": "Ellen",
+    "scene": "B104_1010_Woods_Cave",
+    "en": "Well then, why don't you talk to her? She might like that.",
+    "ko": "그럼 네가 말을 걸어 보는 게 어때? 좋아할지도 모르잖아."
+  },
+  {
+    "key": "K03108",
+    "speaker": "Ellen",
+    "scene": "B104_1010_Woods_Cave",
+    "en": "Just be nice to her, cub. You can do it.",
+    "ko": "그냥 다정하게 대해 줘, 아가. 넌 할 수 있어."
+  },
+  {
+    "key": "K03109",
+    "speaker": "Item",
+    "scene": "B104_1010_Woods_Cave",
+    "en": "More nuts for my slingshot.",
+    "ko": "새총에 쓸 견과가 더 있네."
+  },
+  {
+    "key": "K03110",
+    "speaker": "Item",
+    "scene": "B104_1010_Woods_Cave",
+    "en": "I'm not leaving that here too!",
+    "ko": "이것도 여기 두고 갈 순 없지!"
+  },
+  {
+    "key": "K03111",
+    "speaker": "Stock Peasant male1 df",
+    "scene": "B104_3020_Earlscastle_Yard1",
+    "en": "I can't believe the earl allowed his daughter to refuse him. How scandalous!",
+    "ko": "백작이 딸더러 그 청혼을 거절하게 내버려 뒀다니 믿기지가 않아. 세상에, 이런 추문이 다 있나!"
+  },
+  {
+    "key": "K03112",
+    "speaker": "Stock Peasant female2 db",
+    "scene": "B104_3020_Earlscastle_Yard1",
+    "en": "Well, William Hamleigh is an idiot. I wouldn't marry him either.",
+    "ko": "하기야, 윌리엄 햄리는 멍청이잖아. 나라도 그놈하곤 결혼 안 해."
+  },
+  {
+    "key": "K03113",
+    "speaker": "Stock Peasant female2 db",
+    "scene": "B104_3020_Earlscastle_Yard1",
+    "en": "She deserves someone better. Such a very bright and charming girl.",
+    "ko": "아가씨는 더 좋은 사람을 만날 자격이 있어. 그렇게 영리하고 매력적인 분인데."
+  },
+  {
+    "key": "K03114",
+    "speaker": "Stock Peasant male1 df",
+    "scene": "B104_3020_Earlscastle_Yard1",
+    "en": "Nah, she's an arrogant one. Just like her father.",
+    "ko": "흥, 거만한 아가씨야. 자기 아버지랑 똑같아."
+  },
+  {
+    "key": "K03115",
+    "speaker": "Stock Peasant female2 db",
+    "scene": "B104_3020_Earlscastle_Yard1",
+    "en": "Don't say that. It's not arrogance—it's nobility!",
+    "ko": "그런 소리 마. 거만한 게 아니라—귀족다운 거라고!"
+  },
+  {
+    "key": "K03116",
+    "speaker": "Stock Peasant female2 db",
+    "scene": "B104_3020_Earlscastle_Yard1",
+    "en": "You have to be like that if you want people to respect you.",
+    "ko": "사람들한테 존경받으려면 그래야 하는 거야."
+  },
+  {
+    "key": "K03117",
+    "speaker": "Stock Peasant male1 db",
+    "scene": "B104_3020_Earlscastle_Yard1",
+    "en": "I agree. She will do fine. It's the earl's son I'm more worried about.",
+    "ko": "맞아. 아가씨는 잘 해내실 거야. 정작 걱정되는 건 백작의 아들이지."
+  },
+  {
+    "key": "K03118",
+    "speaker": "Stock Peasant male1 db",
+    "scene": "B104_3020_Earlscastle_Yard1",
+    "en": "To think that coward is set to be the next in line.",
+    "ko": "저런 겁쟁이가 다음 후계자라니 원."
+  },
+  {
+    "key": "K03119",
+    "speaker": "Stock Peasant male1 df",
+    "scene": "B104_3020_Earlscastle_Yard1",
+    "en": "At least he knows how to order people around!",
+    "ko": "적어도 사람 부려 먹는 법 하나는 잘 알던데!"
+  },
+  {
+    "key": "K03120",
+    "speaker": "Stock Peasant female2 db",
+    "scene": "B104_3020_Earlscastle_Yard1",
+    "en": "Right. What a brat.",
+    "ko": "그러게. 못돼먹은 녀석 같으니."
+  },
+  {
+    "key": "K03121",
+    "speaker": "Jack",
+    "scene": "B104_3020_Earlscastle_Yard1",
+    "en": "Hello, my name is Jack.",
+    "ko": "안녕, 내 이름은 잭이야."
+  },
+  {
+    "key": "K03122",
+    "speaker": "Peasant1",
+    "scene": "B104_3020_Earlscastle_Yard1",
+    "en": "Ey, who was that?",
+    "ko": "어이, 누구야?"
+  },
+  {
+    "key": "K03123",
+    "speaker": "Peasant2",
+    "scene": "B104_3020_Earlscastle_Yard1",
+    "en": "Who is shooting those rocks?",
+    "ko": "누가 돌을 쏘는 거야?"
+  },
+  {
+    "key": "K03124",
+    "speaker": "Peasant3",
+    "scene": "B104_3020_Earlscastle_Yard1",
+    "en": "Ow!",
+    "ko": "아야!"
+  },
+  {
+    "key": "K03125",
+    "speaker": "Peasant2",
+    "scene": "B104_3020_Earlscastle_Yard1",
+    "en": "Oh!",
+    "ko": "어!"
+  },
+  {
+    "key": "K03126",
+    "speaker": "Clue/Note",
+    "scene": "B104_3020_Earlscastle_Yard1",
+    "en": "Is anything broken here?",
+    "ko": "여기 어디 망가진 데 있어?"
+  },
+  {
+    "key": "K03127",
+    "speaker": "Clue/Note",
+    "scene": "B104_3020_Earlscastle_Yard1",
+    "en": "They're not talking to me.",
+    "ko": "나한테 대꾸도 안 하네."
+  },
+  {
+    "key": "K03128",
+    "speaker": "Ellen",
+    "scene": "B104_3020_Earlscastle_Yard1",
+    "en": "Jack be careful! Don't get too close!",
+    "ko": "잭, 조심해! 너무 가까이 가지 마!"
+  },
+  {
+    "key": "K03129",
+    "speaker": "Catface",
+    "scene": "B104_3020_Earlscastle_Yard1",
+    "en": "Nice shot, boy!",
+    "ko": "잘 쐈다, 꼬마야!"
+  },
+  {
+    "key": "K03130",
+    "speaker": "Catface",
+    "scene": "B104_3020_Earlscastle_Yard1",
+    "en": "You almost hit the cow.",
+    "ko": "하마터면 소를 맞힐 뻔했군."
+  },
+  {
+    "key": "K03131",
+    "speaker": "Catface",
+    "scene": "B104_3020_Earlscastle_Yard1",
+    "en": "Your first try was better.",
+    "ko": "첫 번째가 더 나았어."
+  },
+  {
+    "key": "K03132",
+    "speaker": "Catface",
+    "scene": "B104_3020_Earlscastle_Yard1",
+    "en": "Getting there—",
+    "ko": "거의 다 왔어—"
+  },
+  {
+    "key": "K03133",
+    "speaker": "Catface",
+    "scene": "B104_3020_Earlscastle_Yard1",
+    "en": "Nice one.",
+    "ko": "꽤 잘하는데."
+  },
+  {
+    "key": "K03134",
+    "speaker": "",
+    "scene": "B104_3030_Earlscastle_Yard2",
+    "en": "So, have you heard about anyone else who might need a mason?",
+    "ko": "혹시 석공이 필요한 다른 곳을 들어 보신 적 있습니까?"
+  },
+  {
+    "key": "K03135",
+    "speaker": "",
+    "scene": "B104_3030_Earlscastle_Yard2",
+    "en": "Hm. Last summer they were building at the monastery in Shaftesbury, but they might be finished now.",
+    "ko": "음. 지난여름에 섀프츠베리 수도원에서 공사를 하고 있었는데, 지금은 끝났을지도 모르겠군요."
+  },
+  {
+    "key": "K03136",
+    "speaker": "Tom",
+    "scene": "B104_3030_Earlscastle_Yard2",
+    "en": "Hm, I've been to Shaftesbury. Already too many masons for too little work.",
+    "ko": "음, 섀프츠베리엔 가 봤습니다. 일거리는 적은데 석공이 이미 너무 많더군요."
+  },
+  {
+    "key": "K03137",
+    "speaker": "Tom",
+    "scene": "B104_3030_Earlscastle_Yard2",
+    "en": "What about Earlscastle?",
+    "ko": "얼스캐슬은 어떻습니까?"
+  },
+  {
+    "key": "K03138",
+    "speaker": "knight left",
+    "scene": "B104_3030_Earlscastle_Yard2",
+    "en": "That's up to the earl and his steward to decide. I can't say anything.",
+    "ko": "그건 백작님과 집사님이 결정할 일입니다. 제가 뭐라 드릴 말씀이 없군요."
+  },
+  {
+    "key": "K03139",
+    "speaker": "Item",
+    "scene": "B104_3030_Earlscastle_Yard2",
+    "en": "I found this in the keep's kitchen. Can you teach me how to be a knight now?",
+    "ko": "중앙 성채 주방에서 이걸 찾았어. 이제 기사 되는 법 가르쳐 줄 거야?"
+  },
+  {
+    "key": "K03140",
+    "speaker": "Item",
+    "scene": "B104_3030_Earlscastle_Yard2",
+    "en": "Shit!",
+    "ko": "젠장!"
+  },
+  {
+    "key": "K03141",
+    "speaker": "Item",
+    "scene": "B104_3030_Earlscastle_Yard2",
+    "en": "Oh no!",
+    "ko": "이런, 안 돼!"
+  },
+  {
+    "key": "K03142",
+    "speaker": "Item",
+    "scene": "B104_3030_Earlscastle_Yard2",
+    "en": "Shit, shit, shit!",
+    "ko": "젠장, 젠장, 젠장!"
+  },
+  {
+    "key": "K03143",
+    "speaker": "Item",
+    "scene": "B104_3030_Earlscastle_Yard2",
+    "en": "You can't just steal from the earl!",
+    "ko": "백작님 걸 그냥 훔쳐 오면 어떡해!"
+  },
+  {
+    "key": "K03144",
+    "speaker": "Item",
+    "scene": "B104_3030_Earlscastle_Yard2",
+    "en": "We were messing with you, lad, just messing.",
+    "ko": "장난친 거야, 꼬마야, 그냥 장난이었다고."
+  },
+  {
+    "key": "K03145",
+    "speaker": "Item",
+    "scene": "B104_3030_Earlscastle_Yard2",
+    "en": "Put that thing away!",
+    "ko": "그거 당장 치워!"
+  },
+  {
+    "key": "K03146",
+    "speaker": "Item",
+    "scene": "B104_3030_Earlscastle_Yard2",
+    "en": "Quick!",
+    "ko": "빨리!"
+  },
+  {
+    "key": "K03147",
+    "speaker": "Item",
+    "scene": "B104_3030_Earlscastle_Yard2",
+    "en": "Let's pretend we didn't see it.",
+    "ko": "못 본 척하자고."
+  },
+  {
+    "key": "K03148",
+    "speaker": "Item",
+    "scene": "B104_3030_Earlscastle_Yard2",
+    "en": "Didn't you listen?",
+    "ko": "내 말 못 들었어?"
+  },
+  {
+    "key": "K03149",
+    "speaker": "Jack",
+    "scene": "B104_3030_Earlscastle_Yard2",
+    "en": "Are you knights?",
+    "ko": "너희 기사야?"
+  },
+  {
+    "key": "K03150",
+    "speaker": "Richard",
+    "scene": "B104_3030_Earlscastle_Yard2",
+    "en": "We are.",
+    "ko": "그래."
+  },
+  {
+    "key": "K03151",
+    "speaker": "Knight1",
+    "scene": "B104_3030_Earlscastle_Yard2",
+    "en": "Why, you want to be like us?",
+    "ko": "왜, 우리처럼 되고 싶냐?"
+  },
+  {
+    "key": "K03152",
+    "speaker": "Jack",
+    "scene": "B104_3030_Earlscastle_Yard2",
+    "en": "Like you?",
+    "ko": "너희처럼?"
+  },
+  {
+    "key": "K03153",
+    "speaker": "Knight1",
+    "scene": "B104_3030_Earlscastle_Yard2",
+    "en": "Tell you what. Snatch us some food from the keep, and we might train you.",
+    "ko": "이봐, 이렇게 하자. 중앙 성채에서 먹을 걸 좀 훔쳐 오면 훈련시켜 줄지도 몰라."
+  },
+  {
+    "key": "K03154",
+    "speaker": "Knight2",
+    "scene": "B104_3030_Earlscastle_Yard2",
+    "en": "Very good! That should be a valuable first lesson.",
+    "ko": "아주 좋아! 꽤 값진 첫 수업이 되겠군."
+  },
+  {
+    "key": "K03155",
+    "speaker": "Knight2",
+    "scene": "B104_3030_Earlscastle_Yard2",
+    "en": "Boy, do us a favour and stay small.",
+    "ko": "꼬마야, 부탁이니 그냥 어리게만 남아 있어."
+  },
+  {
+    "key": "K03156",
+    "speaker": "Knight1",
+    "scene": "B104_3030_Earlscastle_Yard2",
+    "en": "There are too many fully grown bastards out there already.",
+    "ko": "세상에 다 큰 개자식들은 이미 차고 넘치거든."
+  },
+  {
+    "key": "K03157",
+    "speaker": "Knight2",
+    "scene": "B104_3030_Earlscastle_Yard2",
+    "en": "Hard to tell where to stick your sword first.",
+    "ko": "누구한테 먼저 칼을 꽂아야 할지 모를 지경이야."
+  },
+  {
+    "key": "K03158",
+    "speaker": "Knight1",
+    "scene": "B104_3030_Earlscastle_Yard2",
+    "en": "Come on, bring us something tasty!",
+    "ko": "어서, 맛있는 걸로 좀 가져와 봐!"
+  },
+  {
+    "key": "K03159",
+    "speaker": "Knight2",
+    "scene": "B104_3030_Earlscastle_Yard2",
+    "en": "The keep is right up there. You want to become a knight, don't you?",
+    "ko": "중앙 성채는 바로 저 위야. 기사 되고 싶은 거 아니었어?"
+  },
+  {
+    "key": "K03160",
+    "speaker": "Choice",
+    "scene": "B104_3030_Earlscastle_Yard2",
+    "en": "(snickers)",
+    "ko": "(키득거린다)"
+  },
+  {
+    "key": "K03161",
+    "speaker": "Knight1",
+    "scene": "B104_3030_Earlscastle_Yard2",
+    "en": "Look, the boy's swinging his slingshot at us.",
+    "ko": "저것 봐, 꼬마 녀석이 우리한테 새총을 겨누고 있어."
+  },
+  {
+    "key": "K03162",
+    "speaker": "Knight2",
+    "scene": "B104_3030_Earlscastle_Yard2",
+    "en": "Oh, don't worry. Nothing ever hits me. It's almost a miracle.",
+    "ko": "아, 걱정 마. 난 한 번도 맞은 적이 없어. 거의 기적 수준이지."
+  },
+  {
+    "key": "K03163",
+    "speaker": "Knight1",
+    "scene": "B104_3030_Earlscastle_Yard2",
+    "en": "Blimey, I wish I was you.",
+    "ko": "세상에, 나도 너 같았으면 좋겠군."
+  },
+  {
+    "key": "K03164",
+    "speaker": "Knight1",
+    "scene": "B104_3030_Earlscastle_Yard2",
+    "en": "Remind me to stay close to you in battle.",
+    "ko": "다음 전투 땐 꼭 네 옆에 붙어 있어야겠어."
+  },
+  {
+    "key": "K03165",
+    "speaker": "Clue/Note",
+    "scene": "B104_3030_Earlscastle_Yard2",
+    "en": "My nose, I guess. And a few of my ribs.",
+    "ko": "내 코겠지, 아마. 갈비뼈도 몇 대쯤."
+  },
+  {
+    "key": "K03166",
+    "speaker": "Clue/Note",
+    "scene": "B104_3030_Earlscastle_Yard2",
+    "en": "Apart from that we're fine.",
+    "ko": "그거 빼곤 멀쩡해."
+  },
+  {
+    "key": "K03167",
+    "speaker": "Earl Bartholomew Noble",
+    "scene": "B104_3040_Earlscastle_Keep1",
+    "en": "We have followers all over the south of England...",
+    "ko": "잉글랜드 남부 전역에 우리 지지자들이 있다..."
+  },
+  {
+    "key": "K03168",
+    "speaker": "Richard",
+    "scene": "B104_3040_Earlscastle_Keep1",
+    "en": "Of course. You're the earl, after all.",
+    "ko": "당연하죠. 아버지는 백작이시잖아요."
+  },
+  {
+    "key": "K03169",
+    "speaker": "Earl Bartholomew Noble",
+    "scene": "B104_3040_Earlscastle_Keep1",
+    "en": "A title doesn't guarantee anything, my son.",
+    "ko": "작위만으로는 아무것도 보장되지 않는다, 아들아."
+  },
+  {
+    "key": "K03170",
+    "speaker": "Richard",
+    "scene": "B104_3040_Earlscastle_Keep1",
+    "en": "I don't understand.",
+    "ko": "이해가 안 돼요."
+  },
+  {
+    "key": "K03171",
+    "speaker": "Richard",
+    "scene": "B104_3040_Earlscastle_Keep1",
+    "en": "Is that why you sent all those letters?",
+    "ko": "그래서 그 편지들을 다 보내신 거예요?"
+  },
+  {
+    "key": "K03172",
+    "speaker": "Earl Bartholomew Noble",
+    "scene": "B104_3040_Earlscastle_Keep1",
+    "en": "We only know what's happening in the South.",
+    "ko": "우리는 남부에서 벌어지는 일만 알고 있어."
+  },
+  {
+    "key": "K03173",
+    "speaker": "Earl Bartholomew Noble",
+    "scene": "B104_3040_Earlscastle_Keep1",
+    "en": "But Earl Robert is in the West.",
+    "ko": "하지만 로버트 백작은 서부에 있지."
+  },
+  {
+    "key": "K03174",
+    "speaker": "Richard",
+    "scene": "B104_3040_Earlscastle_Keep1",
+    "en": "Together we control the entire southwest.",
+    "ko": "함께라면 남서부 전체를 장악하는 거네요."
+  },
+  {
+    "key": "K03175",
+    "speaker": "Earl Bartholomew Noble",
+    "scene": "B104_3040_Earlscastle_Keep1",
+    "en": "Not all of it, but we have messengers in place to keep us informed about everything.",
+    "ko": "전부는 아니지만, 모든 소식을 전해 줄 전령들을 곳곳에 두고 있다."
+  },
+  {
+    "key": "K03176",
+    "speaker": "Earl Bartholomew Noble",
+    "scene": "B104_3040_Earlscastle_Keep1",
+    "en": "Now be quiet for a moment. I need to think.",
+    "ko": "이제 잠시 조용히 있거라. 생각할 게 있다."
+  },
+  {
+    "key": "K03177",
+    "speaker": "Earl",
+    "scene": "B104_3040_Earlscastle_Keep1",
+    "en": "No-no-no-no! The earl is busy, boy.",
+    "ko": "안 돼, 안 돼, 안 돼! 백작님은 바쁘시다, 꼬마야."
+  },
+  {
+    "key": "K03178",
+    "speaker": "Earl",
+    "scene": "B104_3040_Earlscastle_Keep1",
+    "en": "I told you, the earl is busy!",
+    "ko": "백작님은 바쁘시다고 했잖냐!"
+  },
+  {
+    "key": "K03179",
+    "speaker": "Earl",
+    "scene": "B104_3040_Earlscastle_Keep1",
+    "en": "If you don't behave, I'll have to ask you to leave.",
+    "ko": "얌전히 굴지 않으면 나가라고 할 수밖에 없어."
+  },
+  {
+    "key": "K03180",
+    "speaker": "Earl",
+    "scene": "B104_3040_Earlscastle_Keep1",
+    "en": "Well, you asked for it.",
+    "ko": "그래, 네가 자초한 일이다."
+  },
+  {
+    "key": "K03181",
+    "speaker": "Earl",
+    "scene": "B104_3040_Earlscastle_Keep1",
+    "en": "If you want something talk to me.",
+    "ko": "용건이 있으면 나한테 말해."
+  },
+  {
+    "key": "K03182",
+    "speaker": "Richard",
+    "scene": "B104_3040_Earlscastle_Keep1",
+    "en": "You there, what do you want?",
+    "ko": "거기 너, 원하는 게 뭐냐?"
+  },
+  {
+    "key": "K03183",
+    "speaker": "Richard",
+    "scene": "B104_3040_Earlscastle_Keep1",
+    "en": "My father and I have important business, so go play in the yard with the other children.",
+    "ko": "아버지와 난 중요한 용무가 있으니, 마당에 나가 다른 애들이랑이나 놀아."
+  },
+  {
+    "key": "K03184",
+    "speaker": "Richard",
+    "scene": "B104_3040_Earlscastle_Keep1",
+    "en": "I won't say it again. Go play!",
+    "ko": "두 번 말 안 해. 가서 놀아!"
+  },
+  {
+    "key": "K03185",
+    "speaker": "Richard",
+    "scene": "B104_3040_Earlscastle_Keep1",
+    "en": "Sod off!",
+    "ko": "꺼져!"
+  },
+  {
+    "key": "K03186",
+    "speaker": "Matthew",
+    "scene": "B104_3040_Earlscastle_Keep1",
+    "en": "Stop right there.",
+    "ko": "거기 딱 서."
+  },
+  {
+    "key": "K03187",
+    "speaker": "Stock Guard1",
+    "scene": "B104_3040_Earlscastle_Keep1",
+    "en": "Hey! What are you doing!?",
+    "ko": "이봐! 지금 뭐 하는 짓이야!?"
+  },
+  {
+    "key": "K03188",
+    "speaker": "Matthew",
+    "scene": "B104_3040_Earlscastle_Keep1",
+    "en": "Let me take care of this.",
+    "ko": "이건 내가 처리하지."
+  },
+  {
+    "key": "K03189",
+    "speaker": "Jack",
+    "scene": "B104_3040_Earlscastle_Keep1",
+    "en": "I wasn't sneaky enough...",
+    "ko": "충분히 조심하지 못했어..."
+  },
+  {
+    "key": "K03190",
+    "speaker": "Clue/Note",
+    "scene": "B104_Clues",
+    "en": "Tom needs work! I must keep an eye out for things to repair!",
+    "ko": "톰에게 일거리가 필요해! 수리할 만한 곳이 있는지 잘 살펴봐야겠어!"
+  },
+  {
+    "key": "K03191",
+    "speaker": "Clue/Note",
+    "scene": "B104_Clues",
+    "en": "The battlements are falling apart.",
+    "ko": "흉벽이 무너져 내리고 있어."
+  },
+  {
+    "key": "K03192",
+    "speaker": "Clue/Note",
+    "scene": "B104_Clues",
+    "en": "The well is ramshackle.",
+    "ko": "우물이 다 낡아 빠졌어."
+  },
+  {
+    "key": "K03193",
+    "speaker": "Clue/Note",
+    "scene": "B104_Clues",
+    "en": "The princess told me the earl is expecting an attack.",
+    "ko": "공주가 백작이 공격을 예상하고 있다고 말해 줬어."
+  },
+  {
+    "key": "K03194",
+    "speaker": "Clue/Note",
+    "scene": "B104_Clues",
+    "en": "There really is a princess in that tower!",
+    "ko": "저 탑에 진짜 공주가 있어!"
+  },
+  {
+    "key": "K03195",
+    "speaker": "Clue/Note",
+    "scene": "B104_Clues",
+    "en": "Alfred thinks Tom doesn't care about him.",
+    "ko": "앨프리드는 톰이 자기한테 신경 안 쓴다고 생각해."
+  },
+  {
+    "key": "K03196",
+    "speaker": "Clue/Note",
+    "scene": "B104_Clues",
+    "en": "The battlements and that wall could use some work.",
+    "ko": "흉벽이랑 저 성벽은 손볼 데가 좀 있겠어."
+  },
+  {
+    "key": "K03197",
+    "speaker": "Clue/Note",
+    "scene": "B104_Clues",
+    "en": "The well and that wall could use some work.",
+    "ko": "우물이랑 저 성벽은 손볼 데가 좀 있겠어."
+  },
+  {
+    "key": "K03198",
+    "speaker": "Clue/Note",
+    "scene": "B104_Clues",
+    "en": "The battlements and the well could use some work.",
+    "ko": "흉벽이랑 우물은 손볼 데가 좀 있겠어."
+  },
+  {
+    "key": "K03199",
+    "speaker": "Clue/Note",
+    "scene": "B104_Clues",
+    "en": "Wall, well and battlements are damaged. Tom will be pleased.",
+    "ko": "성벽, 우물, 흉벽이 다 망가져 있어. 톰이 좋아하겠지."
+  },
+  {
+    "key": "K03200",
+    "speaker": "Clue/Note",
+    "scene": "B104_Clues",
+    "en": "The knights asked me to get food from the keep.",
+    "ko": "기사들이 중앙 성채에서 먹을 걸 가져오라고 했어."
+  },
+  {
+    "key": "K03201",
+    "speaker": "Clue/Note",
+    "scene": "B104_Clues",
+    "en": "Alfred thinks Tom is too strict.",
+    "ko": "앨프리드는 톰이 너무 엄하다고 생각해."
+  }
+]

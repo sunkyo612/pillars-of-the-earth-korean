@@ -1,0 +1,1892 @@
+[
+  {
+    "key": "K03446",
+    "speaker": "Matthew",
+    "scene": "B104_D03_Aliena",
+    "en": "My lady?",
+    "ko": "아가씨?"
+  },
+  {
+    "key": "K03447",
+    "speaker": "Aliena",
+    "scene": "B104_D03_Aliena",
+    "en": "Yes, Matthew?",
+    "ko": "그래, 매슈?"
+  },
+  {
+    "key": "K03448",
+    "speaker": "Matthew",
+    "scene": "B104_D03_Aliena",
+    "en": "There are two children downstairs desperately wanting to see you.",
+    "ko": "아래층에 아가씨를 간절히 뵙고 싶어 하는 아이 둘이 와 있습니다."
+  },
+  {
+    "key": "K03449",
+    "speaker": "Aliena",
+    "scene": "B104_D03_Aliena",
+    "en": "Children?",
+    "ko": "아이들이라고?"
+  },
+  {
+    "key": "K03450",
+    "speaker": "Matthew",
+    "scene": "B104_D03_Aliena",
+    "en": "A rather cheerful little girl and an annoying boy.",
+    "ko": "꽤 쾌활한 꼬마 여자아이와 성가신 남자아이입니다."
+  },
+  {
+    "key": "K03451",
+    "speaker": "Aliena",
+    "scene": "B104_D03_Aliena",
+    "en": "Well, considering that it is my role to tend to my father's guests, I believe I can see them.",
+    "ko": "글쎄, 아버지의 손님을 맞이하는 게 내 역할이니 만나 봐도 되겠지."
+  },
+  {
+    "key": "K03452",
+    "speaker": "Matthew",
+    "scene": "B104_D03_Aliena",
+    "en": "Your father let you renounce a wedding. I'm sure he wouldn't mind if you declined this as well.",
+    "ko": "아버지께서는 아가씨께서 혼인을 물리시는 것도 허락하셨습니다. 이 만남을 거절하신대도 개의치 않으실 겁니다."
+  },
+  {
+    "key": "K03453",
+    "speaker": "Aliena",
+    "scene": "B104_D03_Aliena",
+    "en": "(laughs) But, a cheerful little girl?",
+    "ko": "(웃음) 하지만 쾌활한 꼬마 아이라면?"
+  },
+  {
+    "key": "K03454",
+    "speaker": "Matthew",
+    "scene": "B104_D03_Aliena",
+    "en": "—and an annoying boy.",
+    "ko": "—그리고 성가신 남자아이도 있습니다."
+  },
+  {
+    "key": "K03455",
+    "speaker": "Aliena",
+    "scene": "B104_D03_Aliena",
+    "en": "We will get along. You may bring them up.",
+    "ko": "잘 지낼 수 있을 거야. 올려보내게."
+  },
+  {
+    "key": "K03456",
+    "speaker": "Aliena",
+    "scene": "B104_D03_Aliena",
+    "en": "Oh, it's you.",
+    "ko": "아, 너희구나."
+  },
+  {
+    "key": "K03457",
+    "speaker": "Aliena",
+    "scene": "B104_D03_Aliena",
+    "en": "I noticed you and your parents from my window.",
+    "ko": "창밖으로 너희랑 부모님을 봤어."
+  },
+  {
+    "key": "K03458",
+    "speaker": "Aliena",
+    "scene": "B104_D03_Aliena",
+    "en": "What can I do for you?",
+    "ko": "무슨 일로 왔니?"
+  },
+  {
+    "key": "K03459",
+    "speaker": "Aliena",
+    "scene": "B104_D03_Aliena",
+    "en": "You're quite shy, aren't you?",
+    "ko": "부끄럼을 꽤 많이 타는구나, 그렇지?"
+  },
+  {
+    "key": "K03460",
+    "speaker": "Aliena",
+    "scene": "B104_D03_Aliena",
+    "en": "Would you like something to eat?",
+    "ko": "뭐 좀 먹을래?"
+  },
+  {
+    "key": "K03461",
+    "speaker": "Martha",
+    "scene": "B104_D03_Aliena",
+    "en": "But they won't serve food yet.",
+    "ko": "하지만 아직 음식을 내주지 않는데요."
+  },
+  {
+    "key": "K03462",
+    "speaker": "Aliena",
+    "scene": "B104_D03_Aliena",
+    "en": "They do what I tell them.",
+    "ko": "내가 시키는 대로 할 거야."
+  },
+  {
+    "key": "K03463",
+    "speaker": "Choice",
+    "scene": "B104_D03_Aliena",
+    "en": "I will have Matthew get you some bread.",
+    "ko": "매슈한테 빵을 좀 가져오라고 할게."
+  },
+  {
+    "key": "K03464",
+    "speaker": "Choice",
+    "scene": "B104_D03_Aliena",
+    "en": "Yes, please.",
+    "ko": "네, 감사해요."
+  },
+  {
+    "key": "K03465",
+    "speaker": "Choice",
+    "scene": "B104_D03_Aliena",
+    "en": "Where's your mother?",
+    "ko": "어머니는 어디 계세요?"
+  },
+  {
+    "key": "K03466",
+    "speaker": "Choice",
+    "scene": "B104_D03_Aliena",
+    "en": "My mother died.",
+    "ko": "우리 어머니는 돌아가셨어."
+  },
+  {
+    "key": "K03467",
+    "speaker": "Choice",
+    "scene": "B104_D03_Aliena",
+    "en": "Aren't you sad?",
+    "ko": "슬프지 않으세요?"
+  },
+  {
+    "key": "K03468",
+    "speaker": "Choice",
+    "scene": "B104_D03_Aliena",
+    "en": "I was, but that was a long time ago. My brother Richard can't even remember her.",
+    "ko": "슬펐지. 하지만 아주 오래전 일이야. 내 동생 리처드는 어머니를 기억조차 못 해."
+  },
+  {
+    "key": "K03469",
+    "speaker": "Choice",
+    "scene": "B104_D03_Aliena",
+    "en": "My mother's dead, too.",
+    "ko": "저희 엄마도 돌아가셨어요."
+  },
+  {
+    "key": "K03470",
+    "speaker": "Choice",
+    "scene": "B104_D03_Aliena",
+    "en": "When did she die?",
+    "ko": "언제 돌아가셨니?"
+  },
+  {
+    "key": "K03471",
+    "speaker": "Choice",
+    "scene": "B104_D03_Aliena",
+    "en": "Last week.",
+    "ko": "지난주요."
+  },
+  {
+    "key": "K03472",
+    "speaker": "Choice",
+    "scene": "B104_D03_Aliena",
+    "en": "Oh. Who's that woman with you, then?",
+    "ko": "아. 그럼 너희랑 같이 있던 여자분은 누구니?"
+  },
+  {
+    "key": "K03473",
+    "speaker": "NPC",
+    "scene": "B104_D03_Aliena",
+    "en": "(clears throat)",
+    "ko": "(헛기침을 한다)"
+  },
+  {
+    "key": "K03474",
+    "speaker": "Jack",
+    "scene": "B104_D03_Aliena",
+    "en": "That's MY mother!",
+    "ko": "그건 내 어머니야!"
+  },
+  {
+    "key": "K03475",
+    "speaker": "Aliena",
+    "scene": "B104_D03_Aliena",
+    "en": "And where's your father?",
+    "ko": "그럼 네 아버지는 어디 계시니?"
+  },
+  {
+    "key": "K03476",
+    "speaker": "Martha",
+    "scene": "B104_D03_Aliena",
+    "en": "That's Ellen. She's Jack's mother.",
+    "ko": "엘런이에요. 잭의 어머니예요."
+  },
+  {
+    "key": "K03477",
+    "speaker": "Aliena",
+    "scene": "B104_D03_Aliena",
+    "en": "And where's your father, Jack?",
+    "ko": "그럼 네 아버지는 어디 계시니, 잭?"
+  },
+  {
+    "key": "K03478",
+    "speaker": "Martha",
+    "scene": "B104_D03_Aliena",
+    "en": "He doesn't have one.",
+    "ko": "잭은 아버지가 없어요."
+  },
+  {
+    "key": "K03479",
+    "speaker": "Aliena",
+    "scene": "B104_D03_Aliena",
+    "en": "Well, everyone's got a father. Did he die, too?",
+    "ko": "글쎄, 누구나 아버지는 있잖니. 아버지도 돌아가셨니?"
+  },
+  {
+    "key": "K03480",
+    "speaker": "Jack",
+    "scene": "B104_D03_Aliena",
+    "en": "I never had a father.",
+    "ko": "난 아버지가 없었어."
+  },
+  {
+    "key": "K03481",
+    "speaker": "Aliena",
+    "scene": "B104_D03_Aliena",
+    "en": "Where did you come from, then?",
+    "ko": "그럼 넌 어디서 태어났니?"
+  },
+  {
+    "key": "K03482",
+    "speaker": "Jack",
+    "scene": "B104_D03_Aliena",
+    "en": "From my mother—all young things come from their mothers. What have fathers got to do with it?",
+    "ko": "어머니한테서—어린것들은 다 어머니한테서 나오잖아. 아버지가 그거랑 무슨 상관이야?"
+  },
+  {
+    "key": "K03483",
+    "speaker": "Aliena",
+    "scene": "B104_D03_Aliena",
+    "en": "I think...you should have a word with your mother.",
+    "ko": "내 생각엔... 어머니랑 이야기를 좀 해 보는 게 좋겠어."
+  },
+  {
+    "key": "K03484",
+    "speaker": "Aliena",
+    "scene": "B104_D03_Aliena",
+    "en": "Did he run off? Some men are such beasts.",
+    "ko": "도망갔니? 어떤 남자들은 정말 짐승만도 못하다니까."
+  },
+  {
+    "key": "K03485",
+    "speaker": "Jack",
+    "scene": "B104_D03_Aliena",
+    "en": "Leave me alone!",
+    "ko": "내버려 둬!"
+  },
+  {
+    "key": "K03486",
+    "speaker": "Aliena",
+    "scene": "B104_D03_Aliena",
+    "en": "That's all right. You don't have to tell me.",
+    "ko": "괜찮아. 굳이 말하지 않아도 돼."
+  },
+  {
+    "key": "K03487",
+    "speaker": "Aliena",
+    "scene": "B104_D03_Aliena",
+    "en": "Come on, I want to show you something.",
+    "ko": "이리 와, 보여 줄 게 있어."
+  },
+  {
+    "key": "K03488",
+    "speaker": "Aliena",
+    "scene": "B104_D03_Aliena",
+    "en": "Have you ever been up this high before?",
+    "ko": "이렇게 높은 곳에 올라와 본 적 있니?"
+  },
+  {
+    "key": "K03489",
+    "speaker": "Martha",
+    "scene": "B104_D03_Aliena",
+    "en": "No, wow! All the people look so small—like little mice.",
+    "ko": "아니요, 우와! 사람들이 다 너무 작아 보여요—꼬마 쥐들 같아요."
+  },
+  {
+    "key": "K03490",
+    "speaker": "Martha",
+    "scene": "B104_D03_Aliena",
+    "en": "You must be up here every day!",
+    "ko": "매일 여기 올라오시겠네요!"
+  },
+  {
+    "key": "K03491",
+    "speaker": "Aliena",
+    "scene": "B104_D03_Aliena",
+    "en": "I used to, but nowadays I try to hold myself back.",
+    "ko": "전엔 그랬지. 하지만 요즘은 웬만하면 참으려고 해."
+  },
+  {
+    "key": "K03492",
+    "speaker": "Aliena",
+    "scene": "B104_D03_Aliena",
+    "en": "We are about to make some great enemies.",
+    "ko": "우리는 곧 막강한 적을 만들게 될 거야."
+  },
+  {
+    "key": "K03493",
+    "speaker": "Aliena",
+    "scene": "B104_D03_Aliena",
+    "en": "If our first assault fails, they may want to lay siege to our castle, so I will have to get used to staying up here for a long while.",
+    "ko": "우리의 첫 공격이 실패하면 적들이 이 성을 포위하려 들지도 몰라. 그럼 여기 위에서 오래 지내는 데 익숙해져야겠지."
+  },
+  {
+    "key": "K03494",
+    "speaker": "Aliena",
+    "scene": "B104_D03_Aliena",
+    "en": "I suppose this view will bore me soon enough. Till then I'm trying to keep it special.",
+    "ko": "이 풍경도 곧 지겨워지겠지. 그때까지는 특별하게 아껴 두려고 해."
+  },
+  {
+    "key": "K03495",
+    "speaker": "Martha",
+    "scene": "B104_D03_Aliena",
+    "en": "And you're sharing it with us.",
+    "ko": "그런데 저희한테 보여 주신 거네요."
+  },
+  {
+    "key": "K03496",
+    "speaker": "Martha",
+    "scene": "B104_D03_Aliena",
+    "en": "I don't think that I would ever get bored by this.",
+    "ko": "전 여기 있어도 절대 지겹지 않을 것 같아요."
+  },
+  {
+    "key": "K03497",
+    "speaker": "Aliena",
+    "scene": "B104_D03_Aliena",
+    "en": "Come on, let's go back down.",
+    "ko": "자, 이제 내려가자."
+  },
+  {
+    "key": "K03498",
+    "speaker": "Aliena",
+    "scene": "B104_D03_Aliena",
+    "en": "Matthew will take you to your parents.",
+    "ko": "매슈가 부모님 계신 곳까지 데려다줄 거야."
+  },
+  {
+    "key": "K03499",
+    "speaker": "Ellen",
+    "scene": "B104_D03_Aliena",
+    "en": "How did it go?",
+    "ko": "어땠어?"
+  },
+  {
+    "key": "K03500",
+    "speaker": "Martha",
+    "scene": "B104_D03_Aliena",
+    "en": "Oh, she was so pretty.",
+    "ko": "아, 정말 예뻤어요."
+  },
+  {
+    "key": "K03501",
+    "speaker": "Martha",
+    "scene": "B104_D03_Aliena",
+    "en": "Don't you agree, Jack?",
+    "ko": "너도 그렇게 생각하지, 잭?"
+  },
+  {
+    "key": "K03502",
+    "speaker": "Choice",
+    "scene": "B104_D4",
+    "en": "”There is one.”",
+    "ko": "“있어.”"
+  },
+  {
+    "key": "K03503",
+    "speaker": "Martha",
+    "scene": "B104_D04_Martha",
+    "en": "Hello, Jack.",
+    "ko": "안녕, 잭."
+  },
+  {
+    "key": "K03504",
+    "speaker": "Martha",
+    "scene": "B104_D04_Martha",
+    "en": "Have you ever been to a castle before?",
+    "ko": "전에 성에 와 본 적 있어?"
+  },
+  {
+    "key": "K03505",
+    "speaker": "Jack",
+    "scene": "B104_D04_Martha",
+    "en": "No.",
+    "ko": "아니."
+  },
+  {
+    "key": "K03506",
+    "speaker": "Martha",
+    "scene": "B104_D04_Martha",
+    "en": "Castles are very safe places. People don't rob you so fast.",
+    "ko": "성은 아주 안전한 곳이야. 여기선 쉽게 강도를 당하지 않거든."
+  },
+  {
+    "key": "K03507",
+    "speaker": "Jack",
+    "scene": "B104_D04_Martha",
+    "en": "Mother told me stories about castles, about knights and princesses.",
+    "ko": "어머니가 성이랑 기사, 공주 이야기를 해 주셨어."
+  },
+  {
+    "key": "K03508",
+    "speaker": "Martha",
+    "scene": "B104_D04_Martha",
+    "en": "Oh! Like what?",
+    "ko": "오! 어떤 이야기?"
+  },
+  {
+    "key": "K03509",
+    "speaker": "Jack",
+    "scene": "B104_D04_Martha",
+    "en": "Like the one about Tristan and Iseult. They drank a potion and had to love each other for three years.",
+    "ko": "트리스탄과 이졸데 이야기 같은 거. 물약을 마시고 3년 동안 서로 사랑하게 된 이야기 말이야."
+  },
+  {
+    "key": "K03510",
+    "speaker": "Martha",
+    "scene": "B104_D04_Martha",
+    "en": "I know that one!",
+    "ko": "나도 그 이야기 알아!"
+  },
+  {
+    "key": "K03511",
+    "speaker": "Martha",
+    "scene": "B104_D04_Martha",
+    "en": "Jack, do you think there is a princess in this castle?",
+    "ko": "잭, 이 성에도 공주가 있을까?"
+  },
+  {
+    "key": "K03512",
+    "speaker": "Martha",
+    "scene": "B104_D04_Martha",
+    "en": "It would be so nice to see a real princess one day.",
+    "ko": "언젠가 진짜 공주를 한 번 보고 싶어."
+  },
+  {
+    "key": "K03513",
+    "speaker": "Martha",
+    "scene": "B104_D04_Martha",
+    "en": "There are so many knights here.",
+    "ko": "여기 기사가 정말 많네."
+  },
+  {
+    "key": "K03514",
+    "speaker": "Martha",
+    "scene": "B104_D04_Martha",
+    "en": "Do you think there's also a princess?",
+    "ko": "공주도 있을 것 같아?"
+  },
+  {
+    "key": "K03515",
+    "speaker": "Martha",
+    "scene": "B104_D04_Martha",
+    "en": "I wish I was like her.",
+    "ko": "나도 공주처럼 되고 싶어."
+  },
+  {
+    "key": "K03516",
+    "speaker": "Jack",
+    "scene": "B104_D04_Martha",
+    "en": "There is one.",
+    "ko": "있어."
+  },
+  {
+    "key": "K03517",
+    "speaker": "Jack",
+    "scene": "B104_D04_Martha",
+    "en": "There is a princess here.",
+    "ko": "여기에 공주가 있어."
+  },
+  {
+    "key": "K03518",
+    "speaker": "Martha",
+    "scene": "B104_D04_Martha",
+    "en": "Oh, show me!",
+    "ko": "우와, 보여 줘!"
+  },
+  {
+    "key": "K03519",
+    "speaker": "Martha",
+    "scene": "B104_D04_Martha",
+    "en": "I'm sure you'll help Papa get some work.",
+    "ko": "네가 아빠 일자리 구하는 걸 꼭 도와줄 거라고 믿어."
+  },
+  {
+    "key": "K03520",
+    "speaker": "Clue/Note",
+    "scene": "B104_D04_Martha",
+    "en": "Alfred does not like your father.",
+    "ko": "앨프리드가 네 아버지를 싫어해."
+  },
+  {
+    "key": "K03521",
+    "speaker": "Clue/Note",
+    "scene": "B104_D04_Martha",
+    "en": "Oh, maybe if Papa knew that, he could do something about it.",
+    "ko": "아, 아빠가 그걸 알면 뭔가 해결할 수 있을지도 몰라."
+  },
+  {
+    "key": "K03522",
+    "speaker": "Clue/Note",
+    "scene": "B104_D04_Martha",
+    "en": "Sometimes he's really not nice to him.",
+    "ko": "아빠가 가끔 오빠한테 정말 못되게 굴거든."
+  },
+  {
+    "key": "K03523",
+    "speaker": "Clue/Note",
+    "scene": "B104_D04_Martha",
+    "en": "He doesn't talk to Alfred that much...",
+    "ko": "아빠는 앨프리드 오빠랑 말을 많이 안 해..."
+  },
+  {
+    "key": "K03524",
+    "speaker": "Clue/Note",
+    "scene": "B104_D04_Martha",
+    "en": "You want me to tell Tom about Alfred?",
+    "ko": "내가 톰한테 앨프리드 얘기를 하길 바라는 거야?"
+  },
+  {
+    "key": "K03525",
+    "speaker": "Clue/Note",
+    "scene": "B104_D04_Martha",
+    "en": "I don't know. But maybe it'll help.",
+    "ko": "잘 모르겠어. 그래도 도움이 될지도 모르잖아."
+  },
+  {
+    "key": "K03526",
+    "speaker": "Clue/Note",
+    "scene": "B104_D04_Martha",
+    "en": "The earl is preparing for battle.",
+    "ko": "백작이 전투를 준비하고 있어."
+  },
+  {
+    "key": "K03527",
+    "speaker": "Clue/Note",
+    "scene": "B104_D04_Martha",
+    "en": "Oh, you must tell Papa! He'll want to know!",
+    "ko": "어머, 아빠한테 꼭 말해 줘! 아빠가 분명 알고 싶어 할 거야!"
+  },
+  {
+    "key": "K03528",
+    "speaker": "Clue/Note",
+    "scene": "B104_D04_Martha",
+    "en": "Wow! So much food!",
+    "ko": "우와! 먹을 게 정말 많네!"
+  },
+  {
+    "key": "K03529",
+    "speaker": "Clue/Note",
+    "scene": "B104_D04_Martha",
+    "en": "Your mother just gave me some nuts though.",
+    "ko": "하지만 방금 너희 어머니가 견과를 좀 주셨어."
+  },
+  {
+    "key": "K03530",
+    "speaker": "Clue/Note",
+    "scene": "B104_D04_Martha",
+    "en": "Maybe Alfred wants some.",
+    "ko": "앨프리드 오빠는 먹고 싶어 할지도 몰라."
+  },
+  {
+    "key": "K03531",
+    "speaker": "Jack",
+    "scene": "B104_D04_Martha",
+    "en": "Watch!",
+    "ko": "잘 봐!"
+  },
+  {
+    "key": "K03532",
+    "speaker": "Martha",
+    "scene": "B104_D04_Martha",
+    "en": "How do you do that?",
+    "ko": "어떻게 하는 거야?"
+  },
+  {
+    "key": "K03533",
+    "speaker": "Jack",
+    "scene": "B104_D04_Martha",
+    "en": "Like this.",
+    "ko": "이렇게."
+  },
+  {
+    "key": "K03534",
+    "speaker": "Alfred",
+    "scene": "B104_D04_Martha",
+    "en": "That's nothing fancy. Anyone can do that.",
+    "ko": "별것도 아니네. 그 정도는 누구나 해."
+  },
+  {
+    "key": "K03535",
+    "speaker": "Martha",
+    "scene": "B104_D04_Martha",
+    "en": "Well, I could watch Jack all day.",
+    "ko": "난 하루 종일이라도 잭을 구경할 수 있는데."
+  },
+  {
+    "key": "K03536",
+    "speaker": "Alfred",
+    "scene": "B104_D04_Martha",
+    "en": "Suit yourself.",
+    "ko": "마음대로 해."
+  },
+  {
+    "key": "K03537",
+    "speaker": "Jack",
+    "scene": "B104_D04_Martha",
+    "en": "Nice!",
+    "ko": "멋지다!"
+  },
+  {
+    "key": "K03538",
+    "speaker": "Martha",
+    "scene": "B104_D04_Martha",
+    "en": "And another one!",
+    "ko": "또 맞혔어!"
+  },
+  {
+    "key": "K03539",
+    "speaker": "Martha",
+    "scene": "B104_D04_Martha",
+    "en": "Yay!",
+    "ko": "야호!"
+  },
+  {
+    "key": "K03540",
+    "speaker": "Martha",
+    "scene": "B104_D04_Martha",
+    "en": "Oh, I saw you looking at the castle. Are you helping Papa find work?",
+    "ko": "아, 네가 성을 살펴보는 걸 봤어. 아빠 일자리 찾는 걸 도와주는 거야?"
+  },
+  {
+    "key": "K03541",
+    "speaker": "Martha",
+    "scene": "B104_D04_Martha",
+    "en": "Just as I thought. That's a very gentle thing to do, Jack. Thank you.",
+    "ko": "역시 내 생각이 맞았네. 정말 착하구나, 잭. 고마워."
+  },
+  {
+    "key": "K03542",
+    "speaker": "Martha",
+    "scene": "B104_D04_Martha",
+    "en": "Just as I thought. That's a very gentle thing to do.",
+    "ko": "역시 내 생각이 맞았네. 정말 착하구나."
+  },
+  {
+    "key": "K03543",
+    "speaker": "Choice",
+    "scene": "B104_D5",
+    "en": "”He's big.”",
+    "ko": "“덩치가 커.”"
+  },
+  {
+    "key": "K03544",
+    "speaker": "Choice",
+    "scene": "B104_D5",
+    "en": "”He's nice.”",
+    "ko": "“친절해.”"
+  },
+  {
+    "key": "K03545",
+    "speaker": "Choice",
+    "scene": "B104_D5",
+    "en": "(Shrug)",
+    "ko": "(어깨를 으쓱하기)"
+  },
+  {
+    "key": "K03546",
+    "speaker": "Clue/Note",
+    "scene": "B104_D05_Alfred",
+    "en": "Talk to your father.",
+    "ko": "네 아버지랑 얘기해 봐."
+  },
+  {
+    "key": "K03547",
+    "speaker": "Clue/Note",
+    "scene": "B104_D05_Alfred",
+    "en": "Why would I? I'm fine. I just wanted to be nice and warn you. That's all.",
+    "ko": "내가 왜? 난 괜찮아. 그냥 친절을 베풀어 너한테 경고해 주려던 것뿐이야. 그게 다야."
+  },
+  {
+    "key": "K03548",
+    "speaker": "Clue/Note",
+    "scene": "B104_D05_Alfred",
+    "en": "The earl is going to battle soon.",
+    "ko": "백작이 곧 전투에 나갈 거래."
+  },
+  {
+    "key": "K03549",
+    "speaker": "Clue/Note",
+    "scene": "B104_D05_Alfred",
+    "en": "The more reason staying here is a stupid idea.",
+    "ko": "그렇다면 여기 머무는 건 더더욱 멍청한 짓이지."
+  },
+  {
+    "key": "K03550",
+    "speaker": "Clue/Note",
+    "scene": "B104_D05_Alfred",
+    "en": "Where did you get that?",
+    "ko": "그거 어디서 났어?"
+  },
+  {
+    "key": "K03551",
+    "speaker": "Clue/Note",
+    "scene": "B104_D05_Alfred",
+    "en": "Just eat it.",
+    "ko": "그냥 먹어."
+  },
+  {
+    "key": "K03552",
+    "speaker": "Clue/Note",
+    "scene": "B104_D05_Alfred",
+    "en": "Ha! I can see we're gonna be good friends!",
+    "ko": "하! 우리 곧 좋은 친구가 되겠는데!"
+  },
+  {
+    "key": "K03553",
+    "speaker": "Clue/Note",
+    "scene": "B104_D05_Alfred",
+    "en": "Well, all right. Maybe you're not so bad after all...",
+    "ko": "음, 알았어. 생각보다 그렇게 나쁜 녀석은 아닌가 보네..."
+  },
+  {
+    "key": "K03554",
+    "speaker": "Item",
+    "scene": "B104_D05_Alfred",
+    "en": "Jack, don't!",
+    "ko": "잭, 하지 마!"
+  },
+  {
+    "key": "K03555",
+    "speaker": "Jack",
+    "scene": "B104_D05_Alfred",
+    "en": "I found a weakness in the castle.",
+    "ko": "성에서 약점을 찾았어."
+  },
+  {
+    "key": "K03556",
+    "speaker": "Alfred",
+    "scene": "B104_D05_Alfred",
+    "en": "You? Right.",
+    "ko": "네가? 그래, 참 잘도."
+  },
+  {
+    "key": "K03557",
+    "speaker": "Jack",
+    "scene": "B104_D05_Alfred",
+    "en": "Pft.",
+    "ko": "흥."
+  },
+  {
+    "key": "K03558",
+    "speaker": "Alfred",
+    "scene": "B104_D05_Alfred",
+    "en": "What do you want?",
+    "ko": "원하는 게 뭐야?"
+  },
+  {
+    "key": "K03559",
+    "speaker": "Alfred",
+    "scene": "B104_D05_Alfred",
+    "en": "Get lost!",
+    "ko": "꺼져!"
+  },
+  {
+    "key": "K03560",
+    "speaker": "Alfred",
+    "scene": "B104_D05_Alfred",
+    "en": "Ey, boy, come here!",
+    "ko": "야, 꼬마야, 이리 와 봐!"
+  },
+  {
+    "key": "K03561",
+    "speaker": "Alfred",
+    "scene": "B104_D05_Alfred",
+    "en": "Say, what do you think about Tom?",
+    "ko": "있잖아, 넌 톰에 대해 어떻게 생각해?"
+  },
+  {
+    "key": "K03562",
+    "speaker": "Jack",
+    "scene": "B104_D05_Alfred",
+    "en": "He's big.",
+    "ko": "덩치가 커."
+  },
+  {
+    "key": "K03563",
+    "speaker": "Jack",
+    "scene": "B104_D05_Alfred",
+    "en": "He's nice.",
+    "ko": "친절해."
+  },
+  {
+    "key": "K03564",
+    "speaker": "Alfred",
+    "scene": "B104_D05_Alfred",
+    "en": "Well, let me tell you something.",
+    "ko": "글쎄, 내가 한마디 해 주지."
+  },
+  {
+    "key": "K03565",
+    "speaker": "Alfred",
+    "scene": "B104_D05_Alfred",
+    "en": "He may seem nice, but he really doesn't care about anyone but himself.",
+    "ko": "친절해 보일지는 몰라도, 사실은 자기 자신 말고는 아무도 신경 안 써."
+  },
+  {
+    "key": "K03566",
+    "speaker": "Alfred",
+    "scene": "B104_D05_Alfred",
+    "en": "The day my mother died, I tried to help by looking for water for soup, but he just scolded me for everything I did.",
+    "ko": "우리 어머니가 돌아가신 날, 수프 끓일 물을 구해 오려고 도우려 했는데 내가 하는 일마다 야단만 치더라."
+  },
+  {
+    "key": "K03567",
+    "speaker": "Alfred",
+    "scene": "B104_D05_Alfred",
+    "en": "Whatever you do, he doesn't care. He'll just drag you into his own misery.",
+    "ko": "네가 뭘 하든 상관도 안 해. 그냥 자기 불행 속으로 너까지 끌어들이기만 할 뿐이야."
+  },
+  {
+    "key": "K03568",
+    "speaker": "Alfred",
+    "scene": "B104_D05_Alfred",
+    "en": "So, take my advice: if you and your mother want to stay, you better learn to shut up and put yourself second.",
+    "ko": "그러니 내 충고를 잘 들어. 너랑 네 어머니가 같이 지내고 싶으면 입 다물고 뒷전으로 물러나는 법부터 배우는 게 좋을 거야."
+  },
+  {
+    "key": "K03569",
+    "speaker": "Alfred",
+    "scene": "B104_D05_Alfred",
+    "en": "That's all I'm saying.",
+    "ko": "그냥 그렇다고."
+  },
+  {
+    "key": "K03570",
+    "speaker": "Choice",
+    "scene": "B104_D6",
+    "en": "”A duck.”",
+    "ko": "“오리.”"
+  },
+  {
+    "key": "K03571",
+    "speaker": "Choice",
+    "scene": "B104_D6",
+    "en": "”A small bear.”",
+    "ko": "“작은 곰.”"
+  },
+  {
+    "key": "K03572",
+    "speaker": "Choice",
+    "scene": "B104_D6",
+    "en": "”He is still trying to get work.”",
+    "ko": "“아직 일자리를 구하고 있어.”"
+  },
+  {
+    "key": "K03573",
+    "speaker": "Choice",
+    "scene": "B104_D6",
+    "en": "”He is on his way.”",
+    "ko": "“이쪽으로 오고 있어.”"
+  },
+  {
+    "key": "K03574",
+    "speaker": "Clue/Note",
+    "scene": "B104_D06_Ellen",
+    "en": "Alfred thinks Tom does not listen to anyone.",
+    "ko": "앨프리드는 톰이 아무 말도 안 듣는다고 생각해."
+  },
+  {
+    "key": "K03575",
+    "speaker": "Clue/Note",
+    "scene": "B104_D06_Ellen",
+    "en": "He should tell him, then.",
+    "ko": "그렇다면 직접 말해야지."
+  },
+  {
+    "key": "K03576",
+    "speaker": "Clue/Note",
+    "scene": "B104_D06_Ellen",
+    "en": "But how can he, if Tom will not listen?",
+    "ko": "하지만 톰이 듣질 않는데 어떻게 말해?"
+  },
+  {
+    "key": "K03577",
+    "speaker": "Clue/Note",
+    "scene": "B104_D06_Ellen",
+    "en": "Well, if Alfred is angry at his father, he must make him listen.",
+    "ko": "글쎄, 앨프리드가 아버지한테 화가 났다면 듣게 만들어야지."
+  },
+  {
+    "key": "K03578",
+    "speaker": "Clue/Note",
+    "scene": "B104_D06_Ellen",
+    "en": "That little rat.",
+    "ko": "저 쥐새끼 같은 놈."
+  },
+  {
+    "key": "K03579",
+    "speaker": "Clue/Note",
+    "scene": "B104_D06_Ellen",
+    "en": "If you keep your feelings secret, Alfred, nothing will change.",
+    "ko": "마음을 숨기기만 해서는 아무것도 바뀌지 않아, 앨프리드."
+  },
+  {
+    "key": "K03580",
+    "speaker": "Clue/Note",
+    "scene": "B104_D06_Ellen",
+    "en": "Alfred won't tell Tom.",
+    "ko": "앨프리드는 톰한테 말 안 할 거래."
+  },
+  {
+    "key": "K03581",
+    "speaker": "Clue/Note",
+    "scene": "B104_D06_Ellen",
+    "en": "Then he will let his anger get the better of him.",
+    "ko": "그럼 분노에 사로잡히고 말 텐데."
+  },
+  {
+    "key": "K03582",
+    "speaker": "Clue/Note",
+    "scene": "B104_D06_Ellen",
+    "en": "There is a princess in that tower.",
+    "ko": "저 탑에 공주가 있어."
+  },
+  {
+    "key": "K03583",
+    "speaker": "Clue/Note",
+    "scene": "B104_D06_Ellen",
+    "en": "Have you told Martha yet?",
+    "ko": "마사한테는 벌써 말했니?"
+  },
+  {
+    "key": "K03584",
+    "speaker": "Clue/Note",
+    "scene": "B104_D06_Ellen",
+    "en": "The Lady Aliena is expecting an attack.",
+    "ko": "알리에나 아가씨가 공격을 예상하고 있어."
+  },
+  {
+    "key": "K03585",
+    "speaker": "Clue/Note",
+    "scene": "B104_D06_Ellen",
+    "en": "Here?",
+    "ko": "여기에?"
+  },
+  {
+    "key": "K03586",
+    "speaker": "Clue/Note",
+    "scene": "B104_D06_Ellen",
+    "en": "Go find Tom and tell him!",
+    "ko": "가서 톰을 찾아 말해 줘!"
+  },
+  {
+    "key": "K03587",
+    "speaker": "Clue/Note",
+    "scene": "B104_D06_Ellen",
+    "en": "Who gave that to you?",
+    "ko": "그거 누가 줬니?"
+  },
+  {
+    "key": "K03588",
+    "speaker": "Clue/Note",
+    "scene": "B104_D06_Ellen",
+    "en": "Um, I found it.",
+    "ko": "음, 주웠어."
+  },
+  {
+    "key": "K03589",
+    "speaker": "Clue/Note",
+    "scene": "B104_D06_Ellen",
+    "en": "Jack, be careful. If people find out that you stole this, we will all be in a lot of trouble.",
+    "ko": "잭, 조심해. 네가 이걸 훔쳤다는 걸 사람들이 알면 우리 모두 큰일 나."
+  },
+  {
+    "key": "K03590",
+    "speaker": "Item",
+    "scene": "B104_D06_Ellen",
+    "en": "Jack, stay out of trouble, do you hear?",
+    "ko": "잭, 말썽 피우지 마, 알았니?"
+  },
+  {
+    "key": "K03591",
+    "speaker": "Item",
+    "scene": "B104_D06_Ellen",
+    "en": "Some people just look for an excuse to be brutal. Don't give them one.",
+    "ko": "남에게 잔혹하게 굴 핑계만 찾는 사람들도 있어. 빌미를 주지 마."
+  },
+  {
+    "key": "K03592",
+    "speaker": "Jack",
+    "scene": "B104_D06_Ellen",
+    "en": "Tom's right. The castle IS broken.",
+    "ko": "톰 말이 맞아. 성이 정말 망가졌어."
+  },
+  {
+    "key": "K03593",
+    "speaker": "Ellen",
+    "scene": "B104_D06_Ellen",
+    "en": "He will be glad to hear that, then.",
+    "ko": "그렇다면 그 말을 듣고 기뻐하겠구나."
+  },
+  {
+    "key": "K03594",
+    "speaker": "Ellen",
+    "scene": "B104_D06_Ellen",
+    "en": "Stay sharp Jack. People are rarely what they seem.",
+    "ko": "정신 바짝 차려, 잭. 사람은 겉보기와 다른 법이야."
+  },
+  {
+    "key": "K03595",
+    "speaker": "Ellen",
+    "scene": "B104_D06_Ellen",
+    "en": "See that knight over there. What does he look like to you?",
+    "ko": "저기 저 기사 보이지. 네 눈엔 뭐처럼 보이니?"
+  },
+  {
+    "key": "K03596",
+    "speaker": "Ellen",
+    "scene": "B104_D06_Ellen",
+    "en": "Why don't you go and find Tom?",
+    "ko": "가서 톰을 찾아보지 그러니?"
+  },
+  {
+    "key": "K03597",
+    "speaker": "Ellen",
+    "scene": "B104_D06_Ellen",
+    "en": "He can tell you a lot more about this place than I could.",
+    "ko": "나보다 그 사람이 이곳에 대해 훨씬 더 많이 알려 줄 수 있을 거야."
+  },
+  {
+    "key": "K03598",
+    "speaker": "Ellen",
+    "scene": "B104_D06_Ellen",
+    "en": "Have you found Tom?",
+    "ko": "톰은 찾았니?"
+  },
+  {
+    "key": "K03599",
+    "speaker": "Ellen",
+    "scene": "B104_D06_Ellen",
+    "en": "I get the feeling you haven't told me everything about Tom.",
+    "ko": "네가 톰에 대해 다 말하지 않은 것 같은 기분이 드는데."
+  },
+  {
+    "key": "K03600",
+    "speaker": "Ellen",
+    "scene": "B104_D06_Ellen",
+    "en": "Something tells me you should go and help Tom.",
+    "ko": "왠지 가서 톰을 도와줘야 할 것 같은데."
+  },
+  {
+    "key": "K03601",
+    "speaker": "Jack",
+    "scene": "B104_D06_Ellen",
+    "en": "He looks like a duck.",
+    "ko": "오리처럼 생겼어."
+  },
+  {
+    "key": "K03602",
+    "speaker": "Ellen",
+    "scene": "B104_D06_Ellen",
+    "en": "Ducks fly away when they don't like you. Maybe he will, too.",
+    "ko": "오리는 네가 마음에 안 들면 날아가 버리지. 저 사람도 그럴지 몰라."
+  },
+  {
+    "key": "K03603",
+    "speaker": "Ellen",
+    "scene": "B104_D06_Ellen",
+    "en": "OR he will smash your skull with his club.",
+    "ko": "아니면 곤봉으로 네 머리를 박살 내 버리거나."
+  },
+  {
+    "key": "K03604",
+    "speaker": "Ellen",
+    "scene": "B104_D06_Ellen",
+    "en": "Just because we are out of the forest, that doesn't mean there are no wolves about.",
+    "ko": "숲에서 나왔다고 해서 주변에 늑대가 없는 건 아니란다."
+  },
+  {
+    "key": "K03605",
+    "speaker": "Jack",
+    "scene": "B104_D06_Ellen",
+    "en": "He looks like a small bear.",
+    "ko": "작은 곰처럼 생겼어."
+  },
+  {
+    "key": "K03606",
+    "speaker": "Ellen",
+    "scene": "B104_D06_Ellen",
+    "en": "True. But even small bears can have an appetite for blood.",
+    "ko": "맞아. 하지만 작은 곰이라도 피에 굶주릴 수 있어."
+  },
+  {
+    "key": "K03607",
+    "speaker": "Ellen",
+    "scene": "B104_D06_Ellen",
+    "en": "He may seem harmless, but he is still someone who chose battle over any other work.",
+    "ko": "해가 없어 보일지 몰라도, 다른 모든 일 대신 싸움을 택한 자란다."
+  },
+  {
+    "key": "K03608",
+    "speaker": "Ellen",
+    "scene": "B104_D06_Ellen",
+    "en": "Look closely.",
+    "ko": "유심히 지켜보거라."
+  },
+  {
+    "key": "K03609",
+    "speaker": "Jack",
+    "scene": "B104_D06_Ellen",
+    "en": "He is still trying to get work.",
+    "ko": "아직 일자리를 구하고 있어."
+  },
+  {
+    "key": "K03610",
+    "speaker": "Ellen",
+    "scene": "B104_D06_Ellen",
+    "en": "Then you should go back to him and learn how he succeeds.",
+    "ko": "그럼 다시 돌아가서 어떻게 성공하는지 보고 배우렴."
+  },
+  {
+    "key": "K03611",
+    "speaker": "Jack",
+    "scene": "B104_D06_Ellen",
+    "en": "What if he fails?",
+    "ko": "실패하면 어떡해?"
+  },
+  {
+    "key": "K03612",
+    "speaker": "Ellen",
+    "scene": "B104_D06_Ellen",
+    "en": "Well, he is stubborn and proud. Whatever happens there will be a lesson.",
+    "ko": "글쎄, 고집도 세고 자존심도 강한 사람이니까. 무슨 일이 일어나든 배울 게 있을 거야."
+  },
+  {
+    "key": "K03613",
+    "speaker": "Jack",
+    "scene": "B104_D06_Ellen",
+    "en": "He is on his way.",
+    "ko": "이쪽으로 오고 있어."
+  },
+  {
+    "key": "K03614",
+    "speaker": "Ellen",
+    "scene": "B104_D06_Ellen",
+    "en": "All right.",
+    "ko": "알았어."
+  },
+  {
+    "key": "K03615",
+    "speaker": "Choice",
+    "scene": "B104_D7",
+    "en": "”Lady Aliena?”",
+    "ko": "“알리에나 아가씨?”"
+  },
+  {
+    "key": "K03616",
+    "speaker": "Choice",
+    "scene": "B104_D7",
+    "en": "”I want to see the lady.”",
+    "ko": "“아가씨를 보고 싶어.”"
+  },
+  {
+    "key": "K03617",
+    "speaker": "Choice",
+    "scene": "B104_D7",
+    "en": "”May I see the lady?”",
+    "ko": "“아가씨를 만나 뵈어도 될까요?”"
+  },
+  {
+    "key": "K03618",
+    "speaker": "Choice",
+    "scene": "B104_D7",
+    "en": "”Hamleigh?”",
+    "ko": "“햄리?”"
+  },
+  {
+    "key": "K03619",
+    "speaker": "Matthew",
+    "scene": "B104_D07_Matthew",
+    "en": "I'm sorry, boy. The Lady Aliena won't see any visitors today.",
+    "ko": "유감이구나, 꼬마야. 알리에나 아가씨께서는 오늘 손님을 받지 않으신다."
+  },
+  {
+    "key": "K03620",
+    "speaker": "Matthew",
+    "scene": "B104_D07_Matthew",
+    "en": "The Lady Aliena still won't receive any guests.",
+    "ko": "알리에나 아가씨께서는 여전히 손님을 맞지 않으신다."
+  },
+  {
+    "key": "K03621",
+    "speaker": "Matthew",
+    "scene": "B104_D07_Matthew",
+    "en": "At least not a mutt like you.",
+    "ko": "적어도 너 같은 똥개는 안 돼."
+  },
+  {
+    "key": "K03622",
+    "speaker": "Matthew",
+    "scene": "B104_D07_Matthew",
+    "en": "I see you're opting to become part of the furnishings.",
+    "ko": "보아하니 가구 일부라도 되기로 작정한 모양이구나."
+  },
+  {
+    "key": "K03623",
+    "speaker": "Matthew",
+    "scene": "B104_D07_Matthew",
+    "en": "Well, grab any corner you like and invigorate it with your presence.",
+    "ko": "그래, 마음에 드는 구석 자리 하나 차지해서 네 존재감으로 활기를 불어넣어 보렴."
+  },
+  {
+    "key": "K03624",
+    "speaker": "Matthew",
+    "scene": "B104_D07_Matthew",
+    "en": "It would make us all very, very happy.",
+    "ko": "우리 모두가 아주, 아주 기뻐할 테니."
+  },
+  {
+    "key": "K03625",
+    "speaker": "Matthew",
+    "scene": "B104_D07_Matthew",
+    "en": "Do I have to repeat myself? Go away!",
+    "ko": "같은 말을 또 하게 만들 셈이냐? 저리 가!"
+  },
+  {
+    "key": "K03626",
+    "speaker": "Jack",
+    "scene": "B104_D07_Matthew",
+    "en": "Lady Aliena?",
+    "ko": "알리에나 아가씨?"
+  },
+  {
+    "key": "K03627",
+    "speaker": "Matthew",
+    "scene": "B104_D07_Matthew",
+    "en": "A charming young woman. She lives on top of the keep.",
+    "ko": "매력적인 젊은 아가씨시지. 중앙 성채 꼭대기에 거처하신다."
+  },
+  {
+    "key": "K03628",
+    "speaker": "Jack",
+    "scene": "B104_D07_Matthew",
+    "en": "Like a princess?",
+    "ko": "공주처럼?"
+  },
+  {
+    "key": "K03629",
+    "speaker": "Matthew",
+    "scene": "B104_D07_Matthew",
+    "en": "Well, no.",
+    "ko": "글쎄, 그건 아니지."
+  },
+  {
+    "key": "K03630",
+    "speaker": "Matthew",
+    "scene": "B104_D07_Matthew",
+    "en": "Although, I suppose she would make a splendid queen indeed.",
+    "ko": "하긴, 참으로 훌륭한 여왕이 되실 분이긴 하지."
+  },
+  {
+    "key": "K03631",
+    "speaker": "Matthew",
+    "scene": "B104_D07_Matthew",
+    "en": "For now she is just the earl of Shiring's daughter. And quite good at her role, if I may say so.",
+    "ko": "지금은 그저 샤이어링 백작의 따님이실 뿐이다. 내 감히 말하건대 그 역할을 아주 훌륭히 해내고 계시지."
+  },
+  {
+    "key": "K03632",
+    "speaker": "Jack",
+    "scene": "B104_D07_Matthew",
+    "en": "I want to see the lady.",
+    "ko": "아가씨를 보고 싶어."
+  },
+  {
+    "key": "K03633",
+    "speaker": "Matthew",
+    "scene": "B104_D07_Matthew",
+    "en": "My, you are just as rude as her previous visitor, aren't you? All want, but no manners.",
+    "ko": "저런, 아까 다녀간 손님만큼이나 버릇이 없구나? 원하기만 할 뿐 예의라곤 없네."
+  },
+  {
+    "key": "K03634",
+    "speaker": "Jack",
+    "scene": "B104_D07_Matthew",
+    "en": "Can I see her?",
+    "ko": "볼 수 있어?"
+  },
+  {
+    "key": "K03635",
+    "speaker": "Matthew",
+    "scene": "B104_D07_Matthew",
+    "en": "”MAY I see her?”",
+    "ko": "“만나 뵈어도 될까요?”"
+  },
+  {
+    "key": "K03636",
+    "speaker": "Matthew",
+    "scene": "B104_D07_Matthew",
+    "en": "As I said already, she won't receive any more visitors today.",
+    "ko": "이미 말했듯이, 아가씨께서는 오늘 더 이상 손님을 받지 않으신다."
+  },
+  {
+    "key": "K03637",
+    "speaker": "Matthew",
+    "scene": "B104_D07_Matthew",
+    "en": "At least not any scoundrels. Not after that Hamleigh boy tried to propose to her—again.",
+    "ko": "적어도 불량배들은 안 돼. 그 햄리 녀석이 아가씨에게 청혼하려 든 직후라 말이야—또다시."
+  },
+  {
+    "key": "K03638",
+    "speaker": "Matthew",
+    "scene": "B104_D07_Matthew",
+    "en": "She'd rather enjoy some quiet than another wide-eyed piglet who thinks himself a minstrel.",
+    "ko": "자기가 음유시인이라도 되는 줄 아는 눈만 뚱그레진 아기 돼지보다는 조용한 시간을 원하실 거다."
+  },
+  {
+    "key": "K03639",
+    "speaker": "Matthew",
+    "scene": "B104_D07_Matthew",
+    "en": "Now, don't start singing, please.",
+    "ko": "자, 제발 노래는 시작하지 마라."
+  },
+  {
+    "key": "K03640",
+    "speaker": "Jack",
+    "scene": "B104_D07_Matthew",
+    "en": "May I see the lady?",
+    "ko": "아가씨를 만나 뵈어도 될까요?"
+  },
+  {
+    "key": "K03641",
+    "speaker": "Matthew",
+    "scene": "B104_D07_Matthew",
+    "en": "I told you, she is not in the mood for pushy boys right now.",
+    "ko": "말했잖니, 지금 막무가내인 남자애를 상대할 기분이 아니시라고."
+  },
+  {
+    "key": "K03642",
+    "speaker": "Matthew",
+    "scene": "B104_D07_Matthew",
+    "en": "She'd prefer someone a little more pleasant.",
+    "ko": "좀 더 점잖고 기분 좋은 상대를 바라실 거다."
+  },
+  {
+    "key": "K03643",
+    "speaker": "Jack",
+    "scene": "B104_D07_Matthew",
+    "en": "Hamleigh?",
+    "ko": "햄리?"
+  },
+  {
+    "key": "K03644",
+    "speaker": "Matthew",
+    "scene": "B104_D07_Matthew",
+    "en": "Yes, Percy Hamleigh's son William. Now, off you go!",
+    "ko": "그래, 퍼시 햄리의 아들 윌리엄이다. 자, 이제 가 봐라!"
+  },
+  {
+    "key": "K03645",
+    "speaker": "Matthew",
+    "scene": "B104_D07_Matthew",
+    "en": "And farewell to you.",
+    "ko": "그럼 잘 가거라."
+  },
+  {
+    "key": "K03646",
+    "speaker": "Clue/Note",
+    "scene": "B104_D07_Matthew",
+    "en": "Alfred is still angry at Tom.",
+    "ko": "앨프리드가 아직도 톰한테 화가 나 있어."
+  },
+  {
+    "key": "K03647",
+    "speaker": "Clue/Note",
+    "scene": "B104_D07_Matthew",
+    "en": "I doubt that this is in any way my problem.",
+    "ko": "그게 내 알 바인지 모르겠구나."
+  },
+  {
+    "key": "K03648",
+    "speaker": "Clue/Note",
+    "scene": "B104_D07_Matthew",
+    "en": "Alfred is angry at Tom.",
+    "ko": "앨프리드가 톰한테 화가 났어."
+  },
+  {
+    "key": "K03649",
+    "speaker": "Clue/Note",
+    "scene": "B104_D07_Matthew",
+    "en": "That's a pity.",
+    "ko": "안타깝군."
+  },
+  {
+    "key": "K03650",
+    "speaker": "Clue/Note",
+    "scene": "B104_D07_Matthew",
+    "en": "My advice would be to hire an intermediary to freshen the negotiations.",
+    "ko": "내 조언은, 중재인을 고용해 협상에 새 바람을 불어넣으라는 거다."
+  },
+  {
+    "key": "K03651",
+    "speaker": "Clue/Note",
+    "scene": "B104_D07_Matthew",
+    "en": "But then again, what do I know about the random babblings of an annoying little boy.",
+    "ko": "하긴, 성가신 꼬마 녀석이 두서없이 지껄이는 소리를 내가 알 턱이 있나."
+  },
+  {
+    "key": "K03652",
+    "speaker": "Clue/Note",
+    "scene": "B104_D07_Matthew",
+    "en": "Are you really expecting an attack?",
+    "ko": "정말 공격을 예상하고 있어?"
+  },
+  {
+    "key": "K03653",
+    "speaker": "Clue/Note",
+    "scene": "B104_D07_Matthew",
+    "en": "I don't know what you are talking about.",
+    "ko": "무슨 소리를 하는지 모르겠구나."
+  },
+  {
+    "key": "K03654",
+    "speaker": "Clue/Note",
+    "scene": "B104_D07_Matthew",
+    "en": "Now leave, and don't talk to anyone and never come back.",
+    "ko": "당장 나가서 아무한테도 말하지 말고, 다시는 돌아오지 마라."
+  },
+  {
+    "key": "K03655",
+    "speaker": "Clue/Note",
+    "scene": "B104_D07_Matthew",
+    "en": "You put that back immediately!",
+    "ko": "당장 제자리에 돌려놓아라!"
+  },
+  {
+    "key": "K03656",
+    "speaker": "Clue/Note",
+    "scene": "B104_D07_Matthew",
+    "en": "We are not having thieves in our castle.",
+    "ko": "우리 성에 도둑은 들일 수 없다."
+  },
+  {
+    "key": "K03657",
+    "speaker": "Jack",
+    "scene": "B104_D07_Matthew",
+    "en": "Your castle is broken.",
+    "ko": "너희 성이 망가졌어."
+  },
+  {
+    "key": "K03658",
+    "speaker": "Matthew",
+    "scene": "B104_D07_Matthew",
+    "en": "I'd say that was for the adults to decide.",
+    "ko": "그건 어른들이 판단할 문제라고 보는데."
+  },
+  {
+    "key": "K03659",
+    "speaker": "Choice",
+    "scene": "B104_D8",
+    "en": "”My mother will protect you.”",
+    "ko": "“우리 어머니가 너를 지켜 줄 거야.”"
+  },
+  {
+    "key": "K03660",
+    "speaker": "Choice",
+    "scene": "B104_D8",
+    "en": "”Tom will beat them up.”",
+    "ko": "“톰이 놈들을 혼내 줄 거야.”"
+  },
+  {
+    "key": "K03661",
+    "speaker": "Choice",
+    "scene": "B104_D8",
+    "en": "”I've got a slingshot.”",
+    "ko": "“나한테 새총이 있어.”"
+  },
+  {
+    "key": "K03662",
+    "speaker": "Choice",
+    "scene": "B104_D8",
+    "en": "”I will always be around.”",
+    "ko": "“내가 항상 곁에 있을게.”"
+  },
+  {
+    "key": "K03663",
+    "speaker": "Choice",
+    "scene": "B104_D8",
+    "en": "”We're more now.”",
+    "ko": "“이젠 식구가 더 많잖아.”"
+  },
+  {
+    "key": "K03664",
+    "speaker": "Choice",
+    "scene": "B104_D8",
+    "en": "”You need to learn to defend yourself.”",
+    "ko": "“스스로 지키는 법을 배워야 해.”"
+  },
+  {
+    "key": "K03665",
+    "speaker": "Choice",
+    "scene": "B104_D8",
+    "en": "(Give her your straw doll)",
+    "ko": "(짚 인형 건네주기)"
+  },
+  {
+    "key": "K03666",
+    "speaker": "Choice",
+    "scene": "B104_D8",
+    "en": "(Leave her be)",
+    "ko": "(그냥 두기)"
+  },
+  {
+    "key": "K03667",
+    "speaker": "Choice",
+    "scene": "B104_D8",
+    "en": "(Insist)",
+    "ko": "(재촉하기)"
+  },
+  {
+    "key": "K03668",
+    "speaker": "Jack",
+    "scene": "B104_D08_Martha",
+    "en": "They are looking for you.",
+    "ko": "다들 너를 찾고 있어."
+  },
+  {
+    "key": "K03669",
+    "speaker": "Martha",
+    "scene": "B104_D08_Martha",
+    "en": "I don't want to leave. It's so dangerous out there.",
+    "ko": "떠나고 싶지 않아. 바깥은 너무 위험해."
+  },
+  {
+    "key": "K03670",
+    "speaker": "Martha",
+    "scene": "B104_D08_Martha",
+    "en": "I don't want to get robbed again.",
+    "ko": "또 강도를 당하고 싶지 않아."
+  },
+  {
+    "key": "K03671",
+    "speaker": "Jack",
+    "scene": "B104_D08_Martha",
+    "en": "My mother will protect you.",
+    "ko": "우리 어머니가 너를 지켜 줄 거야."
+  },
+  {
+    "key": "K03672",
+    "speaker": "Martha",
+    "scene": "B104_D08_Martha",
+    "en": "She's strong, isn't she?",
+    "ko": "강한 분이시지, 그렇지?"
+  },
+  {
+    "key": "K03673",
+    "speaker": "Jack",
+    "scene": "B104_D08_Martha",
+    "en": "Tom will beat them up.",
+    "ko": "톰이 놈들을 혼내 줄 거야."
+  },
+  {
+    "key": "K03674",
+    "speaker": "Martha",
+    "scene": "B104_D08_Martha",
+    "en": "But since Mama died, he seems so weak.",
+    "ko": "하지만 엄마가 돌아가신 뒤로 아빠가 너무 약해 보여."
+  },
+  {
+    "key": "K03675",
+    "speaker": "Jack",
+    "scene": "B104_D08_Martha",
+    "en": "I've got a slingshot.",
+    "ko": "나한테 새총이 있어."
+  },
+  {
+    "key": "K03676",
+    "speaker": "NPC",
+    "scene": "B104_D08_Martha",
+    "en": "(sniff)",
+    "ko": "(훌쩍인다)"
+  },
+  {
+    "key": "K03677",
+    "speaker": "Martha",
+    "scene": "B104_D08_Martha",
+    "en": "Maybe you could teach me how to use it?",
+    "ko": "어떻게 쓰는지 나한테도 가르쳐 줄래?"
+  },
+  {
+    "key": "K03678",
+    "speaker": "Martha",
+    "scene": "B104_D08_Martha",
+    "en": "Papa usually protects me...",
+    "ko": "보통은 아빠가 날 지켜 주는데..."
+  },
+  {
+    "key": "K03679",
+    "speaker": "Martha",
+    "scene": "B104_D08_Martha",
+    "en": "But he can't always be around. He needs to take care of himself, too.",
+    "ko": "하지만 늘 곁에 있을 수는 없잖아. 아빠도 자기 몸을 챙겨야 하니까."
+  },
+  {
+    "key": "K03680",
+    "speaker": "Jack",
+    "scene": "B104_D08_Martha",
+    "en": "I will always be around.",
+    "ko": "내가 항상 곁에 있을게."
+  },
+  {
+    "key": "K03681",
+    "speaker": "Martha",
+    "scene": "B104_D08_Martha",
+    "en": "That's not your job.",
+    "ko": "그건 네가 할 일이 아니야."
+  },
+  {
+    "key": "K03682",
+    "speaker": "Martha",
+    "scene": "B104_D08_Martha",
+    "en": "You should look after yourself and your Mother first.",
+    "ko": "넌 먼저 네 몸이랑 너희 어머니부터 돌봐야지."
+  },
+  {
+    "key": "K03683",
+    "speaker": "Jack",
+    "scene": "B104_D08_Martha",
+    "en": "We're more now. There will always be someone around.",
+    "ko": "이젠 식구가 더 많잖아. 항상 누군가는 곁에 있을 거야."
+  },
+  {
+    "key": "K03684",
+    "speaker": "Martha",
+    "scene": "B104_D08_Martha",
+    "en": "No, that's not true.",
+    "ko": "아니, 그렇지 않아."
+  },
+  {
+    "key": "K03685",
+    "speaker": "Jack",
+    "scene": "B104_D08_Martha",
+    "en": "You need to learn to defend yourself.",
+    "ko": "스스로 지키는 법을 배워야 해."
+  },
+  {
+    "key": "K03686",
+    "speaker": "Martha",
+    "scene": "B104_D08_Martha",
+    "en": "I want to! But I am still so small.",
+    "ko": "나도 그러고 싶어! 하지만 난 아직 너무 작잖아."
+  },
+  {
+    "key": "K03687",
+    "speaker": "Martha",
+    "scene": "B104_D08_Martha",
+    "en": "And I want to stay here where it's safe.",
+    "ko": "그리고 안전한 이곳에 있고 싶어."
+  },
+  {
+    "key": "K03688",
+    "speaker": "Jack",
+    "scene": "B104_D08_Martha",
+    "en": "Come!",
+    "ko": "가자!"
+  },
+  {
+    "key": "K03689",
+    "speaker": "Martha",
+    "scene": "B104_D08_Martha",
+    "en": "Not just yet.",
+    "ko": "아직은 싫어."
+  },
+  {
+    "key": "K03690",
+    "speaker": "Martha",
+    "scene": "B104_D08_Martha",
+    "en": "Let me stay here just a little longer.",
+    "ko": "조금만 더 여기 있게 해 줘."
+  },
+  {
+    "key": "K03691",
+    "speaker": "Jack",
+    "scene": "B104_D08_Martha",
+    "en": "This knight is Charles the Great. He will protect you.",
+    "ko": "이 기사는 샤를 대제야. 널 지켜 줄 거야."
+  },
+  {
+    "key": "K03692",
+    "speaker": "Martha",
+    "scene": "B104_D08_Martha",
+    "en": "Oh...",
+    "ko": "아..."
+  },
+  {
+    "key": "K03693",
+    "speaker": "Martha",
+    "scene": "B104_D08_Martha",
+    "en": "Am I his princess?",
+    "ko": "내가 이 기사의 공주야?"
+  },
+  {
+    "key": "K03694",
+    "speaker": "Jack",
+    "scene": "B104_D08_Martha",
+    "en": "You are.",
+    "ko": "응, 맞아."
+  },
+  {
+    "key": "K03695",
+    "speaker": "Jack",
+    "scene": "B104_D08_Martha",
+    "en": "Together you are brave and smart and will never give up.",
+    "ko": "둘이 함께라면 용감하고 똑똑해서 절대 포기하지 않을 거야."
+  },
+  {
+    "key": "K03696",
+    "speaker": "Martha",
+    "scene": "B104_D08_Martha",
+    "en": "I have to stay steadfast. Thank you, Jack.",
+    "ko": "굳건히 버텨야겠어. 고마워, 잭."
+  },
+  {
+    "key": "K03697",
+    "speaker": "Tom",
+    "scene": "B104_D08_Martha",
+    "en": "Martha! Where are you?!",
+    "ko": "마사! 어디 있니?!"
+  },
+  {
+    "key": "K03698",
+    "speaker": "Jack",
+    "scene": "B104_D08_Martha",
+    "en": "Come on!",
+    "ko": "자, 가자!"
+  },
+  {
+    "key": "K03699",
+    "speaker": "Jack",
+    "scene": "B104_D08_Martha",
+    "en": "We are going on a great quest!",
+    "ko": "위대한 모험을 떠나자!"
+  },
+  {
+    "key": "K03700",
+    "speaker": "Decision",
+    "scene": "B104_Decisions",
+    "en": "You did not tell Bishop Waleran about Francis' involvement.",
+    "ko": "프랜시스가 개입했다는 사실을 월러런 주교에게 말하지 않았다."
+  },
+  {
+    "key": "K03701",
+    "speaker": "Decision",
+    "scene": "B104_Decisions",
+    "en": "You earned Sir Catface's trust and learned his secret.",
+    "ko": "캣페이스 경의 신뢰를 얻어 그의 비밀을 알아냈다."
+  },
+  {
+    "key": "K03702",
+    "speaker": "Decision",
+    "scene": "B104_Decisions",
+    "en": "You found William Hamleigh's letter to Lady Aliena!",
+    "ko": "윌리엄 햄리가 알리에나 아가씨에게 보낸 편지를 찾았다!"
+  },
+  {
+    "key": "K03703",
+    "speaker": "Decision",
+    "scene": "B104_Decisions",
+    "en": "You ignored Alfred's hunger. It seems he will never be on good terms with you.",
+    "ko": "앨프리드의 배고픔을 무시했다. 그는 영영 당신과 사이가 좋아지지 않을 듯하다."
+  },
+  {
+    "key": "K03704",
+    "speaker": "Decision",
+    "scene": "B104_Decisions",
+    "en": "You gave Alfred something to eat—it seems he has warmed up to you.",
+    "ko": "앨프리드에게 먹을 것을 주었다—당신에게 마음을 조금 연 듯하다."
+  },
+  {
+    "key": "K03705",
+    "speaker": "Decision",
+    "scene": "B104_Decisions",
+    "en": "You gave Alfred something to eat and strengthened your friendship.",
+    "ko": "앨프리드에게 먹을 것을 주어 우정을 다졌다."
+  },
+  {
+    "key": "K03706",
+    "speaker": "Decision",
+    "scene": "B104_Decisions",
+    "en": "You ignored that Alfred was hungry, but it seems he has warmed up to you.",
+    "ko": "앨프리드가 배고픈 것을 무시했지만, 당신에게 마음을 조금 연 듯하다."
+  },
+  {
+    "key": "K03707",
+    "speaker": "Decision",
+    "scene": "B104_Decisions",
+    "en": "You stole a chicken leg for the knights.",
+    "ko": "기사들을 위해 닭다리를 훔쳤다."
+  },
+  {
+    "key": "K03708",
+    "speaker": "Decision",
+    "scene": "B104_Decisions",
+    "en": "You helped Tom to find work in Earlscastle!",
+    "ko": "톰이 얼스캐슬에서 일자리를 구하도록 도왔다!"
+  },
+  {
+    "key": "K03709",
+    "speaker": "Decision",
+    "scene": "B104_Decisions",
+    "en": "You gave Martha your straw knight to help her be brave.",
+    "ko": "마사가 용기를 낼 수 있도록 짚 기사 인형을 주었다."
+  },
+  {
+    "key": "K03710",
+    "speaker": "Decision",
+    "scene": "B104_Decisions",
+    "en": "You talked to Martha to help her be brave.",
+    "ko": "마사가 용기를 낼 수 있도록 이야기를 나누었다."
+  },
+  {
+    "key": "K03711",
+    "speaker": "Decision",
+    "scene": "B104_Decisions",
+    "en": "You told Bishop Waleran about Francis' involvement.",
+    "ko": "프랜시스가 개입했다는 사실을 월러런 주교에게 말했다."
+  },
+  {
+    "key": "K03712",
+    "speaker": "Decision",
+    "scene": "B104_Decisions",
+    "en": "You didn't tell Aliena about Jack's father.",
+    "ko": "잭의 아버지에 대해 알리에나에게 말하지 않았다."
+  },
+  {
+    "key": "K03713",
+    "speaker": "Decision",
+    "scene": "B104_Decisions",
+    "en": "You told Aliena about Jack's father.",
+    "ko": "잭의 아버지에 대해 알리에나에게 말했다."
+  },
+  {
+    "key": "K03714",
+    "speaker": "Decision",
+    "scene": "B104_Decisions",
+    "en": "You and your new family reached Earlscastle!",
+    "ko": "새 가족과 함께 얼스캐슬에 도착했다!"
+  },
+  {
+    "key": "K03715",
+    "speaker": "Decision",
+    "scene": "B104_Decisions",
+    "en": "You successfully asked Bishop Waleran for help!",
+    "ko": "월러런 주교에게 성공적으로 도움을 청했다!"
+  }
+]

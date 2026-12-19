@@ -1,0 +1,1325 @@
+[
+  {
+    "key": "K12419",
+    "speaker": "Aliena",
+    "scene": "4010_williamsmen_AnyItem",
+    "en": "**MISSING AnyItem on williamsmen1-3 text",
+    "ko": "**MISSING AnyItem on williamsmen1-3 text"
+  },
+  {
+    "key": "K12420",
+    "speaker": "Object",
+    "scene": "4010_winchester_main",
+    "en": "Tavern",
+    "ko": "주점"
+  },
+  {
+    "key": "K12421",
+    "speaker": "Object",
+    "scene": "4010_winchester_main",
+    "en": "Inn",
+    "ko": "여관"
+  },
+  {
+    "key": "K12422",
+    "speaker": "Object",
+    "scene": "4010_winchester_main",
+    "en": "Manufactories",
+    "ko": "작업장"
+  },
+  {
+    "key": "K12423",
+    "speaker": "Object",
+    "scene": "4010_winchester_main",
+    "en": "Jewry",
+    "ko": "유대인 거리"
+  },
+  {
+    "key": "K12424",
+    "speaker": "Object",
+    "scene": "4010_winchester_main",
+    "en": "Church",
+    "ko": "교회"
+  },
+  {
+    "key": "K12425",
+    "speaker": "Object",
+    "scene": "4010_winchester_main",
+    "en": "Mint",
+    "ko": "조폐소"
+  },
+  {
+    "key": "K12426",
+    "speaker": "Object",
+    "scene": "4010_winchester_main",
+    "en": "Crossroads",
+    "ko": "갈림길"
+  },
+  {
+    "key": "K12427",
+    "speaker": "Object",
+    "scene": "4010_winchester_main",
+    "en": "First South Gate",
+    "ko": "제1남문"
+  },
+  {
+    "key": "K12428",
+    "speaker": "Object",
+    "scene": "4010_winchester_main",
+    "en": "Second South Gate",
+    "ko": "제2남문"
+  },
+  {
+    "key": "K12429",
+    "speaker": "Object",
+    "scene": "4010_winchester_main",
+    "en": "West Gate",
+    "ko": "서문"
+  },
+  {
+    "key": "K12430",
+    "speaker": "Object",
+    "scene": "4010_winchester_main",
+    "en": "Shops",
+    "ko": "상점가"
+  },
+  {
+    "key": "K12431",
+    "speaker": "Object",
+    "scene": "4010_winchester_main",
+    "en": "Fleshmongers",
+    "ko": "푸줏간"
+  },
+  {
+    "key": "K12432",
+    "speaker": "Object",
+    "scene": "4010_winchester_main",
+    "en": "Townhouse",
+    "ko": "저택"
+  },
+  {
+    "key": "K12433",
+    "speaker": "Object",
+    "scene": "4010_winchester_main",
+    "en": "Synagogue",
+    "ko": "유대교 회당"
+  },
+  {
+    "key": "K12434",
+    "speaker": "Object",
+    "scene": "4010_winchester_main",
+    "en": "Winchester Castle — Court of King Stephen",
+    "ko": "윈체스터 성 — 스티븐 왕의 궁정"
+  },
+  {
+    "key": "K12435",
+    "speaker": "Object",
+    "scene": "4010_winchester_main",
+    "en": "Monks near West Gate",
+    "ko": "서문 근처의 수도사들"
+  },
+  {
+    "key": "K12436",
+    "speaker": "Object",
+    "scene": "4010_winchester_main",
+    "en": "Women near West Gate",
+    "ko": "서문 근처의 여인들"
+  },
+  {
+    "key": "K12437",
+    "speaker": "Object",
+    "scene": "4010_winchester_main",
+    "en": "Stable boy",
+    "ko": "마구간 소년"
+  },
+  {
+    "key": "K12438",
+    "speaker": "",
+    "scene": "4020_gaol_ext",
+    "en": "Toward the keep",
+    "ko": "중앙 성채 쪽으로"
+  },
+  {
+    "key": "K12439",
+    "speaker": "",
+    "scene": "4020_gaol_ext",
+    "en": "Lord and Lady Hamleigh",
+    "ko": "햄리 경과 햄리 부인"
+  },
+  {
+    "key": "K12440",
+    "speaker": "Object",
+    "scene": "4030_gaol_int",
+    "en": "Hay",
+    "ko": "건초"
+  },
+  {
+    "key": "K12441",
+    "speaker": "Object",
+    "scene": "4030_gaol_int",
+    "en": "Water",
+    "ko": "물"
+  },
+  {
+    "key": "K12442",
+    "speaker": "Object",
+    "scene": "4030_gaol_int",
+    "en": "Bucket",
+    "ko": "양동이"
+  },
+  {
+    "key": "K12443",
+    "speaker": "Object",
+    "scene": "4030_gaol_int",
+    "en": "Jug",
+    "ko": "물병"
+  },
+  {
+    "key": "K12444",
+    "speaker": "Object",
+    "scene": "4040_priest_alley",
+    "en": "Belt",
+    "ko": "허리띠"
+  },
+  {
+    "key": "K12445",
+    "speaker": "Object",
+    "scene": "4040_priest_alley",
+    "en": "Chicken",
+    "ko": "닭"
+  },
+  {
+    "key": "K12446",
+    "speaker": "",
+    "scene": "4060_courtyard",
+    "en": "Far side of the yard",
+    "ko": "안뜰 저편"
+  },
+  {
+    "key": "K12447",
+    "speaker": "",
+    "scene": "4060_courtyard",
+    "en": "Bishop Waleran and Bishop Henry",
+    "ko": "월러런 주교와 헨리 주교"
+  },
+  {
+    "key": "K12448",
+    "speaker": "",
+    "scene": "4060_courtyard",
+    "en": "Group of knights",
+    "ko": "기사 무리"
+  },
+  {
+    "key": "K12449",
+    "speaker": "",
+    "scene": "4060_courtyard",
+    "en": "Group of nobles",
+    "ko": "귀족 무리"
+  },
+  {
+    "key": "K12450",
+    "speaker": "",
+    "scene": "4060_courtyard",
+    "en": "Another group of nobles",
+    "ko": "다른 귀족 무리"
+  },
+  {
+    "key": "K12451",
+    "speaker": "Object",
+    "scene": "4060_courtyard",
+    "en": "Castle gate",
+    "ko": "성문"
+  },
+  {
+    "key": "K12452",
+    "speaker": "",
+    "scene": "4060_courtyard",
+    "en": "Leave castle",
+    "ko": "성 나가기"
+  },
+  {
+    "key": "K12453",
+    "speaker": "Object",
+    "scene": "4070_winchester_market",
+    "en": "Wool cart",
+    "ko": "양모 수레"
+  },
+  {
+    "key": "K12454",
+    "speaker": "Object",
+    "scene": "4070_winchester_market",
+    "en": "Wool",
+    "ko": "양모"
+  },
+  {
+    "key": "K12455",
+    "speaker": "Object",
+    "scene": "4080_winchester_woolstall",
+    "en": "Sacks on shelf",
+    "ko": "선반 위 자루들"
+  },
+  {
+    "key": "K12456",
+    "speaker": "Object",
+    "scene": "4080_winchester_woolstall",
+    "en": "Dark corner",
+    "ko": "어두운 구석"
+  },
+  {
+    "key": "K12457",
+    "speaker": "Object",
+    "scene": "4080_winchester_woolstall",
+    "en": "Some more sacks",
+    "ko": "다른 자루들"
+  },
+  {
+    "key": "K12458",
+    "speaker": "Object",
+    "scene": "4080_winchester_woolstall",
+    "en": "Large pile of sacks",
+    "ko": "커다란 자루 더미"
+  },
+  {
+    "key": "K12459",
+    "speaker": "Location",
+    "scene": "B400_TravelHeaders",
+    "en": "Forest Path",
+    "ko": "숲길"
+  },
+  {
+    "key": "K12460",
+    "speaker": "Location",
+    "scene": "B400_TravelHeaders",
+    "en": "On the Road to Winchester",
+    "ko": "윈체스터로 향하는 길"
+  },
+  {
+    "key": "K12461",
+    "speaker": "Location",
+    "scene": "B400_TravelHeaders",
+    "en": "Verderer's Hut",
+    "ko": "왕실 삼림관의 오두막"
+  },
+  {
+    "key": "K12462",
+    "speaker": "Location",
+    "scene": "B400_TravelHeaders",
+    "en": "Road to Winchester",
+    "ko": "윈체스터로 가는 길"
+  },
+  {
+    "key": "K12463",
+    "speaker": "NPC",
+    "scene": "B401_2026_Kingsbridge_Cathedral",
+    "en": "(heavy breathing)",
+    "ko": "(거친 숨소리)"
+  },
+  {
+    "key": "K12464",
+    "speaker": "ChoirMonk1",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "This is the end!",
+    "ko": "이제 끝이에요!"
+  },
+  {
+    "key": "K12465",
+    "speaker": "ChoirMonk3",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "They were burning, by God!",
+    "ko": "하느님 맙소사, 사람들이 불타고 있었어요!"
+  },
+  {
+    "key": "K12466",
+    "speaker": "ChoirMonk3",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "They were on fire!",
+    "ko": "온몸에 불이 붙어 있었다고요!"
+  },
+  {
+    "key": "K12467",
+    "speaker": "ChoirMonk2",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Where are the others?",
+    "ko": "다른 사람들은 어디 있죠?"
+  },
+  {
+    "key": "K12468",
+    "speaker": "ChoirMonk2",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "They are going to kill them!",
+    "ko": "놈들이 그 사람들을 죽일 거예요!"
+  },
+  {
+    "key": "K12469",
+    "speaker": "ChoirMonk1",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Milius locked the door!",
+    "ko": "밀리우스가 문을 잠갔어요!"
+  },
+  {
+    "key": "K12470",
+    "speaker": "ChoirMonk2",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "From the outside?",
+    "ko": "바깥에서요?"
+  },
+  {
+    "key": "K12471",
+    "speaker": "ChoirMonk2",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Is he still out there?",
+    "ko": "아직 저 밖에 있나요?"
+  },
+  {
+    "key": "K12472",
+    "speaker": "Andrew Sacrist",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Don't go out there!",
+    "ko": "저 밖에 나가지 마세요!"
+  },
+  {
+    "key": "K12473",
+    "speaker": "Andrew Sacrist",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "May God have mercy on us!",
+    "ko": "하느님, 저희에게 자비를 베푸소서!"
+  },
+  {
+    "key": "K12474",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Brother Andrew, I implore you!",
+    "ko": "앤드루 수사, 제발 부탁하네!"
+  },
+  {
+    "key": "K12475",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Others are still outside!",
+    "ko": "아직 밖에 남아 있는 사람들이 있네!"
+  },
+  {
+    "key": "K12476",
+    "speaker": "Andrew Sacrist",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Pray for them. It's all we can do!",
+    "ko": "그들을 위해 기도하세요. 우리가 할 수 있는 건 그것뿐이에요!"
+  },
+  {
+    "key": "K12477",
+    "speaker": "Andrew Sacrist",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "I won't let you go, my prior!",
+    "ko": "보내 드릴 수 없어요, 수도원장님!"
+  },
+  {
+    "key": "K12478",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "We have to help the others!",
+    "ko": "다른 사람들을 도와야 하네!"
+  },
+  {
+    "key": "K12479",
+    "speaker": "Andrew Sacrist",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "We need to keep those here with us safe, Philip!",
+    "ko": "여기 우리와 함께 있는 사람들을 지켜야 해요, 필립!"
+  },
+  {
+    "key": "K12480",
+    "speaker": "Andrew Sacrist",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "No, it's too dangerous!",
+    "ko": "안 돼요, 너무 위험해요!"
+  },
+  {
+    "key": "K12481",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "I must!",
+    "ko": "나가야만 하네!"
+  },
+  {
+    "key": "K12482",
+    "speaker": "Andrew Sacrist",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "No, I won't allow it!",
+    "ko": "안 돼요, 절대 허락할 수 없어요!"
+  },
+  {
+    "key": "K12483",
+    "speaker": "Andrew Sacrist",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Stay here, please.",
+    "ko": "여기 계세요, 제발요."
+  },
+  {
+    "key": "K12484",
+    "speaker": "Andrew Sacrist",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "God, help us.",
+    "ko": "하느님, 저희를 도우소서."
+  },
+  {
+    "key": "K12485",
+    "speaker": "Andrew Sacrist",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "No, Philip! Don't.",
+    "ko": "안 돼요, 필립! 그러지 마세요."
+  },
+  {
+    "key": "K12486",
+    "speaker": "ChoirMonk1",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "We won't make it.",
+    "ko": "우린 살아남지 못할 거예요."
+  },
+  {
+    "key": "K12487",
+    "speaker": "ChoirMonk1",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "I know it.",
+    "ko": "분명해요."
+  },
+  {
+    "key": "K12488",
+    "speaker": "ChoirMonk1",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "We will die.",
+    "ko": "우린 죽을 거예요."
+  },
+  {
+    "key": "K12489",
+    "speaker": "Civilian3",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "We shouldn't have come here.",
+    "ko": "여기 오지 말았어야 했는데."
+  },
+  {
+    "key": "K12490",
+    "speaker": "Civilian3",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "We shouldn't have come here!",
+    "ko": "여기 오지 말았어야 했어!"
+  },
+  {
+    "key": "K12491",
+    "speaker": "ChoirMonk3",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "They started burning the market stalls.",
+    "ko": "놈들이 시장 가판대에 불을 지르기 시작했어요."
+  },
+  {
+    "key": "K12492",
+    "speaker": "ChoirMonk3",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "And then there was this woman.",
+    "ko": "그런데 어떤 여자가 있었어요."
+  },
+  {
+    "key": "K12493",
+    "speaker": "ChoirMonk3",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "She was on fire.",
+    "ko": "몸에 불이 붙어 있었어요."
+  },
+  {
+    "key": "K12494",
+    "speaker": "ChoirMonk4",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "I feel sick.",
+    "ko": "속이 메스꺼워요."
+  },
+  {
+    "key": "K12495",
+    "speaker": "ChoirMonk4",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "This isn't happening.",
+    "ko": "이럴 리가 없어요."
+  },
+  {
+    "key": "K12496",
+    "speaker": "Andrew Sacrist",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "We are safe in here.",
+    "ko": "여기 안은 안전해요."
+  },
+  {
+    "key": "K12497",
+    "speaker": "Andrew Sacrist",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Stay down and be quiet.",
+    "ko": "몸을 낮추고 조용히 하세요."
+  },
+  {
+    "key": "K12498",
+    "speaker": "Andrew Sacrist",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "And pray.",
+    "ko": "그리고 기도하세요."
+  },
+  {
+    "key": "K12499",
+    "speaker": "ChoirMonk2",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Our Father, who art in heaven,",
+    "ko": "하늘에 계신 우리 아버지,"
+  },
+  {
+    "key": "K12500",
+    "speaker": "ChoirMonk2",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "hallowed be thy name.",
+    "ko": "당신의 이름이 거룩히 높여지기를."
+  },
+  {
+    "key": "K12501",
+    "speaker": "ChoirMonk2",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Thy kingdom come, thy will be done,",
+    "ko": "당신의 나라가 오시며, 당신의 뜻이"
+  },
+  {
+    "key": "K12502",
+    "speaker": "ChoirMonk2",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "on earth as it is in heaven.",
+    "ko": "하늘에서처럼 땅에서도 이루어지기를."
+  },
+  {
+    "key": "K12503",
+    "speaker": "ChoirMonk2",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Give us this day our daily bread,",
+    "ko": "오늘 우리에게 날마다 필요한 양식을 주시고,"
+  },
+  {
+    "key": "K12504",
+    "speaker": "ChoirMonk2",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "and forgive us our debts,",
+    "ko": "우리의 빚을 용서하소서,"
+  },
+  {
+    "key": "K12505",
+    "speaker": "ChoirMonk2",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "as we have forgiven our debtors.",
+    "ko": "우리도 우리에게 빚진 이들을 용서한 것처럼."
+  },
+  {
+    "key": "K12506",
+    "speaker": "ChoirMonk2",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "And lead us not into temptation,",
+    "ko": "우리를 유혹으로 이끌지 마시고,"
+  },
+  {
+    "key": "K12507",
+    "speaker": "ChoirMonk2",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "but deliver us from evil.",
+    "ko": "악에서 건져 주소서."
+  },
+  {
+    "key": "K12508",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "He didn't lose his faith.",
+    "ko": "믿음을 잃은 게 아니군."
+  },
+  {
+    "key": "K12509",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "He is hiding behind it, like a child behind its mother.",
+    "ko": "어머니 뒤에 숨는 아이처럼 믿음 뒤에 숨어 있을 뿐이야."
+  },
+  {
+    "key": "K12510",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Useless.",
+    "ko": "소용없군."
+  },
+  {
+    "key": "K12511",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Have you seen Jonathan?",
+    "ko": "조너선을 보았나?"
+  },
+  {
+    "key": "K12512",
+    "speaker": "Cantor",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "If he was out there, then there is no hope for him!",
+    "ko": "저 밖에 있었다면 그 아이에겐 가망이 없어요!"
+  },
+  {
+    "key": "K12513",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "As long as I'm prior no one here will give up on the child, do you hear?",
+    "ko": "내가 수도원장인 한 여기서 그 아이를 포기할 사람은 아무도 없네, 알겠나?"
+  },
+  {
+    "key": "K12514",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "He hasn't seen him.",
+    "ko": "그 아이를 못 본 모양이군."
+  },
+  {
+    "key": "K12515",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Come, we must help the wounded outside.",
+    "ko": "이리 오게, 밖의 부상자들을 도와야 하네."
+  },
+  {
+    "key": "K12516",
+    "speaker": "Cantor",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "No. No, I can't go out there.",
+    "ko": "안 돼요. 아니요, 저 밖엔 못 나가요."
+  },
+  {
+    "key": "K12517",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "We must!",
+    "ko": "나가야만 하네!"
+  },
+  {
+    "key": "K12518",
+    "speaker": "Cantor",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "You didn't see what I saw.",
+    "ko": "수도원장님은 제가 본 걸 못 보셨어요."
+  },
+  {
+    "key": "K12519",
+    "speaker": "Cantor",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "By God, you didn't see it.",
+    "ko": "맙소사, 못 보셨다고요."
+  },
+  {
+    "key": "K12520",
+    "speaker": "Cantor",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "The Lord is my shepherd.",
+    "ko": "주님은 나의 목자시니."
+  },
+  {
+    "key": "K12521",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "The scripture won't protect him from arrows.",
+    "ko": "성경 구절이 화살을 막아 주진 못할 텐데."
+  },
+  {
+    "key": "K12522",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Did you see Jonathan?",
+    "ko": "조너선을 봤나?"
+  },
+  {
+    "key": "K12523",
+    "speaker": "ChoirMonk4",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "What? No.",
+    "ko": "예? 못 봤습니다."
+  },
+  {
+    "key": "K12524",
+    "speaker": "ChoirMonk4",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "I mean yes, he was in the cathedral.",
+    "ko": "아니, 봤습니다. 대성당에 있었습니다."
+  },
+  {
+    "key": "K12525",
+    "speaker": "ChoirMonk4",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "I saw him when the fire started in the market!",
+    "ko": "시장에서 불이 났을 때 그 아이를 봤습니다!"
+  },
+  {
+    "key": "K12526",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "He saw Jonathan in the cathedral!",
+    "ko": "대성당에서 조너선을 봤다네!"
+  },
+  {
+    "key": "K12527",
+    "speaker": "ChoirMonk4",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Arrows! They are shooting arrows into the cloister!",
+    "ko": "화살이에요! 놈들이 회랑 안으로 화살을 쏘고 있어요!"
+  },
+  {
+    "key": "K12528",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Everyone stay away from the windows!",
+    "ko": "모두 창문에서 떨어지게!"
+  },
+  {
+    "key": "K12529",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "We're on our own.",
+    "ko": "우리 힘으로 해결해야겠군."
+  },
+  {
+    "key": "K12530",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Not now.",
+    "ko": "지금은 안 돼."
+  },
+  {
+    "key": "K12531",
+    "speaker": "Jack",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "He was with Tom.",
+    "ko": "톰과 함께 있었어요."
+  },
+  {
+    "key": "K12532",
+    "speaker": "Jack",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Out there!",
+    "ko": "저 밖에요!"
+  },
+  {
+    "key": "K12533",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "He's somewhere out there!",
+    "ko": "저 밖 어딘가에 있네!"
+  },
+  {
+    "key": "K12534",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "But the door is locked!",
+    "ko": "하지만 문이 잠겨 있군!"
+  },
+  {
+    "key": "K12535",
+    "speaker": "Jack",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Milius locked it!",
+    "ko": "밀리우스가 잠갔어요!"
+  },
+  {
+    "key": "K12536",
+    "speaker": "NPC",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Milius!",
+    "ko": "밀리우스!"
+  },
+  {
+    "key": "K12537",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "I think I can hear him out there.",
+    "ko": "저 밖에서 그자 목소리가 들리는 것 같군."
+  },
+  {
+    "key": "K12538",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "William Hamleigh.",
+    "ko": "윌리엄 햄리야."
+  },
+  {
+    "key": "K12539",
+    "speaker": "Jack",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Aliena is still out there!",
+    "ko": "알리에나가 아직 저 밖에 있어요!"
+  },
+  {
+    "key": "K12540",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "So is Jonathan!",
+    "ko": "조너선도 마찬가지네!"
+  },
+  {
+    "key": "K12541",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "If I'm lucky, he's hiding at the mill.",
+    "ko": "운이 좋으면 방앗간에 숨어 있을 거야."
+  },
+  {
+    "key": "K12542",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "If not, I can walk on and look for him.",
+    "ko": "아니라면 계속 걸어가서 찾아볼 수 있겠지."
+  },
+  {
+    "key": "K12543",
+    "speaker": "NPC",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "No, over here!",
+    "ko": "아니요, 이쪽이에요!"
+  },
+  {
+    "key": "K12544",
+    "speaker": "NPC",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "They are out here!",
+    "ko": "놈들이 이쪽 밖에 있어요!"
+  },
+  {
+    "key": "K12545",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Jack is right. They are out front.",
+    "ko": "잭 말이 맞아. 놈들은 앞쪽에 있어."
+  },
+  {
+    "key": "K12546",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Not by the mill.",
+    "ko": "방앗간 쪽이 아니야."
+  },
+  {
+    "key": "K12547",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "The gate is locked as well.",
+    "ko": "대문도 잠겨 있군."
+  },
+  {
+    "key": "K12548",
+    "speaker": "NPC",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Aliena is this way!",
+    "ko": "알리에나가 이쪽에 있어요!"
+  },
+  {
+    "key": "K12549",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "So are the attackers!",
+    "ko": "습격자들도 이쪽에 있네!"
+  },
+  {
+    "key": "K12550",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "If we go this way, they might not see us.",
+    "ko": "이쪽으로 가면 놈들 눈에 띄지 않을지도 모르네."
+  },
+  {
+    "key": "K12551",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "But it's locked.",
+    "ko": "하지만 잠겨 있군."
+  },
+  {
+    "key": "K12552",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "He's not in there.",
+    "ko": "저 안엔 없어."
+  },
+  {
+    "key": "K12553",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "He was outside with Tom!",
+    "ko": "톰과 함께 밖에 있었어!"
+  },
+  {
+    "key": "K12554",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "There is no time for this.",
+    "ko": "이럴 시간이 없어."
+  },
+  {
+    "key": "K12555",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Do any of you know where Jonathan has gone?",
+    "ko": "조너선이 어디로 갔는지 아는 사람 있나?"
+  },
+  {
+    "key": "K12556",
+    "speaker": "ChoirMonk3",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Oh no, I saw him in the market!",
+    "ko": "오, 안 됩니다, 시장에서 그 아이를 봤습니다!"
+  },
+  {
+    "key": "K12557",
+    "speaker": "ChoirMonk3",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Right before we came here!",
+    "ko": "여기 오기 바로 직전이었습니다!"
+  },
+  {
+    "key": "K12558",
+    "speaker": "ChoirMonk2",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "We should have looked out for our little brother!",
+    "ko": "우리 어린 형제를 챙겼어야 했는데!"
+  },
+  {
+    "key": "K12559",
+    "speaker": "ChoirMonk1",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Oh God, no. No.",
+    "ko": "오 하느님, 안 돼요. 안 돼요."
+  },
+  {
+    "key": "K12560",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "They saw him out in the market.",
+    "ko": "시장에서 그 아이를 봤다더군."
+  },
+  {
+    "key": "K12561",
+    "speaker": "ChoirMonk1",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "What did we do wrong?",
+    "ko": "우리가 무슨 잘못을 한 거예요?"
+  },
+  {
+    "key": "K12562",
+    "speaker": "ChoirMonk1",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Then why is the Lord punishing us?",
+    "ko": "그럼 주님께서 왜 우리를 벌하시는 거예요?"
+  },
+  {
+    "key": "K12563",
+    "speaker": "ChoirMonk3",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "We are doomed.",
+    "ko": "우린 끝장났어요."
+  },
+  {
+    "key": "K12564",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Stay here. You will be safe.",
+    "ko": "여기 있게. 안전할 걸세."
+  },
+  {
+    "key": "K12565",
+    "speaker": "ChoirMonk2",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Ever since that lightning struck, Kingsbridge has been cursed...",
+    "ko": "그 번개가 내리친 뒤로 킹스브리지는 저주받았어요..."
+  },
+  {
+    "key": "K12566",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Ever since I've come here, Kingsbridge has been doomed.",
+    "ko": "내가 여기 온 뒤로 킹스브리지는 줄곧 파멸의 길을 걷고 있군."
+  },
+  {
+    "key": "K12567",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "No, not now.",
+    "ko": "아니, 지금은 안 돼."
+  },
+  {
+    "key": "K12568",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Have you seen a young boy in a monk's robe?",
+    "ko": "수도복을 입은 어린 소년을 보셨나요?"
+  },
+  {
+    "key": "K12569",
+    "speaker": "Civilian3",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "I didn't think you were allowed to have children of your own...",
+    "ko": "수도사는 자식을 두면 안 되는 줄 알았는데요..."
+  },
+  {
+    "key": "K12570",
+    "speaker": "Civilian3",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "What kind of monk are you?",
+    "ko": "대체 어떤 수도사예요?"
+  },
+  {
+    "key": "K12571",
+    "speaker": "Civilian3",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Why did you bring this on us?",
+    "ko": "왜 우리한테 이런 화를 불러들인 거예요?"
+  },
+  {
+    "key": "K12572",
+    "speaker": "Civilian3",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "It was the earl.",
+    "ko": "백작이었어요."
+  },
+  {
+    "key": "K12573",
+    "speaker": "Civilian3",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "I saw him.",
+    "ko": "제가 똑똑히 봤어요."
+  },
+  {
+    "key": "K12574",
+    "speaker": "Civilian3",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Why did this happen? What did you do?",
+    "ko": "왜 이런 일이 벌어진 거예요? 무슨 짓을 한 거예요?"
+  },
+  {
+    "key": "K12575",
+    "speaker": "Civilian3",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "The earl wouldn't do this without a reason.",
+    "ko": "백작이 이유 없이 이런 짓을 했을 리가 없잖아요."
+  },
+  {
+    "key": "K12576",
+    "speaker": "Civilian3",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "So what did you do??",
+    "ko": "대체 무슨 짓을 한 거예요??"
+  },
+  {
+    "key": "K12577",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "”For God hath not given us the spirit of fear - but of power, and of love, and of a sound mind.”",
+    "ko": "“하느님께서는 우리에게 두려움의 영이 아니라 - 힘과 사랑과 온전한 정신의 영을 주셨노라.”"
+  },
+  {
+    "key": "K12578",
+    "speaker": "Andrew Sacrist",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Don't you think I know these lines by heart?",
+    "ko": "제가 이 구절을 줄줄 외우고 있지 않을 거라 생각하세요?"
+  },
+  {
+    "key": "K12579",
+    "speaker": "Andrew Sacrist",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Go and read to our brothers instead!",
+    "ko": "차라리 가서 형제들에게 읽어 주세요!"
+  },
+  {
+    "key": "K12580",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "He won't listen.",
+    "ko": "내 말을 듣지 않는군."
+  },
+  {
+    "key": "K12581",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Jonathan is not here!",
+    "ko": "조너선이 여기 없네!"
+  },
+  {
+    "key": "K12582",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "I need to go out and look for him!",
+    "ko": "나가서 찾아야 하네!"
+  },
+  {
+    "key": "K12583",
+    "speaker": "Andrew Sacrist",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "No. If you leave they'll know we're in here.",
+    "ko": "안 돼요. 나가시면 놈들이 우리가 여기 있는 걸 알게 될 거예요."
+  },
+  {
+    "key": "K12584",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Useless. His fear is making him blind.",
+    "ko": "소용없군. 두려움 때문에 눈이 멀었어."
+  },
+  {
+    "key": "K12585",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Brother Andrew—",
+    "ko": "앤드루 수사—"
+  },
+  {
+    "key": "K12586",
+    "speaker": "Andrew Sacrist",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Pray with our brothers. I will make sure nobody leaves.",
+    "ko": "형제들과 함께 기도하세요. 아무도 나가지 못하게 제가 지키겠어요."
+  },
+  {
+    "key": "K12587",
+    "speaker": "Philip",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "I must go out there and find Jonathan!",
+    "ko": "저 밖에 나가서 조너선을 찾아야만 하네!"
+  },
+  {
+    "key": "K12588",
+    "speaker": "Andrew Sacrist",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "This is beyond your power.",
+    "ko": "수도원장님 힘으로 어쩔 수 있는 일이 아니에요."
+  },
+  {
+    "key": "K12589",
+    "speaker": "Andrew Sacrist",
+    "scene": "B401_2055_Kingsbridge_Cloister",
+    "en": "Only God can help him now.",
+    "ko": "이제 그 아이를 도울 수 있는 분은 하느님뿐이에요."
+  },
+  {
+    "key": "K12590",
+    "speaker": "Aliena",
+    "scene": "B401_2111_Kingsbridge_Market",
+    "en": "He took everything from me, again.",
+    "ko": "그자가 또 내 모든 걸 빼앗아 갔어."
+  },
+  {
+    "key": "K12591",
+    "speaker": "William",
+    "scene": "B401_2111_Kingsbridge_Market",
+    "en": "No matter what you do.",
+    "ko": "네가 뭘 하든."
+  },
+  {
+    "key": "K12592",
+    "speaker": "William",
+    "scene": "B401_2111_Kingsbridge_Market",
+    "en": "No matter where you go.",
+    "ko": "네가 어디로 가든."
+  },
+  {
+    "key": "K12593",
+    "speaker": "William",
+    "scene": "B401_2111_Kingsbridge_Market",
+    "en": "I will find you.",
+    "ko": "내가 널 찾아낼 거다."
+  },
+  {
+    "key": "K12594",
+    "speaker": "William",
+    "scene": "B401_2111_Kingsbridge_Market",
+    "en": "Every time you think you are safe.",
+    "ko": "안전하다고 생각할 때마다."
+  },
+  {
+    "key": "K12595",
+    "speaker": "William",
+    "scene": "B401_2111_Kingsbridge_Market",
+    "en": "Every time you play house.",
+    "ko": "소꿉장난을 벌일 때마다."
+  },
+  {
+    "key": "K12596",
+    "speaker": "William",
+    "scene": "B401_2111_Kingsbridge_Market",
+    "en": "And I will crush you.",
+    "ko": "내가 널 짓밟아 버릴 거다."
+  },
+  {
+    "key": "K12597",
+    "speaker": "William",
+    "scene": "B401_2111_Kingsbridge_Market",
+    "en": "Now, kill them all!",
+    "ko": "자, 모조리 죽여 버려!"
+  },
+  {
+    "key": "K12598",
+    "speaker": "William",
+    "scene": "B401_2111_Kingsbridge_Market",
+    "en": "And make her watch.",
+    "ko": "그리고 저 여자가 지켜보게 해."
+  },
+  {
+    "key": "K12599",
+    "speaker": "Jack",
+    "scene": "B401_2111_Kingsbridge_Market",
+    "en": "Argh!",
+    "ko": "으악!"
+  },
+  {
+    "key": "K12600",
+    "speaker": "Aliena",
+    "scene": "B401_2111_Kingsbridge_Market",
+    "en": "I swear by Almighty God...",
+    "ko": "전능하신 하느님께 맹세합니다..."
+  },
+  {
+    "key": "K12601",
+    "speaker": "Aliena",
+    "scene": "B401_2111_Kingsbridge_Market",
+    "en": "And Jesus Christ...",
+    "ko": "그리고 예수 그리스도와..."
+  },
+  {
+    "key": "K12602",
+    "speaker": "Aliena",
+    "scene": "B401_2111_Kingsbridge_Market",
+    "en": "And all the Saints...",
+    "ko": "모든 성인의 이름으로..."
+  },
+  {
+    "key": "K12603",
+    "speaker": "Jack",
+    "scene": "B401_2111_Kingsbridge_Market",
+    "en": "Can't you hear me?",
+    "ko": "내 말 안 들려?"
+  },
+  {
+    "key": "K12604",
+    "speaker": "Aliena",
+    "scene": "B401_2111_Kingsbridge_Market",
+    "en": "It's all gone.",
+    "ko": "다 사라졌어."
+  },
+  {
+    "key": "K12605",
+    "speaker": "Aliena",
+    "scene": "B401_2111_Kingsbridge_Market",
+    "en": "I can't support Sir Catface like this.",
+    "ko": "이래선 캣페이스 경을 뒷바라지할 수 없어."
+  },
+  {
+    "key": "K12606",
+    "speaker": "Aliena",
+    "scene": "B401_2111_Kingsbridge_Market",
+    "en": "I can't support Richard like this.",
+    "ko": "이래선 리처드를 뒷바라지할 수 없어."
+  },
+  {
+    "key": "K12607",
+    "speaker": "Aliena",
+    "scene": "B401_2111_Kingsbridge_Market",
+    "en": "What am I going to do now?",
+    "ko": "이제 어떡하지?"
+  }
+]

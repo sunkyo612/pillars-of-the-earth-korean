@@ -1,0 +1,1626 @@
+[
+  {
+    "key": "K03716",
+    "speaker": "",
+    "scene": "B104_findmartha",
+    "en": "Find Martha.",
+    "ko": "마사 찾기"
+  },
+  {
+    "key": "K03717",
+    "speaker": "",
+    "scene": "B104_followtom",
+    "en": "Follow Tom.",
+    "ko": "톰 따라가기"
+  },
+  {
+    "key": "K03718",
+    "speaker": "",
+    "scene": "B104_helptom",
+    "en": "Help Tom find work.",
+    "ko": "톰의 일자리 찾기 돕기"
+  },
+  {
+    "key": "K03719",
+    "speaker": "Item",
+    "scene": "B104_i001_doc_letterHamleigh",
+    "en": "Letter dated December 25th, 1135<br/><br/>Lady Aliena–<br/><br/>I await our union with great excitement. My father is one of the richest men in the country and yours the earl of Shiring—we shall be as powerful as no other family. But you need not blush about our upcoming meeting, my lady. You will suit me well.<br/><br/>My father is building us a house. You will cook, clean, host guests and tend to my horses. Long nights shall be your reward.<br/><br/>–William Hamleigh<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> ",
+    "ko": "1135년 12월 25일 자 서신<br/><br/>알리에나 아가씨에게–<br/><br/>우리의 결합을 큰 기대 속에 기다리고 있어. 내 아버지는 이 나라에서 손꼽히는 부자고 네 아버지는 샤이어링 백작이니—우리는 그 어느 가문도 따라올 수 없는 권세를 누리게 될 거야. 하지만 다가올 만남을 생각하며 얼굴 붉힐 필요는 없어, 아가씨. 넌 나와 아주 잘 어울릴 테니까.<br/><br/>내 아버지가 우리가 살 집을 짓고 계셔. 넌 요리하고, 청소하고, 손님을 접대하며 내 말들을 돌보게 될 거야. 긴 밤이 네 보상이 될 테니.<br/><br/>–윌리엄 햄리<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> "
+  },
+  {
+    "key": "K03720",
+    "speaker": "Item",
+    "scene": "B104_i002_doc_messageWar",
+    "en": "Letter dated December 28th, 1135<br/><br/>Bartholomew of Shiring –<br/><br/>I am concerned that only your second letter has reached me. I called upon my most trusted messenger to deliver the reply—the word must only reach our allies.<br/><br/>I have mustered my forces in the West Country and asked Brian Fitzcount to close the gates of Wallingford Castle. With your followers in the south, we shall have the whole southwest of England without a fight. The rest will be ours for the taking on January 15th.<br/><br/>Robert – Earl of Gloucester<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> ",
+    "ko": "1135년 12월 28일 자 서신<br/><br/>샤이어링의 바살러뮤에게 –<br/><br/>귀공의 두 번째 서신만이 내게 닿았다니 우려스럽소. 답신은 내가 가장 신뢰하는 전령에게 맡겼소—이 소식은 오직 우리 동맹에게만 전해져야 하오.<br/><br/>나는 서부 지방에 병력을 소집했고, 브라이언 피츠카운트에게 월링퍼드 성의 성문을 걸어 잠그라 요청했소. 남쪽에 있는 귀공의 휘하 세력과 합세하면 잉글랜드 남서부 전역은 싸움 없이 우리 손에 들어올 것이오. 나머지는 1월 15일에 우리 차지가 될 것이오.<br/><br/>로버트 – 글로스터 백작<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> "
+  },
+  {
+    "key": "K03721",
+    "speaker": "Item",
+    "scene": "B104_Items",
+    "en": "So tasty!",
+    "ko": "정말 맛있어!"
+  },
+  {
+    "key": "K03722",
+    "speaker": "Item",
+    "scene": "B104_Items",
+    "en": "Burnt letter",
+    "ko": "불에 그을린 편지"
+  },
+  {
+    "key": "K03723",
+    "speaker": "Item",
+    "scene": "B104_Items",
+    "en": "Letter to the Earl of Shiring",
+    "ko": "샤이어링 백작에게 보낸 편지"
+  },
+  {
+    "key": "K03724",
+    "speaker": "Item",
+    "scene": "B104_Items",
+    "en": "Mother said I should be careful with it.",
+    "ko": "어머니가 이걸 다룰 땐 조심하라고 하셨어."
+  },
+  {
+    "key": "K03725",
+    "speaker": "Object",
+    "scene": "B104_maptravel",
+    "en": "On our way I told Martha the names of my trees: There was the birch ”Jerusalem” and the oaks ”Alexandria” and ”Byzantium.” When I pointed out ”Rome,” she laughed and named an apple tree ”Southampton.” The farther we walked, the merrier she became christening all the new trees: ”Winchester,” ”Bath,” ”Salisbury”—while I grew quieter and quieter.",
+    "ko": "길을 가며 나는 마사에게 내 나무들의 이름을 알려 주었다. 자작나무 “예루살렘”이 있었고, 참나무 “알렉산드리아”와 “비잔티움”이 있었다. 내가 “로마”를 가리키자 마사는 웃으며 사과나무 한 그루에 “사우샘프턴”이라는 이름을 붙였다. 걸어갈수록 마사는 새로 보이는 나무마다 “윈체스터”, “배스”, “솔즈베리”라 이름 붙이며 점점 더 신이 났지만—나는 점점 더 말수가 줄어들었다."
+  },
+  {
+    "key": "K03726",
+    "speaker": "Object",
+    "scene": "B104_maptravel",
+    "en": "Finally we arrived at a large road.<br/><br/>”This heads toward Shiring,” Tom said. The strangest name of them all.",
+    "ko": "마침내 우리는 큰길에 다다랐다.<br/><br/>“이 길로 가면 샤이어링이 나와요.” 톰이 말했다. 그 모든 이름 가운데 가장 낯선 이름이었다."
+  },
+  {
+    "key": "K03727",
+    "speaker": "Object",
+    "scene": "B104_maptravel",
+    "en": "By noon we had reached the edge of town. Mother gave us some dry prunes to chew, while she argued with Tom whether we should head directly to town or past the palace of the so-called bishop.<br/><br/>Tom was hopeful to find work at the palace, but Mother seemed uneasy.",
+    "ko": "정오 무렵 우리는 마을 외곽에 닿았다. 어머니가 우리에게 씹어 먹을 말린 자두를 나누어 주시는 동안, 곧장 마을로 들어갈지 이른바 주교라는 자의 궁전을 들를지를 두고 톰과 다투셨다.<br/><br/>톰은 주교궁에서 일자리를 얻을 수 있으리라 기대했지만, 어머니는 내켜 하지 않는 눈치였다."
+  },
+  {
+    "key": "K03728",
+    "speaker": "Object",
+    "scene": "B104_maptravel",
+    "en": "Mother seemed happy to head directly into town and avoid the palace. ”These church men are all crooks,” she said.<br/><br/>But Tom answered, with a worried expression on his brow. ”They might be the only ones willing to hire a mason around here.”",
+    "ko": "어머니는 주교궁을 피해 곧장 마을로 들어가게 되어 기뻐 보였다. “교회 놈들은 다 사기꾼들이에요.” 어머니가 말했다.<br/><br/>하지만 톰은 이마에 근심 어린 표정을 지으며 대꾸했다. “그래도 이 근방에서 석공을 고용해 줄 사람은 그들뿐일지도 몰라요.”"
+  },
+  {
+    "key": "K03729",
+    "speaker": "Object",
+    "scene": "B104_maptravel",
+    "en": "As we approached the building, Tom noticed the cold in Mother's eyes. Although she had agreed to accompany him to the bishop, she had remained quiet about her true feelings, while Tom didn't see it fit to ask.<br/><br/>Gradually the palace came into view.",
+    "ko": "건물에 가까워질수록 톰은 어머니의 눈빛에 서린 냉기를 알아챘다. 어머니는 톰을 따라 주교에게 가기로 동의했지만 속마음은 끝내 입 밖에 내지 않았고, 톰 역시 굳이 캐묻지 않았다.<br/><br/>차츰 주교궁이 모습을 드러냈다."
+  },
+  {
+    "key": "K03730",
+    "speaker": "Object",
+    "scene": "B104_maptravel",
+    "en": "A servant to the bishop of Shiring agreed to talk to Tom. He was hesitant, but not unwilling, to hire a master builder for the winter. His expression changed, though, when he noticed Mother and me.",
+    "ko": "샤이어링 주교의 하인 하나가 톰의 이야기를 들어 주었다. 그는 망설이면서도 겨울 동안 건축 장인을 고용할 생각이 전혀 없는 것은 아니었다. 하지만 어머니와 나를 알아보자 그의 표정이 달라졌다."
+  },
+  {
+    "key": "K03731",
+    "speaker": "Object",
+    "scene": "B104_maptravel",
+    "en": "”I am sorry,” he said, not unkindly. ”Maybe the earl of Shiring will hire you. His castle is nearby, and I heard he may be in dire need of people like you.”<br/><br/>He smiled encouragingly, then sent us off, claiming his bishop had business to attend to at Kingsbridge Priory.",
+    "ko": "“미안합니다.” 그가 나쁘지 않은 말투로 말했다. “어쩌면 샤이어링 백작께서 당신을 고용하실지도 모릅니다. 성이 가까이에 있는데, 당신 같은 사람이 아주 절실하다고 들었거든요.”<br/><br/>그는 격려하듯 미소 짓고는, 주교께서 킹스브리지 수도원에 볼일이 있다며 우리를 돌려보냈다."
+  },
+  {
+    "key": "K03732",
+    "speaker": "Object",
+    "scene": "B104_maptravel",
+    "en": "Shiring was full of people looking for work.<br/><br/>Mother and Tom kept asking around, while we rested our feet at the market. Alfred gave me a look as if he wanted to punch me, but I only stared at the buildings, amazed by the straightness of their walls.",
+    "ko": "샤이어링은 일자리를 찾는 사람들로 가득했다.<br/><br/>우리가 시장에서 다리를 쉬는 동안 어머니와 톰은 여기저기 수소문하고 다녔다. 앨프리드는 당장이라도 나를 한 대 칠 듯한 눈으로 노려보았지만, 나는 곧게 뻗은 벽들에 감탄하며 건물들만 넋 놓고 바라보았다."
+  },
+  {
+    "key": "K03733",
+    "speaker": "Object",
+    "scene": "B104_maptravel",
+    "en": "Finally Mother called us over. Rumour had it that the earl of Shiring was hiring all kinds of people.<br/><br/>It was then that I heard a man in a robe say: ”That voice! It's her! The witch! She was here ten years ago!” But apart from me no one took notice.",
+    "ko": "마침내 어머니가 우리를 불러 모았다. 샤이어링 백작이 온갖 사람을 가리지 않고 뽑고 있다는 소문이 돌았다.<br/><br/>바로 그때 수도복을 입은 남자가 말하는 소리가 내 귀에 들렸다. “저 목소리! 저 여자야! 마녀다! 십 년 전에 여기 왔던 그 마녀야!” 하지만 나 말고는 아무도 그 소리를 듣지 못했다."
+  },
+  {
+    "key": "K03734",
+    "speaker": "",
+    "scene": "B104_System",
+    "en": "the cave is getting cold",
+    "ko": "동굴이 점점 추워져"
+  },
+  {
+    "key": "K03735",
+    "speaker": "",
+    "scene": "B104_System",
+    "en": "our last nuts and turnips",
+    "ko": "마지막 남은 견과류와 순무"
+  },
+  {
+    "key": "K03736",
+    "speaker": "",
+    "scene": "B104_System",
+    "en": "mother says we won't need them anymore",
+    "ko": "어머니가 이제 필요 없을 거라고 하셨어"
+  },
+  {
+    "key": "K03737",
+    "speaker": "",
+    "scene": "B104_System",
+    "en": "I am not allowed to take them with me",
+    "ko": "가지고 가면 안 된대"
+  },
+  {
+    "key": "K03738",
+    "speaker": "",
+    "scene": "B104_System",
+    "en": "mother says they're too heavy",
+    "ko": "어머니가 너무 무겁다고 하셨어"
+  },
+  {
+    "key": "K03739",
+    "speaker": "",
+    "scene": "B104_System",
+    "en": "it's good that I learned them by heart",
+    "ko": "다 외워 두길 잘했어"
+  },
+  {
+    "key": "K03740",
+    "speaker": "",
+    "scene": "B104_System",
+    "en": "the rest has gone mouldy",
+    "ko": "나머지는 곰팡이가 피었어"
+  },
+  {
+    "key": "K03741",
+    "speaker": "",
+    "scene": "B104_System",
+    "en": "only ashes and soot",
+    "ko": "재와 그을음뿐이야"
+  },
+  {
+    "key": "K03742",
+    "speaker": "",
+    "scene": "B104_System",
+    "en": "do towns have big fires?",
+    "ko": "마을에는 큰 불이 있을까?"
+  },
+  {
+    "key": "K03743",
+    "speaker": "",
+    "scene": "B104_talktoprincess",
+    "en": "Talk to the \"princess.\"",
+    "ko": "“공주”와 대화하기"
+  },
+  {
+    "key": "K03744",
+    "speaker": "Milius",
+    "scene": "B105_2020_Kingsbridge_Cathedral",
+    "en": "Soldiers!",
+    "ko": "병사들이다!"
+  },
+  {
+    "key": "K03745",
+    "speaker": "Cuthbert",
+    "scene": "B105_2020_Kingsbridge_Cathedral",
+    "en": "Did they start a war again?!",
+    "ko": "또 전쟁이라도 일으킨 건가요?!"
+  },
+  {
+    "key": "K03746",
+    "speaker": "Cuthbert",
+    "scene": "B105_2020_Kingsbridge_Cathedral",
+    "en": "Those fools.",
+    "ko": "어리석은 자들 같으니."
+  },
+  {
+    "key": "K03747",
+    "speaker": "Andrew Sacrist",
+    "scene": "B105_2020_Kingsbridge_Cathedral",
+    "en": "It's Francis! They have Francis!",
+    "ko": "프랜시스예요! 저자들이 프랜시스를 잡았어요!"
+  },
+  {
+    "key": "K03748",
+    "speaker": "Philip",
+    "scene": "B105_2020_Kingsbridge_Cathedral",
+    "en": "Francis...",
+    "ko": "프랜시스..."
+  },
+  {
+    "key": "K03749",
+    "speaker": "Philip",
+    "scene": "B105_2020_Kingsbridge_Cathedral",
+    "en": "The bishop.",
+    "ko": "주교님."
+  },
+  {
+    "key": "K03750",
+    "speaker": "Item",
+    "scene": "B105_2020_Kingsbridge_Cathedral",
+    "en": "You have no right to be here!",
+    "ko": "당신들은 이곳에 있을 권리가 없어요!"
+  },
+  {
+    "key": "K03751",
+    "speaker": "Item",
+    "scene": "B105_2020_Kingsbridge_Cathedral",
+    "en": "Stand back! You cannot pass here!",
+    "ko": "물러서! 여긴 못 지나간다!"
+  },
+  {
+    "key": "K03752",
+    "speaker": "Item",
+    "scene": "B105_2020_Kingsbridge_Cathedral",
+    "en": "They won't let us through! I tried!",
+    "ko": "저자들이 못 지나가게 막고 있어요! 저도 해 봤어요!"
+  },
+  {
+    "key": "K03753",
+    "speaker": "Item",
+    "scene": "B105_2020_Kingsbridge_Cathedral",
+    "en": "What is going on here?",
+    "ko": "여기서 무슨 일이 벌어지고 있는 거죠?"
+  },
+  {
+    "key": "K03754",
+    "speaker": "Item",
+    "scene": "B105_2020_Kingsbridge_Cathedral",
+    "en": "No one can pass through here, monk! Go away!",
+    "ko": "여긴 아무도 못 지나가, 수도사! 저리 가!"
+  },
+  {
+    "key": "K03755",
+    "speaker": "Philip",
+    "scene": "B105_2020_Kingsbridge_Cathedral",
+    "en": "What is happening here?",
+    "ko": "여기서 무슨 일이 벌어지고 있는 건가요?"
+  },
+  {
+    "key": "K03756",
+    "speaker": "NPC",
+    "scene": "B105_2020_Kingsbridge_Cathedral",
+    "en": "Return to your brothers, monk.",
+    "ko": "네 형제들에게로 돌아가, 수도사."
+  },
+  {
+    "key": "K03757",
+    "speaker": "NPC",
+    "scene": "B105_2020_Kingsbridge_Cathedral",
+    "en": "We'll question you soon enough.",
+    "ko": "곧 너도 심문할 테니."
+  },
+  {
+    "key": "K03758",
+    "speaker": "Henry",
+    "scene": "B105_2020_Kingsbridge_Cathedral",
+    "en": "What are you doing here?",
+    "ko": "여기서 뭘 하는 거죠?"
+  },
+  {
+    "key": "K03759",
+    "speaker": "NPC",
+    "scene": "B105_2020_Kingsbridge_Cathedral",
+    "en": "You'll know. Soon.",
+    "ko": "알게 될 거다. 곧."
+  },
+  {
+    "key": "K03760",
+    "speaker": "Philip",
+    "scene": "B105_2020_Kingsbridge_Cathedral",
+    "en": "Why are these soldiers here?",
+    "ko": "이 병사들은 왜 여기 온 거지?"
+  },
+  {
+    "key": "K03761",
+    "speaker": "Cantor",
+    "scene": "B105_2020_Kingsbridge_Cathedral",
+    "en": "They said they are looking for someone.",
+    "ko": "누군가를 찾고 있다고 했어요."
+  },
+  {
+    "key": "K03762",
+    "speaker": "PhilipFan1",
+    "scene": "B105_2020_Kingsbridge_Cathedral",
+    "en": "They were questioning some of our brothers...",
+    "ko": "우리 형제들 몇 명을 심문하고 있었어요..."
+  },
+  {
+    "key": "K03763",
+    "speaker": "Philip",
+    "scene": "B105_2020_Kingsbridge_Cathedral",
+    "en": "They were questioning our brothers?",
+    "ko": "우리 형제들을 심문했다고요?"
+  },
+  {
+    "key": "K03764",
+    "speaker": "PhilipFan1",
+    "scene": "B105_2020_Kingsbridge_Cathedral",
+    "en": "Yes. In the prior's house.",
+    "ko": "네. 수도원장의 거처에서요."
+  },
+  {
+    "key": "K03765",
+    "speaker": "Cantor",
+    "scene": "B105_2020_Kingsbridge_Cathedral",
+    "en": "What is happening, Brother Philip?",
+    "ko": "무슨 일이 벌어지고 있는 거죠, 필립 수사?"
+  },
+  {
+    "key": "K03766",
+    "speaker": "Philip",
+    "scene": "B105_2020_Kingsbridge_Cathedral",
+    "en": "I intend to find out.",
+    "ko": "그걸 알아내려는 참이에요."
+  },
+  {
+    "key": "K03767",
+    "speaker": "Philip",
+    "scene": "B105_2020_Kingsbridge_Cathedral",
+    "en": "They have every right to be scared. I have a bad feeling about this.",
+    "ko": "겁에 질릴 만도 해. 불길한 예감이 들어."
+  },
+  {
+    "key": "K03768",
+    "speaker": "PhilipFan2",
+    "scene": "B105_2020_Kingsbridge_Cathedral",
+    "en": "I am telling you, it was the bishop!",
+    "ko": "진짜 주교님이었다니까요!"
+  },
+  {
+    "key": "K03769",
+    "speaker": "Andrew Sacrist",
+    "scene": "B105_2020_Kingsbridge_Cathedral",
+    "en": "You fool! I would have been informed if the bishop was visiting!",
+    "ko": "어리석은 소리! 주교님이 방문하실 거였다면 제게 미리 연락이 왔을 거예요!"
+  },
+  {
+    "key": "K03770",
+    "speaker": "Item",
+    "scene": "B105_2020_Kingsbridge_Cathedral",
+    "en": "But I—",
+    "ko": "하지만 저는—"
+  },
+  {
+    "key": "K03771",
+    "speaker": "Andrew Sacrist",
+    "scene": "B105_2020_Kingsbridge_Cathedral",
+    "en": "Brother Philip—I am afraid these soldiers are looking for your brother!",
+    "ko": "필립 수사—아무래도 저 병사들이 필립 수사의 동생을 찾고 있는 것 같아요!"
+  },
+  {
+    "key": "K03772",
+    "speaker": "Andrew Sacrist",
+    "scene": "B105_2020_Kingsbridge_Cathedral",
+    "en": "He has just arrived. Two of them followed him into the cloister!",
+    "ko": "방금 막 도착했는데, 병사 둘이 그를 따라 회랑으로 들어갔어요!"
+  },
+  {
+    "key": "K03773",
+    "speaker": "Philip",
+    "scene": "B105_2020_Kingsbridge_Cathedral",
+    "en": "No, no, no...",
+    "ko": "안 돼, 안 돼, 안 돼..."
+  },
+  {
+    "key": "K03774",
+    "speaker": "Philip",
+    "scene": "B105_2020_Kingsbridge_Cathedral",
+    "en": "You said you saw the bishop?",
+    "ko": "주교님을 봤다고 했나요?"
+  },
+  {
+    "key": "K03775",
+    "speaker": "PhilipFan2",
+    "scene": "B105_2020_Kingsbridge_Cathedral",
+    "en": "I am sure it was him, Brother!",
+    "ko": "틀림없이 그분이었어요, 형제님!"
+  },
+  {
+    "key": "K03776",
+    "speaker": "Philip",
+    "scene": "B105_2020_Kingsbridge_Cathedral",
+    "en": "Oh, Francis...",
+    "ko": "아, 프랜시스..."
+  },
+  {
+    "key": "K03777",
+    "speaker": "Philip",
+    "scene": "B105_2020_Kingsbridge_Cathedral",
+    "en": "Brother Andrew thinks the soldiers came for Francis... Oh Lord, what if he is right?",
+    "ko": "앤드루 수사는 병사들이 프랜시스를 잡으러 왔다고 생각해... 오 주님, 만약 그 말이 맞으면 어쩌지?"
+  },
+  {
+    "key": "K03778",
+    "speaker": "Aliena",
+    "scene": "B105_2020_Kingsbridge_Cathedral",
+    "en": "What is this?",
+    "ko": "이게 무슨 일이죠?"
+  },
+  {
+    "key": "K03779",
+    "speaker": "Cuthbert",
+    "scene": "B105_2020_Kingsbridge_Cathedral",
+    "en": "It's an invasion. That's what it is.",
+    "ko": "침략이에요. 침략이나 다름없어요."
+  },
+  {
+    "key": "K03780",
+    "speaker": "Philip",
+    "scene": "B105_2020_Kingsbridge_Cathedral",
+    "en": "No. I have to find my brother.",
+    "ko": "안 돼. 동생을 찾아야 해."
+  },
+  {
+    "key": "K03781",
+    "speaker": "ShovelMonk",
+    "scene": "B105_2040_Kingsbridge_Cemetery",
+    "en": "Sancta Maria, Mater Dei—",
+    "ko": "거룩하신 마리아, 하느님의 어머니시여—"
+  },
+  {
+    "key": "K03782",
+    "speaker": "ShovelMonk",
+    "scene": "B105_2040_Kingsbridge_Cemetery",
+    "en": "Ora pro nobis peccatoribus.",
+    "ko": "죄인인 저희를 위하여 빌어 주소서."
+  },
+  {
+    "key": "K03783",
+    "speaker": "Refugees crowd woman a",
+    "scene": "B105_2040_Kingsbridge_Cemetery",
+    "en": "(wails)",
+    "ko": "(울부짖는다)"
+  },
+  {
+    "key": "K03784",
+    "speaker": "ShovelMonk",
+    "scene": "B105_2040_Kingsbridge_Cemetery",
+    "en": "Ecce venit cum nubibus et videbit eum omnis oculus—",
+    "ko": "보라, 그분이 구름을 타고 오시리니 모든 눈이 그분을 볼 것이요—"
+  },
+  {
+    "key": "K03785",
+    "speaker": "ShovelMonk",
+    "scene": "B105_2040_Kingsbridge_Cemetery",
+    "en": "Et qui eum pupugerunt.",
+    "ko": "그분을 찌른 자들도 보리라."
+  },
+  {
+    "key": "K03786",
+    "speaker": "ShovelMonk",
+    "scene": "B105_2040_Kingsbridge_Cemetery",
+    "en": "Et plangent se super eum omnes tribus terrae etiam amen.",
+    "ko": "땅의 모든 족속이 그분으로 말미암아 통곡하리니, 그러하리로다, 아멘."
+  },
+  {
+    "key": "K03787",
+    "speaker": "B606citizen2",
+    "scene": "B105_2040_Kingsbridge_Cemetery",
+    "en": "Amen!",
+    "ko": "아멘!"
+  },
+  {
+    "key": "K03788",
+    "speaker": "William",
+    "scene": "B105_2040_Kingsbridge_Cemetery",
+    "en": "We found him!",
+    "ko": "찾았다!"
+  },
+  {
+    "key": "K03789",
+    "speaker": "William",
+    "scene": "B105_2040_Kingsbridge_Cemetery",
+    "en": "He's here! Tell the bishop!",
+    "ko": "여기 있어! 주교님께 알려라!"
+  },
+  {
+    "key": "K03790",
+    "speaker": "NPC",
+    "scene": "B105_2040_Kingsbridge_Cemetery",
+    "en": "They found the monk!",
+    "ko": "수도사를 찾았다!"
+  },
+  {
+    "key": "K03791",
+    "speaker": "NPC",
+    "scene": "B105_2040_Kingsbridge_Cemetery",
+    "en": "The bishop! Tell the bishop!",
+    "ko": "주교님! 주교님께 알려라!"
+  },
+  {
+    "key": "K03792",
+    "speaker": "Walter",
+    "scene": "B105_2040_Kingsbridge_Cemetery",
+    "en": "Go on, monk—we'll all keep an eye on you.",
+    "ko": "어서 가, 수도사—우리 모두가 널 지켜보고 있다."
+  },
+  {
+    "key": "K03793",
+    "speaker": "William",
+    "scene": "B105_2040_Kingsbridge_Cemetery",
+    "en": "You will be safe!",
+    "ko": "여기선 안전할 거다!"
+  },
+  {
+    "key": "K03794",
+    "speaker": "NPC",
+    "scene": "B105_2040_Kingsbridge_Cemetery",
+    "en": "That's him. That's the monk.",
+    "ko": "저놈이야. 저 수도사야."
+  },
+  {
+    "key": "K03795",
+    "speaker": "NPC",
+    "scene": "B105_2040_Kingsbridge_Cemetery",
+    "en": "We're here 'cause of him?",
+    "ko": "저놈 때문에 우리가 여기 온 거야?"
+  },
+  {
+    "key": "K03796",
+    "speaker": "NPC",
+    "scene": "B105_2040_Kingsbridge_Cemetery",
+    "en": "Tell the bishop!",
+    "ko": "주교님께 알려라!"
+  },
+  {
+    "key": "K03797",
+    "speaker": "NPC",
+    "scene": "B105_2040_Kingsbridge_Cemetery",
+    "en": "I thought he would at least be taller than me!",
+    "ko": "적어도 나보다는 키가 클 줄 알았는데!"
+  },
+  {
+    "key": "K03798",
+    "speaker": "Milius",
+    "scene": "B105_2040_Kingsbridge_Cemetery",
+    "en": "What is going on here, Philip?",
+    "ko": "대체 무슨 일이에요, 필립?"
+  },
+  {
+    "key": "K03799",
+    "speaker": "Philip",
+    "scene": "B105_2040_Kingsbridge_Cemetery",
+    "en": "I—I don't know!",
+    "ko": "저—저도 모르겠어요!"
+  },
+  {
+    "key": "K03800",
+    "speaker": "NPC",
+    "scene": "B105_2040_Kingsbridge_Cemetery",
+    "en": "That is Philip of Gwynedd.",
+    "ko": "저자가 귀네드의 필립이다."
+  },
+  {
+    "key": "K03801",
+    "speaker": "NPC",
+    "scene": "B105_2040_Kingsbridge_Cemetery",
+    "en": "The bishop knows he's here! We told him.",
+    "ko": "주교님도 저자가 여기 있는 걸 아셔! 우리가 알렸어."
+  },
+  {
+    "key": "K03802",
+    "speaker": "NPC",
+    "scene": "B105_2040_Kingsbridge_Cemetery",
+    "en": "He's expecting you, monk!",
+    "ko": "주교님이 널 기다리신다, 수도사!"
+  },
+  {
+    "key": "K03803",
+    "speaker": "NPC",
+    "scene": "B105_2040_Kingsbridge_Cemetery",
+    "en": "Go ahead!",
+    "ko": "어서 가!"
+  },
+  {
+    "key": "K03804",
+    "speaker": "Walter",
+    "scene": "B105_2040_Kingsbridge_Cemetery",
+    "en": "Go on, monk!",
+    "ko": "어서 가, 수도사!"
+  },
+  {
+    "key": "K03805",
+    "speaker": "NPC",
+    "scene": "B105_2040_Kingsbridge_Cemetery",
+    "en": "Don't let the bishop wait!",
+    "ko": "주교님을 기다리게 하지 마!"
+  },
+  {
+    "key": "K03806",
+    "speaker": "William",
+    "scene": "B105_2040_Kingsbridge_Cemetery",
+    "en": "We have come just for you, so move!",
+    "ko": "네놈 때문에 온 거니까 어서 움직여!"
+  },
+  {
+    "key": "K03807",
+    "speaker": "Walter",
+    "scene": "B105_2050_Kingsbridge_Cloister",
+    "en": "What's your name?",
+    "ko": "이름이 뭐야?"
+  },
+  {
+    "key": "K03808",
+    "speaker": "Walter",
+    "scene": "B105_2050_Kingsbridge_Cloister",
+    "en": "It would be easier for us all if you just came with us.",
+    "ko": "그냥 순순히 따라오면 우리 모두 편할 텐데."
+  },
+  {
+    "key": "K03809",
+    "speaker": "NPC",
+    "scene": "B105_2050_Kingsbridge_Cloister",
+    "en": "(chuckles)",
+    "ko": "(낮게 웃는다)"
+  },
+  {
+    "key": "K03810",
+    "speaker": "William",
+    "scene": "B105_2050_Kingsbridge_Cloister",
+    "en": "What about the child?",
+    "ko": "저 아이는 뭐야?"
+  },
+  {
+    "key": "K03811",
+    "speaker": "William",
+    "scene": "B105_2050_Kingsbridge_Cloister",
+    "en": "Is it yours?",
+    "ko": "네 애냐?"
+  },
+  {
+    "key": "K03812",
+    "speaker": "Walter",
+    "scene": "B105_2050_Kingsbridge_Cloister",
+    "en": "Like it or not, you'll be coming with us.",
+    "ko": "좋든 싫든 넌 우리랑 같이 가야 해."
+  },
+  {
+    "key": "K03813",
+    "speaker": "William",
+    "scene": "B105_2050_Kingsbridge_Cloister",
+    "en": "We were looking for you.",
+    "ko": "널 찾고 있었어."
+  },
+  {
+    "key": "K03814",
+    "speaker": "Francis holding baby",
+    "scene": "B105_2050_Kingsbridge_Cloister",
+    "en": "You must be mistaken.",
+    "ko": "뭔가 착각하신 것 같습니다."
+  },
+  {
+    "key": "K03815",
+    "speaker": "Walter",
+    "scene": "B105_2050_Kingsbridge_Cloister",
+    "en": "We got your description.",
+    "ko": "인상착의를 받아 왔거든."
+  },
+  {
+    "key": "K03816",
+    "speaker": "Walter",
+    "scene": "B105_2050_Kingsbridge_Cloister",
+    "en": "If it fits a man, we bring him in.",
+    "ko": "맞아떨어지는 놈이 있으면 데려오라고 했어."
+  },
+  {
+    "key": "K03817",
+    "speaker": "Walter",
+    "scene": "B105_2050_Kingsbridge_Cloister",
+    "en": "It fits you, so we're bringing you in.",
+    "ko": "네가 딱 맞아떨어지니 데려가는 거야."
+  },
+  {
+    "key": "K03818",
+    "speaker": "William",
+    "scene": "B105_2050_Kingsbridge_Cloister",
+    "en": "Walter, just look at him—",
+    "ko": "월터, 저 꼴 좀 봐—"
+  },
+  {
+    "key": "K03819",
+    "speaker": "William",
+    "scene": "B105_2050_Kingsbridge_Cloister",
+    "en": "He's holding it like a woman.",
+    "ko": "아이를 계집처럼 안고 있잖아."
+  },
+  {
+    "key": "K03820",
+    "speaker": "William",
+    "scene": "B105_2050_Kingsbridge_Cloister",
+    "en": "Are you breast-feeding it?",
+    "ko": "젖이라도 물리는 중이냐?"
+  },
+  {
+    "key": "K03821",
+    "speaker": "Walter",
+    "scene": "B105_2050_Kingsbridge_Cloister",
+    "en": "Now come on.",
+    "ko": "자, 어서 가자."
+  },
+  {
+    "key": "K03822",
+    "speaker": "Philip",
+    "scene": "B105_2050_Kingsbridge_Cloister",
+    "en": "Really.",
+    "ko": "정말이지."
+  },
+  {
+    "key": "K03823",
+    "speaker": "Walter",
+    "scene": "B105_2050_Kingsbridge_Cloister",
+    "en": "Is this really necessary?",
+    "ko": "꼭 이래야겠어?"
+  },
+  {
+    "key": "K03824",
+    "speaker": "Walter",
+    "scene": "B105_2050_Kingsbridge_Cloister",
+    "en": "Come. On.",
+    "ko": "어서. 가."
+  },
+  {
+    "key": "K03825",
+    "speaker": "Philip",
+    "scene": "B105_2050_Kingsbridge_Cloister",
+    "en": "What are you doing here? And who is—",
+    "ko": "여기서 뭐 하는 거야? 그리고 저건—"
+  },
+  {
+    "key": "K03826",
+    "speaker": "Philip",
+    "scene": "B105_2050_Kingsbridge_Cloister",
+    "en": "Who is that?",
+    "ko": "저건 누구야?"
+  },
+  {
+    "key": "K03827",
+    "speaker": "Francis holding baby",
+    "scene": "B105_2050_Kingsbridge_Cloister",
+    "en": "I found him. In the woods.",
+    "ko": "주웠어. 숲속에서."
+  },
+  {
+    "key": "K03828",
+    "speaker": "Walter",
+    "scene": "B105_2050_Kingsbridge_Cloister",
+    "en": "Hey.",
+    "ko": "이봐."
+  },
+  {
+    "key": "K03829",
+    "speaker": "William",
+    "scene": "B105_2050_Kingsbridge_Cloister",
+    "en": "Hey!",
+    "ko": "이봐!"
+  },
+  {
+    "key": "K03830",
+    "speaker": "Francis holding baby",
+    "scene": "B105_2050_Kingsbridge_Cloister",
+    "en": "We fed him goats milk in St-John's. Johnny Eightpence did.",
+    "ko": "성 요한 수도원에서 염소 젖을 먹였어. 조니 에이트펜스가 그랬지."
+  },
+  {
+    "key": "K03831",
+    "speaker": "Francis holding baby",
+    "scene": "B105_2050_Kingsbridge_Cloister",
+    "en": "He says he misses you.",
+    "ko": "형 보고 싶대."
+  },
+  {
+    "key": "K03832",
+    "speaker": "Philip",
+    "scene": "B105_2050_Kingsbridge_Cloister",
+    "en": "He was always very sentimental.",
+    "ko": "늘 정이 많은 사람이었지."
+  },
+  {
+    "key": "K03833",
+    "speaker": "Francis holding baby",
+    "scene": "B105_2050_Kingsbridge_Cloister",
+    "en": "Philip, you must not tell these men my name.",
+    "ko": "형, 이자들에게 내 이름은 절대 말하지 마."
+  },
+  {
+    "key": "K03834",
+    "speaker": "Francis holding baby",
+    "scene": "B105_2050_Kingsbridge_Cloister",
+    "en": "My lord Robert of Gloucester believes me to be in Winchester.",
+    "ko": "내 주군 글로스터의 로버트께선 내가 윈체스터에 있는 줄 아셔."
+  },
+  {
+    "key": "K03835",
+    "speaker": "Francis holding baby",
+    "scene": "B105_2050_Kingsbridge_Cloister",
+    "en": "The bishop received the letter from me. Anonymously.",
+    "ko": "주교는 나한테 편지를 받았어. 익명으로."
+  },
+  {
+    "key": "K03836",
+    "speaker": "Philip",
+    "scene": "B105_2050_Kingsbridge_Cloister",
+    "en": "These men are with the bishop. He is here. In Kingsbridge.",
+    "ko": "이자들은 주교님 수하야. 주교님이 여기 와 계셔. 킹스브리지에."
+  },
+  {
+    "key": "K03837",
+    "speaker": "Francis holding baby",
+    "scene": "B105_2050_Kingsbridge_Cloister",
+    "en": "The bishop has come for us??",
+    "ko": "주교가 우리를 잡으러 온 거야??"
+  },
+  {
+    "key": "K03838",
+    "speaker": "Francis holding baby",
+    "scene": "B105_2050_Kingsbridge_Cloister",
+    "en": "May God have mercy on us! You were right. I shouldn't have got us involved in the conspiracy.",
+    "ko": "하느님, 자비를 베푸소서! 형 말이 맞았어. 음모에 우리를 끌어들이지 말았어야 했는데."
+  },
+  {
+    "key": "K03839",
+    "speaker": "Philip",
+    "scene": "B105_2050_Kingsbridge_Cloister",
+    "en": "I gave the letter to the bishop. He said he'd help.",
+    "ko": "내가 주교님께 편지를 드렸어. 도와주겠다고 하셨거든."
+  },
+  {
+    "key": "K03840",
+    "speaker": "Francis holding baby",
+    "scene": "B105_2050_Kingsbridge_Cloister",
+    "en": "May God have mercy on us! I was wrong to send you. I...",
+    "ko": "하느님, 자비를 베푸소서! 형을 보낸 건 내 잘못이야. 내가..."
+  },
+  {
+    "key": "K03841",
+    "speaker": "Philip",
+    "scene": "B105_2050_Kingsbridge_Cloister",
+    "en": "The bishop is here??",
+    "ko": "주교님이 여기 오셨다고??"
+  },
+  {
+    "key": "K03842",
+    "speaker": "Walter",
+    "scene": "B105_2050_Kingsbridge_Cloister",
+    "en": "Hey! You two!",
+    "ko": "이봐! 거기 너희 둘!"
+  },
+  {
+    "key": "K03843",
+    "speaker": "Walter",
+    "scene": "B105_2050_Kingsbridge_Cloister",
+    "en": "You should listen when you're spoken to!",
+    "ko": "남이 말할 때는 좀 들어야지!"
+  },
+  {
+    "key": "K03844",
+    "speaker": "Walter",
+    "scene": "B105_2050_Kingsbridge_Cloister",
+    "en": "Who are you—and what about the child?",
+    "ko": "넌 누구냐—그리고 그 아이는 또 뭐고?"
+  },
+  {
+    "key": "K03845",
+    "speaker": "William",
+    "scene": "B105_2050_Kingsbridge_Cloister",
+    "en": "Did you make it? Did you two do it and make a little baby?",
+    "ko": "너희가 만든 애냐? 둘이 붙어먹어서 꼬마 아기를 낳았어?"
+  },
+  {
+    "key": "K03846",
+    "speaker": "William",
+    "scene": "B105_2050_Kingsbridge_Cloister",
+    "en": "By God, you look so funny!",
+    "ko": "하느님 맙소사, 꼴이 참 우스꽝스럽군!"
+  },
+  {
+    "key": "K03847",
+    "speaker": "William",
+    "scene": "B105_2050_Kingsbridge_Cloister",
+    "en": "Come on, let me hold him!",
+    "ko": "이리 줘 봐, 나도 한번 안아 보자!"
+  },
+  {
+    "key": "K03848",
+    "speaker": "Choice",
+    "scene": "B105_D1",
+    "en": "”We must become self-sufficient.”",
+    "ko": "“스스로 자립해야 해요.”"
+  },
+  {
+    "key": "K03849",
+    "speaker": "Choice",
+    "scene": "B105_D1",
+    "en": "”We must teach greater piety.”",
+    "ko": "“더 깊은 경건함을 가르쳐야 해요.”"
+  },
+  {
+    "key": "K03850",
+    "speaker": "Choice",
+    "scene": "B105_D1",
+    "en": "”We must not cane our novices.”",
+    "ko": "“수련 수사들에게 매질해선 안 돼요.”"
+  },
+  {
+    "key": "K03851",
+    "speaker": "Milius",
+    "scene": "B105_D01_Milius",
+    "en": "It's good you sent your brother to tell your flock in St-John's about your nomination.",
+    "ko": "성 요한 수도원 식구들에게 후보 추천 소식을 전하라고 동생을 보낸 건 잘한 일이에요."
+  },
+  {
+    "key": "K03852",
+    "speaker": "Milius",
+    "scene": "B105_D01_Milius",
+    "en": "If you had gone yourself they might not have let you leave again.",
+    "ko": "필립이 직접 갔더라면 다시는 못 떠나게 붙잡았을 테니까요."
+  },
+  {
+    "key": "K03853",
+    "speaker": "Philip",
+    "scene": "B105_D01_Milius",
+    "en": "There is a good chance I will return to St-John's after the election today...",
+    "ko": "오늘 선거가 끝나면 성 요한 수도원으로 돌아갈 가능성이 커요..."
+  },
+  {
+    "key": "K03854",
+    "speaker": "Milius",
+    "scene": "B105_D01_Milius",
+    "en": "Why so pessimistic?",
+    "ko": "왜 그렇게 비관적이죠?"
+  },
+  {
+    "key": "K03855",
+    "speaker": "Philip",
+    "scene": "B105_D01_Milius",
+    "en": "Many of the brothers still want Remigius to become prior.",
+    "ko": "형제들 중 다수가 여전히 레미기우스가 수도원장이 되길 바라고 있어요."
+  },
+  {
+    "key": "K03856",
+    "speaker": "Cuthbert",
+    "scene": "B105_D01_Milius",
+    "en": "There was an incident with one of our novices.",
+    "ko": "수련 수사 하나에게 무슨 일이 있었어요."
+  },
+  {
+    "key": "K03857",
+    "speaker": "Philip",
+    "scene": "B105_D01_Milius",
+    "en": "What kind of incident?",
+    "ko": "무슨 일이요?"
+  },
+  {
+    "key": "K03858",
+    "speaker": "Milius",
+    "scene": "B105_D01_Milius",
+    "en": "Remigius caned him. He was bleeding all over—",
+    "ko": "레미기우스가 회초리로 때렸어요. 온몸이 피투성이가 되도록—"
+  },
+  {
+    "key": "K03859",
+    "speaker": "Cuthbert",
+    "scene": "B105_D01_Milius",
+    "en": "He could barely walk. But walk he did.",
+    "ko": "겨우 걸을 정도였죠. 그런데도 걸어 나갔어요."
+  },
+  {
+    "key": "K03860",
+    "speaker": "Cuthbert",
+    "scene": "B105_D01_Milius",
+    "en": "We called out for him but he did not turn around... He never looked back.",
+    "ko": "우리가 불렀지만 뒤돌아보지 않았어요... 한 번도 돌아보지 않았죠."
+  },
+  {
+    "key": "K03861",
+    "speaker": "Philip",
+    "scene": "B105_D01_Milius",
+    "en": "He ran away?",
+    "ko": "도망친 건가요?"
+  },
+  {
+    "key": "K03862",
+    "speaker": "Milius",
+    "scene": "B105_D01_Milius",
+    "en": "He is not the first. And it wasn't the first time Brother Marcus was punished, either.",
+    "ko": "처음 있는 일도 아니에요. 마커스 수사가 벌을 받은 것도 이번이 처음이 아니었고요."
+  },
+  {
+    "key": "K03863",
+    "speaker": "Philip",
+    "scene": "B105_D01_Milius",
+    "en": "Brother Marcus?",
+    "ko": "마커스 수사?"
+  },
+  {
+    "key": "K03864",
+    "speaker": "Cuthbert",
+    "scene": "B105_D01_Milius",
+    "en": "Yes, he stole my keys...and food. You reported him to Remigius.",
+    "ko": "네, 제 열쇠랑... 음식을 훔쳤잖아요. 필립이 레미기우스에게 보고했죠."
+  },
+  {
+    "key": "K03865",
+    "speaker": "Philip",
+    "scene": "B105_D01_Milius",
+    "en": "I did...but—he is practically a child.",
+    "ko": "그랬죠... 하지만—아직 어린아이나 다름없잖아요."
+  },
+  {
+    "key": "K03866",
+    "speaker": "Milius",
+    "scene": "B105_D01_Milius",
+    "en": "Remigius really goes too far.",
+    "ko": "레미기우스는 정말 너무 지나쳐요."
+  },
+  {
+    "key": "K03867",
+    "speaker": "Cuthbert",
+    "scene": "B105_D01_Milius",
+    "en": "Last year he hit a novice. The poor soul became deaf in one ear.",
+    "ko": "작년에도 수련 수사 하나를 때렸어요. 불쌍한 아이는 한쪽 귀가 멀어 버렸죠."
+  },
+  {
+    "key": "K03868",
+    "speaker": "NPC",
+    "scene": "B105_D01_Milius",
+    "en": "(taking a deep breath)",
+    "ko": "(깊게 숨을 들이쉰다)"
+  },
+  {
+    "key": "K03869",
+    "speaker": "Milius",
+    "scene": "B105_D01_Milius",
+    "en": "Tell me, Philip... What will be the first thing that you do when you are elected?",
+    "ko": "말해 봐요, 필립... 수도원장으로 선출되면 제일 먼저 무엇을 할 건가요?"
+  },
+  {
+    "key": "K03870",
+    "speaker": "Cuthbert",
+    "scene": "B105_D01_Milius",
+    "en": "Running St-John's must be hard work...",
+    "ko": "성 요한 수도원을 이끄는 것도 고된 일이겠지만..."
+  },
+  {
+    "key": "K03871",
+    "speaker": "Cuthbert",
+    "scene": "B105_D01_Milius",
+    "en": "But running Kingsbridge Priory would be a much greater task.",
+    "ko": "킹스브리지 수도원을 이끄는 건 훨씬 더 막중한 일일 거예요."
+  },
+  {
+    "key": "K03872",
+    "speaker": "Milius",
+    "scene": "B105_D01_Milius",
+    "en": "Perfect for our Brother Philip.",
+    "ko": "우리 필립 수사에게 딱 맞는 자리죠."
+  },
+  {
+    "key": "K03873",
+    "speaker": "Philip",
+    "scene": "B105_D01_Milius",
+    "en": "We must not cane our novices.",
+    "ko": "수련 수사들에게 매질해선 안 돼요."
+  },
+  {
+    "key": "K03874",
+    "speaker": "Cuthbert",
+    "scene": "B105_D01_Milius",
+    "en": "No. No, we must not.",
+    "ko": "그래요. 그래선 안 되죠."
+  },
+  {
+    "key": "K03875",
+    "speaker": "Milius",
+    "scene": "B105_D01_Milius",
+    "en": "Deus caritas est.",
+    "ko": "하느님은 사랑이십니다."
+  },
+  {
+    "key": "K03876",
+    "speaker": "Philip",
+    "scene": "B105_D01_Milius",
+    "en": "I remember that I found words carved into wood in the mill.",
+    "ko": "방앗간 나무에 새겨진 글을 발견했던 게 기억나요."
+  },
+  {
+    "key": "K03877",
+    "speaker": "Philip",
+    "scene": "B105_D01_Milius",
+    "en": "A brother named Thomas wrote them. He wrote about canings, as well.",
+    "ko": "토머스라는 수사가 남긴 글이었죠. 그도 매질에 대해 적어 두었더군요."
+  },
+  {
+    "key": "K03878",
+    "speaker": "Cuthbert",
+    "scene": "B105_D01_Milius",
+    "en": "Thomas.",
+    "ko": "토머스."
+  },
+  {
+    "key": "K03879",
+    "speaker": "Milius",
+    "scene": "B105_D01_Milius",
+    "en": "Yes, he left as well. Over a year ago.",
+    "ko": "맞아요, 그도 떠났죠. 일 년도 넘은 일이에요."
+  },
+  {
+    "key": "K03880",
+    "speaker": "Cuthbert",
+    "scene": "B105_D01_Milius",
+    "en": "It was the same as with Brother Marcus.",
+    "ko": "마커스 수사와 똑같은 일이었어요."
+  },
+  {
+    "key": "K03881",
+    "speaker": "Philip",
+    "scene": "B105_D01_Milius",
+    "en": "Remigius.",
+    "ko": "레미기우스."
+  },
+  {
+    "key": "K03882",
+    "speaker": "Philip",
+    "scene": "B105_D01_Milius",
+    "en": "I will talk to him about it. No matter if I'm elected prior or not.",
+    "ko": "그와 이야기를 나눠 봐야겠어요. 제가 수도원장으로 뽑히든 아니든 상관없이요."
+  },
+  {
+    "key": "K03883",
+    "speaker": "Philip",
+    "scene": "B105_D01_Milius",
+    "en": "We must teach greater piety.",
+    "ko": "더 깊은 경건함을 가르쳐야 해요."
+  },
+  {
+    "key": "K03884",
+    "speaker": "Milius",
+    "scene": "B105_D01_Milius",
+    "en": "Yes. Some of our brothers are only interested in their own well-being.",
+    "ko": "맞아요. 형제들 중에는 자기 안위만 챙기는 이들이 있어요."
+  },
+  {
+    "key": "K03885",
+    "speaker": "Cuthbert",
+    "scene": "B105_D01_Milius",
+    "en": "It is the times we live in.",
+    "ko": "우리가 살아가는 시대가 그래서 그래요."
+  },
+  {
+    "key": "K03886",
+    "speaker": "Cuthbert",
+    "scene": "B105_D01_Milius",
+    "en": "Dark times. But our faith will guide us.",
+    "ko": "어두운 시대죠. 하지만 믿음이 우리를 인도해 줄 거예요."
+  },
+  {
+    "key": "K03887",
+    "speaker": "Milius",
+    "scene": "B105_D01_Milius",
+    "en": "It will.",
+    "ko": "그럴 거예요."
+  },
+  {
+    "key": "K03888",
+    "speaker": "Philip",
+    "scene": "B105_D01_Milius",
+    "en": "We must become self-sufficient and pay off our debts.",
+    "ko": "스스로 자립해서 빚을 갚아야 해요."
+  },
+  {
+    "key": "K03889",
+    "speaker": "Cuthbert",
+    "scene": "B105_D01_Milius",
+    "en": "Yes. We must.",
+    "ko": "맞아요. 그래야죠."
+  },
+  {
+    "key": "K03890",
+    "speaker": "Milius",
+    "scene": "B105_D01_Milius",
+    "en": "It will take years of hard work.",
+    "ko": "몇 년은 뼈 빠지게 일해야 할 거예요."
+  },
+  {
+    "key": "K03891",
+    "speaker": "Philip",
+    "scene": "B105_D01_Milius",
+    "en": "You just keep doing what you have always done, Milius.",
+    "ko": "밀리우스는 늘 해 오던 대로만 계속해 주면 돼요."
+  },
+  {
+    "key": "K03892",
+    "speaker": "Philip",
+    "scene": "B105_D01_Milius",
+    "en": "And we will teach the brothers out there to do the same.",
+    "ko": "그리고 바깥의 형제들에게도 똑같이 하도록 가르치는 거죠."
+  },
+  {
+    "key": "K03893",
+    "speaker": "Choice",
+    "scene": "B105_D01_Milius",
+    "en": "”We will repair the cathedral.”",
+    "ko": "“대성당을 수리할 거예요.”"
+  },
+  {
+    "key": "K03894",
+    "speaker": "Philip",
+    "scene": "B105_D01_Milius",
+    "en": "We will repair the cathedral.",
+    "ko": "대성당을 수리할 거예요."
+  },
+  {
+    "key": "K03895",
+    "speaker": "Cuthbert",
+    "scene": "B105_D01_Milius",
+    "en": "It's about time.",
+    "ko": "그럴 때가 되었죠."
+  },
+  {
+    "key": "K03896",
+    "speaker": "Milius",
+    "scene": "B105_D01_Milius",
+    "en": "Long overdue.",
+    "ko": "진작 했어야 할 일이에요."
+  },
+  {
+    "key": "K03897",
+    "speaker": "Milius",
+    "scene": "B105_D01_Milius",
+    "en": "If only we weren't in debt. How would we pay for the repairs?",
+    "ko": "빚만 없었더라면 좋으련만. 수리 비용은 어떻게 마련하죠?"
+  },
+  {
+    "key": "K03898",
+    "speaker": "Choice",
+    "scene": "B105_D01_Milius",
+    "en": "”We will build a scriptorium.”",
+    "ko": "“필사실을 지을 거예요.”"
+  },
+  {
+    "key": "K03899",
+    "speaker": "Philip",
+    "scene": "B105_D01_Milius",
+    "en": "We will build a scriptorium.",
+    "ko": "필사실을 지을 거예요."
+  },
+  {
+    "key": "K03900",
+    "speaker": "Milius",
+    "scene": "B105_D01_Milius",
+    "en": "A wonderful idea.",
+    "ko": "훌륭한 생각이에요."
+  },
+  {
+    "key": "K03901",
+    "speaker": "Philip",
+    "scene": "B105_D01_Milius",
+    "en": "Kingsbridge should become a place of knowledge and study.",
+    "ko": "킹스브리지는 지식과 학문의 터전이 되어야 해요."
+  },
+  {
+    "key": "K03902",
+    "speaker": "Cuthbert",
+    "scene": "B105_D01_Milius",
+    "en": "The scribes and illuminators of Kingsbridge would spread the word of God into the farthest reaches of the world.",
+    "ko": "킹스브리지의 필사가들과 채색사들이 하느님의 말씀을 세상 가장 먼 곳까지 퍼뜨릴 거예요."
+  },
+  {
+    "key": "K03903",
+    "speaker": "Milius",
+    "scene": "B105_D01_Milius",
+    "en": "Again: wonderful! And most likely profitable.",
+    "ko": "다시 말하지만, 훌륭해요! 게다가 수익도 꽤 날 테고요."
+  },
+  {
+    "key": "K03904",
+    "speaker": "Cuthbert",
+    "scene": "B105_D01_Milius",
+    "en": "If only we weren't in debt. How would we pay for a scriptorium?",
+    "ko": "빚만 없었더라면 좋으련만. 필사실 지을 돈은 어떻게 마련하죠?"
+  },
+  {
+    "key": "K03905",
+    "speaker": "Andrew Sacrist",
+    "scene": "B105_D01_Milius",
+    "en": "You cannot go in there!",
+    "ko": "거긴 들어가면 안 돼요!"
+  },
+  {
+    "key": "K03906",
+    "speaker": "Cantor",
+    "scene": "B105_D01_Milius",
+    "en": "Who are these people?",
+    "ko": "이 사람들은 누구죠?"
+  },
+  {
+    "key": "K03907",
+    "speaker": "NPC",
+    "scene": "B105_D01_Milius",
+    "en": "Step back!",
+    "ko": "물러서!"
+  },
+  {
+    "key": "K03908",
+    "speaker": "NPC",
+    "scene": "B105_D01_Milius",
+    "en": "Step back, I said.",
+    "ko": "물러서라고 했다."
+  },
+  {
+    "key": "K03909",
+    "speaker": "Cuthbert",
+    "scene": "B105_D01_Milius",
+    "en": "What is going on out there?",
+    "ko": "바깥에서 무슨 일이 벌어지고 있는 거죠?"
+  },
+  {
+    "key": "K03910",
+    "speaker": "Choice",
+    "scene": "B105_D2",
+    "en": "(Reprimand for blasphemy)",
+    "ko": "(신성모독을 꾸짖기)"
+  },
+  {
+    "key": "K03911",
+    "speaker": "Choice",
+    "scene": "B105_D2",
+    "en": "(Protect the child)",
+    "ko": "(아이 보호하기)"
+  },
+  {
+    "key": "K03912",
+    "speaker": "Francis holding baby",
+    "scene": "B105_D02_FrancisWilliam",
+    "en": "The name is Francis!",
+    "ko": "제 이름은 프랜시스입니다!"
+  },
+  {
+    "key": "K03913",
+    "speaker": "Francis holding baby",
+    "scene": "B105_D02_FrancisWilliam",
+    "en": "I work for Earl Robert of Gloucester...",
+    "ko": "글로스터의 로버트 백작님을 섬기고 있습니다..."
+  },
+  {
+    "key": "K03914",
+    "speaker": "William",
+    "scene": "B105_D02_FrancisWilliam",
+    "en": "So what?",
+    "ko": "그래서 뭐?"
+  },
+  {
+    "key": "K03915",
+    "speaker": "Walter",
+    "scene": "B105_D02_FrancisWilliam",
+    "en": "Was that so hard? A name—finally.",
+    "ko": "그게 그렇게 어려웠나? 이름 하나 듣기—참 힘드네."
+  },
+  {
+    "key": "K03916",
+    "speaker": "William",
+    "scene": "B105_D02_FrancisWilliam",
+    "en": "Earl Robert is no one. He is a louse.",
+    "ko": "로버트 백작은 아무것도 아니야. 머릿니 같은 놈이지."
+  },
+  {
+    "key": "K03917",
+    "speaker": "Walter",
+    "scene": "B105_D02_FrancisWilliam",
+    "en": "Now the problem is...he's not the right one.",
+    "ko": "이제 문제는... 저놈이 우리가 찾던 놈이 아니라는 거야."
+  },
+  {
+    "key": "K03918",
+    "speaker": "Walter",
+    "scene": "B105_D02_FrancisWilliam",
+    "en": "What about you? What's your name?",
+    "ko": "그럼 넌? 네 이름은 뭐야?"
+  },
+  {
+    "key": "K03919",
+    "speaker": "William",
+    "scene": "B105_D02_FrancisWilliam",
+    "en": "It's him. The description fits him, as well.",
+    "ko": "저놈이야. 인상착의가 저놈한테도 딱 맞아."
+  },
+  {
+    "key": "K03920",
+    "speaker": "Choice",
+    "scene": "B105_D02_FrancisWilliam",
+    "en": "A name. Or both of your names.",
+    "ko": "이름을 대. 아니면 둘 다 이름 대든가."
+  },
+  {
+    "key": "K03921",
+    "speaker": "Choice",
+    "scene": "B105_D02_FrancisWilliam",
+    "en": "Come on, you two.",
+    "ko": "어서 말해, 너희 둘."
+  },
+  {
+    "key": "K03922",
+    "speaker": "Choice",
+    "scene": "B105_D02_FrancisWilliam",
+    "en": "Give us something we can work with.",
+    "ko": "뭐라도 알아먹을 만한 걸 내놔 봐."
+  },
+  {
+    "key": "K03923",
+    "speaker": "Philip",
+    "scene": "B105_D02_FrancisWilliam",
+    "en": "The child is under my protection!",
+    "ko": "이 아이는 제 보호 아래 있어요!"
+  },
+  {
+    "key": "K03924",
+    "speaker": "William",
+    "scene": "B105_D02_FrancisWilliam",
+    "en": "Oh, is it now?",
+    "ko": "오, 이제 보니 그러신가?"
+  },
+  {
+    "key": "K03925",
+    "speaker": "Walter",
+    "scene": "B105_D02_FrancisWilliam",
+    "en": "Good for you, monk.",
+    "ko": "참 잘났군, 수도사."
+  },
+  {
+    "key": "K03926",
+    "speaker": "Walter",
+    "scene": "B105_D02_FrancisWilliam",
+    "en": "And don't you pretend you can't talk, 'cause I'm sick of listening to you.",
+    "ko": "그리고 말 못 하는 척하지 마, 아까 떠드는 소리에 귀가 따가웠으니까."
+  },
+  {
+    "key": "K03927",
+    "speaker": "Philip scolding db",
+    "scene": "B105_D02_FrancisWilliam",
+    "en": "Thou shalt not take the name of the Lord thy God in vain.",
+    "ko": "주 너의 하느님의 이름을 헛되이 입에 올리지 말라."
+  },
+  {
+    "key": "K03928",
+    "speaker": "Philip scolding db",
+    "scene": "B105_D02_FrancisWilliam",
+    "en": "One of the Ten Commandments! Do you not know them?",
+    "ko": "십계명 중 하나예요! 그것도 모르나요?"
+  },
+  {
+    "key": "K03929",
+    "speaker": "Walter",
+    "scene": "B105_D02_FrancisWilliam",
+    "en": "Save your words, monk.",
+    "ko": "설교는 집어치워, 수도사."
+  },
+  {
+    "key": "K03930",
+    "speaker": "Philip",
+    "scene": "B105_D02_FrancisWilliam",
+    "en": "Do you not know of heaven and hell?",
+    "ko": "천국과 지옥도 모르나요?"
+  },
+  {
+    "key": "K03931",
+    "speaker": "William",
+    "scene": "B105_D02_FrancisWilliam",
+    "en": "I do... I know of them. I know of heaven and hell.",
+    "ko": "알아... 나도 알아. 천국과 지옥은 알고 있다고."
+  },
+  {
+    "key": "K03932",
+    "speaker": "Philip scolding db",
+    "scene": "B105_D02_FrancisWilliam",
+    "en": "If you know and still go against the word of God—you will not be saved.",
+    "ko": "알면서도 하느님의 말씀을 거역한다면—구원받지 못할 거예요."
+  },
+  {
+    "key": "K03933",
+    "speaker": "Philip",
+    "scene": "B105_D02_FrancisWilliam",
+    "en": "Not heaven awaits sinners—but hell. The lake of fire.",
+    "ko": "죄인을 기다리는 건 천국이 아니라—지옥이에요. 불의 호수죠."
+  },
+  {
+    "key": "K03934",
+    "speaker": "Walter",
+    "scene": "B105_D02_FrancisWilliam",
+    "en": "We'll take hell, then!",
+    "ko": "그럼 지옥에나 가 주지!"
+  },
+  {
+    "key": "K03935",
+    "speaker": "Walter",
+    "scene": "B105_D02_FrancisWilliam",
+    "en": "William—",
+    "ko": "윌리엄—"
+  },
+  {
+    "key": "K03936",
+    "speaker": "William",
+    "scene": "B105_D02_FrancisWilliam",
+    "en": "What is your name, monk?",
+    "ko": "네 이름이 뭐야, 수도사?"
+  },
+  {
+    "key": "K03937",
+    "speaker": "Philip",
+    "scene": "B105_D02_FrancisWilliam",
+    "en": "I am Philip. Philip of Gwynedd.",
+    "ko": "저는 필립이에요. 귀네드의 필립이에요."
+  },
+  {
+    "key": "K03938",
+    "speaker": "William",
+    "scene": "B105_D02_FrancisWilliam",
+    "en": "It's him we're looking for—not the other one.",
+    "ko": "우리가 찾던 건 저놈이야—다른 놈이 아니라."
+  },
+  {
+    "key": "K03939",
+    "speaker": "Walter",
+    "scene": "B105_D02_FrancisWilliam",
+    "en": "Monks. They all look alike.",
+    "ko": "수도사 놈들. 다들 똑같이 생겼어."
+  },
+  {
+    "key": "K03940",
+    "speaker": "William",
+    "scene": "B105_D02_FrancisWilliam",
+    "en": "Bishop Waleran wants to see you.",
+    "ko": "월러런 주교님이 널 보길 원하신다."
+  },
+  {
+    "key": "K03941",
+    "speaker": "NPC",
+    "scene": "B105_D02_FrancisWilliam",
+    "en": "(breathes nervously)",
+    "ko": "(긴장하며 숨을 쉰다)"
+  },
+  {
+    "key": "K03942",
+    "speaker": "Choice",
+    "scene": "B105_D3",
+    "en": "(Confess involvement)",
+    "ko": "(관여 사실을 고백하기)"
+  },
+  {
+    "key": "K03943",
+    "speaker": "Choice",
+    "scene": "B105_D3",
+    "en": "(Confess involvement with Francis)",
+    "ko": "(프랜시스와 함께 관여했음을 고백하기)"
+  },
+  {
+    "key": "K03944",
+    "speaker": "Choice",
+    "scene": "B105_D3",
+    "en": "”Soldiers invaded the priory.”",
+    "ko": "“병사들이 수도원에 난입했습니다.”"
+  },
+  {
+    "key": "K03945",
+    "speaker": "Choice",
+    "scene": "B105_D3",
+    "en": "”Who were these men looking for me?”",
+    "ko": "“저를 찾던 자들은 누구입니까?”"
+  },
+  {
+    "key": "K03946",
+    "speaker": "Choice",
+    "scene": "B105_D3",
+    "en": "(Talk about how a prior is not superior)",
+    "ko": "(수도원장이라고 더 우월한 것은 아니라고 말하기)"
+  },
+  {
+    "key": "K03947",
+    "speaker": "Choice",
+    "scene": "B105_D3",
+    "en": "(Talk about courage and change)",
+    "ko": "(용기와 변화에 대해 말하기)"
+  }
+]

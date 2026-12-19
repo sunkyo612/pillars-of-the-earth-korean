@@ -1,0 +1,1717 @@
+[
+  {
+    "key": "K07533",
+    "speaker": "Regan",
+    "scene": "B203_D06_Regan",
+    "en": "My son seemed thoughtful when he returned.",
+    "ko": "아들 녀석이 돌아와서는 생각에 잠긴 것 같더군."
+  },
+  {
+    "key": "K07534",
+    "speaker": "Percy",
+    "scene": "B203_D06_Regan",
+    "en": "You priests and your talk. You always get to him.",
+    "ko": "당신네 사제들 말솜씨란. 늘 그 애를 휘어잡는다니까."
+  },
+  {
+    "key": "K07535",
+    "speaker": "Regan",
+    "scene": "B203_D06_Regan",
+    "en": "He seemed more excited after talking to your bishop, though.",
+    "ko": "그래도 너희 주교와 얘기한 뒤로는 더 들떠 보였어."
+  },
+  {
+    "key": "K07536",
+    "speaker": "Regan",
+    "scene": "B203_D06_Regan",
+    "en": "Then again—we know Waleran is good with words, don't we, my husband?",
+    "ko": "하긴—월러런이 말솜씨 하나는 좋잖아, 그렇지, 여보?"
+  },
+  {
+    "key": "K07537",
+    "speaker": "Percy",
+    "scene": "B203_D06_Regan",
+    "en": "Of course, yes.",
+    "ko": "물론이지, 그럼."
+  },
+  {
+    "key": "K07538",
+    "speaker": "Regan",
+    "scene": "B203_D06_Regan",
+    "en": "Speaking of Waleran...",
+    "ko": "월러런 얘기가 나온 김에..."
+  },
+  {
+    "key": "K07539",
+    "speaker": "Regan",
+    "scene": "B203_D06_Regan",
+    "en": "What did you find, monk?",
+    "ko": "뭘 찾아냈지, 수도사?"
+  },
+  {
+    "key": "K07540",
+    "speaker": "Philip",
+    "scene": "B203_D06_Regan",
+    "en": "A construction site.",
+    "ko": "공사 현장입니다."
+  },
+  {
+    "key": "K07541",
+    "speaker": "Regan",
+    "scene": "B203_D06_Regan",
+    "en": "Ah. So Waleran has a building project of his own?",
+    "ko": "아. 그러니까 월러런도 따로 짓는 게 있다는 거군?"
+  },
+  {
+    "key": "K07542",
+    "speaker": "Regan",
+    "scene": "B203_D06_Regan",
+    "en": "Did you also find out what he is building?",
+    "ko": "뭘 짓고 있는지도 알아냈나?"
+  },
+  {
+    "key": "K07543",
+    "speaker": "Philip",
+    "scene": "B203_D06_Regan",
+    "en": "A castle.",
+    "ko": "성입니다."
+  },
+  {
+    "key": "K07544",
+    "speaker": "Regan",
+    "scene": "B203_D06_Regan",
+    "en": "Yes! He is building a castle for himself.",
+    "ko": "그래! 자기가 쓸 성을 짓고 있는 거야."
+  },
+  {
+    "key": "K07545",
+    "speaker": "Philip",
+    "scene": "B203_D06_Regan",
+    "en": "No. I guess it must be a church.",
+    "ko": "아닙니다. 아마 교회일 겁니다."
+  },
+  {
+    "key": "K07546",
+    "speaker": "Regan",
+    "scene": "B203_D06_Regan",
+    "en": "No. Not a church. He is building a castle for himself.",
+    "ko": "아니. 교회가 아니야. 자기가 쓸 성을 짓고 있다고."
+  },
+  {
+    "key": "K07547",
+    "speaker": "Regan",
+    "scene": "B203_D06_Regan",
+    "en": "And he used up every stone and every tree on his own lands.",
+    "ko": "그것도 제 땅에 있는 돌과 나무를 하나도 남김없이 써 가면서."
+  },
+  {
+    "key": "K07548",
+    "speaker": "Regan",
+    "scene": "B203_D06_Regan",
+    "en": "He claims he wants Bartholomew's land for your cathedral. But what Waleran wants is a castle.",
+    "ko": "네 대성당을 위해 바살러뮤의 땅을 원한다고 떠들지만, 월러런이 원하는 건 성이야."
+  },
+  {
+    "key": "K07549",
+    "speaker": "Percy",
+    "scene": "B203_D06_Regan",
+    "en": "He's always been like that.",
+    "ko": "원래 그런 자였지."
+  },
+  {
+    "key": "K07550",
+    "speaker": "Regan",
+    "scene": "B203_D06_Regan",
+    "en": "Not long ago you accused us of being selfish. But what about your bishop, eh?",
+    "ko": "얼마 전엔 우리더러 이기적이라고 했지. 그럼 너희 주교는 어떻고, 응?"
+  },
+  {
+    "key": "K07551",
+    "speaker": "Regan",
+    "scene": "B203_D06_Regan",
+    "en": "Not long ago you doubted my word. Do you still doubt me now, Father?",
+    "ko": "얼마 전엔 내 말을 의심했지. 지금도 의심하나, 신부?"
+  },
+  {
+    "key": "K07552",
+    "speaker": "Philip",
+    "scene": "B203_D06_Regan",
+    "en": "What do you want from me?",
+    "ko": "저한테 원하시는 게 뭡니까?"
+  },
+  {
+    "key": "K07553",
+    "speaker": "Regan",
+    "scene": "B203_D06_Regan",
+    "en": "As prior of Kingsbridge, you will agree that my husband shall have the whole earldom of Shiring.",
+    "ko": "킹스브리지 수도원장으로서, 내 남편이 샤이어링 백작령 전부를 차지하는 데 동의해."
+  },
+  {
+    "key": "K07554",
+    "speaker": "Philip",
+    "scene": "B203_D06_Regan",
+    "en": "And why would I do you a favour like that?",
+    "ko": "제가 왜 그런 호의를 베풀어야 합니까?"
+  },
+  {
+    "key": "K07555",
+    "speaker": "Regan",
+    "scene": "B203_D06_Regan",
+    "en": "Because we will support the rebuilding of your cathedral with our stones and our timber.",
+    "ko": "우리 돌과 목재로 네 대성당 재건을 지원할 테니까."
+  },
+  {
+    "key": "K07556",
+    "speaker": "Percy",
+    "scene": "B203_D06_Regan",
+    "en": "The king can live up to all of his promises. And Waleran gets nothing.",
+    "ko": "왕은 약속을 전부 지킬 수 있고. 월러런은 아무것도 못 얻지."
+  },
+  {
+    "key": "K07557",
+    "speaker": "Regan",
+    "scene": "B203_D06_Regan",
+    "en": "That is our offer. What do you say?",
+    "ko": "이게 우리 제안이야. 어때?"
+  },
+  {
+    "key": "K07558",
+    "speaker": "Philip",
+    "scene": "B203_D06_Regan",
+    "en": "I am not sure.",
+    "ko": "잘 모르겠습니다."
+  },
+  {
+    "key": "K07559",
+    "speaker": "Regan",
+    "scene": "B203_D06_Regan",
+    "en": "You must have seen it. Are you that blind?!",
+    "ko": "너도 봤잖아. 그렇게 눈이 멀었어?!"
+  },
+  {
+    "key": "K07560",
+    "speaker": "Regan",
+    "scene": "B203_D06_Regan",
+    "en": "Bishop Waleran Bigod is building a castle!",
+    "ko": "월러런 비고드 주교가 성을 짓고 있다고!"
+  },
+  {
+    "key": "K07561",
+    "speaker": "Philip",
+    "scene": "B203_D06_Regan",
+    "en": "I agree.",
+    "ko": "동의합니다."
+  },
+  {
+    "key": "K07562",
+    "speaker": "Regan",
+    "scene": "B203_D06_Regan",
+    "en": "Ah.",
+    "ko": "아."
+  },
+  {
+    "key": "K07563",
+    "speaker": "Regan",
+    "scene": "B203_D06_Regan",
+    "en": "Did you hear, my husband?",
+    "ko": "들었어요, 여보?"
+  },
+  {
+    "key": "K07564",
+    "speaker": "Percy",
+    "scene": "B203_D06_Regan",
+    "en": "Yes, you said he'd agree.",
+    "ko": "그래, 동의할 거라더니 정말이군."
+  },
+  {
+    "key": "K07565",
+    "speaker": "Regan",
+    "scene": "B203_D06_Regan",
+    "en": "My husband will let the king know of our agreement.",
+    "ko": "남편이 왕께 우리 합의를 알릴 거야."
+  },
+  {
+    "key": "K07566",
+    "speaker": "Regan",
+    "scene": "B203_D06_Regan",
+    "en": "Bishop Waleran will be quite surprised.",
+    "ko": "월러런 주교가 꽤 놀라겠군."
+  },
+  {
+    "key": "K07567",
+    "speaker": "Regan",
+    "scene": "B203_D06_Regan",
+    "en": "You will see his true face when he does not get what he wants.",
+    "ko": "원하는 걸 못 얻게 되면 그자의 진짜 얼굴을 보게 될 거야."
+  },
+  {
+    "key": "K07568",
+    "speaker": "Philip",
+    "scene": "B203_D06_Regan",
+    "en": "No. We have no deal.",
+    "ko": "아니요. 거래는 없습니다."
+  },
+  {
+    "key": "K07569",
+    "speaker": "Regan",
+    "scene": "B203_D06_Regan",
+    "en": "Why not?!",
+    "ko": "어째서?!"
+  },
+  {
+    "key": "K07570",
+    "speaker": "Percy",
+    "scene": "B203_D06_Regan",
+    "en": "We made you a good offer!",
+    "ko": "좋은 조건을 내놓았잖나!"
+  },
+  {
+    "key": "K07571",
+    "speaker": "Philip",
+    "scene": "B203_D06_Regan",
+    "en": "Your offer is not enough.",
+    "ko": "그 제안으로는 부족합니다."
+  },
+  {
+    "key": "K07572",
+    "speaker": "Philip",
+    "scene": "B203_D06_Regan",
+    "en": "The king still considers giving all the lands of the earldom to Waleran to rebuild our cathedral.",
+    "ko": "왕께서는 대성당 재건을 위해 백작령 땅 전부를 월러런 주교에게 주는 것도 아직 고려하고 계십니다."
+  },
+  {
+    "key": "K07573",
+    "speaker": "Philip",
+    "scene": "B203_D06_Regan",
+    "en": "You need this deal with me just as much as I do.",
+    "ko": "제가 이 거래를 필요로 하는 만큼 두 분도 이 거래가 필요하십니다."
+  },
+  {
+    "key": "K07574",
+    "speaker": "Regan",
+    "scene": "B203_D06_Regan",
+    "en": "This is... Tsk.",
+    "ko": "이건... 쳇."
+  },
+  {
+    "key": "K07575",
+    "speaker": "Regan",
+    "scene": "B203_D06_Regan",
+    "en": "We taught this fool well, it seems.",
+    "ko": "이 멍청이를 너무 잘 가르쳐 놨나 보군."
+  },
+  {
+    "key": "K07576",
+    "speaker": "Percy",
+    "scene": "B203_D06_Regan",
+    "en": "What are your terms, Father?",
+    "ko": "조건이 뭔가, 신부?"
+  },
+  {
+    "key": "K07577",
+    "speaker": "Philip",
+    "scene": "B203_D06_Regan",
+    "en": "You need me.",
+    "ko": "두 분께는 제가 필요합니다."
+  },
+  {
+    "key": "K07578",
+    "speaker": "Philip",
+    "scene": "B203_D06_Regan",
+    "en": "What is more valuable—arable land or forest?",
+    "ko": "경작지와 숲 중에 어느 쪽이 더 값집니까?"
+  },
+  {
+    "key": "K07579",
+    "speaker": "Regan",
+    "scene": "B203_D06_Regan",
+    "en": "Arable land, of course.",
+    "ko": "당연히 경작지지."
+  },
+  {
+    "key": "K07580",
+    "speaker": "Philip",
+    "scene": "B203_D06_Regan",
+    "en": "Then you shall have the arable, and I’ll have the forest.",
+    "ko": "그럼 경작지는 두 분이 가지시고, 숲은 제가 갖겠습니다."
+  },
+  {
+    "key": "K07581",
+    "speaker": "Percy",
+    "scene": "B203_D06_Regan",
+    "en": "I need the forest to hunt. An earl must have his hunting grounds.",
+    "ko": "난 사냥할 숲이 필요해. 백작이라면 사냥터가 있어야지."
+  },
+  {
+    "key": "K07582",
+    "speaker": "Philip",
+    "scene": "B203_D06_Regan",
+    "en": "You can hunt there. I just want the timber for my cathedral.",
+    "ko": "거기서 사냥하셔도 됩니다. 저는 대성당에 쓸 목재만 있으면 됩니다."
+  },
+  {
+    "key": "K07583",
+    "speaker": "Philip",
+    "scene": "B203_D06_Regan",
+    "en": "Which do you want—the cattle pastures or the sheep grazings?",
+    "ko": "소 방목지와 양 방목지 중에 어느 쪽을 원하십니까?"
+  },
+  {
+    "key": "K07584",
+    "speaker": "Regan",
+    "scene": "B203_D06_Regan",
+    "en": "The pasture.",
+    "ko": "소 방목지."
+  },
+  {
+    "key": "K07585",
+    "speaker": "Philip",
+    "scene": "B203_D06_Regan",
+    "en": "Then I’ll have the hill farms with their sheep.",
+    "ko": "그럼 저는 양들이 있는 언덕 농장을 갖겠습니다."
+  },
+  {
+    "key": "K07586",
+    "speaker": "Philip",
+    "scene": "B203_D06_Regan",
+    "en": "Would you like the income from markets or the quarry?",
+    "ko": "시장 수입과 채석장 중에 어느 쪽을 원하십니까?"
+  },
+  {
+    "key": "K07587",
+    "speaker": "Regan",
+    "scene": "B203_D06_Regan",
+    "en": "Suppose we said the quarry?",
+    "ko": "채석장이라고 하면 어쩔 텐데?"
+  },
+  {
+    "key": "K07588",
+    "speaker": "Philip",
+    "scene": "B203_D06_Regan",
+    "en": "You won’t, though, will you?",
+    "ko": "그렇게 하지 않으실 거잖습니까?"
+  },
+  {
+    "key": "K07589",
+    "speaker": "Regan",
+    "scene": "B203_D06_Regan",
+    "en": "We’ll take the markets. You can have the stones.",
+    "ko": "시장을 갖지. 돌은 네가 가져."
+  },
+  {
+    "key": "K07590",
+    "speaker": "Philip",
+    "scene": "B203_D06_Regan",
+    "en": "It is agreed then?",
+    "ko": "그럼 합의된 겁니까?"
+  },
+  {
+    "key": "K07591",
+    "speaker": "Regan",
+    "scene": "B203_D06_Regan",
+    "en": "We have a pact.",
+    "ko": "계약 성립이야."
+  },
+  {
+    "key": "K07592",
+    "speaker": "Philip",
+    "scene": "B203_D06_Regan",
+    "en": "No terms. No deals.",
+    "ko": "조건도, 거래도 없습니다."
+  },
+  {
+    "key": "K07593",
+    "speaker": "Philip",
+    "scene": "B203_D06_Regan",
+    "en": "This is not who I am.",
+    "ko": "이건 제 방식이 아닙니다."
+  },
+  {
+    "key": "K07594",
+    "speaker": "Regan",
+    "scene": "B203_D06_Regan",
+    "en": "Remember! I warned you!",
+    "ko": "기억해! 내가 경고했어!"
+  },
+  {
+    "key": "K07595",
+    "speaker": "Regan",
+    "scene": "B203_D06_Regan",
+    "en": "I know you started all of this. Not Waleran.",
+    "ko": "이 모든 걸 시작한 게 너라는 거 알아. 월러런이 아니라."
+  },
+  {
+    "key": "K07596",
+    "speaker": "Regan",
+    "scene": "B203_D06_Regan",
+    "en": "And remember, what happens next will be on your head.",
+    "ko": "그리고 기억해, 앞으로 벌어질 일은 다 네 책임이야."
+  },
+  {
+    "key": "K07597",
+    "speaker": "Choice",
+    "scene": "B203_D7",
+    "en": "(Worried about dirty robe)",
+    "ko": "(더러운 수도복이 걱정됨)"
+  },
+  {
+    "key": "K07598",
+    "speaker": "Choice",
+    "scene": "B203_D7",
+    "en": "(Worried about cathedral)",
+    "ko": "(대성당이 걱정됨)"
+  },
+  {
+    "key": "K07599",
+    "speaker": "Choice",
+    "scene": "B203_D7",
+    "en": "(Not worried)",
+    "ko": "(걱정하지 않음)"
+  },
+  {
+    "key": "K07600",
+    "speaker": "Choice",
+    "scene": "B203_D7",
+    "en": "(Worried about Robert of Gloucester)",
+    "ko": "(글로스터의 로버트가 걱정됨)"
+  },
+  {
+    "key": "K07601",
+    "speaker": "Stephen",
+    "scene": "B203_D07_Audience2",
+    "en": "My loyal subject, Percy Hamleigh, today becomes the earl of Shiring.",
+    "ko": "짐의 충성스러운 신하 퍼시 햄리가 오늘부로 샤이어링 백작이 된다."
+  },
+  {
+    "key": "K07602",
+    "speaker": "Stephen",
+    "scene": "B203_D07_Audience2",
+    "en": "Of the former earl’s possessions, Percy shall have the castle.",
+    "ko": "전 백작의 소유물 가운데 성은 퍼시가 갖는다."
+  },
+  {
+    "key": "K07603",
+    "speaker": "Stephen",
+    "scene": "B203_D07_Audience2",
+    "en": "And all the land that is tenanted to knights, plus all other arable land and low-lying pasture.",
+    "ko": "또한 기사들에게 임대된 모든 땅과 그 밖의 경작지, 저지대 목초지도 모두 갖는다."
+  },
+  {
+    "key": "K07604",
+    "speaker": "Stephen",
+    "scene": "B203_D07_Audience2",
+    "en": "And all the land that is tenanted to knights and all farmlands, pastures, forests and quarries.",
+    "ko": "또한 기사들에게 임대된 모든 땅과 모든 농지, 목초지, 숲, 채석장도 갖는다."
+  },
+  {
+    "key": "K07605",
+    "speaker": "Percy",
+    "scene": "B203_D07_Audience2",
+    "en": "I swear by all that is holy to be your liege man and to fight for you against any other.",
+    "ko": "신성한 모든 것을 걸고 폐하의 신하가 되어 누구에 맞서서든 폐하를 위해 싸우겠다고 맹세합니다."
+  },
+  {
+    "key": "K07606",
+    "speaker": "Waleran",
+    "scene": "B203_D07_Audience2",
+    "en": "My king—",
+    "ko": "폐하—"
+  },
+  {
+    "key": "K07607",
+    "speaker": "4050CU Stephen",
+    "scene": "B203_D07_Audience2",
+    "en": "Ah yes—",
+    "ko": "아, 그래—"
+  },
+  {
+    "key": "K07608",
+    "speaker": "4050CU Stephen",
+    "scene": "B203_D07_Audience2",
+    "en": "Of course I have not forgotten the worries of my bishops.",
+    "ko": "물론 주교들의 걱정을 잊지 않았다."
+  },
+  {
+    "key": "K07609",
+    "speaker": "4050CU Stephen",
+    "scene": "B203_D07_Audience2",
+    "en": "The earl of Shiring himself—Percy, here—solved this problem for me.",
+    "ko": "샤이어링 백작이—여기 퍼시가—직접 이 문제를 해결해 주었지."
+  },
+  {
+    "key": "K07610",
+    "speaker": "Stephen",
+    "scene": "B203_D07_Audience2",
+    "en": "Thanks to him, I can uphold my promise...",
+    "ko": "그 덕에 짐은 약속을 지킬 수 있게 되었다..."
+  },
+  {
+    "key": "K07611",
+    "speaker": "Stephen",
+    "scene": "B203_D07_Audience2",
+    "en": "...don't worry, Bishop Waleran, Kingsbridge shall be rebuilt.",
+    "ko": "...걱정 마시오, 월러런 주교. 킹스브리지는 재건될 것이오."
+  },
+  {
+    "key": "K07612",
+    "speaker": "Stephen",
+    "scene": "B203_D07_Audience2",
+    "en": "Percy told me of a man here whom my brother has not yet introduced.",
+    "ko": "퍼시 말로는 내 아우가 아직 소개하지 않은 사람이 여기 있다던데."
+  },
+  {
+    "key": "K07613",
+    "speaker": "Stephen",
+    "scene": "B203_D07_Audience2",
+    "en": "Come forward, Prior.",
+    "ko": "앞으로 나오라, 수도원장."
+  },
+  {
+    "key": "K07614",
+    "speaker": "Henry",
+    "scene": "B203_D07_Audience2",
+    "en": "My brother, may I present to you Philip of Gwynedd.",
+    "ko": "형님, 귀네드의 필립을 소개해 드리겠습니다."
+  },
+  {
+    "key": "K07615",
+    "speaker": "Stephen",
+    "scene": "B203_D07_Audience2",
+    "en": "You seem afraid. What are you worried about?",
+    "ko": "두려워 보이는군. 무엇이 걱정인가?"
+  },
+  {
+    "key": "K07616",
+    "speaker": "Philip",
+    "scene": "B203_D07_Audience2",
+    "en": "I’m worried because I don’t have a clean robe to wear.",
+    "ko": "입을 만한 깨끗한 수도복이 없어 걱정입니다."
+  },
+  {
+    "key": "K07617",
+    "speaker": "Stephen",
+    "scene": "B203_D07_Audience2",
+    "en": "Then stop worrying.",
+    "ko": "그럼 걱정하지 말게."
+  },
+  {
+    "key": "K07618",
+    "speaker": "Stephen",
+    "scene": "B203_D07_Audience2",
+    "en": "I like a monk to look like a monk, not like a king.",
+    "ko": "짐은 수도사가 왕처럼이 아니라 수도사답게 보이는 게 좋다."
+  },
+  {
+    "key": "K07619",
+    "speaker": "Philip",
+    "scene": "B203_D07_Audience2",
+    "en": "I am worried about my priory and the cathedral.",
+    "ko": "제 수도원과 대성당이 걱정입니다."
+  },
+  {
+    "key": "K07620",
+    "speaker": "Stephen",
+    "scene": "B203_D07_Audience2",
+    "en": "I heard about the fire. How are you managing?",
+    "ko": "화재 소식은 들었다. 어떻게 꾸려 가고 있나?"
+  },
+  {
+    "key": "K07621",
+    "speaker": "Philip",
+    "scene": "B203_D07_Audience2",
+    "en": "On the day of the fire, God sent us a builder. But we cannot pay him.",
+    "ko": "화재가 난 날, 하느님께서 저희에게 건축가를 보내 주셨습니다. 하지만 품삯을 줄 수가 없습니다."
+  },
+  {
+    "key": "K07622",
+    "speaker": "Stephen",
+    "scene": "B203_D07_Audience2",
+    "en": "Don't worry. You can.",
+    "ko": "걱정 말게. 줄 수 있을 거다."
+  },
+  {
+    "key": "K07623",
+    "speaker": "Philip",
+    "scene": "B203_D07_Audience2",
+    "en": "I am not worried, my king.",
+    "ko": "저는 걱정하지 않습니다, 폐하."
+  },
+  {
+    "key": "K07624",
+    "speaker": "Stephen",
+    "scene": "B203_D07_Audience2",
+    "en": "And you shouldn't be.",
+    "ko": "그래야지."
+  },
+  {
+    "key": "K07625",
+    "speaker": "Philip",
+    "scene": "B203_D07_Audience2",
+    "en": "I have heard that Robert of Gloucester might ride against you as well.",
+    "ko": "글로스터의 로버트도 폐하께 맞서 군사를 일으킬지 모른다고 들었습니다."
+  },
+  {
+    "key": "K07626",
+    "speaker": "Philip",
+    "scene": "B203_D07_Audience2",
+    "en": "That worries me, my king.",
+    "ko": "그것이 걱정입니다, 폐하."
+  },
+  {
+    "key": "K07627",
+    "speaker": "Stephen",
+    "scene": "B203_D07_Audience2",
+    "en": "Why is it that all of my liege men have less sense than you?",
+    "ko": "어째서 짐의 신하들은 하나같이 그대보다 분별이 없는 건가?"
+  },
+  {
+    "key": "K07628",
+    "speaker": "Stephen",
+    "scene": "B203_D07_Audience2",
+    "en": "I shall not forget you or your words, Philip of Kingsbridge!",
+    "ko": "그대와 그대의 말을 잊지 않겠다, 킹스브리지의 필립!"
+  },
+  {
+    "key": "K07629",
+    "speaker": "Stephen",
+    "scene": "B203_D07_Audience2",
+    "en": "But we shall deal with Robert and his sister another day.",
+    "ko": "하지만 로버트와 그 누이 문제는 다음에 처리하지."
+  },
+  {
+    "key": "K07630",
+    "speaker": "Stephen",
+    "scene": "B203_D07_Audience2",
+    "en": "Don't worry if you are at a loss for words.",
+    "ko": "할 말을 못 찾겠다면 걱정 말게."
+  },
+  {
+    "key": "K07631",
+    "speaker": "Stephen",
+    "scene": "B203_D07_Audience2",
+    "en": "This is an exciting day for you.",
+    "ko": "그대에겐 가슴 벅찬 날일 테니."
+  },
+  {
+    "key": "K07632",
+    "speaker": "Stephen",
+    "scene": "B203_D07_Audience2",
+    "en": "Now, about the arrangement between you and Percy Hamleigh.",
+    "ko": "자, 그대와 퍼시 햄리 사이의 합의 말인데."
+  },
+  {
+    "key": "K07633",
+    "speaker": "Stephen",
+    "scene": "B203_D07_Audience2",
+    "en": "He told me that he wants to support you in financing timber and stone for your new cathedral.",
+    "ko": "퍼시가 그대의 새 대성당에 쓸 목재와 돌의 비용을 지원하고 싶다고 하더군."
+  },
+  {
+    "key": "K07634",
+    "speaker": "Stephen",
+    "scene": "B203_D07_Audience2",
+    "en": "He insisted that I give the sheep grazings belonging to the former earl to the priory of Kingsbridge.",
+    "ko": "전 백작의 양 방목지를 킹스브리지 수도원에 주라고 고집하더군."
+  },
+  {
+    "key": "K07635",
+    "speaker": "Stephen",
+    "scene": "B203_D07_Audience2",
+    "en": "The priory will also have the right to take stone from the earl’s quarry and timber from his forest.",
+    "ko": "수도원은 백작의 채석장에서 돌을, 숲에서 목재를 가져갈 권리도 갖는다."
+  },
+  {
+    "key": "K07636",
+    "speaker": "Stephen",
+    "scene": "B203_D07_Audience2",
+    "en": "I wholeheartedly agree with the plan you two have devised. It shall be done.",
+    "ko": "두 사람이 마련한 계획에 진심으로 찬성한다. 그대로 시행하라."
+  },
+  {
+    "key": "K07637",
+    "speaker": "Percy",
+    "scene": "B203_D07_Audience2",
+    "en": "Thank you, my lord.",
+    "ko": "감사합니다, 폐하."
+  },
+  {
+    "key": "K07638",
+    "speaker": "4050CU Stephen",
+    "scene": "B203_D07_Audience2",
+    "en": "It seems unnecessarily complicated to give the land to the bishop.",
+    "ko": "땅을 주교에게 주는 건 쓸데없이 복잡해 보이는군."
+  },
+  {
+    "key": "K07639",
+    "speaker": "4050CU Stephen",
+    "scene": "B203_D07_Audience2",
+    "en": "Percy told me that you, Father Philip, share that sentiment.",
+    "ko": "퍼시 말로는 그대, 필립 신부도 같은 생각이라던데."
+  },
+  {
+    "key": "K07640",
+    "speaker": "4050CU Stephen",
+    "scene": "B203_D07_Audience2",
+    "en": "He told me it was your idea to take up the burden of managing the rebuilding of your cathedral yourself.",
+    "ko": "대성당 재건을 직접 맡아 관리하겠다는 게 그대의 생각이었다더군."
+  },
+  {
+    "key": "K07641",
+    "speaker": "Waleran",
+    "scene": "B203_D07_Audience2",
+    "en": "Wonderful.",
+    "ko": "훌륭하군요."
+  },
+  {
+    "key": "K07642",
+    "speaker": "4050CU Stephen",
+    "scene": "B203_D07_Audience2",
+    "en": "I am glad that we all were able to help you, Bishop Waleran, in this pressing matter, after all you have done for me.",
+    "ko": "그대가 짐에게 해 준 일을 생각하면, 이 급한 문제에서 우리가 모두 도울 수 있어 기쁘오, 월러런 주교."
+  },
+  {
+    "key": "K07643",
+    "speaker": "Waleran",
+    "scene": "B203_D07_Audience2",
+    "en": "Thank you, lord king.",
+    "ko": "감사합니다, 폐하."
+  },
+  {
+    "key": "K07644",
+    "speaker": "Stephen",
+    "scene": "B203_D07_Audience2",
+    "en": "Bartholomew lost everything in his attempt to end my reign.",
+    "ko": "바살러뮤는 짐의 통치를 끝내려다 모든 것을 잃었다."
+  },
+  {
+    "key": "K07645",
+    "speaker": "Stephen",
+    "scene": "B203_D07_Audience2",
+    "en": "This morning he was found dead in his cell.",
+    "ko": "오늘 아침 감방에서 죽은 채 발견되었지."
+  },
+  {
+    "key": "K07646",
+    "speaker": "Stephen",
+    "scene": "B203_D07_Audience2",
+    "en": "I have heard that you, prior, worry for his children. Richard and Aliena.",
+    "ko": "수도원장, 그대가 그의 자식들을 걱정한다고 들었다. 리처드와 알리에나 말이다."
+  },
+  {
+    "key": "K07647",
+    "speaker": "Stephen",
+    "scene": "B203_D07_Audience2",
+    "en": "While they shall lose their status, their name and their land...they shall go free—wherever they are.",
+    "ko": "그들은 신분과 이름과 땅을 잃겠지만...어디에 있든 자유의 몸이 될 것이다."
+  },
+  {
+    "key": "K07648",
+    "speaker": "Choice",
+    "scene": "B203_D8",
+    "en": "(Ask about construction site)",
+    "ko": "(공사 현장에 대해 묻는다)"
+  },
+  {
+    "key": "K07649",
+    "speaker": "Choice (Exit)",
+    "scene": "B203_D8",
+    "en": "(Do not ask and leave)",
+    "ko": "(묻지 않고 떠난다)"
+  },
+  {
+    "key": "K07650",
+    "speaker": "Philip",
+    "scene": "B203_D08_Timothy",
+    "en": "I am sorry he disturbed you like this.",
+    "ko": "그가 이렇게 폐를 끼쳐서 죄송합니다."
+  },
+  {
+    "key": "K07651",
+    "speaker": "Philip",
+    "scene": "B203_D08_Timothy",
+    "en": "He should never have come here.",
+    "ko": "그는 여기 오지 말았어야 했습니다."
+  },
+  {
+    "key": "K07652",
+    "speaker": "Philip",
+    "scene": "B203_D08_Timothy",
+    "en": "Neither should I.",
+    "ko": "저도 마찬가지고요."
+  },
+  {
+    "key": "K07653",
+    "speaker": "Decision",
+    "scene": "B203_Decisions",
+    "en": "You went to see Bartholomew in his cell.",
+    "ko": "감방에 있는 바살러뮤를 만나러 갔다."
+  },
+  {
+    "key": "K07654",
+    "speaker": "Decision",
+    "scene": "B203_Decisions",
+    "en": "You rode with William to the bishop's palace and uncovered Waleran's secret.",
+    "ko": "윌리엄과 함께 주교궁으로 말을 타고 가서 월러런의 비밀을 밝혀냈다."
+  },
+  {
+    "key": "K07655",
+    "speaker": "Decision",
+    "scene": "B203_Decisions",
+    "en": "King Stephen was impressed by your political statement! He will remember this.",
+    "ko": "스티븐 왕이 당신의 정치적 발언에 감명받았다! 왕은 이 일을 기억할 것이다."
+  },
+  {
+    "key": "K07656",
+    "speaker": "Decision",
+    "scene": "B203_Decisions",
+    "en": "Waleran's servant was glad you helped him.",
+    "ko": "월러런의 하인은 당신이 도와주어 기뻐했다."
+  },
+  {
+    "key": "K07657",
+    "speaker": "Decision",
+    "scene": "B203_Decisions",
+    "en": "Waleran's servant has become suspicious of you.",
+    "ko": "월러런의 하인이 당신을 의심하게 되었다."
+  },
+  {
+    "key": "K07658",
+    "speaker": "Decision",
+    "scene": "B203_Decisions",
+    "en": "Waleran's servant thinks you are a thief and is suspicious of your motives.",
+    "ko": "월러런의 하인은 당신을 도둑으로 여기고 속셈을 의심한다."
+  },
+  {
+    "key": "K07659",
+    "speaker": "Decision",
+    "scene": "B203_Decisions",
+    "en": "You made a very lucrative pact with the Hamleighs.",
+    "ko": "햄리 가문과 아주 이득이 되는 계약을 맺었다."
+  },
+  {
+    "key": "K07660",
+    "speaker": "Decision",
+    "scene": "B203_Decisions",
+    "en": "Bishop Waleran believes you betrayed him!",
+    "ko": "월러런 주교는 당신이 자신을 배신했다고 믿는다!"
+  },
+  {
+    "key": "K07661",
+    "speaker": "Decision",
+    "scene": "B203_Decisions",
+    "en": "You agreed to a pact with the Hamleighs—on their terms.",
+    "ko": "햄리 가문의 조건대로 그들과 계약을 맺었다."
+  },
+  {
+    "key": "K07662",
+    "speaker": "Decision",
+    "scene": "B203_Decisions",
+    "en": "The Hamleighs made it look like you struck a deal with them!",
+    "ko": "햄리 가문은 당신이 그들과 거래한 것처럼 꾸몄다!"
+  },
+  {
+    "key": "K07663",
+    "speaker": "",
+    "scene": "B203_getconfession",
+    "en": "Get a confession from the earl.",
+    "ko": "백작에게서 자백 받아 내기"
+  },
+  {
+    "key": "K07664",
+    "speaker": "",
+    "scene": "B203_getwilliamtoleave",
+    "en": "Get William to leave.",
+    "ko": "윌리엄을 떠나게 하기"
+  },
+  {
+    "key": "K07665",
+    "speaker": "",
+    "scene": "B203_helpkingsbridge",
+    "en": "Find other ways to help Kingsbridge.",
+    "ko": "킹스브리지를 도울 다른 방법 찾기"
+  },
+  {
+    "key": "K07666",
+    "speaker": "Item",
+    "scene": "B203_i007_doc_letterToWaleran",
+    "en": "Letter dated January, 1136<br/><br/>William –<br/>Your worries are very understandable.<br/>Killing is a sin. And hell awaits all sinners.<br/><br/>But how could killing ever be a sin when a life is taken to protect God and our church? In such a holy battle you become the sword of God. As do all the brave and valiant knights that join our crusades to the Holy Land. Their faith is their armour. Their sins are forgiven.<br/><br/>You are the sword of God and as a bishop I am the hand of God. As long as the hand guides the sword your sins shall be forgiven.<br/><br/>Bishop Waleran Bigod<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> ",
+    "ko": "1136년 1월에 쓴 편지<br/><br/>윌리엄 –<br/>그대의 걱정은 충분히 이해하네.<br/>살인은 죄일세. 그리고 모든 죄인에게는 지옥이 기다리지.<br/><br/>하지만 하느님과 우리 교회를 지키려고 목숨을 거둔다면 그것이 어찌 죄가 되겠는가? 그런 성스러운 싸움에서 그대는 하느님의 칼이 되는 것일세. 성지로 향하는 십자군에 가담하는 용감하고 용맹한 기사들이 모두 그러하듯이. 그들의 믿음이 곧 갑옷이요, 그들의 죄는 용서받네.<br/><br/>그대는 하느님의 칼이고, 주교인 나는 하느님의 손일세. 손이 칼을 이끄는 한 그대의 죄는 용서받을 것이네.<br/><br/>월러런 비고드 주교<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> "
+  },
+  {
+    "key": "K07667",
+    "speaker": "Item",
+    "scene": "B203_Items",
+    "en": "A letter from William's saddle bag",
+    "ko": "윌리엄의 안장 가방에서 나온 편지"
+  },
+  {
+    "key": "K07668",
+    "speaker": "Item",
+    "scene": "B203_Items",
+    "en": "A greasy plate. William just tossed it away it seems.",
+    "ko": "기름투성이 접시. 윌리엄이 그냥 던져 버린 모양이다."
+  },
+  {
+    "key": "K07669",
+    "speaker": "Item",
+    "scene": "B203_Items",
+    "en": "William just drove the knife into the table. What if the bishop saw this?",
+    "ko": "윌리엄이 식탁에 칼을 그대로 꽂아 버렸다. 주교가 이걸 보면 어쩌지?"
+  },
+  {
+    "key": "K07670",
+    "speaker": "Item",
+    "scene": "B203_Items",
+    "en": "The bishop's cup. William spilled wine all over the table.",
+    "ko": "주교의 잔. 윌리엄이 식탁 곳곳에 포도주를 쏟았다."
+  },
+  {
+    "key": "K07671",
+    "speaker": "Object",
+    "scene": "B203_maptravel",
+    "en": "William Hamleigh declined to tell me where we were heading. He enjoyed keeping me in the dark and forcing me to follow his lead. Sometimes he sped ahead on his war horse and it took me some effort to catch up. But sooner or later he would stop and wait sneering as I rejoined him.",
+    "ko": "윌리엄 햄리는 우리가 어디로 가는지 말해 주지 않았다. 그는 나를 깜깜이로 두고 자기를 따라오게 만드는 걸 즐겼다. 이따금 군마를 몰아 앞서 달려가 버려서 따라잡느라 애를 먹었다. 하지만 머지않아 그는 멈춰 서서 내가 다시 따라붙을 때까지 비웃으며 기다리곤 했다."
+  },
+  {
+    "key": "K07672",
+    "speaker": "Object",
+    "scene": "B203_maptravel",
+    "en": "On one occasion he stood there urinating against a rock. When I caught up with him he turned without covering himself. He found my shock at his shameful behaviour comical. He laughed, got back into the saddle, spurred his horse and rode off.<br/><br/>Again I followed, hoping this journey had not been another horrible mistake.",
+    "ko": "한번은 그가 바위에 대고 소변을 보고 있었다. 내가 따라잡자 그는 아무것도 가리지 않은 채 돌아섰다. 그 수치스러운 짓에 놀란 내 모습이 우스웠던 모양이다. 그는 웃더니 다시 안장에 올라 말에 박차를 가하고 달려가 버렸다.<br/><br/>나는 또 뒤를 따랐다. 이 여정이 또 하나의 끔찍한 실수가 아니기를 바라면서."
+  },
+  {
+    "key": "K07673",
+    "speaker": "Object",
+    "scene": "B203_maptravel",
+    "en": "Near a bridge I found William with a group of washer-women. He was shouting at them. When I arrived I could only hear their replies. They said that they had not seen a girl or a boy fitting his description.<br/><br/>A younger blonde woman said that even if she had seen the girl she would not tell him. Apparently she had heard of William Hamleigh.",
+    "ko": "다리 근처에서 빨래하는 여자들 무리와 함께 있는 윌리엄을 발견했다. 그는 여자들에게 고함치고 있었다. 내가 도착했을 때는 여자들의 대답만 들렸다. 그가 말하는 생김새의 소녀나 소년은 보지 못했다고 했다.<br/><br/>젊은 금발 여자 하나는 그 소녀를 봤더라도 그에게는 말하지 않겠다고 했다. 윌리엄 햄리에 대해 들은 적이 있는 모양이었다."
+  },
+  {
+    "key": "K07674",
+    "speaker": "Object",
+    "scene": "B203_maptravel",
+    "en": "William grabbed the startled-looking woman by the arm. He shoved his right hand under her skirt. She started crying. The other women asked William to stop but were afraid to anger him. William turned and grinned when he saw me approaching.",
+    "ko": "윌리엄은 겁에 질린 그 여자의 팔을 움켜잡았다. 그러고는 오른손을 그녀의 치마 속으로 밀어 넣었다. 여자는 울기 시작했다. 다른 여자들은 그만하라고 했지만 윌리엄을 화나게 할까 봐 두려워했다. 내가 다가오는 것을 본 윌리엄은 돌아서서 히죽 웃었다."
+  },
+  {
+    "key": "K07675",
+    "speaker": "Object",
+    "scene": "B203_maptravel",
+    "en": "William jumped on his horse and caught up. He smiled at me. And I still remember his words. ”I think you envy me. 'Cause I can fuck them if I want to.” There was no hate in his voice. He sounded friendly.",
+    "ko": "윌리엄은 말에 뛰어올라 나를 따라잡았다. 그는 나를 보며 웃었다. 그가 한 말은 지금도 기억난다. “부러운 거지. 난 마음만 먹으면 저것들이랑 붙어먹을 수 있으니까.” 목소리에 증오는 없었다. 다정하게까지 들렸다."
+  },
+  {
+    "key": "K07676",
+    "speaker": "Object",
+    "scene": "B203_maptravel",
+    "en": "I told him I pitied him. I did not tell him why, because I had no words for it. We did not talk after that. Not for a long time.",
+    "ko": "나는 그가 불쌍하다고 말했다. 이유는 말하지 않았다. 그걸 표현할 말이 없었기 때문이다. 그 뒤로 우리는 말이 없었다. 꽤 오랫동안."
+  },
+  {
+    "key": "K07677",
+    "speaker": "Object",
+    "scene": "B203_maptravel",
+    "en": "When he heard my words William's grin faded. He pushed the young woman away. The other women looked at me in a strange way. They must have asked themselves why a monk would ride with such a man as William.<br/><br/>We rode off and William stared at me full of spite.",
+    "ko": "내 말을 듣자 윌리엄의 웃음이 사라졌다. 그는 젊은 여자를 밀쳐 냈다. 다른 여자들은 이상한 눈빛으로 나를 보았다. 왜 수도사가 윌리엄 같은 자와 함께 다니는지 의아했을 것이다.<br/><br/>우리는 다시 길을 떠났고, 윌리엄은 악의에 찬 눈으로 나를 노려보았다."
+  },
+  {
+    "key": "K07678",
+    "speaker": "Object",
+    "scene": "B203_maptravel",
+    "en": "William talked to more strangers along the way. First I believed he was asking for directions. Then I realised that money was changing hands. William was paying these people for information. I was glad that for now he had lost interest in hurting others.<br/><br/>Then I saw an old woman pointing William to a bearded man on a horse.",
+    "ko": "윌리엄은 가는 길에 낯선 사람들에게 계속 말을 걸었다. 처음에는 길을 묻는 줄 알았다. 그러다 돈이 오가는 것을 알아챘다. 윌리엄은 사람들에게 돈을 주고 정보를 사고 있었다. 당장은 그가 남을 해치는 데 흥미를 잃은 것 같아 다행이었다.<br/><br/>그때 한 노파가 말을 탄 수염 난 남자를 윌리엄에게 가리키는 것이 보였다."
+  },
+  {
+    "key": "K07679",
+    "speaker": "Object",
+    "scene": "B203_maptravel",
+    "en": "William called the man a horse-thief. Then he grinned and signalled the puzzled man to get on his horse and ride with him. They rode faster and faster and I could not hear what more they talked about.",
+    "ko": "윌리엄은 그 남자를 말 도둑이라고 불렀다. 그러더니 히죽 웃으며 어리둥절한 남자에게 말에 올라 같이 가자고 손짓했다. 둘은 점점 더 빨리 달렸고, 무슨 이야기를 더 나누는지는 들리지 않았다."
+  },
+  {
+    "key": "K07680",
+    "speaker": "Object",
+    "scene": "B203_maptravel",
+    "en": "I could not hear much. It seemed the man had agreed on a deal with William. He received a handful of coins. And before he rode off north I believed I heard the two mention a name. Aliena. And I prayed that whatever William's plan was—that it would fail.",
+    "ko": "많이 들리지는 않았다. 남자는 윌리엄과 무슨 거래를 한 모양이었다. 그는 동전 한 줌을 받았다. 그가 북쪽으로 떠나기 전에 두 사람이 어떤 이름을 말하는 것을 들은 것 같았다. 알리에나. 나는 윌리엄의 계획이 무엇이든—실패하기를 기도했다."
+  },
+  {
+    "key": "K07681",
+    "speaker": "Object",
+    "scene": "B203_maptravel",
+    "en": "Then William waved at me to ride faster. I reckoned we had to be close to where Lady Hamleigh wanted us to go. Not long after my stomach turned as I realised just where exactly we were bound.",
+    "ko": "그때 윌리엄이 더 빨리 오라고 손짓했다. 햄리 부인이 우리를 보내려던 곳에 거의 다 온 모양이었다. 얼마 지나지 않아 우리가 정확히 어디로 향하는지 깨닫자 속이 뒤집혔다."
+  },
+  {
+    "key": "K07682",
+    "speaker": "Object",
+    "scene": "B203_maptravel",
+    "en": "William bluntly threatened to have the man hanged for stealing a horse of his and then ordered him to hunt down the real thieves in exchange for his life. The man laughed as if he had made a great bargain. William even paid him. Before the man rode off north William mentioned a name..<br/><br/>Aliena. And I prayed that whatever William's plan was—that it would fail.",
+    "ko": "윌리엄은 자기 말을 훔쳤으니 교수형에 처하겠다고 남자를 대놓고 협박하더니, 목숨을 살려 주는 대신 진짜 도둑들을 쫓으라고 명령했다. 남자는 큰 횡재라도 한 듯 웃었다. 윌리엄은 그에게 돈까지 주었다. 남자가 북쪽으로 떠나기 전에 윌리엄이 어떤 이름을 말했다..<br/><br/>알리에나. 나는 윌리엄의 계획이 무엇이든—실패하기를 기도했다."
+  },
+  {
+    "key": "K07683",
+    "speaker": "",
+    "scene": "B203_talktobishops",
+    "en": "Talk to the bishops.",
+    "ko": "주교들과 이야기하기"
+  },
+  {
+    "key": "K07684",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "a grand castle—fit for a king",
+    "ko": "웅장한 성이야—왕에게나 어울릴 만한"
+  },
+  {
+    "key": "K07685",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "Francis said castles are like warships",
+    "ko": "프랜시스는 성이 전함 같다고 했지"
+  },
+  {
+    "key": "K07686",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "ships for when the floods of conflict rise",
+    "ko": "분쟁의 물결이 차오를 때를 위한 배"
+  },
+  {
+    "key": "K07687",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "they hardly ever look at me",
+    "ko": "다들 나를 거의 쳐다보지도 않네"
+  },
+  {
+    "key": "K07688",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "maybe they feel as lost here as I do",
+    "ko": "이들도 나처럼 여기가 낯설지도 몰라"
+  },
+  {
+    "key": "K07689",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "court respects power—not faith",
+    "ko": "궁정은 믿음이 아니라 힘을 존중하지"
+  },
+  {
+    "key": "K07690",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "is Regan Hamleigh right?",
+    "ko": "리건 햄리 말이 맞는 걸까?"
+  },
+  {
+    "key": "K07691",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "would Waleran deceive me?",
+    "ko": "월러런이 날 속일까?"
+  },
+  {
+    "key": "K07692",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "am I a pawn in his game?",
+    "ko": "난 그의 게임 속 졸에 불과한 걸까?"
+  },
+  {
+    "key": "K07693",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "so many colours",
+    "ko": "색이 정말 많네"
+  },
+  {
+    "key": "K07694",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "knights from all over England",
+    "ko": "잉글랜드 곳곳에서 온 기사들이야"
+  },
+  {
+    "key": "K07695",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "and Normandy for sure",
+    "ko": "노르망디에서 온 이들도 분명 있겠지"
+  },
+  {
+    "key": "K07696",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "were they loyal to the old king?",
+    "ko": "이들은 선왕에게 충성했을까?"
+  },
+  {
+    "key": "K07697",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "are they loyal to the new king?",
+    "ko": "새 왕에게는 충성할까?"
+  },
+  {
+    "key": "K07698",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "do they have a choice?",
+    "ko": "선택의 여지가 있기는 할까?"
+  },
+  {
+    "key": "K07699",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "how they all talk",
+    "ko": "다들 말이 많구나"
+  },
+  {
+    "key": "K07700",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "Francis says at court words are weapons",
+    "ko": "프랜시스는 궁정에선 말이 곧 무기라고 하지"
+  },
+  {
+    "key": "K07701",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "wish Francis was here",
+    "ko": "프랜시스가 여기 있으면 좋을 텐데"
+  },
+  {
+    "key": "K07702",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "Winchester is a strange place",
+    "ko": "윈체스터는 묘한 곳이야"
+  },
+  {
+    "key": "K07703",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "so many people",
+    "ko": "사람이 정말 많네"
+  },
+  {
+    "key": "K07704",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "hope I find my way back to the guesthouse",
+    "ko": "손님 숙소로 돌아가는 길을 찾아야 할 텐데"
+  },
+  {
+    "key": "K07705",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "sporting a vile expression",
+    "ko": "표정이 험악하군"
+  },
+  {
+    "key": "K07706",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "likely helpful in his line of work",
+    "ko": "저런 일을 하는 데는 도움이 되겠지"
+  },
+  {
+    "key": "K07707",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "not welcoming to others though",
+    "ko": "남들을 반기는 얼굴은 아니지만"
+  },
+  {
+    "key": "K07708",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "the Hamleighs",
+    "ko": "햄리 가문이야"
+  },
+  {
+    "key": "K07709",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "they defeated Bartholomew",
+    "ko": "바살러뮤를 무너뜨린 자들"
+  },
+  {
+    "key": "K07710",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "Francis believes that is a good thing",
+    "ko": "프랜시스는 그게 잘된 일이라고 믿지"
+  },
+  {
+    "key": "K07711",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "we met before",
+    "ko": "전에 본 적이 있어"
+  },
+  {
+    "key": "K07712",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "he was with Bishop Waleran",
+    "ko": "월러런 주교와 함께 있던 사람이야"
+  },
+  {
+    "key": "K07713",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "the Hamleighs' son",
+    "ko": "햄리 가문의 아들이군"
+  },
+  {
+    "key": "K07714",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "should stay away from the palace",
+    "ko": "주교궁 가까이 가지 않는 게 좋겠어"
+  },
+  {
+    "key": "K07715",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "no one can catch me spying around here",
+    "ko": "여기서 염탐하다 걸리면 안 돼"
+  },
+  {
+    "key": "K07716",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "the bishop would be more than displeased",
+    "ko": "주교가 알면 불쾌한 정도로 끝나지 않을 거야"
+  },
+  {
+    "key": "K07717",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "servant—saw me already",
+    "ko": "하인이야—벌써 날 봤어"
+  },
+  {
+    "key": "K07718",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "looks desperate",
+    "ko": "절박해 보이네"
+  },
+  {
+    "key": "K07719",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "oh no—William...",
+    "ko": "아, 안 돼—윌리엄..."
+  },
+  {
+    "key": "K07720",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "would rather leave but now that I'm here—",
+    "ko": "떠나고 싶지만 이왕 여기 왔으니—"
+  },
+  {
+    "key": "K07721",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "might as well look around",
+    "ko": "둘러보기라도 해야겠다"
+  },
+  {
+    "key": "K07722",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "should find out why we are here",
+    "ko": "우리가 왜 여기 왔는지 알아내야 해"
+  },
+  {
+    "key": "K07723",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "a simple wooden gate",
+    "ko": "평범한 나무 문이야"
+  },
+  {
+    "key": "K07724",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "trees around here were all cut down",
+    "ko": "이 근처 나무가 전부 베였어"
+  },
+  {
+    "key": "K07725",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "why are the trees all gone?",
+    "ko": "나무가 왜 다 없어졌지?"
+  },
+  {
+    "key": "K07726",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "there is something",
+    "ko": "저기 뭔가 있어"
+  },
+  {
+    "key": "K07727",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "fog is too thick",
+    "ko": "안개가 너무 짙어"
+  },
+  {
+    "key": "K07728",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "what is he building out there?",
+    "ko": "저기서 뭘 짓고 있는 거지?"
+  },
+  {
+    "key": "K07729",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "she is getting old",
+    "ko": "이 녀석도 늙었구나"
+  },
+  {
+    "key": "K07730",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "was in St-John even before me",
+    "ko": "나보다도 먼저 성 요한에 있었지"
+  },
+  {
+    "key": "K07731",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "hopefully many travels together ahead of us",
+    "ko": "앞으로도 함께 여행을 많이 다니면 좋겠다"
+  },
+  {
+    "key": "K07732",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "looks wild and nervous",
+    "ko": "사납고 불안해 보여"
+  },
+  {
+    "key": "K07733",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "it is bleeding where William spurred it",
+    "ko": "윌리엄이 박차를 가한 곳에서 피가 나고 있어"
+  },
+  {
+    "key": "K07734",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "why did William call that man a horse thief?",
+    "ko": "윌리엄은 왜 저 남자를 말 도둑이라고 불렀지?"
+  },
+  {
+    "key": "K07735",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "he is shaking",
+    "ko": "떨고 있어"
+  },
+  {
+    "key": "K07736",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "what did William do to him?",
+    "ko": "윌리엄이 그에게 무슨 짓을 한 거지?"
+  },
+  {
+    "key": "K07737",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "we should not have come",
+    "ko": "오지 말았어야 했어"
+  },
+  {
+    "key": "K07738",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "sinners",
+    "ko": "죄인들"
+  },
+  {
+    "key": "K07739",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "surrounded by snakes",
+    "ko": "뱀들에 둘러싸여"
+  },
+  {
+    "key": "K07740",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "tormented by the accuser",
+    "ko": "사탄에게 시달리는구나"
+  },
+  {
+    "key": "K07741",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "just a fire",
+    "ko": "그냥 불이야"
+  },
+  {
+    "key": "K07742",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "warm",
+    "ko": "따뜻해"
+  },
+  {
+    "key": "K07743",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "what is going on inside him?",
+    "ko": "저자의 속에선 무슨 일이 벌어지고 있는 걸까?"
+  },
+  {
+    "key": "K07744",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "why would he hurt those weaker than him?",
+    "ko": "왜 자기보다 약한 이들을 해치려 들까?"
+  },
+  {
+    "key": "K07745",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "no hope for the weak?",
+    "ko": "약한 자에겐 희망이 없는 걸까?"
+  },
+  {
+    "key": "K07746",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "William should leave",
+    "ko": "윌리엄은 떠나야 해"
+  },
+  {
+    "key": "K07747",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "what a mess he has made",
+    "ko": "엉망으로 만들어 놨네"
+  },
+  {
+    "key": "K07748",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "better",
+    "ko": "이제 낫네"
+  },
+  {
+    "key": "K07749",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "why is William doing this?",
+    "ko": "윌리엄은 왜 이러는 걸까?"
+  },
+  {
+    "key": "K07750",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "if the bishop sees this...",
+    "ko": "주교가 이걸 보면..."
+  },
+  {
+    "key": "K07751",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "I must fix this",
+    "ko": "이걸 바로잡아야 해"
+  },
+  {
+    "key": "K07752",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "we should not have come here",
+    "ko": "여기 오지 말았어야 했어"
+  },
+  {
+    "key": "K07753",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "have to fix this",
+    "ko": "이걸 바로잡아야겠어"
+  },
+  {
+    "key": "K07754",
+    "speaker": "Thought",
+    "scene": "B203_Thoughts",
+    "en": "should leave now",
+    "ko": "이제 떠나야 해"
+  },
+  {
+    "key": "K07755",
+    "speaker": "",
+    "scene": "B203_whatswaleranssecret",
+    "en": "What is Waleran's secret?",
+    "ko": "월러런의 비밀은 무엇인가?"
+  },
+  {
+    "key": "K07756",
+    "speaker": "Richard",
+    "scene": "B204_4070_Winchester_Market",
+    "en": "Pray that he will pay what the shepherds promised.",
+    "ko": "양치기들이 약속한 값을 그가 쳐 주기를 기도해."
+  },
+  {
+    "key": "K07757",
+    "speaker": "Richard",
+    "scene": "B204_4070_Winchester_Market",
+    "en": "You think they lied to us?",
+    "ko": "그 사람들이 우리한테 거짓말했다고 생각해?"
+  },
+  {
+    "key": "K07758",
+    "speaker": "Richard",
+    "scene": "B204_4070_Winchester_Market",
+    "en": "It wouldn't have been the first time.",
+    "ko": "처음 있는 일도 아니잖아."
+  },
+  {
+    "key": "K07759",
+    "speaker": "Richard",
+    "scene": "B204_4070_Winchester_Market",
+    "en": "If you want a look around, Allie, that's fine.",
+    "ko": "둘러보고 싶으면 그래도 돼, 앨리."
+  },
+  {
+    "key": "K07760",
+    "speaker": "Richard",
+    "scene": "B204_4070_Winchester_Market",
+    "en": "I'll stay here and watch the cart.",
+    "ko": "난 여기서 수레를 지킬게."
+  },
+  {
+    "key": "K07761",
+    "speaker": "Richard",
+    "scene": "B204_4070_Winchester_Market",
+    "en": "How are we supposed to convince him now, Allie?",
+    "ko": "이제 그 사람을 어떻게 설득하지, 앨리?"
+  },
+  {
+    "key": "K07762",
+    "speaker": "Richard",
+    "scene": "B204_4070_Winchester_Market",
+    "en": "I'll negotiate with him.",
+    "ko": "내가 그 사람이랑 흥정할게."
+  },
+  {
+    "key": "K07763",
+    "speaker": "Item",
+    "scene": "B204_4070_Winchester_Market",
+    "en": "We did well, collecting this much wool.",
+    "ko": "양모를 이만큼이나 모으다니, 우리 잘했어."
+  },
+  {
+    "key": "K07764",
+    "speaker": "Item",
+    "scene": "B204_4070_Winchester_Market",
+    "en": "Yes. Finally we might make some coin.",
+    "ko": "응. 드디어 돈 좀 벌 수 있겠어."
+  },
+  {
+    "key": "K07765",
+    "speaker": "Aliena",
+    "scene": "B204_4070_Winchester_Market",
+    "en": "It's from a good breed of sheep, they said.",
+    "ko": "좋은 품종의 양에서 나온 거래."
+  },
+  {
+    "key": "K07766",
+    "speaker": "Aliena",
+    "scene": "B204_4070_Winchester_Market",
+    "en": "What else...",
+    "ko": "또 뭐가 있더라..."
+  },
+  {
+    "key": "K07767",
+    "speaker": "Aliena",
+    "scene": "B204_4070_Winchester_Market",
+    "en": "It's dry. Light and soft.",
+    "ko": "건조해. 가볍고 부드러워."
+  },
+  {
+    "key": "K07768",
+    "speaker": "Aliena",
+    "scene": "B204_4070_Winchester_Market",
+    "en": "It's strong. The wool is very durable.",
+    "ko": "질겨. 이 양모는 아주 튼튼해."
+  },
+  {
+    "key": "K07769",
+    "speaker": "Aliena",
+    "scene": "B204_4070_Winchester_Market",
+    "en": "We've got to work out what signifies high quality.",
+    "ko": "뭐가 품질이 좋다는 표시인지 알아내야 해."
+  },
+  {
+    "key": "K07770",
+    "speaker": "Richard",
+    "scene": "B204_4070_Winchester_Market",
+    "en": "Maybe if we remember what the shepherds said?",
+    "ko": "양치기들이 한 말을 떠올려 보면 어떨까?"
+  },
+  {
+    "key": "K07771",
+    "speaker": "Richard",
+    "scene": "B204_4070_Winchester_Market",
+    "en": "And other wool looked greasy... Not ours!",
+    "ko": "다른 양모는 기름져 보였어... 우리 건 안 그래!"
+  },
+  {
+    "key": "K07772",
+    "speaker": "Richard",
+    "scene": "B204_4070_Winchester_Market",
+    "en": "The wool is pretty strong, too. It holds together well.",
+    "ko": "양모가 꽤 질기기도 해. 잘 엉겨 있어."
+  },
+  {
+    "key": "K07773",
+    "speaker": "Aliena",
+    "scene": "B204_4070_Winchester_Market",
+    "en": "That's all I remember.",
+    "ko": "내가 기억나는 건 그게 다야."
+  },
+  {
+    "key": "K07774",
+    "speaker": "Richard",
+    "scene": "B204_4070_Winchester_Market",
+    "en": "Yeah, me too.",
+    "ko": "응, 나도."
+  },
+  {
+    "key": "K07775",
+    "speaker": "Aliena",
+    "scene": "B204_4070_Winchester_Market",
+    "en": "I've got to work out what signifies high quality. Remember what the shepherds said.",
+    "ko": "뭐가 품질이 좋다는 표시인지 알아내야 해. 양치기들이 한 말을 떠올려 봐."
+  },
+  {
+    "key": "K07776",
+    "speaker": "Aliena",
+    "scene": "B204_4070_Winchester_Market",
+    "en": "If Richard was here, we'd remember it all...",
+    "ko": "리처드가 여기 있었으면 다 기억났을 텐데..."
+  },
+  {
+    "key": "K07777",
+    "speaker": "Aliena",
+    "scene": "B204_4070_Winchester_Market",
+    "en": "It's clean. No grease or dirt.",
+    "ko": "깨끗해. 기름이나 때가 없어."
+  }
+]

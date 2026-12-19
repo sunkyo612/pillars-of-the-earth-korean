@@ -1,0 +1,1745 @@
+[
+  {
+    "key": "K11251",
+    "speaker": "Choice",
+    "scene": "B302_D5",
+    "en": "(Disagree: Be aggressive)",
+    "ko": "(반대: 공격적으로)"
+  },
+  {
+    "key": "K11252",
+    "speaker": "Choice",
+    "scene": "B302_D5",
+    "en": "(Agree: Be careful)",
+    "ko": "(찬성: 신중하게)"
+  },
+  {
+    "key": "K11253",
+    "speaker": "Choice",
+    "scene": "B302_D5",
+    "en": "(Disagree: Go slow)",
+    "ko": "(반대: 천천히)"
+  },
+  {
+    "key": "K11254",
+    "speaker": "Choice",
+    "scene": "B302_D5",
+    "en": "(Agree: Be quick)",
+    "ko": "(찬성: 빠르게)"
+  },
+  {
+    "key": "K11255",
+    "speaker": "Choice",
+    "scene": "B302_D5",
+    "en": "(Disagree: Be wary)",
+    "ko": "(반대: 경계하며)"
+  },
+  {
+    "key": "K11256",
+    "speaker": "Choice",
+    "scene": "B302_D5",
+    "en": "(Agree: End it)",
+    "ko": "(찬성: 끝장내기)"
+  },
+  {
+    "key": "K11257",
+    "speaker": "Aliena",
+    "scene": "B302_D05_Boardgame",
+    "en": "Now fight it out like real knights should.",
+    "ko": "자, 진짜 기사답게 겨뤄 봐."
+  },
+  {
+    "key": "K11258",
+    "speaker": "Aliena",
+    "scene": "B302_D05_Boardgame",
+    "en": "With a battle of wits.",
+    "ko": "머리싸움으로."
+  },
+  {
+    "key": "K11259",
+    "speaker": "Alonso",
+    "scene": "B302_D05_Boardgame",
+    "en": "Playing a board game? I don't know...",
+    "ko": "판 놀이라니? 글쎄요..."
+  },
+  {
+    "key": "K11260",
+    "speaker": "Richard knight",
+    "scene": "B302_D05_Boardgame",
+    "en": "You're just scared I could win.",
+    "ko": "내가 이길까 봐 겁나는 거지."
+  },
+  {
+    "key": "K11261",
+    "speaker": "Catface",
+    "scene": "B302_D05_Boardgame",
+    "en": "Huh? What, you scared?",
+    "ko": "응? 뭐야, 겁나?"
+  },
+  {
+    "key": "K11262",
+    "speaker": "Alonso",
+    "scene": "B302_D05_Boardgame",
+    "en": "Pah. Let's begin.",
+    "ko": "흥. 시작하죠."
+  },
+  {
+    "key": "K11263",
+    "speaker": "Richard knight",
+    "scene": "B302_D05_Boardgame",
+    "en": "Now, let's start with a careful opening...",
+    "ko": "자, 신중하게 첫수를 두자고..."
+  },
+  {
+    "key": "K11264",
+    "speaker": "Catface",
+    "scene": "B302_D05_Boardgame",
+    "en": "Now. Let's take it nice and slow...",
+    "ko": "자. 천천히 느긋하게 가 보자고..."
+  },
+  {
+    "key": "K11265",
+    "speaker": "Aliena",
+    "scene": "B302_D05_Boardgame",
+    "en": "No, the battlefield is no place to get cozy.",
+    "ko": "아니, 전장은 느긋하게 굴 곳이 아니야."
+  },
+  {
+    "key": "K11266",
+    "speaker": "Richard knight",
+    "scene": "B302_D05_Boardgame",
+    "en": "Hey, don't rush me! I know what I'm doing!",
+    "ko": "야, 재촉하지 마! 나도 알아서 하고 있다고!"
+  },
+  {
+    "key": "K11267",
+    "speaker": "Catface",
+    "scene": "B302_D05_Boardgame",
+    "en": "Hey! Who's playing here, me or you?",
+    "ko": "이봐요! 지금 누가 두는 겁니까, 접니까 아가씨입니까?"
+  },
+  {
+    "key": "K11268",
+    "speaker": "Aliena",
+    "scene": "B302_D05_Boardgame",
+    "en": "Good choice. The general who gives in to anger will send his troops to their deaths.",
+    "ko": "잘 골랐어. 분노에 굴복하는 장수는 병사들을 죽음으로 내모는 법이지."
+  },
+  {
+    "key": "K11269",
+    "speaker": "Richard knight",
+    "scene": "B302_D05_Boardgame",
+    "en": "Exactly right, Allie.",
+    "ko": "바로 그거야, 앨리."
+  },
+  {
+    "key": "K11270",
+    "speaker": "Catface",
+    "scene": "B302_D05_Boardgame",
+    "en": "Damn right!",
+    "ko": "그렇고말고요!"
+  },
+  {
+    "key": "K11271",
+    "speaker": "Choice",
+    "scene": "B302_D05_Boardgame",
+    "en": "First I'll focus on defence. Let's see what Alonso's got!",
+    "ko": "일단 수비에 집중해야지. 알론소 실력 좀 보자고!"
+  },
+  {
+    "key": "K11272",
+    "speaker": "Choice",
+    "scene": "B302_D05_Boardgame",
+    "en": "If you thought I'd make myself vulnerable this early, think again!",
+    "ko": "내가 이렇게 일찍 빈틈을 보일 줄 알았다면 큰 착각이야!"
+  },
+  {
+    "key": "K11273",
+    "speaker": "Choice",
+    "scene": "B302_D05_Boardgame",
+    "en": "Well played. A classic opening move.",
+    "ko": "잘 두셨습니다. 정석적인 첫수군요."
+  },
+  {
+    "key": "K11274",
+    "speaker": "Choice",
+    "scene": "B302_D05_Boardgame",
+    "en": "Now's a good time to attack...",
+    "ko": "지금이 공격할 때야..."
+  },
+  {
+    "key": "K11275",
+    "speaker": "Choice",
+    "scene": "B302_D05_Boardgame",
+    "en": "Well, look who's opened up a weak spot! Now is a very good time to attack...",
+    "ko": "오, 누가 빈틈을 보였나 보시지! 지금이 공격할 절호의 기회야..."
+  },
+  {
+    "key": "K11276",
+    "speaker": "Aliena",
+    "scene": "B302_D05_Boardgame",
+    "en": "A slow, organised advance is better than a hasty attack.",
+    "ko": "성급한 공격보다 질서 있게 천천히 전진하는 게 나아."
+  },
+  {
+    "key": "K11277",
+    "speaker": "Richard knight",
+    "scene": "B302_D05_Boardgame",
+    "en": "But you can't win if you entrench in open battle, Allie!",
+    "ko": "하지만 전면전에서 참호만 파고 있으면 못 이겨, 앨리!"
+  },
+  {
+    "key": "K11278",
+    "speaker": "Catface",
+    "scene": "B302_D05_Boardgame",
+    "en": "Not if it holds back the few great men that make a difference!",
+    "ko": "판세를 바꿀 소수의 위대한 자들을 묶어 둔다면 그렇지 않습니다!"
+  },
+  {
+    "key": "K11279",
+    "speaker": "Aliena",
+    "scene": "B302_D05_Boardgame",
+    "en": "Sometimes victory lies in numbers. But often it lies in a single soldier at the right spot, right?",
+    "ko": "때로는 수가 승리를 가르지. 하지만 딱 맞는 자리에 선 병사 하나가 가를 때도 많아, 그렇지?"
+  },
+  {
+    "key": "K11280",
+    "speaker": "Richard knight",
+    "scene": "B302_D05_Boardgame",
+    "en": "Yes! And I play to win.",
+    "ko": "그렇지! 그리고 난 이기려고 둬."
+  },
+  {
+    "key": "K11281",
+    "speaker": "Catface",
+    "scene": "B302_D05_Boardgame",
+    "en": "My thoughts exactly!",
+    "ko": "제 생각도 바로 그겁니다!"
+  },
+  {
+    "key": "K11282",
+    "speaker": "Richard knight",
+    "scene": "B302_D05_Boardgame",
+    "en": "And here I stride to victory!",
+    "ko": "그리고 여기서 승리를 향해 성큼 나아간다!"
+  },
+  {
+    "key": "K11283",
+    "speaker": "Catface",
+    "scene": "B302_D05_Boardgame",
+    "en": "Here I come!",
+    "ko": "간다!"
+  },
+  {
+    "key": "K11284",
+    "speaker": "Symond btm",
+    "scene": "B302_D05_Boardgame",
+    "en": "You reached the end of the board!",
+    "ko": "판 끝까지 갔어요!"
+  },
+  {
+    "key": "K11285",
+    "speaker": "Richard knight",
+    "scene": "B302_D05_Boardgame",
+    "en": "What a crowning.",
+    "ko": "멋진 승격이군."
+  },
+  {
+    "key": "K11286",
+    "speaker": "Catface",
+    "scene": "B302_D05_Boardgame",
+    "en": "Did you see that crowning?",
+    "ko": "방금 승격하는 거 봤습니까?"
+  },
+  {
+    "key": "K11287",
+    "speaker": "Richard knight",
+    "scene": "B302_D05_Boardgame",
+    "en": "I got a king!",
+    "ko": "킹을 얻었다!"
+  },
+  {
+    "key": "K11288",
+    "speaker": "Catface",
+    "scene": "B302_D05_Boardgame",
+    "en": "Guess I have a king by my side now.",
+    "ko": "이제 내 옆에 킹이 생겼군."
+  },
+  {
+    "key": "K11289",
+    "speaker": "Alonso",
+    "scene": "B302_D05_Boardgame",
+    "en": "You call this piece a king?",
+    "ko": "이 말을 킹이라고 부르십니까?"
+  },
+  {
+    "key": "K11290",
+    "speaker": "Alonso",
+    "scene": "B302_D05_Boardgame",
+    "en": "In Spain we call it a queen. She is quite powerful and has a mind of her own.",
+    "ko": "스페인에서는 퀸(여왕)이라고 부릅니다. 아주 강력하고 제멋대로 움직이지요."
+  },
+  {
+    "key": "K11291",
+    "speaker": "Richard knight",
+    "scene": "B302_D05_Boardgame",
+    "en": "All right. A queen then! Now I can sweep the entire board with her.",
+    "ko": "좋아. 그럼 퀸이다! 이제 퀸으로 판 전체를 휩쓸 수 있어."
+  },
+  {
+    "key": "K11292",
+    "speaker": "Catface",
+    "scene": "B302_D05_Boardgame",
+    "en": "A queen then! Like Lady Aliena! She could lay waste to the whole board.",
+    "ko": "그럼 퀸(여왕)이군! 알리에나 아가씨처럼! 아가씨라면 판 전체를 쑥대밭으로 만드실 겁니다."
+  },
+  {
+    "key": "K11293",
+    "speaker": "Aliena",
+    "scene": "B302_D05_Boardgame",
+    "en": "No, don't be hasty. The highest art of war is to break the enemy without a fight.",
+    "ko": "아니, 서두르지 마. 최고의 병법은 싸우지 않고 적을 꺾는 거야."
+  },
+  {
+    "key": "K11294",
+    "speaker": "Richard knight",
+    "scene": "B302_D05_Boardgame",
+    "en": "Nonsense, I have to seize this advantage!",
+    "ko": "말도 안 돼, 이 기회를 잡아야 한다고!"
+  },
+  {
+    "key": "K11295",
+    "speaker": "Catface",
+    "scene": "B302_D05_Boardgame",
+    "en": "Bah! I might as well end him right now!",
+    "ko": "흥! 아예 지금 끝장내 버리는 게 낫겠습니다!"
+  },
+  {
+    "key": "K11296",
+    "speaker": "Aliena",
+    "scene": "B302_D05_Boardgame",
+    "en": "You know what you're doing. Show him what you can do!",
+    "ko": "잘 알고 하는 거잖아. 실력을 보여 줘!"
+  },
+  {
+    "key": "K11297",
+    "speaker": "Richard knight",
+    "scene": "B302_D05_Boardgame",
+    "en": "All right, Allie. Here we go!",
+    "ko": "좋아, 앨리. 간다!"
+  },
+  {
+    "key": "K11298",
+    "speaker": "Catface",
+    "scene": "B302_D05_Boardgame",
+    "en": "As you wish, my lady!",
+    "ko": "분부대로 하지요, 아가씨!"
+  },
+  {
+    "key": "K11299",
+    "speaker": "Richard knight",
+    "scene": "B302_D05_Boardgame",
+    "en": "I've got a queen on my side. Time to rampage.",
+    "ko": "내 편에 퀸이 생겼어. 이제 마구 휩쓸어 주지."
+  },
+  {
+    "key": "K11300",
+    "speaker": "Catface",
+    "scene": "B302_D05_Boardgame",
+    "en": "I've got a queen on my side. It's time to go on a rampage.",
+    "ko": "내 편에 퀸이 생겼군. 이제 한바탕 휩쓸어 볼까."
+  },
+  {
+    "key": "K11301",
+    "speaker": "Richard knight",
+    "scene": "B302_D05_Boardgame",
+    "en": "When the sovereign has been claimed, the game is almost decided.",
+    "ko": "군주를 잡고 나면 판은 거의 끝난 거지."
+  },
+  {
+    "key": "K11302",
+    "speaker": "Alonso",
+    "scene": "B302_D05_Boardgame",
+    "en": "I could fight to the last piece.",
+    "ko": "마지막 말까지 싸울 수도 있습니다."
+  },
+  {
+    "key": "K11303",
+    "speaker": "Alonso",
+    "scene": "B302_D05_Boardgame",
+    "en": "But a good commander has foresight. And I can see this game is lost.",
+    "ko": "하지만 훌륭한 지휘관은 앞을 내다보는 법이지요. 이 판은 졌습니다."
+  },
+  {
+    "key": "K11304",
+    "speaker": "Choice",
+    "scene": "B302_D05_Boardgame",
+    "en": "I admit defeat.",
+    "ko": "제가 졌습니다."
+  },
+  {
+    "key": "K11305",
+    "speaker": "Choice",
+    "scene": "B302_D05_Boardgame",
+    "en": "Aw, you ended this before it even began!",
+    "ko": "아, 시작도 하기 전에 끝나 버렸네요!"
+  },
+  {
+    "key": "K11306",
+    "speaker": "Choice",
+    "scene": "B302_D05_Boardgame",
+    "en": "Even a scribe would struggle making this an epic of glory.",
+    "ko": "이걸로는 서기라도 영광의 서사시를 쓰기 힘들겠는데요."
+  },
+  {
+    "key": "K11307",
+    "speaker": "Choice",
+    "scene": "B302_D05_Boardgame",
+    "en": "This was about strategy, not showmanship.",
+    "ko": "이건 전략 싸움이었지, 구경거리가 아니었어."
+  },
+  {
+    "key": "K11308",
+    "speaker": "Choice",
+    "scene": "B302_D05_Boardgame",
+    "en": "You're always so critical.",
+    "ko": "넌 맨날 트집이야."
+  },
+  {
+    "key": "K11309",
+    "speaker": "Choice",
+    "scene": "B302_D05_Boardgame",
+    "en": "I understand that he's the tactician and I endeavour to trust his instincts and experience to guide him.",
+    "ko": "리처드가 전략가라는 건 알아요. 그 직감과 경험을 믿어 보려고 해요."
+  },
+  {
+    "key": "K11310",
+    "speaker": "Choice",
+    "scene": "B302_D05_Boardgame",
+    "en": "I wouldn't go that far. I hear she's an exceptional diplomat—and businesswoman.",
+    "ko": "그 정도까진 아니지요. 아가씨야말로 뛰어난 외교가에—장사꾼이시라고 들었습니다."
+  },
+  {
+    "key": "K11311",
+    "speaker": "Choice",
+    "scene": "B302_D05_Boardgame",
+    "en": "I understand that you're the tactician. I will try to trust your instincts and experience in battle.",
+    "ko": "네가 전략가라는 건 알아. 전투에서는 네 직감과 경험을 믿어 볼게."
+  },
+  {
+    "key": "K11312",
+    "speaker": "Choice",
+    "scene": "B302_D05_Boardgame",
+    "en": "And it seems like Lady Aliena is an excellent strategic advisor.",
+    "ko": "그리고 알리에나 아가씨는 훌륭한 전략 참모인 것 같군요."
+  },
+  {
+    "key": "K11313",
+    "speaker": "Choice",
+    "scene": "B302_D05_Boardgame",
+    "en": "You work exceptionally well together.",
+    "ko": "두 분은 손발이 아주 잘 맞으시네요."
+  },
+  {
+    "key": "K11314",
+    "speaker": "Choice",
+    "scene": "B302_D05_Boardgame",
+    "en": "(gasps) He never makes compliments like this...",
+    "ko": "(헉) 저 사람이 이런 칭찬을 하다니..."
+  },
+  {
+    "key": "K11315",
+    "speaker": "Choice",
+    "scene": "B302_D05_Boardgame",
+    "en": "He's the tactician. I trust his instincts and experience to guide him.",
+    "ko": "그 사람이 전략가잖아요. 그 직감과 경험을 믿어요."
+  },
+  {
+    "key": "K11316",
+    "speaker": "Choice",
+    "scene": "B302_D05_Boardgame",
+    "en": "But you yourself are an exceptional diplomat and businesswoman, I hear. You complement each other in the way you think.",
+    "ko": "하지만 아가씨 본인도 뛰어난 외교가이자 장사꾼이시라고 들었습니다. 두 분은 생각하는 방식이 서로를 보완하는군요."
+  },
+  {
+    "key": "K11317",
+    "speaker": "Choice",
+    "scene": "B302_D05_Boardgame",
+    "en": "We certainly do!",
+    "ko": "당연하지!"
+  },
+  {
+    "key": "K11318",
+    "speaker": "Choice",
+    "scene": "B302_D05_Boardgame",
+    "en": "I guess you're right.",
+    "ko": "그 말이 맞는 것 같군."
+  },
+  {
+    "key": "K11319",
+    "speaker": "Choice",
+    "scene": "B302_D05_Boardgame",
+    "en": "If you are wise enough to trust this queen's instincts in these matters, my friend—",
+    "ko": "이 퀸(여왕)의 직감을 믿을 만큼 현명하시다면, 친구여—"
+  },
+  {
+    "key": "K11320",
+    "speaker": "Choice",
+    "scene": "B302_D05_Boardgame",
+    "en": "—you two will indeed be able to take back the earldom.",
+    "ko": "—두 분은 정말로 백작령을 되찾을 수 있을 겁니다."
+  },
+  {
+    "key": "K11321",
+    "speaker": "Choice",
+    "scene": "B302_D05_Boardgame",
+    "en": "And it seems like Miss Aliena is a valuable strategic advisor.",
+    "ko": "그리고 알리에나 양은 귀중한 전략 참모인 것 같군요."
+  },
+  {
+    "key": "K11322",
+    "speaker": "Choice",
+    "scene": "B302_D05_Boardgame",
+    "en": "This is a good start. But you have a long way to go.",
+    "ko": "시작은 좋습니다. 하지만 아직 갈 길이 멉니다."
+  },
+  {
+    "key": "K11323",
+    "speaker": "Choice",
+    "scene": "B302_D05_Boardgame",
+    "en": "It seems like Lady Aliena has her own ideas about warfare.",
+    "ko": "알리에나 아가씨는 전쟁에 대해 나름의 생각이 있으신 것 같군요."
+  },
+  {
+    "key": "K11324",
+    "speaker": "Choice",
+    "scene": "B302_D05_Boardgame",
+    "en": "These differences could have been your downfall.",
+    "ko": "이런 견해 차이가 패배로 이어질 수도 있었습니다."
+  },
+  {
+    "key": "K11325",
+    "speaker": "Choice",
+    "scene": "B302_D05_Boardgame",
+    "en": "Hm. She still thinks of me as her baby brother. But I don't need your advice, Allie.",
+    "ko": "흠. 앨리는 아직도 날 꼬마 동생으로 생각해. 하지만 네 충고는 필요 없어, 앨리."
+  },
+  {
+    "key": "K11326",
+    "speaker": "Choice",
+    "scene": "B302_D05_Boardgame",
+    "en": "I know! No offence, Lady Aliena, but this is my area of expertise.",
+    "ko": "압니다! 무례할 생각은 없습니다만, 알리에나 아가씨, 이건 제 전문 분야입니다."
+  },
+  {
+    "key": "K11327",
+    "speaker": "Choice",
+    "scene": "B302_D05_Boardgame",
+    "en": "You and Lady Aliena must be wise enough to trust each other in what you do best.",
+    "ko": "알리에나 아가씨와 서로가 가장 잘하는 일에서는 서로를 믿을 만큼 현명하셔야 합니다."
+  },
+  {
+    "key": "K11328",
+    "speaker": "Choice",
+    "scene": "B302_D05_Boardgame",
+    "en": "Then, my brother, she will be the queen that helps you take back the earldom.",
+    "ko": "그러면, 형제여, 아가씨는 백작령을 되찾게 도와줄 퀸(여왕)이 될 겁니다."
+  },
+  {
+    "key": "K11329",
+    "speaker": "Choice",
+    "scene": "B302_D05_Boardgame",
+    "en": "You think we can do it? So...can I rely on your loyalty?",
+    "ko": "우리가 해낼 수 있다고 생각해? 그럼...네 충성을 믿어도 되겠어?"
+  },
+  {
+    "key": "K11330",
+    "speaker": "Choice",
+    "scene": "B302_D05_Boardgame",
+    "en": "You are damn right she can! So can I rely on your loyalty?",
+    "ko": "물론 아가씨는 믿으셔도 되지! 그럼 네 충성은 믿어도 되겠나?"
+  },
+  {
+    "key": "K11331",
+    "speaker": "Choice",
+    "scene": "B302_D05_Boardgame",
+    "en": "You can.",
+    "ko": "믿으셔도 됩니다."
+  },
+  {
+    "key": "K11332",
+    "speaker": "Choice",
+    "scene": "B302_D05_Boardgame",
+    "en": "Of course! We are brothers in arms!",
+    "ko": "물론이죠! 우리는 전우잖아요!"
+  },
+  {
+    "key": "K11333",
+    "speaker": "Choice",
+    "scene": "B302_D05_Boardgame",
+    "en": "Good. You've an important battle ahead of you.",
+    "ko": "좋아요. 중요한 전투가 기다리고 있으니까요."
+  },
+  {
+    "key": "K11334",
+    "speaker": "Choice",
+    "scene": "B302_D05_Boardgame",
+    "en": "I will bring you the money.",
+    "ko": "돈은 내가 가져다줄게."
+  },
+  {
+    "key": "K11335",
+    "speaker": "",
+    "scene": "B302_findMegForMoney",
+    "en": "Find Meg to get your money.",
+    "ko": "메그를 찾아가 돈을 받는다."
+  },
+  {
+    "key": "K11336",
+    "speaker": "",
+    "scene": "B302_giveMoneyToCatface",
+    "en": "Give the remaining money to Sir Catface.",
+    "ko": "남은 돈을 캣페이스 경에게 준다."
+  },
+  {
+    "key": "K11337",
+    "speaker": "",
+    "scene": "B302_giveMoneyToPhilAndCatface",
+    "en": "Give money to Philip and Sir Catface.",
+    "ko": "필립과 캣페이스 경에게 돈을 준다."
+  },
+  {
+    "key": "K11338",
+    "speaker": "",
+    "scene": "B302_giveMoneyToPhilAndRichard",
+    "en": "Give money to Philip and Richard.",
+    "ko": "필립과 리처드에게 돈을 준다."
+  },
+  {
+    "key": "K11339",
+    "speaker": "",
+    "scene": "B302_giveMoneyToPhilip",
+    "en": "Give the remaining money to Philip.",
+    "ko": "남은 돈을 필립에게 준다."
+  },
+  {
+    "key": "K11340",
+    "speaker": "",
+    "scene": "B302_giveMoneyToRichard",
+    "en": "Give the remaining money to Richard.",
+    "ko": "남은 돈을 리처드에게 준다."
+  },
+  {
+    "key": "K11341",
+    "speaker": "Item",
+    "scene": "B302_Items",
+    "en": "Hopefully enough to get us all out of trouble.",
+    "ko": "이거면 모두 곤경에서 벗어날 수 있으면 좋겠다."
+  },
+  {
+    "key": "K11342",
+    "speaker": "Item",
+    "scene": "B302_Items",
+    "en": "There is still money left, but it's not mine to keep.",
+    "ko": "아직 돈이 남았지만, 내가 가질 돈은 아니다."
+  },
+  {
+    "key": "K11343",
+    "speaker": "Item",
+    "scene": "B302_Items",
+    "en": "A piece of the wool we're selling. Good quality.",
+    "ko": "우리가 파는 양모 한 조각. 품질이 좋다."
+  },
+  {
+    "key": "K11344",
+    "speaker": "Item",
+    "scene": "B302_Items",
+    "en": "A flat bread, soaked in dark sauce. Simple, but rich in flavour.",
+    "ko": "진한 소스에 적신 납작한 빵. 소박하지만 맛이 풍부하다."
+  },
+  {
+    "key": "K11345",
+    "speaker": "Item",
+    "scene": "B302_Items",
+    "en": "Fierges, a French board game. Richard and I used to play it.",
+    "ko": "피에르주. 프랑스 판 놀이다. 리처드와 자주 하곤 했다."
+  },
+  {
+    "key": "K11346",
+    "speaker": "",
+    "scene": "B302_joinPhilip",
+    "en": "Join Philip.",
+    "ko": "필립에게 간다."
+  },
+  {
+    "key": "K11347",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "here he is",
+    "ko": "여기 있네"
+  },
+  {
+    "key": "K11348",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "drinking and bragging",
+    "ko": "술 마시며 허풍 떨고"
+  },
+  {
+    "key": "K11349",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "to lift his spirits before the battle",
+    "ko": "싸우기 전에 기운을 내려는 거겠지"
+  },
+  {
+    "key": "K11350",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "Sir Alonso de Toledo",
+    "ko": "톨레도의 알론소 경"
+  },
+  {
+    "key": "K11351",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "some compare his swordplay to dance",
+    "ko": "검술이 춤 같다는 사람도 있어"
+  },
+  {
+    "key": "K11352",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "a competent ally",
+    "ko": "든든한 아군이야"
+  },
+  {
+    "key": "K11353",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "Sir Symond of Stapleforde",
+    "ko": "스테이플퍼드의 사이먼드 경"
+  },
+  {
+    "key": "K11354",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "around Richard's age",
+    "ko": "리처드 또래야"
+  },
+  {
+    "key": "K11355",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "he and Richard were fellow squires",
+    "ko": "리처드와 함께 종자 생활을 했지"
+  },
+  {
+    "key": "K11356",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "taverns used to be well visited",
+    "ko": "예전엔 주점마다 손님이 북적였는데"
+  },
+  {
+    "key": "K11357",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "one could barely find a seat",
+    "ko": "앉을 자리 찾기도 힘들었지"
+  },
+  {
+    "key": "K11358",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "lead to guest rooms",
+    "ko": "손님방으로 이어지는 곳"
+  },
+  {
+    "key": "K11359",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "and other luxuries",
+    "ko": "그 밖의 사치도 있고"
+  },
+  {
+    "key": "K11360",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "I wonder how many guests can afford this",
+    "ko": "이런 데 묵을 여유가 있는 손님이 몇이나 될까"
+  },
+  {
+    "key": "K11361",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "a payment left in desperation?",
+    "ko": "궁지에 몰려 두고 간 대금일까?"
+  },
+  {
+    "key": "K11362",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "no crest I recognise",
+    "ko": "내가 아는 문장은 아니야"
+  },
+  {
+    "key": "K11363",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "everyone gets one these days",
+    "ko": "요즘은 누구나 하나씩 갖고 있지"
+  },
+  {
+    "key": "K11364",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "how often has it been filled today?",
+    "ko": "오늘 몇 번이나 채웠을까?"
+  },
+  {
+    "key": "K11365",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "wine is expensive but Richard's pockets are deep",
+    "ko": "포도주는 비싸지만 리처드는 주머니가 두둑하지"
+  },
+  {
+    "key": "K11366",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "wine is expensive but Sir Catface's pockets are deep",
+    "ko": "포도주는 비싸지만 캣페이스 경은 주머니가 두둑하지"
+  },
+  {
+    "key": "K11367",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "if only they weren't my pockets too",
+    "ko": "그게 내 주머니만 아니면 좋을 텐데"
+  },
+  {
+    "key": "K11368",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "rarely see wine outside of church",
+    "ko": "교회 밖에서 포도주를 보기는 드물어"
+  },
+  {
+    "key": "K11369",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "tavern must have a few rich patrons",
+    "ko": "이 주점엔 부자 손님이 몇 있나 봐"
+  },
+  {
+    "key": "K11370",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "Richard has developed a taste for it, too",
+    "ko": "리처드도 이제 맛을 들였구나"
+  },
+  {
+    "key": "K11371",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "Sir Catface has always had a taste for it, too",
+    "ko": "캣페이스 경은 늘 이걸 좋아했지"
+  },
+  {
+    "key": "K11372",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "he's tense",
+    "ko": "긴장했네"
+  },
+  {
+    "key": "K11373",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "prefers life in the priory—not meeting earls",
+    "ko": "백작을 만나기보단 수도원에 있는 게 좋으신 분이야"
+  },
+  {
+    "key": "K11374",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "yet his sense of duty compels him",
+    "ko": "그래도 책임감 때문에 나서신 거지"
+  },
+  {
+    "key": "K11375",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "my business partner in Shiring",
+    "ko": "샤이어링의 내 사업 동료"
+  },
+  {
+    "key": "K11376",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "wouldn't be in this trade without her",
+    "ko": "이분이 없었으면 이 장사는 못 했을 거야"
+  },
+  {
+    "key": "K11377",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "looks like trouble",
+    "ko": "골치 아프겠는데"
+  },
+  {
+    "key": "K11378",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "some customers are stubborn mules",
+    "ko": "어떤 손님은 정말 고집불통이야"
+  },
+  {
+    "key": "K11379",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "a particularly unreasonable case",
+    "ko": "유난히 말이 안 통하는 경우야"
+  },
+  {
+    "key": "K11380",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "another success",
+    "ko": "또 한 건 성공"
+  },
+  {
+    "key": "K11381",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "negotiating is quite fun",
+    "ko": "흥정은 꽤 재미있어"
+  },
+  {
+    "key": "K11382",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "all wait to see the earl",
+    "ko": "다들 백작을 만나려고 기다리고 있어"
+  },
+  {
+    "key": "K11383",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "court day",
+    "ko": "재판 날이니까"
+  },
+  {
+    "key": "K11384",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "they don't look very confident",
+    "ko": "다들 자신 없어 보여"
+  },
+  {
+    "key": "K11385",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "I remember him",
+    "ko": "저 사람 기억나"
+  },
+  {
+    "key": "K11386",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "used to be loyal to my father",
+    "ko": "예전엔 아버지께 충성했었지"
+  },
+  {
+    "key": "K11387",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "they say Jack's father was hanged here",
+    "ko": "잭의 아버지가 여기서 교수형을 당했다던데"
+  },
+  {
+    "key": "K11388",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "is that true?",
+    "ko": "그게 사실일까?"
+  },
+  {
+    "key": "K11389",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "was he really a thief?",
+    "ko": "정말 도둑이었을까?"
+  },
+  {
+    "key": "K11390",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "a beautiful sight",
+    "ko": "보기 좋네"
+  },
+  {
+    "key": "K11391",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "dry enough to sell at full price",
+    "ko": "제값에 팔 만큼 잘 말랐어"
+  },
+  {
+    "key": "K11392",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "most of it already sold",
+    "ko": "벌써 거의 다 팔렸어"
+  },
+  {
+    "key": "K11393",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "other merchants offer cloth and felt",
+    "ko": "다른 상인들은 옷감이랑 펠트를 팔아"
+  },
+  {
+    "key": "K11394",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "sell for higher prices—easier to transport",
+    "ko": "값도 더 받고—나르기도 쉽지"
+  },
+  {
+    "key": "K11395",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "but fulling wool is tough and expensive",
+    "ko": "하지만 양모 축융은 힘들고 돈이 많이 들어"
+  },
+  {
+    "key": "K11396",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "east gate leads to Winchester",
+    "ko": "동문은 윈체스터로 이어져"
+  },
+  {
+    "key": "K11397",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "many craftsmen who weave and dye wool",
+    "ko": "양모를 짜고 염색하는 장인이 많은 곳이야"
+  },
+  {
+    "key": "K11398",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "north gate leads to Kingsbridge",
+    "ko": "북문은 킹스브리지로 이어져"
+  },
+  {
+    "key": "K11399",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "would be nice to travel with Jack",
+    "ko": "잭이랑 같이 여행하면 좋겠다"
+  },
+  {
+    "key": "K11400",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "we must tell everyone about us soon",
+    "ko": "우리 사이를 곧 모두에게 알려야 해"
+  },
+  {
+    "key": "K11401",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "monks usually keep to their monasteries",
+    "ko": "수도사들은 보통 수도원 밖에 잘 안 나오는데"
+  },
+  {
+    "key": "K11402",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "seen them before?",
+    "ko": "전에 본 적 있나?"
+  },
+  {
+    "key": "K11403",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "not in Kingsbridge",
+    "ko": "킹스브리지에선 아니야"
+  },
+  {
+    "key": "K11404",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "carrying a hunk of meat",
+    "ko": "고기 덩어리를 들고 가네"
+  },
+  {
+    "key": "K11405",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "at her age, I only ran around for play",
+    "ko": "저 나이 때 난 놀려고만 뛰어다녔는데"
+  },
+  {
+    "key": "K11406",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "bread looks old",
+    "ko": "빵이 오래돼 보여"
+  },
+  {
+    "key": "K11407",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "hard as bricks",
+    "ko": "벽돌처럼 딱딱하네"
+  },
+  {
+    "key": "K11408",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "doesn't sell well",
+    "ko": "잘 안 팔리나 봐"
+  },
+  {
+    "key": "K11409",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "good bargain for excellent quality",
+    "ko": "이 품질에 이 값이면 싸네"
+  },
+  {
+    "key": "K11410",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "bet Jack would love to talk with him sometime",
+    "ko": "잭이 언젠가 저 사람이랑 얘기하고 싶어 할 거야"
+  },
+  {
+    "key": "K11411",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "a fleece fair means merchants",
+    "ko": "양모 시장이 서면 상인들이 오지"
+  },
+  {
+    "key": "K11412",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "Flemish are the most respected of the trade",
+    "ko": "이 업계에선 플랑드르 사람들이 가장 인정받아"
+  },
+  {
+    "key": "K11413",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "if I could only negotiate with them, life would be easier",
+    "ko": "그 사람들이랑 거래만 할 수 있으면 살기 편할 텐데"
+  },
+  {
+    "key": "K11414",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "it's the bishop's castle",
+    "ko": "주교의 성이야"
+  },
+  {
+    "key": "K11415",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "what little Waleran could build",
+    "ko": "월러런이 그나마 지은 게 이 정도"
+  },
+  {
+    "key": "K11416",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "Philip told me about his plans",
+    "ko": "필립이 그 사람 계획을 얘기해 줬어"
+  },
+  {
+    "key": "K11417",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "it's the bishop's palace",
+    "ko": "주교궁이야"
+  },
+  {
+    "key": "K11418",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "jack would want to go closer to see it",
+    "ko": "잭이라면 가까이 가서 보고 싶어 하겠지"
+  },
+  {
+    "key": "K11419",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "curiosity beats common sense sometimes",
+    "ko": "호기심이 상식을 이길 때가 있으니까"
+  },
+  {
+    "key": "K11420",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "Shiring suffers, but the blacksmith is still here",
+    "ko": "샤이어링은 힘들어도 대장장이는 아직 있네"
+  },
+  {
+    "key": "K11421",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "everyone seems to ignore him",
+    "ko": "다들 저 사람을 못 본 척하는 것 같아"
+  },
+  {
+    "key": "K11422",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "even the sheriff",
+    "ko": "주 장관까지도"
+  },
+  {
+    "key": "K11423",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "wonder why",
+    "ko": "왜일까"
+  },
+  {
+    "key": "K11424",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "there were many more patrons",
+    "ko": "손님이 훨씬 많았는데"
+  },
+  {
+    "key": "K11425",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "joy is a rare sight today",
+    "ko": "오늘은 기쁜 얼굴 보기가 힘들어"
+  },
+  {
+    "key": "K11426",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "must be the drink",
+    "ko": "술 때문이겠지"
+  },
+  {
+    "key": "K11427",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "and despair",
+    "ko": "절망 때문이거나"
+  },
+  {
+    "key": "K11428",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "how long have they been here?",
+    "ko": "언제부터 여기 있었을까?"
+  },
+  {
+    "key": "K11429",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "what are they waiting for?",
+    "ko": "뭘 기다리는 걸까?"
+  },
+  {
+    "key": "K11430",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "seem lost in thought",
+    "ko": "생각에 잠긴 것 같아"
+  },
+  {
+    "key": "K11431",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "the town drunk",
+    "ko": "동네 술꾼"
+  },
+  {
+    "key": "K11432",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "gazes into the fire",
+    "ko": "불을 멍하니 바라보고 있어"
+  },
+  {
+    "key": "K11433",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "more absent-minded than usual",
+    "ko": "평소보다 더 넋이 나가 있네"
+  },
+  {
+    "key": "K11434",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "supposed to be a building of hope",
+    "ko": "희망을 주는 건물이어야 하는데"
+  },
+  {
+    "key": "K11435",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "Tom's cathedral was meant to even surpass this",
+    "ko": "톰 아저씨의 대성당은 이보다 더 훌륭할 예정이었는데"
+  },
+  {
+    "key": "K11436",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "poor man",
+    "ko": "불쌍한 사람"
+  },
+  {
+    "key": "K11437",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "apathetic",
+    "ko": "무기력해"
+  },
+  {
+    "key": "K11438",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "by God... he reminds me of father",
+    "ko": "세상에... 아버지 생각이 나"
+  },
+  {
+    "key": "K11439",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "not a good way to prepare to fight",
+    "ko": "싸울 준비를 이렇게 하면 안 되는데"
+  },
+  {
+    "key": "K11440",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "they should focus",
+    "ko": "정신 좀 차려야 할 텐데"
+  },
+  {
+    "key": "K11441",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "has become so impulsive",
+    "ko": "너무 충동적이 됐어"
+  },
+  {
+    "key": "K11442",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "hope they can find a way",
+    "ko": "방법을 찾았으면 좋겠다"
+  },
+  {
+    "key": "K11443",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "hope they will be fine",
+    "ko": "무사했으면 좋겠다"
+  },
+  {
+    "key": "K11444",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "would be unwise to lose him",
+    "ko": "저 사람을 잃는 건 어리석은 일이야"
+  },
+  {
+    "key": "K11445",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "two stubborn mules",
+    "ko": "고집불통 둘"
+  },
+  {
+    "key": "K11446",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "overwhelmed",
+    "ko": "어쩔 줄 몰라 해"
+  },
+  {
+    "key": "K11447",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "doesn't know what to do",
+    "ko": "뭘 해야 할지 모르네"
+  },
+  {
+    "key": "K11448",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "at least one who worries",
+    "ko": "걱정하는 사람이 하나는 있네"
+  },
+  {
+    "key": "K11449",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "not enough to keep the peace",
+    "ko": "평화를 지키기엔 부족해"
+  },
+  {
+    "key": "K11450",
+    "speaker": "Thought",
+    "scene": "B302_Thoughts",
+    "en": "they need to stick together",
+    "ko": "똘똘 뭉쳐야 할 텐데"
+  },
+  {
+    "key": "K11451",
+    "speaker": "Choice",
+    "scene": "B303_D1",
+    "en": "Aliena: (Defend the people of Shiring!)",
+    "ko": "알리에나: (샤이어링 사람들을 변호한다!)"
+  },
+  {
+    "key": "K11452",
+    "speaker": "Choice",
+    "scene": "B303_D1",
+    "en": "Philip: (Demand access to stone and timber!)",
+    "ko": "필립: (석재와 목재를 쓰게 해 달라고 요구한다!)"
+  },
+  {
+    "key": "K11453",
+    "speaker": "Sheriff Eustace",
+    "scene": "B303_D01_Audience",
+    "en": "Philip of Gwynedd. Prior of Kingsbridge.",
+    "ko": "귀네드의 필립. 킹스브리지 수도원장."
+  },
+  {
+    "key": "K11454",
+    "speaker": "Philip",
+    "scene": "B303_D01_Audience",
+    "en": "Thank you for hearing me, Earl Percy.",
+    "ko": "제 말을 들어 주셔서 감사합니다, 퍼시 백작님."
+  },
+  {
+    "key": "K11455",
+    "speaker": "Philip",
+    "scene": "B303_D01_Audience",
+    "en": "Please allow me to introduce my friend—Aliena of Kingsbridge.",
+    "ko": "제 친구를 소개하겠습니다—킹스브리지의 알리에나입니다."
+  },
+  {
+    "key": "K11456",
+    "speaker": "CU3 William",
+    "scene": "B303_D01_Audience",
+    "en": "I knew it was you.",
+    "ko": "너일 줄 알았어."
+  },
+  {
+    "key": "K11457",
+    "speaker": "Choice",
+    "scene": "B303_D01_Audience",
+    "en": "Aw.",
+    "ko": "어머."
+  },
+  {
+    "key": "K11458",
+    "speaker": "CU2 William",
+    "scene": "B303_D01_Audience",
+    "en": "It doesn't sound like you missed me.",
+    "ko": "날 그리워한 것 같진 않네."
+  },
+  {
+    "key": "K11459",
+    "speaker": "Philip",
+    "scene": "B303_D01_Audience",
+    "en": "I demand to talk to the earl of Shiring!",
+    "ko": "샤이어링 백작과 이야기하게 해 주십시오!"
+  },
+  {
+    "key": "K11460",
+    "speaker": "Philip",
+    "scene": "B303_D01_Audience",
+    "en": "He has broken his word!",
+    "ko": "그분은 약속을 어겼습니다!"
+  },
+  {
+    "key": "K11461",
+    "speaker": "NPC",
+    "scene": "B303_D01_Audience",
+    "en": "You are talking to the earl of Shiring.",
+    "ko": "지금 샤이어링 백작님께 말씀하고 계십니다."
+  },
+  {
+    "key": "K11462",
+    "speaker": "Philip",
+    "scene": "B303_D01_Audience",
+    "en": "Bishop Waleran.",
+    "ko": "월러런 주교님."
+  },
+  {
+    "key": "K11463",
+    "speaker": "Waleran",
+    "scene": "B303_D01_Audience",
+    "en": "The enemies of this earldom have taken Percy Hamleigh from our midst.",
+    "ko": "이 백작령의 적들이 우리 곁에서 퍼시 햄리를 앗아 갔네."
+  },
+  {
+    "key": "K11464",
+    "speaker": "Waleran",
+    "scene": "B303_D01_Audience",
+    "en": "Do you consider yourself a friend of the earldom of Shiring, Philip?",
+    "ko": "자네는 스스로를 샤이어링 백작령의 친구라고 여기는가, 필립?"
+  },
+  {
+    "key": "K11465",
+    "speaker": "CU2 William",
+    "scene": "B303_D01_Audience",
+    "en": "Friend?!",
+    "ko": "친구?!"
+  },
+  {
+    "key": "K11466",
+    "speaker": "CU2 William",
+    "scene": "B303_D01_Audience",
+    "en": "That damned monk is drinking the blood of my earldom.",
+    "ko": "저 빌어먹을 수도사가 내 백작령의 피를 빨아먹고 있어."
+  },
+  {
+    "key": "K11467",
+    "speaker": "Waleran",
+    "scene": "B303_D01_Audience",
+    "en": "It is not for us to damn them, Lord William.",
+    "ko": "그들을 저주하는 건 우리 몫이 아닙니다, 윌리엄 경."
+  },
+  {
+    "key": "K11468",
+    "speaker": "Waleran",
+    "scene": "B303_D01_Audience",
+    "en": "But judge them, we must.",
+    "ko": "하지만 심판은 해야지요."
+  },
+  {
+    "key": "K11469",
+    "speaker": "CU2 William",
+    "scene": "B303_D01_Audience",
+    "en": "I don't take as kindly to thieves as my father did.",
+    "ko": "난 아버지처럼 도둑놈들한테 너그럽지 않아."
+  },
+  {
+    "key": "K11470",
+    "speaker": "CU2 William",
+    "scene": "B303_D01_Audience",
+    "en": "Shiring is changing.",
+    "ko": "샤이어링은 변하고 있어."
+  },
+  {
+    "key": "K11471",
+    "speaker": "Aliena",
+    "scene": "B303_D01_Audience",
+    "en": "What you are doing to the people of Shiring is shameful!",
+    "ko": "당신들이 샤이어링 사람들한테 하는 짓은 수치스러운 일이에요!"
+  },
+  {
+    "key": "K11472",
+    "speaker": "Waleran",
+    "scene": "B303_D01_Audience",
+    "en": "Your father would have done well to teach you respect.",
+    "ko": "자네 아버지가 예의를 가르쳤더라면 좋았을 텐데."
+  },
+  {
+    "key": "K11473",
+    "speaker": "CU3 William",
+    "scene": "B303_D01_Audience",
+    "en": "The monk's a thief and so are you!",
+    "ko": "저 수도사도 도둑이고 너도 도둑이야!"
+  },
+  {
+    "key": "K11474",
+    "speaker": "CU3 William",
+    "scene": "B303_D01_Audience",
+    "en": "And I don't take as kindly to thieves as my father did.",
+    "ko": "그리고 난 아버지처럼 도둑놈들한테 너그럽지 않아."
+  },
+  {
+    "key": "K11475",
+    "speaker": "CU3 William",
+    "scene": "B303_D01_Audience",
+    "en": "Shiring will change.",
+    "ko": "샤이어링은 변할 거야."
+  },
+  {
+    "key": "K11476",
+    "speaker": "Philip",
+    "scene": "B303_D01_Audience",
+    "en": "Your parents had an agreement with King Stephen!",
+    "ko": "당신 부모님은 스티븐 왕과 합의하셨습니다!"
+  },
+  {
+    "key": "K11477",
+    "speaker": "CU3 William",
+    "scene": "B303_D01_Audience",
+    "en": "You are a thief!",
+    "ko": "너는 도둑이야!"
+  },
+  {
+    "key": "K11478",
+    "speaker": "CU3 William",
+    "scene": "B303_D01_Audience",
+    "en": "You both are!",
+    "ko": "너희 둘 다!"
+  },
+  {
+    "key": "K11479",
+    "speaker": "CU3 William",
+    "scene": "B303_D01_Audience",
+    "en": "And you once told me that some sins cannot simply be forgiven.",
+    "ko": "그리고 당신이 그랬지, 어떤 죄는 그냥 용서받을 수 없다고."
+  },
+  {
+    "key": "K11480",
+    "speaker": "CU3 William",
+    "scene": "B303_D01_Audience",
+    "en": "You once told me that I was a beast.",
+    "ko": "당신이 그랬지, 내가 짐승이라고."
+  },
+  {
+    "key": "K11481",
+    "speaker": "CU3 William",
+    "scene": "B303_D01_Audience",
+    "en": "Then it should not surpise you that I don't take as kindly to thieves as my father did.",
+    "ko": "그러니 내가 아버지처럼 도둑놈들한테 너그럽지 않다고 놀랄 것도 없겠지."
+  },
+  {
+    "key": "K11482",
+    "speaker": "CU2 Aliena",
+    "scene": "B303_D01_Audience",
+    "en": "What crimes did we commit, then?!",
+    "ko": "그럼 우리가 무슨 죄를 지었다는 거죠?!"
+  },
+  {
+    "key": "K11483",
+    "speaker": "CU2 William",
+    "scene": "B303_D01_Audience",
+    "en": "The king has never licenced a market in Kingsbridge.",
+    "ko": "왕은 킹스브리지에 시장을 허가한 적이 없어."
+  },
+  {
+    "key": "K11484",
+    "speaker": "Waleran",
+    "scene": "B303_D01_Audience",
+    "en": "Your market is illegal, Philip.",
+    "ko": "자네 시장은 불법일세, 필립."
+  },
+  {
+    "key": "K11485",
+    "speaker": "CU2 William",
+    "scene": "B303_D01_Audience",
+    "en": "You are stealing my taxes by allowing my people to trade in your sorry priory and you disrespect my authority!",
+    "ko": "내 백성들이 그 초라한 수도원에서 장사하게 놔둬서 내 세금을 훔치고, 내 권위를 무시하고 있잖아!"
+  },
+  {
+    "key": "K11486",
+    "speaker": "CU2 Aliena",
+    "scene": "B303_D01_Audience",
+    "en": "Is that true, Philip?",
+    "ko": "정말이에요, 필립?"
+  },
+  {
+    "key": "K11487",
+    "speaker": "CU2 Philip",
+    "scene": "B303_D01_Audience",
+    "en": "I will talk to the king about this.",
+    "ko": "이 일은 왕께 말씀드리겠습니다."
+  },
+  {
+    "key": "K11488",
+    "speaker": "Waleran",
+    "scene": "B303_D01_Audience",
+    "en": "You, your friends and your brother have always played by your own rules.",
+    "ko": "자네와 자네 친구들, 자네 동생은 늘 자기들 멋대로 굴었지."
+  },
+  {
+    "key": "K11489",
+    "speaker": "Waleran",
+    "scene": "B303_D01_Audience",
+    "en": "You and your friends have always played by your own rules.",
+    "ko": "자네와 자네 친구들은 늘 자기들 멋대로 굴었지."
+  },
+  {
+    "key": "K11490",
+    "speaker": "Waleran",
+    "scene": "B303_D01_Audience",
+    "en": "But not anymore.",
+    "ko": "하지만 이제는 아닐세."
+  },
+  {
+    "key": "K11491",
+    "speaker": "Philip",
+    "scene": "B303_D01_Audience",
+    "en": "Francis?",
+    "ko": "프랜시스?"
+  },
+  {
+    "key": "K11492",
+    "speaker": "Philip",
+    "scene": "B303_D01_Audience",
+    "en": "Where is my brother?",
+    "ko": "제 동생은 어디 있습니까?"
+  },
+  {
+    "key": "K11493",
+    "speaker": "CU3 William",
+    "scene": "B303_D01_Audience",
+    "en": "He got what he deserved.",
+    "ko": "받을 대가를 받았지."
+  },
+  {
+    "key": "K11494",
+    "speaker": "Philip",
+    "scene": "B303_D01_Audience",
+    "en": "Where is he?! Tell me!!",
+    "ko": "어디 있습니까?! 말하십시오!!"
+  },
+  {
+    "key": "K11495",
+    "speaker": "Waleran",
+    "scene": "B303_D01_Audience",
+    "en": "Fracture for fracture.",
+    "ko": "부러뜨린 자는 부러뜨림을 당하고,"
+  },
+  {
+    "key": "K11496",
+    "speaker": "Waleran",
+    "scene": "B303_D01_Audience",
+    "en": "Eye for eye.",
+    "ko": "눈은 눈으로,"
+  },
+  {
+    "key": "K11497",
+    "speaker": "Waleran",
+    "scene": "B303_D01_Audience",
+    "en": "Tooth for tooth.",
+    "ko": "이는 이로."
+  },
+  {
+    "key": "K11498",
+    "speaker": "Waleran",
+    "scene": "B303_D01_Audience",
+    "en": "The days of Kingsbridge Cathedral are over.",
+    "ko": "킹스브리지 대성당의 시대는 끝났네."
+  },
+  {
+    "key": "K11499",
+    "speaker": "CU3 William",
+    "scene": "B303_D01_Audience",
+    "en": "The next time I will show no mercy.",
+    "ko": "다음번엔 자비 따윈 없을 거다."
+  }
+]

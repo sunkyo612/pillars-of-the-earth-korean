@@ -1,0 +1,1381 @@
+[
+  {
+    "key": "K19418",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ I am here because of you.",
+    "ko": "너 때문에 왔어."
+  },
+  {
+    "key": "K19419",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Among other things I came for you.",
+    "ko": "여러 이유가 있지만, 너를 위해 온 것도 있어."
+  },
+  {
+    "key": "K19420",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ I need to speak to Regan Hamleigh.",
+    "ko": "리건 햄리와 이야기해야 해."
+  },
+  {
+    "key": "K19421",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ How do you do? Are you all right?",
+    "ko": "잘 지냈어? 괜찮아?"
+  },
+  {
+    "key": "K19422",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ You could help with my business.",
+    "ko": "네가 내 일을 도와줄 수 있을 거야."
+  },
+  {
+    "key": "K19423",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ That is up to you.",
+    "ko": "그건 너 하기에 달렸어."
+  },
+  {
+    "key": "K19424",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Can you take me to Lady Hamleigh?",
+    "ko": "햄리 부인에게 데려다줄 수 있겠어?"
+  },
+  {
+    "key": "K19425",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Run to Kingsbridge. They will help you.",
+    "ko": "킹스브리지로 도망가. 거기서 도와줄 거야."
+  },
+  {
+    "key": "K19426",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ I will talk to Walter then.",
+    "ko": "그럼 월터와 이야기해 볼게."
+  },
+  {
+    "key": "K19427",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Disguise yourself and run.",
+    "ko": "변장하고 도망가."
+  },
+  {
+    "key": "K19428",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Disguise yourself and take my dagger.",
+    "ko": "변장하고 내 단검을 가져가."
+  },
+  {
+    "key": "K19429",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Yes, people will die.",
+    "ko": "그래, 사람들이 죽을 거야."
+  },
+  {
+    "key": "K19430",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ (Avoid a direct answer)",
+    "ko": "(확답을 피한다)"
+  },
+  {
+    "key": "K19431",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ What do you care about Regan Hamleigh?",
+    "ko": "리건 햄리를 왜 그렇게 챙기는 거야?"
+  },
+  {
+    "key": "K19432",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ I can try, but I can't promise.",
+    "ko": "노력은 해 볼게. 하지만 약속은 못 해."
+  },
+  {
+    "key": "K19433",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ I will, if you promise to leave right now!",
+    "ko": "약속할게. 네가 지금 당장 떠난다면!"
+  },
+  {
+    "key": "K19434",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Hugh will look for me any moment now.",
+    "ko": "휴가 곧 저를 찾으러 올 거예요."
+  },
+  {
+    "key": "K19435",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Why did you come?",
+    "ko": "왜 오셨어요?"
+  },
+  {
+    "key": "K19436",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ We don't have much time.",
+    "ko": "시간이 별로 없어요."
+  },
+  {
+    "key": "K19437",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ There is an army of outlaws hiding in the woods waiting for my signal.",
+    "ko": "숲에 무법자 군대가 숨어서 내 신호를 기다리고 있어."
+  },
+  {
+    "key": "K19438",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ You need to be out of the way when they come.",
+    "ko": "그들이 들이닥칠 때 너는 피해 있어야 해."
+  },
+  {
+    "key": "K19439",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ But I mustn't leave.",
+    "ko": "하지만 전 떠나면 안 돼요."
+  },
+  {
+    "key": "K19440",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ These people have suffered greatly under William Hamleigh's rule.",
+    "ko": "이곳 사람들은 윌리엄 햄리의 통치 아래서 큰 고통을 겪었어."
+  },
+  {
+    "key": "K19441",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ They are very angry at your husband's family and I want you to be safe.",
+    "ko": "다들 네 남편 집안에 몹시 화가 나 있어. 난 네가 무사하길 바라."
+  },
+  {
+    "key": "K19442",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Will people die?",
+    "ko": "사람들이 죽게 되나요?"
+  },
+  {
+    "key": "K19443",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ King Stephen has declared a truce with Empress Maude.",
+    "ko": "스티븐 왕이 모드 황후와 휴전을 선언했어."
+  },
+  {
+    "key": "K19444",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Among many things it puts Earlscastle back into the hands of my family.",
+    "ko": "그 조건 중 하나로 얼스캐슬이 우리 집안에 돌아오게 됐어."
+  },
+  {
+    "key": "K19445",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ William's tyranny is over. This land might finally see peace again.",
+    "ko": "윌리엄의 폭정은 끝났어. 이 땅에도 드디어 평화가 올지 몰라."
+  },
+  {
+    "key": "K19446",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ I know. He's been raging about it for days.",
+    "ko": "알아요. 그이가 며칠째 그 일로 길길이 날뛰고 있어요."
+  },
+  {
+    "key": "K19447",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ He even murdered someone for just mentioning it while he was eating.",
+    "ko": "식사 중에 그 얘기를 꺼냈다는 이유만으로 사람을 죽이기까지 했어요."
+  },
+  {
+    "key": "K19448",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ There is also another reason why I came:",
+    "ko": "내가 온 이유가 하나 더 있어."
+  },
+  {
+    "key": "K19449",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ To talk to Regan Hamleigh and to get you far away from here until things are settled.",
+    "ko": "리건 햄리와 이야기하고, 일이 정리될 때까지 너를 여기서 멀리 빼내려고."
+  },
+  {
+    "key": "K19450",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ So that you can finally be safe!",
+    "ko": "그래야 너도 마침내 안전해질 테니까!"
+  },
+  {
+    "key": "K19451",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ What will become of me then?",
+    "ko": "그럼 저는 어떻게 되는 거예요?"
+  },
+  {
+    "key": "K19452",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ That's why I am here to talk to his mother. She send a signal that she is willing to negotiate.",
+    "ko": "그래서 그의 어머니와 이야기하러 온 거야. 협상할 뜻이 있다는 신호를 보냈거든."
+  },
+  {
+    "key": "K19453",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ But if we can't agree upon terms, I am afraid, we will have to take Earlscastle by force.",
+    "ko": "하지만 조건이 맞지 않으면, 유감이지만 얼스캐슬을 힘으로 빼앗을 수밖에 없어."
+  },
+  {
+    "key": "K19454",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ And what will become of me?",
+    "ko": "그럼 저는 어떻게 되는데요?"
+  },
+  {
+    "key": "K19455",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Are you all right?",
+    "ko": "괜찮아?"
+  },
+  {
+    "key": "K19456",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ If they see me with you, they will kill me.",
+    "ko": "언니랑 같이 있는 걸 들키면 전 죽어요."
+  },
+  {
+    "key": "K19457",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Please, you need to leave! Now!",
+    "ko": "제발, 떠나셔야 해요! 지금요!"
+  },
+  {
+    "key": "K19458",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ We don't have much time!",
+    "ko": "시간이 별로 없어요!"
+  },
+  {
+    "key": "K19459",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Hurry up in there!",
+    "ko": "안에서 빨리 좀 해!"
+  },
+  {
+    "key": "K19460",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Or do you want me to come in and pull you out?",
+    "ko": "아니면 내가 들어가서 끌어내 줄까?"
+  },
+  {
+    "key": "K19461",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Lady Regan said that you might come here.",
+    "ko": "리건 마님이 언니가 여기 올지도 모른다고 하셨어요."
+  },
+  {
+    "key": "K19462",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ She wanted to talk to you. Walter will take you to her.",
+    "ko": "언니와 이야기하고 싶어 하세요. 월터가 마님께 데려다줄 거예요."
+  },
+  {
+    "key": "K19463",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ This sounds like a trap.",
+    "ko": "함정 같은데."
+  },
+  {
+    "key": "K19464",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ I have to go. I'm sorry!",
+    "ko": "가 봐야 해요. 미안해요!"
+  },
+  {
+    "key": "K19465",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ I'm waiting!",
+    "ko": "기다리고 있잖아!"
+  },
+  {
+    "key": "K19466",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Farewell.",
+    "ko": "안녕히 가세요."
+  },
+  {
+    "key": "K19467",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Please, just tell me what this is about!",
+    "ko": "제발, 무슨 일인지만 말해 주세요!"
+  },
+  {
+    "key": "K19468",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ I need to go.",
+    "ko": "가 봐야겠어."
+  },
+  {
+    "key": "K19469",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Maybe you should talk to Walter. Maybe he can help you.",
+    "ko": "월터와 이야기해 보세요. 그 사람이 도와줄지도 몰라요."
+  },
+  {
+    "key": "K19470",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Walter?! William's dog?",
+    "ko": "월터?! 윌리엄의 개 말이야?"
+  },
+  {
+    "key": "K19471",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Don't call him that. He's not as bad as people say he is.",
+    "ko": "그렇게 부르지 마세요. 사람들 말처럼 나쁜 사람은 아니에요."
+  },
+  {
+    "key": "K19472",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ I wouldn't know how.",
+    "ko": "어떻게 해야 할지 모르겠어요."
+  },
+  {
+    "key": "K19473",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Hugh Axe is watching me. He would never let you through.",
+    "ko": "휴 액스가 저를 지켜보고 있어요. 언니를 절대 들여보내지 않을 거예요."
+  },
+  {
+    "key": "K19474",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Only Walter and I are allowed inside the keep.",
+    "ko": "성채 안에는 월터와 저만 들어갈 수 있어요."
+  },
+  {
+    "key": "K19475",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Why - why do you not talk to him? To Walter?",
+    "ko": "왜 - 왜 그 사람이랑 이야기해 보지 않으세요? 월터랑요."
+  },
+  {
+    "key": "K19476",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ He killed my father's Steward.",
+    "ko": "그자는 우리 아버지의 집사를 죽였어."
+  },
+  {
+    "key": "K19477",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ I can't believe that. He was always kind to me.",
+    "ko": "믿을 수 없어요. 저한테는 늘 친절했는데."
+  },
+  {
+    "key": "K19478",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ I won't leave until I know she's safe. I am sorry.",
+    "ko": "마님이 무사하다는 걸 알기 전엔 안 떠날 거예요. 미안해요."
+  },
+  {
+    "key": "K19479",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ I will, if you agree to leave right now!",
+    "ko": "약속할게. 네가 지금 당장 떠난다면!"
+  },
+  {
+    "key": "K19480",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Is that a promise?",
+    "ko": "약속하시는 거죠?"
+  },
+  {
+    "key": "K19481",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ It is.",
+    "ko": "그래."
+  },
+  {
+    "key": "K19482",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ All right. I -",
+    "ko": "알았어요. 저 -"
+  },
+  {
+    "key": "K19483",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ I will try to sneak off then.",
+    "ko": "그럼 몰래 빠져나가 볼게요."
+  },
+  {
+    "key": "K19484",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Maybe Walter can take you to the Lady!",
+    "ko": "월터가 언니를 마님께 데려다줄지도 몰라요!"
+  },
+  {
+    "key": "K19485",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Unfortunately William won't allow me to talk to him anymore.",
+    "ko": "안타깝게도 윌리엄은 이제 제가 월터와 말도 못 하게 해요."
+  },
+  {
+    "key": "K19486",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Now Lady Regan is all I got left.",
+    "ko": "이제 제게 남은 건 리건 마님뿐이에요."
+  },
+  {
+    "key": "K19487",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Please, please be careful!",
+    "ko": "제발, 제발 조심하세요!"
+  },
+  {
+    "key": "K19488",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ I will.",
+    "ko": "그럴게."
+  },
+  {
+    "key": "K19489",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ My brother will become the next earl, but I would run things along side him.",
+    "ko": "내 동생이 다음 백작이 되겠지만, 실제 일은 내가 곁에서 함께 꾸려 갈 거야."
+  },
+  {
+    "key": "K19490",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ At the same time I don't want to give up my wool trade, so you could help me there.",
+    "ko": "그러면서 양모 장사도 그만두고 싶지 않으니, 네가 거기서 도와줄 수 있어."
+  },
+  {
+    "key": "K19491",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ You barely know me. How would you know that I can help?",
+    "ko": "저를 잘 알지도 못하시잖아요. 제가 도울 수 있을지 어떻게 아세요?"
+  },
+  {
+    "key": "K19492",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ If you allow me, I can teach you everything there is to know.",
+    "ko": "네가 허락한다면, 알아야 할 건 전부 가르쳐 줄게."
+  },
+  {
+    "key": "K19493",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ And one day you might even become your own mistress.",
+    "ko": "그러면 언젠가는 너도 누구에게도 매이지 않는 여주인이 될 수 있을 거야."
+  },
+  {
+    "key": "K19494",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ That sounds wonderful.",
+    "ko": "정말 멋질 것 같아요."
+  },
+  {
+    "key": "K19495",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ I want to help you. I really do, but I don't know how.",
+    "ko": "돕고 싶어요. 정말이에요. 그런데 어떻게 해야 할지 모르겠어요."
+  },
+  {
+    "key": "K19496",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ I feel so useless.",
+    "ko": "제가 너무 쓸모없는 것 같아요."
+  },
+  {
+    "key": "K19497",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ I fought to become a wool merchant. You could, too.",
+    "ko": "나도 싸워서 양모 상인이 됐어. 너도 할 수 있어."
+  },
+  {
+    "key": "K19498",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ I don't think I can be like you.",
+    "ko": "저는 언니처럼 못 될 것 같아요."
+  },
+  {
+    "key": "K19499",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ What is holding you back?",
+    "ko": "뭐가 널 붙잡고 있는데?"
+  },
+  {
+    "key": "K19500",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ If you disguise yourself they might not recognise you.",
+    "ko": "변장하면 못 알아볼지도 몰라."
+  },
+  {
+    "key": "K19501",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Disguise myself?",
+    "ko": "변장이요?"
+  },
+  {
+    "key": "K19502",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Take one of those sacks here and sneak through.",
+    "ko": "여기 자루 하나를 들고 몰래 빠져나가."
+  },
+  {
+    "key": "K19503",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Here, take my dagger.",
+    "ko": "자, 내 단검을 받아."
+  },
+  {
+    "key": "K19504",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Thank the Lord she made it through.",
+    "ko": "주님, 감사합니다. 무사히 빠져나갔어."
+  },
+  {
+    "key": "K19505",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ I did the same when I came here, and it worked.",
+    "ko": "나도 여기 올 때 그렇게 했는데, 통했어."
+  },
+  {
+    "key": "K19506",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Hold on to it. If anything happens you can always defend yourself.",
+    "ko": "잘 갖고 있어. 무슨 일이 생기면 언제든 네 몸을 지킬 수 있게."
+  },
+  {
+    "key": "K19507",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Now, I have to find Regan Hamleigh.",
+    "ko": "이제 리건 햄리를 찾아야 해."
+  },
+  {
+    "key": "K19508",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Have you still got my dagger?",
+    "ko": "내 단검 아직 갖고 있어?"
+  },
+  {
+    "key": "K19509",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Yes.",
+    "ko": "네."
+  },
+  {
+    "key": "K19510",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ If I had a choice, things would be different. But unfortunately I don't see any.",
+    "ko": "나한테 선택권이 있었다면 달랐겠지. 하지만 안타깝게도 다른 길이 안 보여."
+  },
+  {
+    "key": "K19511",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ That's why you have to come with me.",
+    "ko": "그러니까 나랑 같이 가야 해."
+  },
+  {
+    "key": "K19512",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ I - I can't.",
+    "ko": "저 - 저는 못 가요."
+  },
+  {
+    "key": "K19513",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Not without Lady Regan!",
+    "ko": "리건 마님 없이는요!"
+  },
+  {
+    "key": "K19514",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ She needs to be safe, too!",
+    "ko": "마님도 안전하셔야 해요!"
+  },
+  {
+    "key": "K19515",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Not if I can prevent it.",
+    "ko": "내가 막을 수 있다면 그런 일은 없을 거야."
+  },
+  {
+    "key": "K19516",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ You need to save Lady Regan first!",
+    "ko": "리건 마님부터 구해 주세요!"
+  },
+  {
+    "key": "K19517",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ I cannot run away while she is still in danger!",
+    "ko": "마님이 아직 위험한데 저만 도망칠 순 없어요!"
+  },
+  {
+    "key": "K19518",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Oi, you still in there?",
+    "ko": "어이, 아직 안에 있어?"
+  },
+  {
+    "key": "K19519",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ She and Walter have been the only kind souls here.",
+    "ko": "여기서 저한테 친절했던 건 마님과 월터뿐이었어요."
+  },
+  {
+    "key": "K19520",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Please, you have to promise that she'll be safe!",
+    "ko": "제발, 마님이 무사할 거라고 약속해 주세요!"
+  },
+  {
+    "key": "K19521",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ I - I can't! William's men would see me, if I tried to leave! I tried already!",
+    "ko": "저 - 저는 못 해요! 떠나려고 하면 윌리엄 부하들 눈에 띌 거예요! 벌써 해 봤어요!"
+  },
+  {
+    "key": "K19522",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Please, let me stay and help you!",
+    "ko": "제발, 남아서 언니를 돕게 해 주세요!"
+  },
+  {
+    "key": "K19523",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ But he really did kill Matthew. I was there when it happened.",
+    "ko": "하지만 그자는 정말 매슈를 죽였어. 그 자리에 내가 있었어."
+  },
+  {
+    "key": "K19524",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Oh.",
+    "ko": "아."
+  },
+  {
+    "key": "K19525",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Oh, and Hugh! Have the drawbridge raised and the men gather on the wall.",
+    "ko": "아, 그리고 휴! 도개교를 올리고 병사들을 성벽에 모아."
+  },
+  {
+    "key": "K19526",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ We're expecting an attack!",
+    "ko": "공격이 있을 거다!"
+  },
+  {
+    "key": "K19527",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ I don't believe you.",
+    "ko": "못 믿겠군."
+  },
+  {
+    "key": "K19528",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ I will take you to Lady Hamleigh. She will decide.",
+    "ko": "햄리 부인께 데려다주지. 판단은 그분이 하실 거다."
+  },
+  {
+    "key": "K19529",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ Not after what you said before.",
+    "ko": "아까 그런 말을 해 놓고는 안 되지."
+  },
+  {
+    "key": "K19530",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ She's yours, Hugh.",
+    "ko": "이 여자는 네 몫이다, 휴."
+  },
+  {
+    "key": "K19531",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "³ But I am not the one to judge these things.",
+    "ko": "하지만 그런 걸 판단하는 건 내 몫이 아니야."
+  },
+  {
+    "key": "K19532",
+    "speaker": "Elizabeth",
+    "scene": "Other_Misc",
+    "en": "that's all I need—it's ready to cook",
+    "ko": "이거면 충분해—바로 요리할 수 있겠어"
+  },
+  {
+    "key": "K19533",
+    "speaker": "Elizabeth",
+    "scene": "Other_Misc",
+    "en": "maybe we could use it to ship wares, too",
+    "ko": "물건을 실어 나르는 데도 쓸 수 있겠어"
+  },
+  {
+    "key": "K19534",
+    "speaker": "Elizabeth",
+    "scene": "Other_Misc",
+    "en": "it would help revive the market",
+    "ko": "시장을 되살리는 데 도움이 될 거야"
+  },
+  {
+    "key": "K19535",
+    "speaker": "Hugh",
+    "scene": "Other_Misc",
+    "en": "(Go inside)",
+    "ko": "(안으로 들어간다)"
+  },
+  {
+    "key": "K19536",
+    "speaker": "Elizabeth",
+    "scene": "Other_Misc",
+    "en": "(Stay out)",
+    "ko": "(밖에 있는다)"
+  },
+  {
+    "key": "K19537",
+    "speaker": "Elizabeth",
+    "scene": "Other_Misc",
+    "en": "(Take Jack's slingshot)",
+    "ko": "(잭의 새총을 가져간다)"
+  },
+  {
+    "key": "K19538",
+    "speaker": "Aliena",
+    "scene": "Other_Misc",
+    "en": "(Leave it)",
+    "ko": "(그냥 둔다)"
+  },
+  {
+    "key": "K19539",
+    "speaker": "Elizabeth",
+    "scene": "Other_Misc",
+    "en": "so much more lifelike than a painting",
+    "ko": "그림보다 훨씬 생생해"
+  },
+  {
+    "key": "K19540",
+    "speaker": "Elizabeth",
+    "scene": "Other_Misc",
+    "en": "what is this?",
+    "ko": "이게 뭐지?"
+  },
+  {
+    "key": "K19541",
+    "speaker": "Elizabeth",
+    "scene": "Other_Misc",
+    "en": "an artificial bird connected to...",
+    "ko": "인공 새가 연결돼 있어..."
+  },
+  {
+    "key": "K19542",
+    "speaker": "Aliena",
+    "scene": "Other_Misc",
+    "en": "...whatever that is",
+    "ko": "...저게 뭐든 간에"
+  },
+  {
+    "key": "K19543",
+    "speaker": "Elizabeth",
+    "scene": "Other_Misc",
+    "en": "looks well-crafted",
+    "ko": "솜씨 좋게 만들었네"
+  },
+  {
+    "key": "K19544",
+    "speaker": "Aliena",
+    "scene": "Other_Misc",
+    "en": "empty",
+    "ko": "비었어"
+  },
+  {
+    "key": "K19545",
+    "speaker": "Elizabeth",
+    "scene": "Other_Misc",
+    "en": "very elaborate",
+    "ko": "아주 정교해"
+  },
+  {
+    "key": "K19546",
+    "speaker": "Elizabeth",
+    "scene": "Other_Misc",
+    "en": "hm...?",
+    "ko": "흠...?"
+  },
+  {
+    "key": "K19547",
+    "speaker": "Hugh",
+    "scene": "Other_Misc",
+    "en": "”Who are you?”",
+    "ko": "“누구세요?”"
+  },
+  {
+    "key": "K19548",
+    "speaker": "Elizabeth",
+    "scene": "Other_Misc",
+    "en": "”I didn't mean to be disrespectful.”",
+    "ko": "“무례하게 굴 생각은 없었어요.”"
+  },
+  {
+    "key": "K19549",
+    "speaker": "Elizabeth",
+    "scene": "Other_Misc",
+    "en": "”Please let me talk to him.”",
+    "ko": "“그분과 이야기하게 해 주세요.”"
+  },
+  {
+    "key": "K19550",
+    "speaker": "Elizabeth",
+    "scene": "Other_Misc",
+    "en": "”Where is he now?”",
+    "ko": "“그분은 지금 어디 계세요?”"
+  },
+  {
+    "key": "K19551",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "Far away",
+    "ko": "머나먼 곳"
+  },
+  {
+    "key": "K19552",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "a Jew, a Muslim and a converted Christian",
+    "ko": "유대교도, 무슬림, 개종한 기독교도"
+  },
+  {
+    "key": "K19553",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "yet their quarrels are always playful",
+    "ko": "그런데도 다툼은 늘 장난스러워"
+  },
+  {
+    "key": "K19554",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "full of wisdom and curiosity",
+    "ko": "지혜와 호기심이 가득해"
+  },
+  {
+    "key": "K19555",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "she brought tea",
+    "ko": "차를 가져왔네"
+  },
+  {
+    "key": "K19556",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "but of course that's just a pretence",
+    "ko": "하지만 물론 그건 핑계일 뿐이야"
+  },
+  {
+    "key": "K19557",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "she's too clever—this is an excuse to listen",
+    "ko": "너무 영리해—엿들으려는 구실이야"
+  },
+  {
+    "key": "K19558",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "Twenty years later",
+    "ko": "20년 후"
+  },
+  {
+    "key": "K19559",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "breathtaking",
+    "ko": "숨이 멎을 것 같아"
+  },
+  {
+    "key": "K19560",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "The beech nuts I gave to Milius a long time ago.",
+    "ko": "오래전에 밀리우스에게 준 너도밤나무 열매."
+  },
+  {
+    "key": "K19561",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "the crowd's about to beat him up",
+    "ko": "사람들이 그를 두들겨 패려고 해"
+  },
+  {
+    "key": "K19562",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "nervous",
+    "ko": "초조해"
+  },
+  {
+    "key": "K19563",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "we should help him",
+    "ko": "도와줘야겠어"
+  },
+  {
+    "key": "K19564",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "Outlaw",
+    "ko": "무법자"
+  },
+  {
+    "key": "K19565",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "Father's dagger. If only we could take back the earldom.",
+    "ko": "아버지의 단검. 백작령을 되찾을 수만 있다면."
+  },
+  {
+    "key": "K19566",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "Chapter Twenty",
+    "ko": "제20장"
+  },
+  {
+    "key": "K19567",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "The End",
+    "ko": "끝"
+  },
+  {
+    "key": "K19568",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "Philip admitted to heresy.",
+    "ko": "필립은 이단을 인정했다."
+  },
+  {
+    "key": "K19569",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "Philip did not admit to heresy.",
+    "ko": "필립은 이단을 인정하지 않았다."
+  },
+  {
+    "key": "K19570",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "Francis is alive. Because of Philip, he was arrested by Waleran in 1136.",
+    "ko": "프랜시스는 살아 있다. 필립 때문에 1136년 월러런에게 체포되었다."
+  },
+  {
+    "key": "K19571",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "Aliena forgave Philip for causing her family's downfall.",
+    "ko": "알리에나는 집안을 몰락시킨 필립을 용서했다."
+  },
+  {
+    "key": "K19572",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "Aliena could not forgive Philip for causing her family's downfall.",
+    "ko": "알리에나는 집안을 몰락시킨 필립을 용서하지 못했다."
+  },
+  {
+    "key": "K19573",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "1175",
+    "ko": "1175"
+  },
+  {
+    "key": "K19574",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "Chapter Twenty-One",
+    "ko": "제21장"
+  },
+  {
+    "key": "K19575",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "Epilogue",
+    "ko": "에필로그"
+  },
+  {
+    "key": "K19576",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "Strange room",
+    "ko": "낯선 방"
+  },
+  {
+    "key": "K19577",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "Five days later —",
+    "ko": "닷새 후 —"
+  },
+  {
+    "key": "K19578",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "One week later —",
+    "ko": "일주일 후 —"
+  },
+  {
+    "key": "K19579",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "The next day —",
+    "ko": "다음 날 —"
+  },
+  {
+    "key": "K19580",
+    "speaker": "",
+    "scene": "Other_Misc",
+    "en": "Father's dagger. It's time to take back our earldom.",
+    "ko": "아버지의 단검. 우리 백작령을 되찾을 때가 왔어."
+  },
+  {
+    "key": "K19581",
+    "speaker": "",
+    "scene": "Other_moveAround",
+    "en": "Walk by left-clicking where you want to go.",
+    "ko": "가고 싶은 곳을 왼쪽 클릭하면 걸어가요."
+  },
+  {
+    "key": "K19582",
+    "speaker": "",
+    "scene": "Other_moveAround",
+    "en": "Use your |tutorial_walk| to move around. (Additionally you can press and hold |tutorial_walk_faster| to walk faster.)",
+    "ko": "|tutorial_walk|로 이동하세요. (|tutorial_walk_faster|을 누르고 있으면 더 빨리 걸을 수 있어요.)"
+  },
+  {
+    "key": "K19583",
+    "speaker": "",
+    "scene": "Other_newgame",
+    "en": "Start a new game? Your unsaved progress will be lost.",
+    "ko": "새 게임을 시작할까요? 저장하지 않은 진행 상황은 사라져요."
+  },
+  {
+    "key": "K19584",
+    "speaker": "",
+    "scene": "Other_newgame2",
+    "en": "Start Book II? Your unsaved progress will be lost.",
+    "ko": "제2권을 시작할까요? 저장하지 않은 진행 상황은 사라져요."
+  },
+  {
+    "key": "K19585",
+    "speaker": "",
+    "scene": "Other_newgame3",
+    "en": "Start Book III? Your unsaved progress will be lost.",
+    "ko": "제3권을 시작할까요? 저장하지 않은 진행 상황은 사라져요."
+  },
+  {
+    "key": "K19586",
+    "speaker": "",
+    "scene": "Other_options",
+    "en": "Open options menu",
+    "ko": "옵션 메뉴 열기"
+  },
+  {
+    "key": "K19587",
+    "speaker": "",
+    "scene": "Other_quickTimeEvent",
+    "en": "To work on the gargoyle, left-click when the white dot is within the green area.",
+    "ko": "가고일 작업을 하려면 흰 점이 초록색 영역 안에 있을 때 왼쪽 클릭하세요."
+  },
+  {
+    "key": "K19588",
+    "speaker": "",
+    "scene": "Other_quickTimeEvent",
+    "en": "To work on the gargoyle, press |tutorial_quick_time_event| when the white dot is within the green area.",
+    "ko": "가고일 작업을 하려면 흰 점이 초록색 영역 안에 있을 때 |tutorial_quick_time_event|을 누르세요."
+  },
+  {
+    "key": "K19589",
+    "speaker": "",
+    "scene": "Other_show_additem_overlay_text",
+    "en": "Take",
+    "ko": "계속"
+  },
+  {
+    "key": "K19590",
+    "speaker": "",
+    "scene": "Other_show_devmode_menu",
+    "en": "1",
+    "ko": "1"
+  },
+  {
+    "key": "K19591",
+    "speaker": "",
+    "scene": "Other_show_devmode_menu",
+    "en": "2",
+    "ko": "2"
+  },
+  {
+    "key": "K19592",
+    "speaker": "",
+    "scene": "Other_show_devmode_menu",
+    "en": "3",
+    "ko": "3"
+  },
+  {
+    "key": "K19593",
+    "speaker": "",
+    "scene": "Other_show_devmode_menu",
+    "en": "4",
+    "ko": "4"
+  },
+  {
+    "key": "K19594",
+    "speaker": "",
+    "scene": "Other_show_devmode_menu",
+    "en": "5",
+    "ko": "5"
+  },
+  {
+    "key": "K19595",
+    "speaker": "",
+    "scene": "Other_show_devmode_menu",
+    "en": "6",
+    "ko": "6"
+  },
+  {
+    "key": "K19596",
+    "speaker": "",
+    "scene": "Other_showContinueText",
+    "en": "Accept",
+    "ko": "수락"
+  },
+  {
+    "key": "K19597",
+    "speaker": "",
+    "scene": "Other_showHeadlineText",
+    "en": "What you did...",
+    "ko": "지금까지 한 일..."
+  },
+  {
+    "key": "K19598",
+    "speaker": "",
+    "scene": "Other_snoop",
+    "en": "To see all objects, characters and exits you can interact with, click and hold the mouse wheel or press and hold the space bar.",
+    "ko": "상호작용할 수 있는 사물, 인물, 출구를 모두 보려면 마우스 휠을 누르고 있거나 스페이스 바를 누르고 있으세요."
+  },
+  {
+    "key": "K19599",
+    "speaker": "",
+    "scene": "Other_snoop",
+    "en": "To see all objects, characters and exits you can interact with, press and hold |tutorial_snoop|.",
+    "ko": "상호작용할 수 있는 사물, 인물, 출구를 모두 보려면 |tutorial_snoop|을 누르고 있으세요."
+  },
+  {
+    "key": "K19600",
+    "speaker": "",
+    "scene": "Other_startEpisode",
+    "en": "Start Episode",
+    "ko": "에피소드 시작"
+  },
+  {
+    "key": "K19601",
+    "speaker": "",
+    "scene": "Other_startEpisode_notAvailable",
+    "en": "Not available yet",
+    "ko": "아직 이용할 수 없음"
+  },
+  {
+    "key": "K19602",
+    "speaker": "",
+    "scene": "Other_startWithDefault",
+    "en": "Start Book II now (with decisions made up until this point)",
+    "ko": "지금 제2권 시작 (지금까지 내린 결정 유지)"
+  },
+  {
+    "key": "K19603",
+    "speaker": "",
+    "scene": "Other_sys_autosave_warning",
+    "en": "This game uses an auto-save feature.<br/>Please do not turn off your PlayStation®4 system while this symbol is displayed.",
+    "ko": "이 게임은 자동 저장 기능을 사용해요.<br/>이 아이콘이 표시되는 동안 PlayStation®4 시스템의 전원을 끄지 마세요."
+  },
+  {
+    "key": "K19604",
+    "speaker": "",
+    "scene": "Other_sys_autosave_warning",
+    "en": "This game uses an auto-save feature.<br/>Please do not turn off your console while this symbol is displayed.",
+    "ko": "이 게임은 자동 저장 기능을 사용해요.<br/>이 아이콘이 표시되는 동안 콘솔의 전원을 끄지 마세요."
+  },
+  {
+    "key": "K19605",
+    "speaker": "",
+    "scene": "Other_sys_autosave_warning",
+    "en": "This game uses an auto-save feature.<br/>Please do not turn off your system while this symbol is displayed.",
+    "ko": "이 게임은 자동 저장 기능을 사용해요.<br/>이 아이콘이 표시되는 동안 시스템의 전원을 끄지 마세요."
+  },
+  {
+    "key": "K19606",
+    "speaker": "",
+    "scene": "Other_sys_brightness",
+    "en": "Please move the slider until you can almost see the character silhouettes.",
+    "ko": "인물 실루엣이 겨우 보일 때까지 슬라이더를 움직이세요."
+  },
+  {
+    "key": "K19607",
+    "speaker": "",
+    "scene": "Other_sys_brightness",
+    "en": "Set Brightness",
+    "ko": "밝기 설정"
+  },
+  {
+    "key": "K19608",
+    "speaker": "",
+    "scene": "Other_sys_episode_select",
+    "en": "Switch Profile",
+    "ko": "프로필 전환"
+  },
+  {
+    "key": "K19609",
+    "speaker": "",
+    "scene": "Other_sys_game_start",
+    "en": "Press any key to continue.",
+    "ko": "아무 키나 눌러 계속하세요."
+  },
+  {
+    "key": "K19610",
+    "speaker": "",
+    "scene": "Other_sys_game_start",
+    "en": "Press |establishscreen_interact| to continue.",
+    "ko": "|establishscreen_interact|을 눌러 계속하세요."
+  },
+  {
+    "key": "K19611",
+    "speaker": "",
+    "scene": "Other_think",
+    "en": "Move your cursor around the room. When it changes to |tutorial_interact|, click the right mouse button multiple times to think about the object.",
+    "ko": "커서를 방 안에서 움직여 보세요. 커서가 |tutorial_interact| 모양으로 바뀌면 마우스 오른쪽 버튼을 여러 번 클릭해 그 사물에 대해 생각하세요."
+  },
+  {
+    "key": "K19612",
+    "speaker": "",
+    "scene": "Other_think",
+    "en": "To think about an object in your environment, stand near it and press |tutorial_think| multiple times.",
+    "ko": "주변 사물에 대해 생각하려면 가까이 서서 |tutorial_think|을 여러 번 누르세요."
+  },
+  {
+    "key": "K19613",
+    "speaker": "",
+    "scene": "Other_useItem",
+    "en": "Your tools are now equipped. Left-click on something to use them.",
+    "ko": "도구를 장착했어요. 무언가를 왼쪽 클릭하면 사용할 수 있어요."
+  },
+  {
+    "key": "K19614",
+    "speaker": "",
+    "scene": "Other_useItem",
+    "en": "Your tools are now equipped. You can see them at the bottom right-hand side of the screen. To use them with an object or character, stand nearby and press |tutorial_use_item|.",
+    "ko": "도구를 장착했어요. 화면 오른쪽 아래에서 볼 수 있어요. 사물이나 인물에게 사용하려면 가까이 서서 |tutorial_use_item|을 누르세요."
+  }
+]

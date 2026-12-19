@@ -1,0 +1,1416 @@
+[
+  {
+    "key": "K09586",
+    "speaker": "NPC",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "She's not here yet.",
+    "ko": "아직 안 왔군."
+  },
+  {
+    "key": "K09587",
+    "speaker": "Jack",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "Hey, you!",
+    "ko": "이봐, 거기!"
+  },
+  {
+    "key": "K09588",
+    "speaker": "Ellen",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "What happened to you, monk?",
+    "ko": "무슨 일이냐, 수도사?"
+  },
+  {
+    "key": "K09589",
+    "speaker": "Jack",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "He's not a monk! He tried to kill me!",
+    "ko": "수도사가 아니에요! 절 죽이려고 했어요!"
+  },
+  {
+    "key": "K09590",
+    "speaker": "Ellen",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "You did what?",
+    "ko": "네가 뭘 했다고?"
+  },
+  {
+    "key": "K09591",
+    "speaker": "NPC",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "Please, I—",
+    "ko": "제발, 저는—"
+  },
+  {
+    "key": "K09592",
+    "speaker": "Ellen",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "I know you! You're with them!",
+    "ko": "너 알아! 그놈들 패거리지!"
+  },
+  {
+    "key": "K09593",
+    "speaker": "Ellen",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "Did they send you??",
+    "ko": "그놈들이 보냈어??"
+  },
+  {
+    "key": "K09594",
+    "speaker": "NPC",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "Please, let me go.",
+    "ko": "제발, 보내 주십시오."
+  },
+  {
+    "key": "K09595",
+    "speaker": "Ellen",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "What did they send you for?",
+    "ko": "무슨 일로 보냈지?"
+  },
+  {
+    "key": "K09596",
+    "speaker": "NPC",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "Tom Builder!",
+    "ko": "톰 빌더!"
+  },
+  {
+    "key": "K09597",
+    "speaker": "NPC",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "I was sent here to kill Tom Builder—",
+    "ko": "톰 빌더를 죽이라는 명을 받고 왔습니다—"
+  },
+  {
+    "key": "K09598",
+    "speaker": "Ellen",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "Tom.",
+    "ko": "톰."
+  },
+  {
+    "key": "K09599",
+    "speaker": "Jack",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "What is going on here??",
+    "ko": "대체 무슨 일이에요??"
+  },
+  {
+    "key": "K09600",
+    "speaker": "Ellen",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "Take heed. I know you. I know your face.",
+    "ko": "명심해. 난 너를 알아. 네 얼굴을 안다고."
+  },
+  {
+    "key": "K09601",
+    "speaker": "Ellen",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "Tell them that you succeeded.",
+    "ko": "성공했다고 전해."
+  },
+  {
+    "key": "K09602",
+    "speaker": "Ellen",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "Tell them that Tom Builder is dead.",
+    "ko": "톰 빌더는 죽었다고 전해."
+  },
+  {
+    "key": "K09603",
+    "speaker": "Ellen",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "Tell them. Or I will find you.",
+    "ko": "전해. 안 그러면 내가 찾아낼 테니."
+  },
+  {
+    "key": "K09604",
+    "speaker": "NPC",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "Yes—",
+    "ko": "예—"
+  },
+  {
+    "key": "K09605",
+    "speaker": "Ellen",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "Speak up, or I'll put a curse on you!",
+    "ko": "크게 말해. 안 그러면 저주를 내릴 테다!"
+  },
+  {
+    "key": "K09606",
+    "speaker": "NPC",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "I will tell them what you ask! Please—",
+    "ko": "시키는 대로 전하겠습니다! 제발—"
+  },
+  {
+    "key": "K09607",
+    "speaker": "NPC",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "What the hell?",
+    "ko": "뭐야, 이게?"
+  },
+  {
+    "key": "K09608",
+    "speaker": "Jack",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "Why did you let him go?",
+    "ko": "왜 보내 줬어요?"
+  },
+  {
+    "key": "K09609",
+    "speaker": "Ellen",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "He was after Tom.",
+    "ko": "톰을 노리고 있었으니까."
+  },
+  {
+    "key": "K09610",
+    "speaker": "Ellen",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "After all these years, it's happening again.",
+    "ko": "그 오랜 세월이 지났는데, 또다시 시작이구나."
+  },
+  {
+    "key": "K09611",
+    "speaker": "Jack",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "What is?",
+    "ko": "뭐가요?"
+  },
+  {
+    "key": "K09612",
+    "speaker": "Ellen",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "Just tell Tom to stay low. If we're lucky they'll think he's dead.",
+    "ko": "톰한테 몸을 사리라고만 전해라. 운이 좋으면 죽은 줄 알 거야."
+  },
+  {
+    "key": "K09613",
+    "speaker": "Jack",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "Why don't you tell him?",
+    "ko": "직접 말하면 되잖아요?"
+  },
+  {
+    "key": "K09614",
+    "speaker": "Ellen",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "I'm the reason they're trying to kill him. It's my fault.",
+    "ko": "그놈들이 톰을 죽이려는 건 나 때문이야. 내 잘못이야."
+  },
+  {
+    "key": "K09615",
+    "speaker": "Ellen",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "We should never have come to Kingsbridge, Jack.",
+    "ko": "킹스브리지에 오는 게 아니었어, 잭."
+  },
+  {
+    "key": "K09616",
+    "speaker": "NPC",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "Dammit!",
+    "ko": "빌어먹을!"
+  },
+  {
+    "key": "K09617",
+    "speaker": "Ellen",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "Jack, what happened?",
+    "ko": "잭, 무슨 일이니?"
+  },
+  {
+    "key": "K09618",
+    "speaker": "Ellen",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "Who was that?",
+    "ko": "누구였어?"
+  },
+  {
+    "key": "K09619",
+    "speaker": "Jack",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "But I hope he won't come back to finish what he started.",
+    "ko": "하지만 하던 짓을 끝내러 다시 오지는 않으면 좋겠어요."
+  },
+  {
+    "key": "K09620",
+    "speaker": "Clue/Note",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "No. She would just tell me not to pick a fight.",
+    "ko": "아니야. 어머니는 싸움 걸지 말라고만 하실 거야."
+  },
+  {
+    "key": "K09621",
+    "speaker": "Clue/Note",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "If she suspects something, then she is pretty good at not letting it show.",
+    "ko": "뭔가 눈치채셨다 해도 티는 정말 안 내시네."
+  },
+  {
+    "key": "K09622",
+    "speaker": "Clue/Note",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "That is something I would rather not discuss with my mother.",
+    "ko": "그건 어머니랑 얘기하고 싶지 않은데."
+  },
+  {
+    "key": "K09623",
+    "speaker": "Item",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "Ah, well done, cub.",
+    "ko": "아, 잘했구나, 아가."
+  },
+  {
+    "key": "K09624",
+    "speaker": "Item",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "Did Milius help you?",
+    "ko": "밀리우스가 도와줬니?"
+  },
+  {
+    "key": "K09625",
+    "speaker": "Item",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "He is a good man.",
+    "ko": "좋은 사람이지."
+  },
+  {
+    "key": "K09626",
+    "speaker": "Item",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "For a monk, you mean?",
+    "ko": "수도사치고는요?"
+  },
+  {
+    "key": "K09627",
+    "speaker": "Item",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "No. Not just for a monk. Milius is a kind soul.",
+    "ko": "아니. 수도사라서가 아니라. 밀리우스는 마음씨가 고와."
+  },
+  {
+    "key": "K09628",
+    "speaker": "Item",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "Well done, cub.",
+    "ko": "잘했다, 아가."
+  },
+  {
+    "key": "K09629",
+    "speaker": "Clue/Note",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "I should probably continue working.",
+    "ko": "이제 일하러 가 봐야겠어요."
+  },
+  {
+    "key": "K09630",
+    "speaker": "Clue/Note",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "Probably.",
+    "ko": "그래야겠지."
+  },
+  {
+    "key": "K09631",
+    "speaker": "Clue/Note",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "Don't look so sad, cub.",
+    "ko": "그렇게 시무룩한 얼굴 하지 마라, 아가."
+  },
+  {
+    "key": "K09632",
+    "speaker": "Clue/Note",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "We will talk in the evening.",
+    "ko": "저녁에 얘기하자."
+  },
+  {
+    "key": "K09633",
+    "speaker": "Clue/Note",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "The fullers down in Kingsbridge are having trouble with their hands.",
+    "ko": "킹스브리지 축융공들이 손 때문에 고생하고 있어요."
+  },
+  {
+    "key": "K09634",
+    "speaker": "Clue/Note",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "I'm not surprised.",
+    "ko": "그럴 만도 하지."
+  },
+  {
+    "key": "K09635",
+    "speaker": "Clue/Note",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "I could only do it for a few days.",
+    "ko": "나도 며칠밖에 못 했어."
+  },
+  {
+    "key": "K09636",
+    "speaker": "Clue/Note",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "Even though Aliena paid well.",
+    "ko": "알리에나가 품삯을 넉넉히 줬는데도."
+  },
+  {
+    "key": "K09637",
+    "speaker": "Clue/Note",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "Here, take this.",
+    "ko": "자, 이거 받아라."
+  },
+  {
+    "key": "K09638",
+    "speaker": "Clue/Note",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "Ouch.",
+    "ko": "아야."
+  },
+  {
+    "key": "K09639",
+    "speaker": "Clue/Note",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "Stinging nettle?",
+    "ko": "쐐기풀이에요?"
+  },
+  {
+    "key": "K09640",
+    "speaker": "Clue/Note",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "Yes, and you need crush it with a pestle and mortar and then make a balm from it.",
+    "ko": "그래, 절굿공이로 절구에 찧어서 연고를 만들어야 해."
+  },
+  {
+    "key": "K09641",
+    "speaker": "Clue/Note",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "Cuthbert had a mortar, I think.",
+    "ko": "커스버트 수사님한테 절구가 있었던 것 같아요."
+  },
+  {
+    "key": "K09642",
+    "speaker": "Clue/Note",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "The fullers' hands will improve for a while.",
+    "ko": "축융공들 손이 한동안은 나아질 거야."
+  },
+  {
+    "key": "K09643",
+    "speaker": "Clue/Note",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "But only for a while.",
+    "ko": "하지만 한동안만이야."
+  },
+  {
+    "key": "K09644",
+    "speaker": "Clue/Note",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "If they want to stop their hands from suffering, they need to stop fulling.",
+    "ko": "손이 상하지 않게 하려면 축융을 그만둬야 해."
+  },
+  {
+    "key": "K09645",
+    "speaker": "Clue/Note",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "Mh. Maybe you're right.",
+    "ko": "음. 그럴지도 모르겠네요."
+  },
+  {
+    "key": "K09646",
+    "speaker": "Ellen",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "Ah, there you are, cub.",
+    "ko": "아, 여기 있었구나, 아가."
+  },
+  {
+    "key": "K09647",
+    "speaker": "Ellen",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "I wanted to talk to you.",
+    "ko": "너랑 얘기하고 싶었어."
+  },
+  {
+    "key": "K09648",
+    "speaker": "Ellen",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "I'm afraid there's a lot of trouble ahead of us.",
+    "ko": "앞으로 골치 아픈 일이 많을 것 같구나."
+  },
+  {
+    "key": "K09649",
+    "speaker": "Ellen",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "From what I heard from Tom they are trying to shut down the construction.",
+    "ko": "톰한테 들은 바로는 그놈들이 공사를 막으려 한대."
+  },
+  {
+    "key": "K09650",
+    "speaker": "Jack",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "They?",
+    "ko": "그놈들이요?"
+  },
+  {
+    "key": "K09651",
+    "speaker": "Jack",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "The earl of Shiring.",
+    "ko": "샤이어링 백작."
+  },
+  {
+    "key": "K09652",
+    "speaker": "Ellen",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "Tom is under a lot of stress. If it weren't for him it would already be over.",
+    "ko": "톰이 마음고생이 심해. 톰이 아니었으면 벌써 끝났을 거야."
+  },
+  {
+    "key": "K09653",
+    "speaker": "Jack",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "Why are you telling me this?",
+    "ko": "그걸 왜 저한테 말씀하세요?"
+  },
+  {
+    "key": "K09654",
+    "speaker": "Jack",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "Did he say something about me?",
+    "ko": "아버지가 저에 대해 뭐라고 했어요?"
+  },
+  {
+    "key": "K09655",
+    "speaker": "Ellen",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "No. But I know that he just can't stand to see you and Alfred arguing.",
+    "ko": "아니. 하지만 너랑 앨프리드가 다투는 걸 톰이 못 견뎌 한다는 건 알아."
+  },
+  {
+    "key": "K09656",
+    "speaker": "Jack",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "I just don't see why Alfred gets to do everything he wants.",
+    "ko": "왜 앨프리드만 하고 싶은 걸 다 하는지 모르겠어요."
+  },
+  {
+    "key": "K09657",
+    "speaker": "Ellen",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "Alfred is a master builder.",
+    "ko": "앨프리드는 건축 장인이야."
+  },
+  {
+    "key": "K09658",
+    "speaker": "Ellen",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "You are an apprentice.",
+    "ko": "너는 견습생이고."
+  },
+  {
+    "key": "K09659",
+    "speaker": "Ellen",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "There are rules.",
+    "ko": "규칙이란 게 있어."
+  },
+  {
+    "key": "K09660",
+    "speaker": "Ellen",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "They may not be my rules, but they are yours if you want to become a master builder.",
+    "ko": "내 규칙은 아닐지 몰라도, 건축 장인이 되고 싶다면 네 규칙이야."
+  },
+  {
+    "key": "K09661",
+    "speaker": "Jack",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "Mh. Maybe.",
+    "ko": "음. 그럴지도요."
+  },
+  {
+    "key": "K09662",
+    "speaker": "Ellen",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "Don't be angry, cub.",
+    "ko": "화내지 마라, 아가."
+  },
+  {
+    "key": "K09663",
+    "speaker": "Philip",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "I'm not.",
+    "ko": "화 안 났어요."
+  },
+  {
+    "key": "K09664",
+    "speaker": "Item",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "I got it from her. I'm sure she wants me to keep it.",
+    "ko": "어머니한테 받은 거야. 분명 내가 갖고 있길 바라실 거야."
+  },
+  {
+    "key": "K09665",
+    "speaker": "Jack",
+    "scene": "B301_2170_Kingsbridge_Forest",
+    "en": "As much as I'd like to—I did promise Tom I'd only do my own carvings in the evenings.",
+    "ko": "그러고는 싶지만—내 조각은 저녁에만 하겠다고 톰한테 약속했어."
+  },
+  {
+    "key": "K09666",
+    "speaker": "Jack",
+    "scene": "B301_2190_Kingsbridge_top",
+    "en": "If I don't find him soon he'll be gone.",
+    "ko": "빨리 못 찾으면 놓치겠어."
+  },
+  {
+    "key": "K09667",
+    "speaker": "Jack",
+    "scene": "B301_2190_Kingsbridge_top",
+    "en": "I have to hurry, or he'll get away.",
+    "ko": "서둘러야 해, 안 그러면 달아날 거야."
+  },
+  {
+    "key": "K09668",
+    "speaker": "Jack",
+    "scene": "B301_2190_Kingsbridge_top",
+    "en": "Where is he?",
+    "ko": "어디 있지?"
+  },
+  {
+    "key": "K09669",
+    "speaker": "Jack",
+    "scene": "B301_2190_Kingsbridge_top",
+    "en": "I was too slow.",
+    "ko": "너무 늦었어."
+  },
+  {
+    "key": "K09670",
+    "speaker": "Jack",
+    "scene": "B301_2190_Kingsbridge_top",
+    "en": "I lost him.",
+    "ko": "놓쳤어."
+  },
+  {
+    "key": "K09671",
+    "speaker": "Clue/Note",
+    "scene": "B301_Clues",
+    "en": "Alfred will regret what he said about Aliena.",
+    "ko": "앨프리드는 알리에나에 대해 한 말을 후회하게 될 거야."
+  },
+  {
+    "key": "K09672",
+    "speaker": "Clue/Note",
+    "scene": "B301_Clues",
+    "en": "Tom insists I finish my corbel.",
+    "ko": "톰은 코벨부터 끝내라고 고집해."
+  },
+  {
+    "key": "K09673",
+    "speaker": "Clue/Note",
+    "scene": "B301_Clues",
+    "en": "I have to see Aliena. I wonder where she is.",
+    "ko": "알리에나를 만나야 해. 어디 있을까."
+  },
+  {
+    "key": "K09674",
+    "speaker": "Clue/Note",
+    "scene": "B301_Clues",
+    "en": "Where is the monk in black?! Did he really cut the rope?",
+    "ko": "검은 옷 수도사는 어디 갔지?! 정말 그놈이 밧줄을 끊었을까?"
+  },
+  {
+    "key": "K09675",
+    "speaker": "Clue/Note",
+    "scene": "B301_Clues",
+    "en": "Maybe they have the “Amores“ by Ovid in the scriptorium?",
+    "ko": "필사실에 오비디우스의 『사랑의 노래』가 있을까?"
+  },
+  {
+    "key": "K09676",
+    "speaker": "Clue/Note",
+    "scene": "B301_Clues",
+    "en": "They have a copy of the “Amores“ in Winchester!",
+    "ko": "윈체스터에 『사랑의 노래』 사본이 있대!"
+  },
+  {
+    "key": "K09677",
+    "speaker": "Clue/Note",
+    "scene": "B301_Clues",
+    "en": "Aliena's fullers have trouble with their hands.",
+    "ko": "알리에나네 축융공들이 손 때문에 고생하고 있어."
+  },
+  {
+    "key": "K09678",
+    "speaker": "Choice",
+    "scene": "B301_D2",
+    "en": "“How do you get along with Alfred?“",
+    "ko": "“앨프리드랑은 잘 지내?”"
+  },
+  {
+    "key": "K09679",
+    "speaker": "Choice",
+    "scene": "B301_D2",
+    "en": "(Entertain Jonathan)",
+    "ko": "(조너선과 놀아 준다)"
+  },
+  {
+    "key": "K09680",
+    "speaker": "Choice",
+    "scene": "B301_D2",
+    "en": "“Are you not going to the fleece fair?“",
+    "ko": "“샤이어링 양모 시장에는 안 가?”"
+  },
+  {
+    "key": "K09681",
+    "speaker": "Choice",
+    "scene": "B301_D2",
+    "en": "“How is business?“",
+    "ko": "“장사는 어때?”"
+  },
+  {
+    "key": "K09682",
+    "speaker": "Choice",
+    "scene": "B301_D2",
+    "en": "“Aliena went home?“",
+    "ko": "“알리에나는 집에 갔어?”"
+  },
+  {
+    "key": "K09683",
+    "speaker": "Choice",
+    "scene": "B301_D2",
+    "en": "“Did you see Aliena?“",
+    "ko": "“알리에나 봤어?”"
+  },
+  {
+    "key": "K09684",
+    "speaker": "Martha",
+    "scene": "B301_D02_Martha",
+    "en": "Hello again.",
+    "ko": "또 보네."
+  },
+  {
+    "key": "K09685",
+    "speaker": "Martha",
+    "scene": "B301_D02_Martha",
+    "en": "Didn't you want to talk to Aliena?",
+    "ko": "알리에나랑 얘기하고 싶다고 하지 않았어?"
+  },
+  {
+    "key": "K09686",
+    "speaker": "Jack",
+    "scene": "B301_D02_Martha",
+    "en": "Do you have a moment?",
+    "ko": "잠깐 시간 있어?"
+  },
+  {
+    "key": "K09687",
+    "speaker": "Martha",
+    "scene": "B301_D02_Martha",
+    "en": "Hi Jack.",
+    "ko": "안녕, 잭."
+  },
+  {
+    "key": "K09688",
+    "speaker": "Jack",
+    "scene": "B301_D02_Martha",
+    "en": "I need to go.",
+    "ko": "가 봐야겠어."
+  },
+  {
+    "key": "K09689",
+    "speaker": "Martha",
+    "scene": "B301_D02_Martha",
+    "en": "See you around, Jack.",
+    "ko": "또 봐, 잭."
+  },
+  {
+    "key": "K09690",
+    "speaker": "Jack",
+    "scene": "B301_D02_Martha",
+    "en": "Take care for now.",
+    "ko": "그럼 잘 지내."
+  },
+  {
+    "key": "K09691",
+    "speaker": "Martha",
+    "scene": "B301_D02_Martha",
+    "en": "All right. You too.",
+    "ko": "그래. 너도."
+  },
+  {
+    "key": "K09692",
+    "speaker": "Jack",
+    "scene": "B301_D02_Martha",
+    "en": "See you, Martha.",
+    "ko": "또 보자, 마사."
+  },
+  {
+    "key": "K09693",
+    "speaker": "Martha",
+    "scene": "B301_D02_Martha",
+    "en": "Come by any time!",
+    "ko": "언제든 들러!"
+  },
+  {
+    "key": "K09694",
+    "speaker": "Jack",
+    "scene": "B301_D02_Martha",
+    "en": "Maybe I should get going.",
+    "ko": "슬슬 가 봐야겠다."
+  },
+  {
+    "key": "K09695",
+    "speaker": "Martha",
+    "scene": "B301_D02_Martha",
+    "en": "Oh, before I forget! I have a message for you.",
+    "ko": "아, 잊기 전에! 전할 말이 있어."
+  },
+  {
+    "key": "K09696",
+    "speaker": "Martha",
+    "scene": "B301_D02_Martha",
+    "en": "I think Ellen wants to talk to you about Papa.",
+    "ko": "엘런이 아빠 일로 너랑 얘기하고 싶어 하시는 것 같아."
+  },
+  {
+    "key": "K09697",
+    "speaker": "Jack",
+    "scene": "B301_D02_Martha",
+    "en": "What's there to talk about?",
+    "ko": "얘기할 게 뭐 있어?"
+  },
+  {
+    "key": "K09698",
+    "speaker": "Jack",
+    "scene": "B301_D02_Martha",
+    "en": "Tom doesn't believe I can be a builder.",
+    "ko": "아버지는 내가 건축가가 될 수 있다고 안 믿는걸."
+  },
+  {
+    "key": "K09699",
+    "speaker": "Martha",
+    "scene": "B301_D02_Martha",
+    "en": "That's not true. That's what she wants to talk about.",
+    "ko": "그렇지 않아. 엘런도 그 얘기를 하고 싶은 거야."
+  },
+  {
+    "key": "K09700",
+    "speaker": "Martha",
+    "scene": "B301_D02_Martha",
+    "en": "Papa knows what you can do. He told her.",
+    "ko": "아빠는 네 실력을 알아. 엘런한테 그렇게 말했대."
+  },
+  {
+    "key": "K09701",
+    "speaker": "Jack",
+    "scene": "B301_D02_Martha",
+    "en": "Oh, did he?",
+    "ko": "아, 그래?"
+  },
+  {
+    "key": "K09702",
+    "speaker": "Martha",
+    "scene": "B301_D02_Martha",
+    "en": "He's complicated.",
+    "ko": "아빠는 좀 복잡한 사람이야."
+  },
+  {
+    "key": "K09703",
+    "speaker": "Jack",
+    "scene": "B301_D02_Martha",
+    "en": "She was here? In Kingsbridge? You saw her?",
+    "ko": "어머니가 오셨었어? 킹스브리지에? 네가 봤어?"
+  },
+  {
+    "key": "K09704",
+    "speaker": "Martha",
+    "scene": "B301_D02_Martha",
+    "en": "You know her - she has her way of sneaking around.",
+    "ko": "알잖아, 몰래 다니는 데는 선수인 거."
+  },
+  {
+    "key": "K09705",
+    "speaker": "Martha",
+    "scene": "B301_D02_Martha",
+    "en": "She didn't want to run into Papa.",
+    "ko": "아빠랑 마주치기 싫으셨나 봐."
+  },
+  {
+    "key": "K09706",
+    "speaker": "Martha",
+    "scene": "B301_D02_Martha",
+    "en": "When they last met in the forest, he asked her to be his wife and to come back to Kingsbridge.",
+    "ko": "지난번에 숲에서 만났을 때 아빠가 아내가 되어 킹스브리지로 돌아와 달라고 했대."
+  },
+  {
+    "key": "K09707",
+    "speaker": "Martha",
+    "scene": "B301_D02_Martha",
+    "en": "She told him that the monks wouldn't force her to marry a man.",
+    "ko": "엘런은 수도사들 때문에 억지로 결혼하진 않겠다고 하셨고."
+  },
+  {
+    "key": "K09708",
+    "speaker": "Jack",
+    "scene": "B301_D02_Martha",
+    "en": "But Tom loves her. I know he does.",
+    "ko": "하지만 아버지는 어머니를 사랑해. 내가 알아."
+  },
+  {
+    "key": "K09709",
+    "speaker": "Martha",
+    "scene": "B301_D02_Martha",
+    "en": "So does she. She told me that she will marry him.",
+    "ko": "엘런도 그래. 아빠랑 결혼할 거라고 나한테 그러셨어."
+  },
+  {
+    "key": "K09710",
+    "speaker": "Martha",
+    "scene": "B301_D02_Martha",
+    "en": "All she needs is a little more time, I think.",
+    "ko": "시간이 조금 더 필요할 뿐인 것 같아."
+  },
+  {
+    "key": "K09711",
+    "speaker": "Jack",
+    "scene": "B301_D02_Martha",
+    "en": "How do you get along with Alfred?",
+    "ko": "앨프리드랑은 잘 지내?"
+  },
+  {
+    "key": "K09712",
+    "speaker": "Martha",
+    "scene": "B301_D02_Martha",
+    "en": "He usually only talks to me when he wants me to cook for him.",
+    "ko": "오빠는 밥 해 달라고 할 때만 나한테 말을 걸어."
+  },
+  {
+    "key": "K09713",
+    "speaker": "Jack",
+    "scene": "B301_D02_Martha",
+    "en": "Why would you keep cooking for him?",
+    "ko": "그런데 왜 계속 밥을 해 줘?"
+  },
+  {
+    "key": "K09714",
+    "speaker": "Martha",
+    "scene": "B301_D02_Martha",
+    "en": "He doesn't have a wife. And he's my brother.",
+    "ko": "아내도 없고. 우리 오빠잖아."
+  },
+  {
+    "key": "K09715",
+    "speaker": "Jack",
+    "scene": "B301_D02_Martha",
+    "en": "I wouldn't ask you to cook for me!",
+    "ko": "나라면 밥 해 달라고 안 할 텐데!"
+  },
+  {
+    "key": "K09716",
+    "speaker": "Jack",
+    "scene": "B301_D02_Martha",
+    "en": "Jonathan wouldn't either and he's your brother, too!",
+    "ko": "조너선도 안 그럴걸, 걔도 네 동생이잖아!"
+  },
+  {
+    "key": "K09717",
+    "speaker": "Martha",
+    "scene": "B301_D02_Martha",
+    "en": "Jack! No one's supposed to know.",
+    "ko": "잭! 아무도 알면 안 된다니까."
+  },
+  {
+    "key": "K09718",
+    "speaker": "Jack",
+    "scene": "B301_D02_Martha",
+    "en": "He's a little monk. He is everyone's brother.",
+    "ko": "꼬마 수사잖아. 모두의 형제지."
+  },
+  {
+    "key": "K09719",
+    "speaker": "Jack",
+    "scene": "B301_D02_Martha",
+    "en": "Do you want to buy some of this fine cloth, Jonathan?",
+    "ko": "이 좋은 옷감 좀 살래, 조너선?"
+  },
+  {
+    "key": "K09720",
+    "speaker": "Martha",
+    "scene": "B301_D02_Martha",
+    "en": "Great idea. I could make you a red robe. Or a blue one.",
+    "ko": "좋은 생각이야. 빨간 옷 한 벌 지어 줄까. 파란 것도 좋고."
+  },
+  {
+    "key": "K09721",
+    "speaker": "Martha",
+    "scene": "B301_D02_Martha",
+    "en": "No, that would be silly now, wouldn't it?",
+    "ko": "아니, 그건 지금 좀 우습겠지?"
+  },
+  {
+    "key": "K09722",
+    "speaker": "Martha",
+    "scene": "B301_D02_Martha",
+    "en": "What is the colour that monks wear?",
+    "ko": "수도사들은 무슨 색 옷을 입지?"
+  },
+  {
+    "key": "K09723",
+    "speaker": "Jonathan",
+    "scene": "B301_D02_Martha",
+    "en": "Brown!",
+    "ko": "갈색!"
+  },
+  {
+    "key": "K09724",
+    "speaker": "Jonathan",
+    "scene": "B301_D02_Martha",
+    "en": "And black and grey!",
+    "ko": "검은색이랑 회색도!"
+  },
+  {
+    "key": "K09725",
+    "speaker": "Martha",
+    "scene": "B301_D02_Martha",
+    "en": "No. I have to work. And you should be working too!",
+    "ko": "아니. 난 일해야 해. 너도 일해야 하잖아!"
+  },
+  {
+    "key": "K09726",
+    "speaker": "Jack",
+    "scene": "B301_D02_Martha",
+    "en": "Yes, yes.",
+    "ko": "그래, 그래."
+  },
+  {
+    "key": "K09727",
+    "speaker": "Jack",
+    "scene": "B301_D02_Martha",
+    "en": "Are you not going to the fleece fair in Shiring?",
+    "ko": "샤이어링 양모 시장에는 안 가?"
+  },
+  {
+    "key": "K09728",
+    "speaker": "Martha",
+    "scene": "B301_D02_Martha",
+    "en": "No, Philip asked me to supervise the market here.",
+    "ko": "응, 필립 수도원장님이 여기 시장을 맡아 달라고 하셨어."
+  },
+  {
+    "key": "K09729",
+    "speaker": "Jack",
+    "scene": "B301_D02_Martha",
+    "en": "So now you're working with Philip and Aliena?",
+    "ko": "그럼 이제 필립 수도원장님이랑 알리에나랑 같이 일하는 거야?"
+  },
+  {
+    "key": "K09730",
+    "speaker": "Martha",
+    "scene": "B301_D02_Martha",
+    "en": "I know. It's a lot of work.",
+    "ko": "그러게. 일이 많아."
+  },
+  {
+    "key": "K09731",
+    "speaker": "Martha",
+    "scene": "B301_D02_Martha",
+    "en": "But we all want the same thing, after all.",
+    "ko": "그래도 결국 다들 바라는 건 같으니까."
+  },
+  {
+    "key": "K09732",
+    "speaker": "Jack",
+    "scene": "B301_D02_Martha",
+    "en": "And what's that?",
+    "ko": "그게 뭔데?"
+  },
+  {
+    "key": "K09733",
+    "speaker": "Martha",
+    "scene": "B301_D02_Martha",
+    "en": "To keep this place in good shape.",
+    "ko": "이곳을 잘 지켜 나가는 거."
+  },
+  {
+    "key": "K09734",
+    "speaker": "Martha",
+    "scene": "B301_D02_Martha",
+    "en": "This is our home.",
+    "ko": "여긴 우리 집이잖아."
+  },
+  {
+    "key": "K09735",
+    "speaker": "Jack",
+    "scene": "B301_D02_Martha",
+    "en": "I guess.",
+    "ko": "그렇겠지."
+  },
+  {
+    "key": "K09736",
+    "speaker": "Martha",
+    "scene": "B301_D02_Martha",
+    "en": "You should be working too.",
+    "ko": "너도 일해야지."
+  },
+  {
+    "key": "K09737",
+    "speaker": "Jack",
+    "scene": "B301_D02_Martha",
+    "en": "I'm just taking a break.",
+    "ko": "잠깐 쉬는 중이야."
+  },
+  {
+    "key": "K09738",
+    "speaker": "Jack",
+    "scene": "B301_D02_Martha",
+    "en": "So how's business? All well?",
+    "ko": "그래서 장사는 어때? 잘돼?"
+  },
+  {
+    "key": "K09739",
+    "speaker": "Martha",
+    "scene": "B301_D02_Martha",
+    "en": "More and more people keep coming here.",
+    "ko": "여기 오는 사람이 점점 늘고 있어."
+  },
+  {
+    "key": "K09740",
+    "speaker": "Martha",
+    "scene": "B301_D02_Martha",
+    "en": "Yesterday there were two dozen merchants from Shiring alone.",
+    "ko": "어제는 샤이어링에서 온 상인만 스물네 명이었어."
+  },
+  {
+    "key": "K09741",
+    "speaker": "Jack",
+    "scene": "B301_D02_Martha",
+    "en": "You exhausted?",
+    "ko": "지쳤어?"
+  },
+  {
+    "key": "K09742",
+    "speaker": "Martha",
+    "scene": "B301_D02_Martha",
+    "en": "Pretty much. But the priory made a lot of money.",
+    "ko": "꽤. 그래도 수도원은 돈을 많이 벌었어."
+  },
+  {
+    "key": "K09743",
+    "speaker": "Martha",
+    "scene": "B301_D02_Martha",
+    "en": "Seems the earl just raised the taxes at his market, so they all came here instead.",
+    "ko": "백작이 자기 시장 세금을 올리는 바람에 다들 여기로 온 것 같아."
+  },
+  {
+    "key": "K09744",
+    "speaker": "Martha",
+    "scene": "B301_D02_Martha",
+    "en": "Now they've all returned to Shiring for the fleece fair.",
+    "ko": "이제 양모 시장 때문에 다들 샤이어링으로 돌아갔지만."
+  },
+  {
+    "key": "K09745",
+    "speaker": "Jack",
+    "scene": "B301_D02_Martha",
+    "en": "Is the earl asking lower taxes at the fleece fair?",
+    "ko": "백작이 양모 시장에서는 세금을 덜 받아?"
+  },
+  {
+    "key": "K09746",
+    "speaker": "Martha",
+    "scene": "B301_D02_Martha",
+    "en": "On the contrary. From what the merchants told me, it's even worse...",
+    "ko": "오히려 반대야. 상인들 말로는 더 심하대..."
+  },
+  {
+    "key": "K09747",
+    "speaker": "Martha",
+    "scene": "B301_D02_Martha",
+    "en": "But you need a licence to do a fleece fair, and only Shiring has one.",
+    "ko": "그런데 양모 시장을 열려면 허가가 필요하고, 허가가 있는 데는 샤이어링뿐이야."
+  },
+  {
+    "key": "K09748",
+    "speaker": "Martha",
+    "scene": "B301_D02_Martha",
+    "en": "So they all have to trade their wool there. Including Aliena and the prior.",
+    "ko": "그러니 다들 거기서 양모를 거래할 수밖에 없어. 알리에나랑 수도원장님도."
+  },
+  {
+    "key": "K09749",
+    "speaker": "Jack",
+    "scene": "B301_D02_Martha",
+    "en": "Aliena went home?",
+    "ko": "알리에나는 집에 갔어?"
+  },
+  {
+    "key": "K09750",
+    "speaker": "Martha",
+    "scene": "B301_D02_Martha",
+    "en": "Could be. I know she is expecting a visitor.",
+    "ko": "그럴지도. 손님이 올 거라던데."
+  },
+  {
+    "key": "K09751",
+    "speaker": "Jack",
+    "scene": "B301_D02_Martha",
+    "en": "Did you see Aliena?",
+    "ko": "알리에나 봤어?"
+  },
+  {
+    "key": "K09752",
+    "speaker": "Martha",
+    "scene": "B301_D02_Martha",
+    "en": "Mmhm. Maybe she was heading home. I think she's expecting a visitor.",
+    "ko": "음. 집에 가는 길이었나 봐. 손님이 올 것 같던데."
+  },
+  {
+    "key": "K09753",
+    "speaker": "Jack",
+    "scene": "B301_D02_Martha",
+    "en": "A visitor?",
+    "ko": "손님?"
+  },
+  {
+    "key": "K09754",
+    "speaker": "Martha",
+    "scene": "B301_D02_Martha",
+    "en": "Do I hear jealousy in your voice?",
+    "ko": "목소리에 질투가 묻어나는데?"
+  },
+  {
+    "key": "K09755",
+    "speaker": "Choice",
+    "scene": "B301_D3",
+    "en": "(Tell him that you'll do it later)",
+    "ko": "(나중에 하겠다고 한다)"
+  },
+  {
+    "key": "K09756",
+    "speaker": "Choice",
+    "scene": "B301_D3",
+    "en": "(Tell Tom that it's finished)",
+    "ko": "(톰에게 다 끝났다고 한다)"
+  },
+  {
+    "key": "K09757",
+    "speaker": "Choice",
+    "scene": "B301_D3",
+    "en": "“Why don't you tell Alfred off?“",
+    "ko": "“앨프리드한테는 왜 뭐라고 안 하세요?”"
+  },
+  {
+    "key": "K09758",
+    "speaker": "Choice",
+    "scene": "B301_D3",
+    "en": "“I'm doing my best, all right?“",
+    "ko": "“저도 최선을 다하고 있다고요.”"
+  },
+  {
+    "key": "K09759",
+    "speaker": "Jack",
+    "scene": "B301_D03_Tom",
+    "en": "I'm not done yet but I'll do it later, all right?",
+    "ko": "아직 다 못 했지만 나중에 할게요, 됐죠?"
+  },
+  {
+    "key": "K09760",
+    "speaker": "Tom",
+    "scene": "B301_D03_Tom",
+    "en": "Why do I have the feeling that the corbel won't be finished today...or tomorrow?",
+    "ko": "왜 그 코벨이 오늘도...내일도 안 끝날 것 같은 기분이 들까?"
+  },
+  {
+    "key": "K09761",
+    "speaker": "Jack",
+    "scene": "B301_D03_Tom",
+    "en": "I'm done.",
+    "ko": "다 했어요."
+  },
+  {
+    "key": "K09762",
+    "speaker": "Tom",
+    "scene": "B301_D03_Tom",
+    "en": "Why do I get the feeling that when I go and look at your corbel, it won't be finished?",
+    "ko": "가서 네 코벨을 보면 안 끝나 있을 것 같은 기분이 드는 건 왜일까?"
+  },
+  {
+    "key": "K09763",
+    "speaker": "Jack",
+    "scene": "B301_D03_Tom",
+    "en": "Why don't you tell Alfred off?",
+    "ko": "앨프리드한테는 왜 뭐라고 안 하세요?"
+  },
+  {
+    "key": "K09764",
+    "speaker": "Tom",
+    "scene": "B301_D03_Tom",
+    "en": "He's doing his work.",
+    "ko": "그 애는 자기 일을 하고 있어."
+  },
+  {
+    "key": "K09765",
+    "speaker": "Jack",
+    "scene": "B301_D03_Tom",
+    "en": "Oh, yeah, and great work he's doing.",
+    "ko": "아, 네, 일 참 잘하고 있네요."
+  },
+  {
+    "key": "K09766",
+    "speaker": "Tom",
+    "scene": "B301_D03_Tom",
+    "en": "He's doing his best and he finishes what he starts.",
+    "ko": "그 애는 최선을 다하고, 시작한 일은 끝을 내."
+  },
+  {
+    "key": "K09767",
+    "speaker": "Jack",
+    "scene": "B301_D03_Tom",
+    "en": "I'm doing my best, all right?",
+    "ko": "저도 최선을 다하고 있다고요."
+  },
+  {
+    "key": "K09768",
+    "speaker": "Jack",
+    "scene": "B301_D03_Tom",
+    "en": "If you would let me do more than just the statues—",
+    "ko": "조각상 말고 다른 일도 시켜 주시면—"
+  },
+  {
+    "key": "K09769",
+    "speaker": "Tom",
+    "scene": "B301_D03_Tom",
+    "en": "You need to focus on the task at hand.",
+    "ko": "지금 맡은 일에 집중해."
+  },
+  {
+    "key": "K09770",
+    "speaker": "Jack",
+    "scene": "B301_D03_Tom",
+    "en": "I can do much more than stone carving and you know it!",
+    "ko": "전 돌 조각 말고도 훨씬 많은 걸 할 수 있어요, 아시잖아요!"
+  },
+  {
+    "key": "K09771",
+    "speaker": "Tom",
+    "scene": "B301_D03_Tom",
+    "en": "We can't always get what we want.",
+    "ko": "늘 원하는 걸 다 가질 수는 없다."
+  },
+  {
+    "key": "K09772",
+    "speaker": "Jack",
+    "scene": "B301_D03_Tom",
+    "en": "Alfred can.",
+    "ko": "앨프리드는 가지잖아요."
+  },
+  {
+    "key": "K09773",
+    "speaker": "Jack",
+    "scene": "B301_D03_Tom",
+    "en": "Not if you don't put up a fight, you don't.",
+    "ko": "맞서 싸우지 않으면 못 가지죠."
+  },
+  {
+    "key": "K09774",
+    "speaker": "Jack",
+    "scene": "B301_D03_Tom",
+    "en": "If you had put up a fight, then they wouldn't have sent Mother away.",
+    "ko": "아버지가 맞서 싸웠으면 어머니를 내쫓지도 않았을 거예요."
+  },
+  {
+    "key": "K09775",
+    "speaker": "Tom",
+    "scene": "B301_D03_Tom",
+    "en": "If I had done that, none of us would be here—including you.",
+    "ko": "그랬다면 우리 중 누구도 여기 없었을 거다—너도 마찬가지고."
+  },
+  {
+    "key": "K09776",
+    "speaker": "Tom",
+    "scene": "B301_D03_Tom",
+    "en": "Ellen wants you to be here in Kingsbridge. To work and learn.",
+    "ko": "엘런은 네가 여기 킹스브리지에 있길 바란다. 일하고 배우라고."
+  },
+  {
+    "key": "K09777",
+    "speaker": "Tom",
+    "scene": "B301_D03_Tom",
+    "en": "Jack, please.",
+    "ko": "잭, 제발."
+  },
+  {
+    "key": "K09778",
+    "speaker": "Tom",
+    "scene": "B301_D03_Tom",
+    "en": "We have much bigger problems to solve right now.",
+    "ko": "지금은 훨씬 더 큰 문제가 있다."
+  },
+  {
+    "key": "K09779",
+    "speaker": "Tom",
+    "scene": "B301_D03_Tom",
+    "en": "The earl of Shiring has stopped supporting us.",
+    "ko": "샤이어링 백작이 지원을 끊었어."
+  },
+  {
+    "key": "K09780",
+    "speaker": "Tom",
+    "scene": "B301_D03_Tom",
+    "en": "If we don't do anything about it, we'll have to send the workers away. We would have to stop building the cathedral.",
+    "ko": "손을 쓰지 않으면 일꾼들을 돌려보내야 해. 대성당 공사를 멈춰야 한다고."
+  },
+  {
+    "key": "K09781",
+    "speaker": "Philip",
+    "scene": "B301_D03_Tom",
+    "en": "I will talk to Percy Hamleigh.",
+    "ko": "퍼시 햄리와 얘기해 보겠네."
+  },
+  {
+    "key": "K09782",
+    "speaker": "Philip",
+    "scene": "B301_D03_Tom",
+    "en": "And if he won't see me, I will talk to the king. Or this will be the end of Kingsbridge.",
+    "ko": "만나 주지 않으면 왕께 말씀드리겠네. 안 그러면 킹스브리지는 끝이야."
+  },
+  {
+    "key": "K09783",
+    "speaker": "Tom",
+    "scene": "B301_D03_Tom",
+    "en": "Yes, by doing as you are told.",
+    "ko": "그래, 시키는 대로 하는 걸로."
+  },
+  {
+    "key": "K09784",
+    "speaker": "Tom",
+    "scene": "B301_D03_Tom",
+    "en": "Do your job. And only your job.",
+    "ko": "네 일을 해라. 네 일만."
+  },
+  {
+    "key": "K09785",
+    "speaker": "Tom",
+    "scene": "B301_D03_Tom",
+    "en": "And leave Alfred alone.",
+    "ko": "그리고 앨프리드는 내버려 둬."
+  },
+  {
+    "key": "K09786",
+    "speaker": "Choice",
+    "scene": "B301_D4",
+    "en": "“I missed you.“",
+    "ko": "“보고 싶었어요.”"
+  },
+  {
+    "key": "K09787",
+    "speaker": "Choice",
+    "scene": "B301_D4",
+    "en": "“Do you have a visitor?“",
+    "ko": "“손님 와 있어요?”"
+  }
+]

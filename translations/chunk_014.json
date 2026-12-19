@@ -1,0 +1,1654 @@
+[
+  {
+    "key": "K02738",
+    "speaker": "Tom",
+    "scene": "B102_D05_Supper",
+    "en": "If I'd known you lived this close, my Agnes might have been saved.",
+    "ko": "이렇게 가까이 사시는 줄 알았더라면, 제 아내 애그니스를 살릴 수도 있었을 텐데요."
+  },
+  {
+    "key": "K02739",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "Don't fool yourself.",
+    "ko": "스스로를 속이지 마세요."
+  },
+  {
+    "key": "K02740",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "When a woman is bleeding inside, it either stops, or it doesn't.",
+    "ko": "여자가 뱃속에서 피를 흘리면, 저절로 멎거나 아니면 끝나는 거예요."
+  },
+  {
+    "key": "K02741",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "All you can do is keep her warm, and you did that.",
+    "ko": "할 수 있는 일이라곤 몸을 따뜻하게 해 주는 것뿐인데, 당신은 그렇게 했잖아요."
+  },
+  {
+    "key": "K02742",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "I'm sorry. But the living must take care of the living.",
+    "ko": "안타깝네요. 하지만 산 사람은 산 사람을 돌봐야 해요."
+  },
+  {
+    "key": "K02743",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "Jack, give the children some soup, will you?",
+    "ko": "잭, 애들에게 수프 좀 나눠 주겠니?"
+  },
+  {
+    "key": "K02744",
+    "speaker": "Choice",
+    "scene": "B102_D05_Supper",
+    "en": "Will you be able to get work soon?",
+    "ko": "곧 일자리를 구하실 수 있을까요?"
+  },
+  {
+    "key": "K02745",
+    "speaker": "Choice",
+    "scene": "B102_D05_Supper",
+    "en": "Hard to say.",
+    "ko": "장담하기 어렵네요."
+  },
+  {
+    "key": "K02746",
+    "speaker": "Choice",
+    "scene": "B102_D05_Supper",
+    "en": "People don't usually hire a new master builder in winter. It's too cold for stirring mortar.",
+    "ko": "겨울에는 보통 새 건축 장인을 고용하지 않거든요. 회반죽을 개기엔 너무 추우니까요."
+  },
+  {
+    "key": "K02747",
+    "speaker": "Choice",
+    "scene": "B102_D05_Supper",
+    "en": "Sometimes you get lucky, but not this year.",
+    "ko": "운이 좋을 때도 있지만, 올해는 아니네요."
+  },
+  {
+    "key": "K02748",
+    "speaker": "Martha",
+    "scene": "B102_D05_Supper",
+    "en": "Thank you, Jack.",
+    "ko": "고마워, 잭."
+  },
+  {
+    "key": "K02749",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "Jack, when there are strangers, we give them food first.",
+    "ko": "잭, 손님이 오면 손님에게 먼저 음식을 드리는 거야."
+  },
+  {
+    "key": "K02750",
+    "speaker": "Jack",
+    "scene": "B102_D05_Supper",
+    "en": "Why?",
+    "ko": "왜?"
+  },
+  {
+    "key": "K02751",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "Because it is a gentle thing to do.",
+    "ko": "그게 다정하고 올바른 도리니까."
+  },
+  {
+    "key": "K02752",
+    "speaker": "Tom",
+    "scene": "B102_D05_Supper",
+    "en": "Some time ago I had work in Exeter.",
+    "ko": "얼마 전에는 엑서터에서 일한 적이 있었죠."
+  },
+  {
+    "key": "K02753",
+    "speaker": "Tom",
+    "scene": "B102_D05_Supper",
+    "en": "They offered me the post of builder for the castellan, to keep the walls and defences in shape.",
+    "ko": "성벽과 방어 시설을 관리하는 성주 전속 건축가 자리를 제안받았어요."
+  },
+  {
+    "key": "K02754",
+    "speaker": "Tom",
+    "scene": "B102_D05_Supper",
+    "en": "It would've kept me busy for the rest of my life, and we would've lived like bishops.",
+    "ko": "평생 일거리가 끊이지 않았을 테고, 주교처럼 넉넉하게 살 수 있었을 텐데요."
+  },
+  {
+    "key": "K02755",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "What happened?",
+    "ko": "무슨 일이 있었나요?"
+  },
+  {
+    "key": "K02756",
+    "speaker": "Tom",
+    "scene": "B102_D05_Supper",
+    "en": "I refused.",
+    "ko": "거절했어요."
+  },
+  {
+    "key": "K02757",
+    "speaker": "Tom",
+    "scene": "B102_D05_Supper",
+    "en": "All I cared about was working on a cathedral again. I was a fool.",
+    "ko": "그저 다시 대성당을 짓고 싶다는 생각뿐이었거든요. 제가 어리석었어요."
+  },
+  {
+    "key": "K02758",
+    "speaker": "Choice",
+    "scene": "B102_D05_Supper",
+    "en": "(harrumphs) You can do better than to build churches.",
+    "ko": "(콧방귀를 뀐다) 교회 짓는 것보다 더 나은 일도 하실 수 있잖아요."
+  },
+  {
+    "key": "K02759",
+    "speaker": "Choice",
+    "scene": "B102_D05_Supper",
+    "en": "Well, I worked on one, once. That was good work.",
+    "ko": "글쎄요, 예전에 한 번 지어 본 적이 있는데 참 좋은 일이었거든요."
+  },
+  {
+    "key": "K02760",
+    "speaker": "Choice",
+    "scene": "B102_D05_Supper",
+    "en": "I won't ramble on now, but if you ask Martha, she'll tell you everything about it.",
+    "ko": "지금 길게 늘어놓진 않겠지만, 마사한테 물어보시면 죄다 말해 줄 거예요."
+  },
+  {
+    "key": "K02761",
+    "speaker": "Jack",
+    "scene": "B102_D05_Supper",
+    "en": "What's a cathedral?",
+    "ko": "대성당이 뭐야?"
+  },
+  {
+    "key": "K02762",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "It's a big house for people to pray.",
+    "ko": "사람들이 기도하는 큰 집이야."
+  },
+  {
+    "key": "K02763",
+    "speaker": "Jack",
+    "scene": "B102_D05_Supper",
+    "en": "They go there to rob each other?",
+    "ko": "거기 가서 서로 강도질을 한다고?"
+  },
+  {
+    "key": "K02764",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "No, they don't ”prey” on each other. They talk to God.",
+    "ko": "아니, 서로 “강도질”하는 게 아니야. 하느님께 말을 거는 거야."
+  },
+  {
+    "key": "K02765",
+    "speaker": "Tom",
+    "scene": "B102_D05_Supper",
+    "en": "It's a place of worship, and a home for priests and monks.",
+    "ko": "예배를 드리는 곳이자, 사제들과 수도사들이 지내는 집이란다."
+  },
+  {
+    "key": "K02766",
+    "speaker": "Jack",
+    "scene": "B102_D05_Supper",
+    "en": "Oh.",
+    "ko": "아."
+  },
+  {
+    "key": "K02767",
+    "speaker": "Martha",
+    "scene": "B102_D05_Supper",
+    "en": "I'm hungry.",
+    "ko": "배고파."
+  },
+  {
+    "key": "K02768",
+    "speaker": "Martha",
+    "scene": "B102_D05_Supper",
+    "en": "But there won't be anything left for Papa!",
+    "ko": "하지만 그러면 아빠 먹을 게 안 남잖아!"
+  },
+  {
+    "key": "K02769",
+    "speaker": "Tom",
+    "scene": "B102_D05_Supper",
+    "en": "Eat as much as you can. I am not that hungry anyway.",
+    "ko": "먹을 수 있는 만큼 실컷 먹으렴. 아빠는 어차피 그리 배고프지 않아."
+  },
+  {
+    "key": "K02770",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "You know, a man like you should not beat himself so hard.",
+    "ko": "있잖아요, 당신 같은 분이 그렇게까지 자책할 필요 없어요."
+  },
+  {
+    "key": "K02771",
+    "speaker": "Tom",
+    "scene": "B102_D05_Supper",
+    "en": "No, there is no excuse for leaving my baby son behind.",
+    "ko": "아니요, 갓난아들을 두고 온 일에는 어떤 변명도 할 수 없어요."
+  },
+  {
+    "key": "K02772",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "Women die in labour. Men abandon their children all the time.",
+    "ko": "여자들은 아이를 낳다 죽고, 남자들은 늘 자식을 버리곤 하죠."
+  },
+  {
+    "key": "K02773",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "It is rare that they return.",
+    "ko": "다시 돌아오는 사람은 드물어요."
+  },
+  {
+    "key": "K02774",
+    "speaker": "Tom",
+    "scene": "B102_D05_Supper",
+    "en": "Is that what happened to you and your son?",
+    "ko": "당신과 아드님에게도 그런 일이 있었나요?"
+  },
+  {
+    "key": "K02775",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "No, that is an altogether different story. One I haven't even told Jack yet.",
+    "ko": "아니요, 그건 완전히 다른 이야기예요. 잭에게도 아직 들려주지 않았죠."
+  },
+  {
+    "key": "K02776",
+    "speaker": "Choice",
+    "scene": "B102_D05_Supper",
+    "en": "All I can say is, I raised him alone in this cave—outside of town law. Just us and the forest.",
+    "ko": "드릴 수 있는 말은, 이 동굴에서 혼자 아이를 키웠다는 것뿐이에요—마을의 법 밖에서요. 오직 우리 둘과 숲뿐이었죠."
+  },
+  {
+    "key": "K02777",
+    "speaker": "Choice",
+    "scene": "B102_D05_Supper",
+    "en": "How do you get by?",
+    "ko": "어떻게 먹고사시나요?"
+  },
+  {
+    "key": "K02778",
+    "speaker": "Choice",
+    "scene": "B102_D05_Supper",
+    "en": "We hunt. We gather. It works well enough for us two to survive.",
+    "ko": "사냥하고 채집하죠. 우리 둘이 살아남기엔 충분해요."
+  },
+  {
+    "key": "K02779",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "You can thank Jack for the meal, by the way.",
+    "ko": "그러고 보니, 이 식사는 잭에게 고마워하셔야 해요."
+  },
+  {
+    "key": "K02780",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "My little cub caught his first deer today, all by himself.",
+    "ko": "우리 어린 아가가 오늘 혼자 힘으로 첫 사슴을 잡았거든요."
+  },
+  {
+    "key": "K02781",
+    "speaker": "Tom",
+    "scene": "B102_D05_Supper",
+    "en": "I'm impressed.",
+    "ko": "대단하군요."
+  },
+  {
+    "key": "K02782",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "We almost would've had meat today, too.",
+    "ko": "오늘 고기까지 드실 수 있었을 텐데 말이에요."
+  },
+  {
+    "key": "K02783",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "But it started to rot, before we could cure it.",
+    "ko": "훈제하기도 전에 상하기 시작했거든요."
+  },
+  {
+    "key": "K02784",
+    "speaker": "Jack",
+    "scene": "B102_D05_Supper",
+    "en": "It wasn't my fault. I had to look for the baby.",
+    "ko": "내 잘못 아니야. 아기를 찾으러 가야 했단 말이야."
+  },
+  {
+    "key": "K02785",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "Unfortunately this winter is harsh, and we have not caught much game recently.",
+    "ko": "유감스럽게도 올겨울이 혹독해서 요즘 사냥감을 많이 잡지 못했어요."
+  },
+  {
+    "key": "K02786",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "That's why the soup is a bit thin. I hope you enjoy it nonetheless.",
+    "ko": "그래서 수프가 좀 묽네요. 그래도 맛있게 드셨으면 좋겠어요."
+  },
+  {
+    "key": "K02787",
+    "speaker": "Tom",
+    "scene": "B102_D05_Supper",
+    "en": "It's already more than we could've asked for.",
+    "ko": "이것만으로도 저희에겐 과분해요."
+  },
+  {
+    "key": "K02788",
+    "speaker": "Jack",
+    "scene": "B102_D05_Supper",
+    "en": "What have you not told me yet?",
+    "ko": "아직 나한테 말 안 한 게 뭐야?"
+  },
+  {
+    "key": "K02789",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "Oh, just some old tale.",
+    "ko": "아, 그냥 옛날이야기야."
+  },
+  {
+    "key": "K02790",
+    "speaker": "Jack",
+    "scene": "B102_D05_Supper",
+    "en": "Like Tristan and Iseult?",
+    "ko": "트리스탄과 이졸데처럼?"
+  },
+  {
+    "key": "K02791",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "A bit, but not quite. Come on, eat up!",
+    "ko": "비슷하지만 꼭 그렇진 않아. 자, 얼른 먹어!"
+  },
+  {
+    "key": "K02792",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "Didn't I tell you to give our guests food?",
+    "ko": "손님들께 음식부터 드리라고 하지 않았니?"
+  },
+  {
+    "key": "K02793",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "Well?",
+    "ko": "그래서?"
+  },
+  {
+    "key": "K02794",
+    "speaker": "Tom",
+    "scene": "B102_D05_Supper",
+    "en": "Eat well, children. You will need your strength.",
+    "ko": "얘들아, 많이 먹어. 힘을 내야 하니까."
+  },
+  {
+    "key": "K02795",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "And so do you, Master Builder.",
+    "ko": "건축 장인님도 마찬가지예요."
+  },
+  {
+    "key": "K02796",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "Go on, tuck in!",
+    "ko": "어서 드세요!"
+  },
+  {
+    "key": "K02797",
+    "speaker": "Tom",
+    "scene": "B102_D05_Supper",
+    "en": "I will. Thank you.",
+    "ko": "그럴게요. 고마워요."
+  },
+  {
+    "key": "K02798",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "All right, then. Alfred will get your share—",
+    "ko": "좋아, 그럼. 네 몫은 앨프리드가 먹을 테고—"
+  },
+  {
+    "key": "K02799",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "—while you, my boy, go straight to bed. Understood?",
+    "ko": "—넌 당장 가서 자거라, 얘야. 알았지?"
+  },
+  {
+    "key": "K02800",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "Forgive him... He is not used to other people.",
+    "ko": "용서해 주세요... 다른 사람들에게 익숙하지 않아서요."
+  },
+  {
+    "key": "K02801",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "And now, everyone, eat! You will need your strength tomorrow.",
+    "ko": "자, 이제 다들 드세요! 내일을 위해 힘을 비축해야 하니까요."
+  },
+  {
+    "key": "K02802",
+    "speaker": "Tom",
+    "scene": "B102_D05_Supper",
+    "en": "They're asleep now. So, what is it?",
+    "ko": "애들이 이제 잠들었어요. 그래, 무슨 일이시죠?"
+  },
+  {
+    "key": "K02803",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "I told you that the monk had taken the baby to a small cell nearby.",
+    "ko": "수도사가 아기를 근처의 작은 부속 수도원으로 데려갔다고 말씀드렸죠."
+  },
+  {
+    "key": "K02804",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "It's true, but I advise you to stay away from there.",
+    "ko": "그건 사실이지만, 거기엔 가지 않으시는 게 좋을 거예요."
+  },
+  {
+    "key": "K02805",
+    "speaker": "Tom",
+    "scene": "B102_D05_Supper",
+    "en": "What? Why?",
+    "ko": "뭐라고요? 왜요?"
+  },
+  {
+    "key": "K02806",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "Because you abandoned it. That counts as murder.",
+    "ko": "당신이 아기를 버렸으니까요. 그건 살인죄나 마찬가지예요."
+  },
+  {
+    "key": "K02807",
+    "speaker": "Tom",
+    "scene": "B102_D05_Supper",
+    "en": "Then I have to steal him.",
+    "ko": "그렇다면 몰래 데려와야죠."
+  },
+  {
+    "key": "K02808",
+    "speaker": "Tom",
+    "scene": "B102_D05_Supper",
+    "en": "I have to own up to what I've done. I have to take back my son.",
+    "ko": "제가 저지른 일에 책임을 져야 해요. 제 아들을 되찾아 와야만 해요."
+  },
+  {
+    "key": "K02809",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "Think for a moment. You have been out of work since summer.",
+    "ko": "잠시 생각해 보세요. 여름부터 일자리가 없으셨잖아요."
+  },
+  {
+    "key": "K02810",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "A baby needs a lot of care. More than your other children. How will you feed him?",
+    "ko": "갓난아기는 손이 많이 가요. 다른 아이들보다 훨씬 더요. 어떻게 먹여 살리실 건가요?"
+  },
+  {
+    "key": "K02811",
+    "speaker": "Tom",
+    "scene": "B102_D05_Supper",
+    "en": "But what am I to do, then—live like you?",
+    "ko": "그럼 어쩌란 말씀이세요—당신처럼 살라는 건가요?"
+  },
+  {
+    "key": "K02812",
+    "speaker": "Tom",
+    "scene": "B102_D05_Supper",
+    "en": "I don't know a thing about hunting—I'm a mason. Even in a castle I am more at home than here.",
+    "ko": "전 사냥은 아무것도 몰라요—석공이니까요. 여기보다 차라리 성 안이 더 편할 지경이에요."
+  },
+  {
+    "key": "K02813",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "Leave the baby with the monks.",
+    "ko": "아기는 수도사들에게 맡겨 두세요."
+  },
+  {
+    "key": "K02814",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "He'd be warm and fed. You wouldn't have to carry him while you look for work.",
+    "ko": "따뜻하게 지내며 배불리 먹을 거예요. 일자리를 구하러 다니면서 아기까지 안고 다닐 필요도 없고요."
+  },
+  {
+    "key": "K02815",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "And when you do find something, you can come back and fetch him.",
+    "ko": "그러다 일자리를 구하시면, 그때 돌아와서 데려가면 되잖아요."
+  },
+  {
+    "key": "K02816",
+    "speaker": "Tom",
+    "scene": "B102_D05_Supper",
+    "en": "Since Agnes died, I don't know anything anymore.",
+    "ko": "애그니스가 죽은 뒤로는 이제 아무것도 모르겠어요."
+  },
+  {
+    "key": "K02817",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "You're a good man, Tom Builder. You're kind and gentle and strong. You will do the right thing.",
+    "ko": "당신은 좋은 사람이에요, 톰 빌더. 다정하고 온화하며 강인하죠. 옳은 선택을 하실 거예요."
+  },
+  {
+    "key": "K02818",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "You also don't have to go through this alone, you know.",
+    "ko": "이 모든 걸 혼자 겪어 낼 필요도 없어요."
+  },
+  {
+    "key": "K02819",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "Jack and I will have to leave this place soon. The winter is too cruel and we might not survive if we stayed.",
+    "ko": "저와 잭도 곧 이곳을 떠나야 해요. 겨울이 너무 혹독해서 머물다간 살아남지 못할지도 모르거든요."
+  },
+  {
+    "key": "K02820",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "We could all travel together.",
+    "ko": "우리 모두 함께 길을 떠날 수 있잖아요."
+  },
+  {
+    "key": "K02821",
+    "speaker": "Tom",
+    "scene": "B102_D05_Supper",
+    "en": "I have my hands full with my children already.",
+    "ko": "전 이미 제 아이들 건사하는 것만으로도 벅차요."
+  },
+  {
+    "key": "K02822",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "I can help you take care of them...",
+    "ko": "아이들 돌보는 건 제가 도와드릴 수 있어요..."
+  },
+  {
+    "key": "K02823",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "...if you promise to teach my son how to get along in the world of men.",
+    "ko": "...당신이 제 아들에게 인간 세상에서 어울려 살아가는 법을 가르쳐 주겠다고 약속하신다면요."
+  },
+  {
+    "key": "K02824",
+    "speaker": "Ellen",
+    "scene": "B102_D05_Supper",
+    "en": "We may be strangers now, but we would be at each other's side, helping out however we can.",
+    "ko": "지금은 남남일지 몰라도, 서로 곁을 지키며 할 수 있는 한 돕고 살 수 있잖아요."
+  },
+  {
+    "key": "K02825",
+    "speaker": "Choice",
+    "scene": "B102_D05_Supper",
+    "en": "The living must take care of the living.",
+    "ko": "산 사람은 산 사람을 돌봐야죠."
+  },
+  {
+    "key": "K02826",
+    "speaker": "Jack",
+    "scene": "B102_D05_Supper",
+    "en": "That night I dreamed of a strange world.",
+    "ko": "그날 밤 나는 기이한 세상의 꿈을 꾸었다."
+  },
+  {
+    "key": "K02827",
+    "speaker": "Jack",
+    "scene": "B102_D05_Supper",
+    "en": "One of knights and monks preying upon each other in a big dark cave.",
+    "ko": "크고 어두운 동굴 속에서 기사들과 수도사들이 서로를 사냥하는 세상이었다."
+  },
+  {
+    "key": "K02828",
+    "speaker": "Jack",
+    "scene": "B102_D05_Supper",
+    "en": "There were small castles, dead deer and a giant called Tom.",
+    "ko": "작은 성들과 죽은 사슴들, 그리고 톰이라는 거인이 있었다."
+  },
+  {
+    "key": "K02829",
+    "speaker": "Jack",
+    "scene": "B102_D05_Supper",
+    "en": "Filled with fear I walked on...",
+    "ko": "두려움에 휩싸인 채 나는 계속 걸었다..."
+  },
+  {
+    "key": "K02830",
+    "speaker": "Jack",
+    "scene": "B102_D05_Supper",
+    "en": "...hoping to find my way back to the place I had once called my home.",
+    "ko": "...한때 집이라 불렀던 곳으로 돌아갈 길을 찾기를 바라며."
+  },
+  {
+    "key": "K02831",
+    "speaker": "Jack",
+    "scene": "B102_D05_Supper",
+    "en": "In that dream I was happy.",
+    "ko": "그 꿈속에서 나는 행복했다."
+  },
+  {
+    "key": "K02832",
+    "speaker": "Jack",
+    "scene": "B102_D05_Supper",
+    "en": "I tightly held my mother's hand, watching the kind giant and learning his mysterious ways.",
+    "ko": "어머니의 손을 꼭 잡은 채, 다정한 거인을 바라보며 그의 신비로운 방식을 배우고 있었다."
+  },
+  {
+    "key": "K02833",
+    "speaker": "Choice (Jack)",
+    "scene": "B102_D6",
+    "en": "(So, I helped him up)",
+    "ko": "(그래서 그를 일으켜 세워 주었다)"
+  },
+  {
+    "key": "K02834",
+    "speaker": "Choice (Jack)",
+    "scene": "B102_D6",
+    "en": "(I let him do it himself)",
+    "ko": "(혼자 일어나게 내버려 두었다)"
+  },
+  {
+    "key": "K02835",
+    "speaker": "Choice (Jack)",
+    "scene": "B102_D7",
+    "en": "(Admit his success)",
+    "ko": "(그의 공을 인정하기)"
+  },
+  {
+    "key": "K02836",
+    "speaker": "Choice (Jack)",
+    "scene": "B102_D7",
+    "en": "(Say nothing)",
+    "ko": "(아무 말도 하지 않기)"
+  },
+  {
+    "key": "K02837",
+    "speaker": "Decision",
+    "scene": "B102_Decisions",
+    "en": "You ran into Tom Builder and his family!",
+    "ko": "톰 빌더와 그의 가족을 만났다!"
+  },
+  {
+    "key": "K02838",
+    "speaker": "Decision",
+    "scene": "B102_Decisions",
+    "en": "You failed to hunt game for dinner.",
+    "ko": "저녁 식사용 사냥감을 잡지 못했다."
+  },
+  {
+    "key": "K02839",
+    "speaker": "Decision",
+    "scene": "B102_Decisions",
+    "en": "Alfred tolerated you.",
+    "ko": "앨프리드가 당신을 참아 주었다."
+  },
+  {
+    "key": "K02840",
+    "speaker": "Decision",
+    "scene": "B102_Decisions",
+    "en": "You are looking forward to finally leaving the forest.",
+    "ko": "드디어 숲을 떠나게 된 것을 기대하고 있다."
+  },
+  {
+    "key": "K02841",
+    "speaker": "Decision",
+    "scene": "B102_Decisions",
+    "en": "You found information about Jack and Ellen's lives as outlaws.",
+    "ko": "무법자로 살아가는 잭과 엘런의 삶에 대한 정보를 찾았다."
+  },
+  {
+    "key": "K02842",
+    "speaker": "Decision",
+    "scene": "B102_Decisions",
+    "en": "You caught a deer, but let the meat spoil.",
+    "ko": "사슴을 잡았지만 고기를 상하게 두었다."
+  },
+  {
+    "key": "K02843",
+    "speaker": "Decision",
+    "scene": "B102_Decisions",
+    "en": "You caught a deer and cured it for dinner.",
+    "ko": "사슴을 잡아 저녁 식사용으로 훈제했다."
+  },
+  {
+    "key": "K02844",
+    "speaker": "Decision",
+    "scene": "B102_Decisions",
+    "en": "You refused to give out soup.",
+    "ko": "수프 나눠 주기를 거부했다."
+  },
+  {
+    "key": "K02845",
+    "speaker": "Decision",
+    "scene": "B102_Decisions",
+    "en": "You took soup for yourself first.",
+    "ko": "자기 몫의 수프를 먼저 떴다."
+  },
+  {
+    "key": "K02846",
+    "speaker": "Decision",
+    "scene": "B102_Decisions",
+    "en": "You gave Martha soup first.",
+    "ko": "마사에게 수프를 먼저 주었다."
+  },
+  {
+    "key": "K02847",
+    "speaker": "Decision",
+    "scene": "B102_Decisions",
+    "en": "You gave Alfred soup first.",
+    "ko": "앨프리드에게 수프를 먼저 주었다."
+  },
+  {
+    "key": "K02848",
+    "speaker": "Decision",
+    "scene": "B102_Decisions",
+    "en": "Alfred grew to dislike you.",
+    "ko": "앨프리드가 당신을 싫어하게 되었다."
+  },
+  {
+    "key": "K02849",
+    "speaker": "Decision",
+    "scene": "B102_Decisions",
+    "en": "You don't want to leave your home.",
+    "ko": "집을 떠나고 싶지 않다."
+  },
+  {
+    "key": "K02850",
+    "speaker": "",
+    "scene": "B102_getbook",
+    "en": "Get your book back.",
+    "ko": "책 되찾기"
+  },
+  {
+    "key": "K02851",
+    "speaker": "",
+    "scene": "B102_huntfood",
+    "en": "Hunt for food.",
+    "ko": "먹을거리 사냥하기"
+  },
+  {
+    "key": "K02852",
+    "speaker": "Item",
+    "scene": "B102_i001_doc_ellens_bow",
+    "en": "Ellen's bow –<br/><br/>Ellen and Jack keep a variety of short- and long-range weapons in their home. The two lead their lives as outlaws, outside of society and the protection of the law. A bow can serve as an invaluable tool both for hunting and self-protection.<br/><br/>Most outlaws were once accused of a crime, but failed to appear for judgement. According to the law their contracts, claims and ownership then fell void. As outlaws have no rights, anyone can harm them—or capture them and turn them in. Thus many outlaws turn to a life of hiding and thievery.<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> ",
+    "ko": "엘런의 활 –<br/><br/>엘런과 잭은 집에 다양한 근거리 및 원거리 무기를 보관하고 있다. 두 사람은 사회와 법의 보호 밖에서 무법자로 살아간다. 활은 사냥과 호신 모두에 귀중한 도구가 되어 준다.<br/><br/>대부분의 무법자는 한때 범죄 혐의를 받았으나 재판에 출석하지 않은 자들이다. 법에 따라 그들의 계약과 권리, 소유권은 모두 무효가 된다. 무법자에게는 아무런 권리도 없기에 누구나 그들을 해치거나—붙잡아 관헌에 넘길 수 있다. 그래서 많은 무법자가 숨어 지내며 도둑질하는 삶을 택하게 된다.<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> "
+  },
+  {
+    "key": "K02853",
+    "speaker": "",
+    "scene": "B102_inthefog",
+    "en": "What's that in the fog?",
+    "ko": "안개 속의 저것은 무엇일까?"
+  },
+  {
+    "key": "K02854",
+    "speaker": "Item",
+    "scene": "B102_Items",
+    "en": "My slingshot rarely misses.",
+    "ko": "내 새총은 빗나가는 법이 거의 없어."
+  },
+  {
+    "key": "K02855",
+    "speaker": "Item",
+    "scene": "B102_Items",
+    "en": "Soon I will know it all by heart.",
+    "ko": "곧 전부 외우게 될 거야."
+  },
+  {
+    "key": "K02856",
+    "speaker": "Item",
+    "scene": "B102_Items",
+    "en": "A bloody piece of cloth.",
+    "ko": "피 묻은 천 조각."
+  },
+  {
+    "key": "K02857",
+    "speaker": "Item",
+    "scene": "B102_Items",
+    "en": "Charles the Great—made by Mother.",
+    "ko": "샤를 대제—어머니가 만들어 주셨어."
+  },
+  {
+    "key": "K02858",
+    "speaker": "Item",
+    "scene": "B102_Items",
+    "en": "Mother chopped this last autumn.",
+    "ko": "어머니가 지난가을에 패 두신 거야."
+  },
+  {
+    "key": "K02859",
+    "speaker": "Item",
+    "scene": "B102_Items",
+    "en": "Wet twigs—perfect for smoking meat.",
+    "ko": "젖은 나뭇가지—고기를 훈제하기에 딱 좋아."
+  },
+  {
+    "key": "K02860",
+    "speaker": "Item",
+    "scene": "B102_Items",
+    "en": "Ellen's bow",
+    "ko": "엘런의 활"
+  },
+  {
+    "key": "K02861",
+    "speaker": "",
+    "scene": "B102_lookaround",
+    "en": "Look around.",
+    "ko": "주변 살펴보기"
+  },
+  {
+    "key": "K02862",
+    "speaker": "Choice",
+    "scene": "B102_maptravel",
+    "en": "He slapped my hand away and pushed himself up. When we reached the bank he was drenched and shook bitterly. He gave me a nasty glare, while I was already searching the ground.<br/><br/>There were no hoof prints on this side of the stream.",
+    "ko": "그 아이는 내 손을 탁 쳐내고 스스로 몸을 일으켰다. 강둑에 닿았을 때 아이는 흠뻑 젖어 사시나무처럼 떨고 있었다. 내가 이미 땅바닥을 살피는 동안, 아이는 나를 험악하게 노려보았다.<br/><br/>개울 이쪽 편에는 말발굽 자국이 없었다."
+  },
+  {
+    "key": "K02863",
+    "speaker": "Choice",
+    "scene": "B102_maptravel",
+    "en": "He pushed himself up. When we reached the bank he was drenched and shook bitterly. He gave me a nasty glare, while I was already searching the ground.<br/><br/>There were no hoof prints on this side of the stream.",
+    "ko": "그 아이는 스스로 몸을 일으켰다. 강둑에 닿았을 때 아이는 흠뻑 젖어 사시나무처럼 떨고 있었다. 내가 이미 땅바닥을 살피는 동안, 아이는 나를 험악하게 노려보았다.<br/><br/>개울 이쪽 편에는 말발굽 자국이 없었다."
+  },
+  {
+    "key": "K02864",
+    "speaker": "Choice",
+    "scene": "B102_maptravel",
+    "en": "So, we crossed the river, the boy cheerfully mocking my skills as a tracker.",
+    "ko": "그렇게 우리는 강을 건넜고, 소년은 신이 나서 내 추적 실력을 비웃었다."
+  },
+  {
+    "key": "K02865",
+    "speaker": "Object",
+    "scene": "B102_maptravel",
+    "en": "For now I had no choice. The girl was sobbing, while her father remained tense but quiet. The boy kept on pushing me, which confused me greatly. I had never been hated before.<br/><br/>If I had any plans of getting away, it would be like hunting deer. I had to stay sharp until the others forgot to be.",
+    "ko": "당장은 선택의 여지가 없었다. 여자아이는 흐느끼고 있었고, 아버지는 긴장한 채 조용히 있었다. 소년은 계속 나를 밀어붙였고, 나는 크게 혼란스러웠다. 누군가에게 미움을 받아 본 건 처음이었다.<br/><br/>도망칠 생각이 있다면 사슴을 사냥할 때처럼 해야 했다. 저들이 방심할 때까지 끝까지 정신을 바짝 차려야 했다."
+  },
+  {
+    "key": "K02866",
+    "speaker": "Object",
+    "scene": "B102_maptravel",
+    "en": "The monk had crossed a small stream, or he had followed its course north, which would have led him towards the next village. Either way, the tracks ended at a river bed, as evening was fast approaching.<br/><br/>The big man looked at me. ”Which way, boy?” he asked. But I could only guess.",
+    "ko": "수도사는 작은 개울을 건넜거나, 물줄기를 따라 북쪽으로 갔을 것이다. 북쪽은 다음 마을로 이어지는 길이었다. 어느 쪽이든 흔적은 강바닥에서 끊겼고, 저녁은 빠르게 저물어 가고 있었다.<br/><br/>덩치 큰 남자가 나를 바라보았다. “어느 쪽이니, 얘야?” 그가 물었다. 하지만 나는 짐작만 할 수 있을 뿐이었다."
+  },
+  {
+    "key": "K02867",
+    "speaker": "Choice",
+    "scene": "B102_maptravel",
+    "en": "By now the girl's sobs had ceased as she had fallen asleep on her father's shoulders. The water was icy and it hurt.<br/><br/>At one point the boy slipped and fell. I considered my options, but standing in the middle of a stream hardly allowed for a quick escape.",
+    "ko": "그사이 여자아이는 아버지의 어깨에 기대어 잠들어 흐느낌을 멈추었다. 물은 살을 에는 듯 차가웠다.<br/><br/>그러다 소년이 발을 헛디뎌 넘어졌다. 나는 선택지를 저울질해 보았지만, 개울 한가운데 서 있는 처지에 재빨리 도망치기란 어림도 없었다."
+  },
+  {
+    "key": "K02868",
+    "speaker": "Choice",
+    "scene": "B102_maptravel",
+    "en": "The stream led us to a more convenient crossing. Here, one could easily pass without getting drenched in icy water.<br/><br/>Suddenly the boy called out. He had spotted something on the other bank—a set of fresh hoof prints. He laughed triumphantly as our eyes locked.",
+    "ko": "개울을 따라가자 건너기 훨씬 편한 곳이 나왔다. 여기서는 얼음물에 흠뻑 젖지 않고도 쉽게 건널 수 있었다.<br/><br/>갑자기 소년이 소리를 질렀다. 건너편 둑에서 무언가를 발견한 것이다—갓 찍힌 말발굽 자국이었다. 눈이 마주치자 아이는 의기양양하게 웃었다."
+  },
+  {
+    "key": "K02869",
+    "speaker": "",
+    "scene": "B102_noise",
+    "en": "What is that noise?",
+    "ko": "저 소리는 무엇일까?"
+  },
+  {
+    "key": "K02870",
+    "speaker": "",
+    "scene": "B102_smokemeat",
+    "en": "Smoke the meat.",
+    "ko": "고기 훈제하기"
+  },
+  {
+    "key": "K02871",
+    "speaker": "",
+    "scene": "B102_waitmum",
+    "en": "Wait for Mother.",
+    "ko": "어머니 기다리기"
+  },
+  {
+    "key": "K02872",
+    "speaker": "",
+    "scene": "B102_waittom",
+    "en": "Wait for Tom.",
+    "ko": "톰 기다리기"
+  },
+  {
+    "key": "K02873",
+    "speaker": "Timothy",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "The bishop will see you now.",
+    "ko": "주교님께서 지금 만나 보시겠습니다."
+  },
+  {
+    "key": "K02874",
+    "speaker": "Item",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "”And God said, Let there be lights in the firmament of the heaven to divide the day from the night. And let them be for signs, and for seasons, and for days, and years:”",
+    "ko": "“그리고 하느님께서 말씀하시기를, 하늘의 궁창에 빛들이 있어 낮과 밤을 나누고, 징조와 계절과 날과 해를 알리는 표가 되게 하라 하셨느니라.”"
+  },
+  {
+    "key": "K02875",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "God. Tell me, what do you want me to do?",
+    "ko": "하느님. 제게 무엇을 바라시는지 알려 주소서."
+  },
+  {
+    "key": "K02876",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "I must do what I feel is right. What else could I do...",
+    "ko": "옳다고 믿는 대로 해야지. 그 밖에 내가 뭘 할 수 있겠어..."
+  },
+  {
+    "key": "K02877",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "Soon it will be night. God will be my light.",
+    "ko": "곧 밤이 되겠군. 하느님께서 나의 빛이 되어 주실 거야."
+  },
+  {
+    "key": "K02878",
+    "speaker": "Item",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "A grand palace. For the glory of God, I suppose.",
+    "ko": "웅장한 궁전이군. 하느님의 영광을 위한 것이겠지."
+  },
+  {
+    "key": "K02879",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "Who am I to approach the bishop at dusk? Like a thief.",
+    "ko": "내가 뭐라고 해 질 녘에 주교를 찾아온 걸까? 도둑처럼."
+  },
+  {
+    "key": "K02880",
+    "speaker": "NPC",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "(clears his throat)",
+    "ko": "(헛기침을 한다)"
+  },
+  {
+    "key": "K02881",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "If I can face our Lord, then why would I be afraid to face my bishop?",
+    "ko": "주님 앞에도 설 수 있는 몸인데, 주교를 대면하는 게 뭐가 두렵겠어?"
+  },
+  {
+    "key": "K02882",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "Such a grand palace. All for the glory of God.",
+    "ko": "정말 웅장한 궁전이군. 이 모두가 하느님의 영광을 위한 것이지."
+  },
+  {
+    "key": "K02883",
+    "speaker": "Item",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "No. The bishop asked me to ride back. I shouldn't disturb him again just to talk about a few apples.",
+    "ko": "안 돼. 주교께서 돌아가라고 하셨어. 고작 사과 몇 알 얘기로 다시 방해할 순 없지."
+  },
+  {
+    "key": "K02884",
+    "speaker": "Item",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "”The Lord is the stronghold of my life—of whom shall I be afraid?”",
+    "ko": "“주님은 내 생명의 요새이시니—내가 누구를 두려워하랴?”"
+  },
+  {
+    "key": "K02885",
+    "speaker": "Item",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "The hay is not important enough. I have done what I came for. Now it's time to leave.",
+    "ko": "건초 따윈 중요하지 않아. 온 목적은 다 이루었으니 이제 떠날 시간이야."
+  },
+  {
+    "key": "K02886",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "Oh, why must I be so nervous?",
+    "ko": "아, 왜 이렇게 긴장되는 거지?"
+  },
+  {
+    "key": "K02887",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "Pull yourself together Philip!",
+    "ko": "정신 차려, 필립!"
+  },
+  {
+    "key": "K02888",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "I know I can do this.",
+    "ko": "난 할 수 있어."
+  },
+  {
+    "key": "K02889",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "But if I do the right thing, then why am I so afraid?",
+    "ko": "그런데 옳은 일을 하는 건데, 왜 이렇게 두려운 걸까?"
+  },
+  {
+    "key": "K02890",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "Focus. You have to do this.",
+    "ko": "집중해. 반드시 해야 해."
+  },
+  {
+    "key": "K02891",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "Francis is right.",
+    "ko": "프랜시스 말이 맞아."
+  },
+  {
+    "key": "K02892",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "I trust Francis. He knows about these things.",
+    "ko": "난 프랜시스를 믿어. 이런 일엔 그 아이가 밝으니까."
+  },
+  {
+    "key": "K02893",
+    "speaker": "Timothy",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "Did I not tell you to wait?",
+    "ko": "기다리라고 말씀드리지 않았습니까?"
+  },
+  {
+    "key": "K02894",
+    "speaker": "Timothy",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "Come in. The bishop will see you now.",
+    "ko": "들어오십시오. 주교님께서 지금 만나 보시겠습니다."
+  },
+  {
+    "key": "K02895",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "No. I did what I came to do. Time to leave.",
+    "ko": "아니. 할 일은 다 했어. 떠날 시간이야."
+  },
+  {
+    "key": "K02896",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "I want to help. I have to stay.",
+    "ko": "도움이 되고 싶어. 남아야 해."
+  },
+  {
+    "key": "K02897",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "If I'm doing the right thing, why do I feel like leaving now?",
+    "ko": "옳은 일을 하고 있다면, 왜 지금 당장 떠나고 싶은 마음이 드는 걸까?"
+  },
+  {
+    "key": "K02898",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "I must stay. My faith will guide me.",
+    "ko": "남아야 해. 내 믿음이 나를 이끌어 줄 거야."
+  },
+  {
+    "key": "K02899",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "Yes, but I'm not going on foot.",
+    "ko": "그래, 하지만 걸어서 갈 순 없지."
+  },
+  {
+    "key": "K02900",
+    "speaker": "Item",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "Why is it easy to tell others to have faith, but not yourself?",
+    "ko": "남에게 믿음을 가지라고 말하기는 쉬운데, 왜 정작 스스로에겐 어려운 걸까?"
+  },
+  {
+    "key": "K02901",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "What lies beyond this gate?",
+    "ko": "이 문 너머에는 무엇이 있을까?"
+  },
+  {
+    "key": "K02902",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "Oh, I should not distract myself like this.",
+    "ko": "아, 이렇게 한눈을 팔아선 안 돼."
+  },
+  {
+    "key": "K02903",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "I will stay and face the bishop. I must!",
+    "ko": "남아서 주교를 만나야 해. 반드시 그래야만 해!"
+  },
+  {
+    "key": "K02904",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "There is no way out. Even if this is my undoing.",
+    "ko": "물러설 길은 없어. 설령 이 일로 파멸하게 되더라도."
+  },
+  {
+    "key": "K02905",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "I should get going.",
+    "ko": "이제 가 봐야겠어."
+  },
+  {
+    "key": "K02906",
+    "speaker": "Item",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "There you go.",
+    "ko": "자, 여기 있다."
+  },
+  {
+    "key": "K02907",
+    "speaker": "Item",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "You're still hungry, aren't you?",
+    "ko": "아직도 배고프지, 그렇지?"
+  },
+  {
+    "key": "K02908",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "My brother is as stubborn as you are sometimes.",
+    "ko": "내 동생도 가끔은 너만큼이나 고집이 세."
+  },
+  {
+    "key": "K02909",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "But I trust him. The bishop has to see this letter.",
+    "ko": "하지만 난 동생을 믿어. 주교께서 이 편지를 보셔야 해."
+  },
+  {
+    "key": "K02910",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "But where do I tell the bishop I found it?",
+    "ko": "그런데 이걸 어디서 찾았다고 주교께 말씀드려야 하지?"
+  },
+  {
+    "key": "K02911",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "Time to go back.",
+    "ko": "돌아갈 시간이야."
+  },
+  {
+    "key": "K02912",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "I haven't fed you yet. Right.",
+    "ko": "아직 먹이를 안 줬구나. 그렇지."
+  },
+  {
+    "key": "K02913",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "We should leave.",
+    "ko": "이제 떠나야겠어."
+  },
+  {
+    "key": "K02914",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "Time to leave old friend.",
+    "ko": "떠날 시간이야, 오랜 친구."
+  },
+  {
+    "key": "K02915",
+    "speaker": "Item",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "The Lord will give me strength to help my church today.",
+    "ko": "주님께서 오늘 내 교회를 도울 힘을 주실 거야."
+  },
+  {
+    "key": "K02916",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "Why would the bishop see me? St-John's chapel is smaller than this side building.",
+    "ko": "주교가 날 만나 주기나 할까? 성 요한 수도원의 예배당은 이 별채보다도 작은데."
+  },
+  {
+    "key": "K02917",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "I may lead only a small cell, but that does not mean my matters are of less importance.",
+    "ko": "비록 작은 부속 수도원을 이끌 뿐이지만, 그렇다고 내 용건이 덜 중요한 건 아니야."
+  },
+  {
+    "key": "K02918",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "The bishop might be watching. I better stay on the path.",
+    "ko": "주교가 지켜보고 있을지도 몰라. 길 위로만 다니는 게 좋겠어."
+  },
+  {
+    "key": "K02919",
+    "speaker": "Item",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "I'd better put these back.",
+    "ko": "도로 가져다 놓는 게 좋겠어."
+  },
+  {
+    "key": "K02920",
+    "speaker": "Item",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "”Go thy way, eat thy bread with joy, and drink thy wine with a merry heart. For God now accepteth thy works.”",
+    "ko": "“네 길로 가서 기쁨으로 네 빵을 먹고, 즐거운 마음으로 네 포도주를 마셔라. 하느님께서 이미 네 행실을 기쁘게 받으셨느니라.”"
+  },
+  {
+    "key": "K02921",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "My pony needs to be fed soon.",
+    "ko": "조랑말에게 곧 먹이를 줘야겠어."
+  },
+  {
+    "key": "K02922",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "Should I take some?",
+    "ko": "좀 가져갈까?"
+  },
+  {
+    "key": "K02923",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "Can I just take some for my pony?",
+    "ko": "조랑말 먹이로 좀 가져가도 될까?"
+  },
+  {
+    "key": "K02924",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "I already took some.",
+    "ko": "이미 좀 챙겼어."
+  },
+  {
+    "key": "K02925",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "I shouldn't take too many.",
+    "ko": "너무 많이 가져가면 안 되지."
+  },
+  {
+    "key": "K02926",
+    "speaker": "Item",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "”And she brought forth her firstborn son, and wrapped him in swaddling clothes, and laid him in a manger. Because there was no room for them in the inn.”",
+    "ko": "“그리고 그녀가 첫아들을 낳아 포대기에 싸서 구유에 뉘었으니, 여관에 그들이 머물 자리가 없었기 때문이라.”"
+  },
+  {
+    "key": "K02927",
+    "speaker": "Item",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "I'd better put it back.",
+    "ko": "도로 가져다 놓는 게 좋겠어."
+  },
+  {
+    "key": "K02928",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "My pony should be fed.",
+    "ko": "조랑말에게 먹이를 줘야 해."
+  },
+  {
+    "key": "K02929",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "Do I just take some hay?",
+    "ko": "건초를 좀 가져갈까?"
+  },
+  {
+    "key": "K02930",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "Do I take some or not?",
+    "ko": "좀 가져갈까, 말까?"
+  },
+  {
+    "key": "K02931",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "I already took some hay.",
+    "ko": "건초는 이미 좀 챙겼어."
+  },
+  {
+    "key": "K02932",
+    "speaker": "Philip",
+    "scene": "B103_0030_Bishops_Palace_Ext",
+    "en": "Better leave the rest here.",
+    "ko": "나머지는 여기 두는 게 낫겠어."
+  },
+  {
+    "key": "K02933",
+    "speaker": "",
+    "scene": "B103_askthebishop",
+    "en": "Ask Bishop Waleran for support.",
+    "ko": "월러런 주교에게 지원 요청하기"
+  },
+  {
+    "key": "K02934",
+    "speaker": "Choice",
+    "scene": "B103_D1",
+    "en": "”I should not have disturbed you.”",
+    "ko": "“방해드리지 말았어야 했습니다.”"
+  },
+  {
+    "key": "K02935",
+    "speaker": "Choice",
+    "scene": "B103_D1",
+    "en": "”I have come to see the bishop.”",
+    "ko": "“주교님을 뵈러 왔습니다.”"
+  },
+  {
+    "key": "K02936",
+    "speaker": "Choice",
+    "scene": "B103_D1",
+    "en": "”I am Philip of Gwynedd.”",
+    "ko": "“귀네드의 필립입니다.”"
+  },
+  {
+    "key": "K02937",
+    "speaker": "Choice",
+    "scene": "B103_D1",
+    "en": "”I am the prior of St-John-in-the-Forest.”",
+    "ko": "“숲속의 성 요한 수도원의 수도원장입니다.”"
+  },
+  {
+    "key": "K02938",
+    "speaker": "Choice",
+    "scene": "B103_D1",
+    "en": "(Don't tell reason)",
+    "ko": "(이유를 말하지 않기)"
+  },
+  {
+    "key": "K02939",
+    "speaker": "Choice",
+    "scene": "B103_D1",
+    "en": "(Openly address reason)",
+    "ko": "(이유를 솔직히 밝히기)"
+  },
+  {
+    "key": "K02940",
+    "speaker": "Timothy",
+    "scene": "B103_D01_Timothy",
+    "en": "How can I help you?",
+    "ko": "무엇을 도와드릴까요?"
+  },
+  {
+    "key": "K02941",
+    "speaker": "Timothy",
+    "scene": "B103_D01_Timothy",
+    "en": "Oh, it's you again.",
+    "ko": "아, 또 오셨군요."
+  },
+  {
+    "key": "K02942",
+    "speaker": "Timothy",
+    "scene": "B103_D01_Timothy",
+    "en": "Good night.",
+    "ko": "평안한 밤 되십시오."
+  },
+  {
+    "key": "K02943",
+    "speaker": "Timothy",
+    "scene": "B103_D01_Timothy",
+    "en": "Hmph!",
+    "ko": "흥!"
+  },
+  {
+    "key": "K02944",
+    "speaker": "Timothy",
+    "scene": "B103_D01_Timothy",
+    "en": "Have you come to see the bishop?",
+    "ko": "주교님을 뵈러 오셨습니까?"
+  },
+  {
+    "key": "K02945",
+    "speaker": "Timothy",
+    "scene": "B103_D01_Timothy",
+    "en": "What's the reason for your visit?",
+    "ko": "무슨 용건으로 오셨습니까?"
+  },
+  {
+    "key": "K02946",
+    "speaker": "Philip",
+    "scene": "B103_D01_Timothy",
+    "en": "I am sorry. I shouldn't have disturbed you.",
+    "ko": "죄송합니다. 방해드리지 말았어야 했습니다."
+  },
+  {
+    "key": "K02947",
+    "speaker": "Timothy",
+    "scene": "B103_D01_Timothy",
+    "en": "The bishop is used to seeing visitors on urgent matters.",
+    "ko": "주교님께서는 급한 용무로 찾아오는 방문객을 자주 맞이하십니다."
+  },
+  {
+    "key": "K02948",
+    "speaker": "Philip",
+    "scene": "B103_D01_Timothy",
+    "en": "I have come to see the bishop.",
+    "ko": "주교님을 뵈러 왔습니다."
+  },
+  {
+    "key": "K02949",
+    "speaker": "Timothy",
+    "scene": "B103_D01_Timothy",
+    "en": "Who may I tell the bishop is visiting?",
+    "ko": "주교님께 누구께서 오셨다고 여쭐까요?"
+  },
+  {
+    "key": "K02950",
+    "speaker": "Timothy",
+    "scene": "B103_D01_Timothy",
+    "en": "Please wait here.",
+    "ko": "여기서 기다려 주십시오."
+  },
+  {
+    "key": "K02951",
+    "speaker": "Philip",
+    "scene": "B103_D01_Timothy",
+    "en": "I am the prior of St-John-in-the-Forest.",
+    "ko": "숲속의 성 요한 수도원의 수도원장입니다."
+  },
+  {
+    "key": "K02952",
+    "speaker": "Philip",
+    "scene": "B103_D01_Timothy",
+    "en": "I am Philip of Gwynedd.",
+    "ko": "귀네드의 필립입니다."
+  },
+  {
+    "key": "K02953",
+    "speaker": "Timothy",
+    "scene": "B103_D01_Timothy",
+    "en": "And, what may I tell Bishop Waleran is the reason for your visit?",
+    "ko": "그럼 월러런 주교님께는 무슨 용건으로 오셨다고 여쭐까요?"
+  },
+  {
+    "key": "K02954",
+    "speaker": "Timothy",
+    "scene": "B103_D01_Timothy",
+    "en": "The bishop insists that I ask.",
+    "ko": "주교님께서 반드시 여쭤보라고 분부하셨습니다."
+  },
+  {
+    "key": "K02955",
+    "speaker": "Choice (Old)",
+    "scene": "B103_D01_Timothy",
+    "en": "(silent cough)",
+    "ko": "(조용히 헛기침을 한다)"
+  },
+  {
+    "key": "K02956",
+    "speaker": "Timothy",
+    "scene": "B103_D01_Timothy",
+    "en": "I can wait.",
+    "ko": "기다릴 수 있습니다."
+  },
+  {
+    "key": "K02957",
+    "speaker": "Philip",
+    "scene": "B103_D01_Timothy",
+    "en": "I carry a letter that proves there will be a war.",
+    "ko": "전쟁이 일어날 것임을 증명하는 편지를 가지고 왔습니다."
+  },
+  {
+    "key": "K02958",
+    "speaker": "Timothy",
+    "scene": "B103_D01_Timothy",
+    "en": "A war?",
+    "ko": "전쟁이라고요?"
+  },
+  {
+    "key": "K02959",
+    "speaker": "Philip",
+    "scene": "B103_D01_Timothy",
+    "en": "Yes. But the bishop may be able to stop it.",
+    "ko": "예. 하지만 주교님께서 막으실 수 있을지도 모릅니다."
+  },
+  {
+    "key": "K02960",
+    "speaker": "Timothy",
+    "scene": "B103_D01_Timothy",
+    "en": "It is urgent, then.",
+    "ko": "그렇다면 급한 일이군요."
+  },
+  {
+    "key": "K02961",
+    "speaker": "Timothy",
+    "scene": "B103_D01_Timothy",
+    "en": "I will let the bishop know that you are here.",
+    "ko": "주교님께 도착하셨다고 아뢰겠습니다."
+  },
+  {
+    "key": "K02962",
+    "speaker": "Timothy",
+    "scene": "B103_D01_Timothy",
+    "en": "Please, wait here a short while.",
+    "ko": "잠시만 여기서 기다려 주십시오."
+  },
+  {
+    "key": "K02963",
+    "speaker": "Philip",
+    "scene": "B103_D01_Timothy",
+    "en": "I am afraid I can only tell the bishop himself.",
+    "ko": "송구하지만 주교님께 직접 말씀드릴 수밖에 없습니다."
+  },
+  {
+    "key": "K02964",
+    "speaker": "Timothy",
+    "scene": "B103_D01_Timothy",
+    "en": "The bishop wishes to know beforehand.",
+    "ko": "주교님께서는 미리 알고 싶어 하십니다."
+  },
+  {
+    "key": "K02965",
+    "speaker": "Philip",
+    "scene": "B103_D01_Timothy",
+    "en": "In this case we will have to make an exception.",
+    "ko": "이번만은 예외를 두셔야겠습니다."
+  },
+  {
+    "key": "K02966",
+    "speaker": "Timothy",
+    "scene": "B103_D01_Timothy",
+    "en": "Wait here.",
+    "ko": "여기서 기다리십시오."
+  },
+  {
+    "key": "K02967",
+    "speaker": "Choice",
+    "scene": "B103_D2",
+    "en": "(Cough hard to clear throat)",
+    "ko": "(목을 가다듬으려 크게 기침하기)"
+  },
+  {
+    "key": "K02968",
+    "speaker": "Choice",
+    "scene": "B103_D2",
+    "en": "(Tell the truth)",
+    "ko": "(사실대로 말하기)"
+  },
+  {
+    "key": "K02969",
+    "speaker": "Choice",
+    "scene": "B103_D2",
+    "en": "(Casually mention Earl Bartholomew)",
+    "ko": "(바살러뮤 백작을 넌지시 언급하기)"
+  },
+  {
+    "key": "K02970",
+    "speaker": "Choice",
+    "scene": "B103_D2",
+    "en": "(Casually mention the new king)",
+    "ko": "(새 왕을 넌지시 언급하기)"
+  },
+  {
+    "key": "K02971",
+    "speaker": "Choice",
+    "scene": "B103_D2",
+    "en": "(Lie)",
+    "ko": "(거짓말하기)"
+  },
+  {
+    "key": "K02972",
+    "speaker": "Choice",
+    "scene": "B103_D2",
+    "en": "(Mention Francis' involvement)",
+    "ko": "(프랜시스가 개입했음을 언급하기)"
+  },
+  {
+    "key": "K02973",
+    "speaker": "Choice",
+    "scene": "B103_D2",
+    "en": "(Do not mention Francis)",
+    "ko": "(프랜시스를 언급하지 않기)"
+  }
+]

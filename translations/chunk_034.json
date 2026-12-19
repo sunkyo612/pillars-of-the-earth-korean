@@ -1,0 +1,1493 @@
+[
+  {
+    "key": "K07320",
+    "speaker": "Choice",
+    "scene": "B203_D2",
+    "en": "”About Bartholomew's confession...”",
+    "ko": "“바살러뮤의 자백 말인데요...”"
+  },
+  {
+    "key": "K07321",
+    "speaker": "Choice",
+    "scene": "B203_D2",
+    "en": "”Bartholomew confessed.”",
+    "ko": "“바살러뮤가 자백했습니다.”"
+  },
+  {
+    "key": "K07322",
+    "speaker": "Choice",
+    "scene": "B203_D2",
+    "en": "”About Bartholomew's children...”",
+    "ko": "“바살러뮤의 자식들 말인데요...”"
+  },
+  {
+    "key": "K07323",
+    "speaker": "Choice",
+    "scene": "B203_D2",
+    "en": "(Leave castle and return tomorrow)",
+    "ko": "(성을 떠났다가 내일 다시 온다)"
+  },
+  {
+    "key": "K07324",
+    "speaker": "Choice (Exit)",
+    "scene": "B203_D2",
+    "en": "(End conversation)",
+    "ko": "(대화 끝내기)"
+  },
+  {
+    "key": "K07325",
+    "speaker": "Choice",
+    "scene": "B203_D2",
+    "en": "(Provoke Waleran and mention castle)",
+    "ko": "(월러런을 자극하며 성 이야기를 꺼낸다)"
+  },
+  {
+    "key": "K07326",
+    "speaker": "Philip",
+    "scene": "B203_D02_Bishops",
+    "en": "About Bartholomew's confession...",
+    "ko": "바살러뮤의 자백 말인데요..."
+  },
+  {
+    "key": "K07327",
+    "speaker": "Henry",
+    "scene": "B203_D02_Bishops",
+    "en": "Maybe you can get him to confess.",
+    "ko": "자네라면 자백을 받아 낼지도 모르지."
+  },
+  {
+    "key": "K07328",
+    "speaker": "Waleran",
+    "scene": "B203_D02_Bishops",
+    "en": "I do not believe my prior can do more than you could, Henry.",
+    "ko": "제 수도원장이라고 자네보다 나을 것 같진 않네, 헨리."
+  },
+  {
+    "key": "K07329",
+    "speaker": "Henry",
+    "scene": "B203_D02_Bishops",
+    "en": "Perhaps he knows he will die, no matter what he says.",
+    "ko": "무슨 말을 하든 죽을 거라는 걸 알고 있는지도 모르지."
+  },
+  {
+    "key": "K07330",
+    "speaker": "Philip",
+    "scene": "B203_D02_Bishops",
+    "en": "He confessed to everything.",
+    "ko": "모든 걸 자백했습니다."
+  },
+  {
+    "key": "K07331",
+    "speaker": "Philip",
+    "scene": "B203_D02_Bishops",
+    "en": "But he asks for clemency for his children.",
+    "ko": "하지만 자식들에게는 관용을 베풀어 달라고 했습니다."
+  },
+  {
+    "key": "K07332",
+    "speaker": "Henry",
+    "scene": "B203_D02_Bishops",
+    "en": "I will let my brother know what we have achieved today once he returns from the hunt.",
+    "ko": "형님이 사냥에서 돌아오시면 오늘 우리가 이룬 일을 알려 드리겠네."
+  },
+  {
+    "key": "K07333",
+    "speaker": "Waleran",
+    "scene": "B203_D02_Bishops",
+    "en": "Good, Philip. You did well.",
+    "ko": "잘했네, 필립. 수고했어."
+  },
+  {
+    "key": "K07334",
+    "speaker": "Philip",
+    "scene": "B203_D02_Bishops",
+    "en": "About Bartholomew's children...",
+    "ko": "바살러뮤의 자식들 말인데요..."
+  },
+  {
+    "key": "K07335",
+    "speaker": "Henry",
+    "scene": "B203_D02_Bishops",
+    "en": "My brother was never one to judge a man by the deeds of his father—",
+    "ko": "형님은 아비의 죄로 자식을 판단하는 분이 아니었네—"
+  },
+  {
+    "key": "K07336",
+    "speaker": "Henry",
+    "scene": "B203_D02_Bishops",
+    "en": "Still, I shall mention Bartholomew's request to him.",
+    "ko": "그래도 바살러뮤의 부탁은 전해 드리지."
+  },
+  {
+    "key": "K07337",
+    "speaker": "Philip",
+    "scene": "B203_D02_Bishops",
+    "en": "Maybe I should come back tomorrow.",
+    "ko": "내일 다시 오는 게 좋겠습니다."
+  },
+  {
+    "key": "K07338",
+    "speaker": "Waleran",
+    "scene": "B203_D02_Bishops",
+    "en": "Yes. There is not much a monk can do here.",
+    "ko": "그래. 여기서 수도사가 할 일은 별로 없네."
+  },
+  {
+    "key": "K07339",
+    "speaker": "Henry",
+    "scene": "B203_D02_Bishops",
+    "en": "Yes, your bishop and I will do what we can to help your priory.",
+    "ko": "그래, 자네 주교와 내가 자네 수도원을 도울 수 있는 일은 하겠네."
+  },
+  {
+    "key": "K07340",
+    "speaker": "Philip",
+    "scene": "B203_D02_Bishops",
+    "en": "Please excuse me.",
+    "ko": "그럼 이만 실례하겠습니다."
+  },
+  {
+    "key": "K07341",
+    "speaker": "Choice",
+    "scene": "B203_D3",
+    "en": "”I am responsible for your fate.”",
+    "ko": "“당신의 운명은 제 책임입니다.”"
+  },
+  {
+    "key": "K07342",
+    "speaker": "Choice",
+    "scene": "B203_D3",
+    "en": "”Could you forgive those that wronged you?”",
+    "ko": "“당신에게 잘못한 자들을 용서할 수 있겠습니까?”"
+  },
+  {
+    "key": "K07343",
+    "speaker": "Choice",
+    "scene": "B203_D3",
+    "en": "”Why did you go against the king?”",
+    "ko": "“왜 왕에게 맞섰습니까?”"
+  },
+  {
+    "key": "K07344",
+    "speaker": "Choice",
+    "scene": "B203_D3",
+    "en": "”Your conspiracy—was it really worth dying for?”",
+    "ko": "“그 음모가 정말 목숨을 걸 만했습니까?”"
+  },
+  {
+    "key": "K07345",
+    "speaker": "Choice",
+    "scene": "B203_D3",
+    "en": "”If you talk they might bring you food.”",
+    "ko": "“말씀하시면 음식을 줄지도 모릅니다.”"
+  },
+  {
+    "key": "K07346",
+    "speaker": "Choice",
+    "scene": "B203_D3",
+    "en": "”I was asked to make you confess...”",
+    "ko": "“당신의 자백을 받아 오라는 부탁을 받았습니다...”"
+  },
+  {
+    "key": "K07347",
+    "speaker": "Choice",
+    "scene": "B203_D3",
+    "en": "”Your people found refuge in my priory.”",
+    "ko": "“당신 사람들이 제 수도원에 몸을 피했습니다.”"
+  },
+  {
+    "key": "K07348",
+    "speaker": "Choice",
+    "scene": "B203_D3",
+    "en": "”I am responsible for your arrest.”",
+    "ko": "“당신이 체포된 건 제 탓입니다.”"
+  },
+  {
+    "key": "K07349",
+    "speaker": "Philip",
+    "scene": "B203_D03_Bartholomew",
+    "en": "Bartholomew...",
+    "ko": "바살러뮤..."
+  },
+  {
+    "key": "K07350",
+    "speaker": "Philip",
+    "scene": "B203_D03_Bartholomew",
+    "en": "I am Brother Philip.",
+    "ko": "저는 필립 수사입니다."
+  },
+  {
+    "key": "K07351",
+    "speaker": "Philip",
+    "scene": "B203_D03_Bartholomew",
+    "en": "We have never met, but—",
+    "ko": "만난 적은 없지만—"
+  },
+  {
+    "key": "K07352",
+    "speaker": "Philip",
+    "scene": "B203_D03_Bartholomew",
+    "en": "I am responsible for your fate.",
+    "ko": "당신의 운명은 제 책임입니다."
+  },
+  {
+    "key": "K07353",
+    "speaker": "Father CU 403",
+    "scene": "B203_D03_Bartholomew",
+    "en": "No one ever chose my fate for me.",
+    "ko": "내 운명을 남이 정해 준 적은 없네."
+  },
+  {
+    "key": "K07354",
+    "speaker": "Father CU 403",
+    "scene": "B203_D03_Bartholomew",
+    "en": "I choose my fate.",
+    "ko": "내 운명은 내가 정하지."
+  },
+  {
+    "key": "K07355",
+    "speaker": "Philip",
+    "scene": "B203_D03_Bartholomew",
+    "en": "Could you forgive those that wronged you?",
+    "ko": "당신에게 잘못한 자들을 용서할 수 있겠습니까?"
+  },
+  {
+    "key": "K07356",
+    "speaker": "Father CU 403",
+    "scene": "B203_D03_Bartholomew",
+    "en": "Only God forgives.",
+    "ko": "용서는 하느님만 하시는 걸세."
+  },
+  {
+    "key": "K07357",
+    "speaker": "Father CU 403",
+    "scene": "B203_D03_Bartholomew",
+    "en": "A monk should know that.",
+    "ko": "수도사라면 그쯤은 알 텐데."
+  },
+  {
+    "key": "K07358",
+    "speaker": "Philip",
+    "scene": "B203_D03_Bartholomew",
+    "en": "Why did you go against the king?",
+    "ko": "왜 왕에게 맞섰습니까?"
+  },
+  {
+    "key": "K07359",
+    "speaker": "Father CU 403",
+    "scene": "B203_D03_Bartholomew",
+    "en": "Stephen sent you—",
+    "ko": "스티븐이 자넬 보냈군—"
+  },
+  {
+    "key": "K07360",
+    "speaker": "Father CU 403",
+    "scene": "B203_D03_Bartholomew",
+    "en": "Why would you side with the usurper?",
+    "ko": "자넨 왜 왕위 찬탈자 편에 서나?"
+  },
+  {
+    "key": "K07361",
+    "speaker": "Philip",
+    "scene": "B203_D03_Bartholomew",
+    "en": "Your conspiracy—was it really worth dying for?",
+    "ko": "그 음모가 정말 목숨을 걸 만했습니까?"
+  },
+  {
+    "key": "K07362",
+    "speaker": "Philip",
+    "scene": "B203_D03_Bartholomew",
+    "en": "If you talk they might bring you food.",
+    "ko": "말씀하시면 음식을 줄지도 모릅니다."
+  },
+  {
+    "key": "K07363",
+    "speaker": "Father CU 403",
+    "scene": "B203_D03_Bartholomew",
+    "en": "(weak laughter)",
+    "ko": "(힘없는 웃음)"
+  },
+  {
+    "key": "K07364",
+    "speaker": "Father CU 403",
+    "scene": "B203_D03_Bartholomew",
+    "en": "You are not the first to offer me that.",
+    "ko": "그런 제안을 한 건 자네가 처음이 아니네."
+  },
+  {
+    "key": "K07365",
+    "speaker": "Father CU 403",
+    "scene": "B203_D03_Bartholomew",
+    "en": "Why should I confess to you?",
+    "ko": "내가 왜 자네에게 자백해야 하지?"
+  },
+  {
+    "key": "K07366",
+    "speaker": "Philip",
+    "scene": "B203_D03_Bartholomew",
+    "en": "I was asked to make you confess...",
+    "ko": "당신의 자백을 받아 오라는 부탁을 받았습니다..."
+  },
+  {
+    "key": "K07367",
+    "speaker": "Father CU 403",
+    "scene": "B203_D03_Bartholomew",
+    "en": "Stronger men tried that before you.",
+    "ko": "자네보다 강한 자들도 시도했었지."
+  },
+  {
+    "key": "K07368",
+    "speaker": "Philip",
+    "scene": "B203_D03_Bartholomew",
+    "en": "Your people found refuge in my priory.",
+    "ko": "당신 사람들이 제 수도원에 몸을 피했습니다."
+  },
+  {
+    "key": "K07369",
+    "speaker": "Philip",
+    "scene": "B203_D03_Bartholomew",
+    "en": "Your confession will help me to give them work and shelter.",
+    "ko": "당신이 자백하면 그들에게 일과 거처를 줄 수 있습니다."
+  },
+  {
+    "key": "K07370",
+    "speaker": "Father CU 403",
+    "scene": "B203_D03_Bartholomew",
+    "en": "I have no sins to confess.",
+    "ko": "난 자백할 죄가 없네."
+  },
+  {
+    "key": "K07371",
+    "speaker": "Father CU 403",
+    "scene": "B203_D03_Bartholomew",
+    "en": "My only regret is that I failed.",
+    "ko": "실패한 것만이 한스러울 뿐이지."
+  },
+  {
+    "key": "K07372",
+    "speaker": "Philip",
+    "scene": "B203_D03_Bartholomew",
+    "en": "I will not tell the king that.",
+    "ko": "왕에게 그렇게 전하지는 않겠습니다."
+  },
+  {
+    "key": "K07373",
+    "speaker": "Philip",
+    "scene": "B203_D03_Bartholomew",
+    "en": "They will kill you.",
+    "ko": "그들이 당신을 죽일 겁니다."
+  },
+  {
+    "key": "K07374",
+    "speaker": "Father CU 403",
+    "scene": "B203_D03_Bartholomew",
+    "en": "They have already done that.",
+    "ko": "이미 죽인 거나 마찬가지네."
+  },
+  {
+    "key": "K07375",
+    "speaker": "Father CU 403",
+    "scene": "B203_D03_Bartholomew",
+    "en": "Monk.",
+    "ko": "수도사."
+  },
+  {
+    "key": "K07376",
+    "speaker": "Father CU 403",
+    "scene": "B203_D03_Bartholomew",
+    "en": "Tell them...that I confessed.",
+    "ko": "그들에게 전하게... 내가 자백했다고."
+  },
+  {
+    "key": "K07377",
+    "speaker": "Philip",
+    "scene": "B203_D03_Bartholomew",
+    "en": "To what?",
+    "ko": "무엇을요?"
+  },
+  {
+    "key": "K07378",
+    "speaker": "Father CU 403",
+    "scene": "B203_D03_Bartholomew",
+    "en": "All of it. Treason.",
+    "ko": "전부 다. 반역을."
+  },
+  {
+    "key": "K07379",
+    "speaker": "Father CU 403",
+    "scene": "B203_D03_Bartholomew",
+    "en": "The son shall not suffer for the iniquity of the father.",
+    "ko": "아들은 아비의 죄 때문에 벌받지 않으리라."
+  },
+  {
+    "key": "K07380",
+    "speaker": "Father CU 403",
+    "scene": "B203_D03_Bartholomew",
+    "en": "Tell Stephen that as well.",
+    "ko": "그 말도 스티븐에게 전하게."
+  },
+  {
+    "key": "K07381",
+    "speaker": "Philip",
+    "scene": "B203_D03_Bartholomew",
+    "en": "You—know the scripture?",
+    "ko": "성경을—아십니까?"
+  },
+  {
+    "key": "K07382",
+    "speaker": "Father CU 403",
+    "scene": "B203_D03_Bartholomew",
+    "en": "Richard and Aliena. My children.",
+    "ko": "리처드와 알리에나. 내 자식들이네."
+  },
+  {
+    "key": "K07383",
+    "speaker": "Father CU 403",
+    "scene": "B203_D03_Bartholomew",
+    "en": "They must live.",
+    "ko": "그 애들은 살아야 해."
+  },
+  {
+    "key": "K07384",
+    "speaker": "Philip",
+    "scene": "B203_D03_Bartholomew",
+    "en": "I am responsible for your arrest.",
+    "ko": "당신이 체포된 건 제 탓입니다."
+  },
+  {
+    "key": "K07385",
+    "speaker": "Philip",
+    "scene": "B203_D03_Bartholomew",
+    "en": "I found a letter you wrote to the earl of Gloucester.",
+    "ko": "당신이 글로스터 백작에게 쓴 편지를 제가 찾았습니다."
+  },
+  {
+    "key": "K07386",
+    "speaker": "Philip",
+    "scene": "B203_D03_Bartholomew",
+    "en": "My bishop Waleran showed it to Percy Hamleigh.",
+    "ko": "제 주교인 월러런께서 그걸 퍼시 햄리에게 보여 주셨고요."
+  },
+  {
+    "key": "K07387",
+    "speaker": "Father CU 403",
+    "scene": "B203_D03_Bartholomew",
+    "en": "And why?",
+    "ko": "어째서?"
+  },
+  {
+    "key": "K07388",
+    "speaker": "Father CU 403",
+    "scene": "B203_D03_Bartholomew",
+    "en": "Why would your bishop do that?",
+    "ko": "자네 주교가 왜 그런 짓을 했지?"
+  },
+  {
+    "key": "K07389",
+    "speaker": "Philip",
+    "scene": "B203_D03_Bartholomew",
+    "en": "To prevent a war—and to help the church.",
+    "ko": "전쟁을 막고—교회를 돕기 위해서였습니다."
+  },
+  {
+    "key": "K07390",
+    "speaker": "Choice",
+    "scene": "B203_D4",
+    "en": "”You’d better call me Father.”",
+    "ko": "“신부라고 부르시지요.”"
+  },
+  {
+    "key": "K07391",
+    "speaker": "Choice",
+    "scene": "B203_D4",
+    "en": "”How can I help you?”",
+    "ko": "“무엇을 도와드릴까요?”"
+  },
+  {
+    "key": "K07392",
+    "speaker": "Choice",
+    "scene": "B203_D4",
+    "en": "(Accuse her of the same)",
+    "ko": "(그녀도 마찬가지라고 따진다)"
+  },
+  {
+    "key": "K07393",
+    "speaker": "Choice",
+    "scene": "B203_D4",
+    "en": "(Doubt her words)",
+    "ko": "(그녀의 말을 의심한다)"
+  },
+  {
+    "key": "K07394",
+    "speaker": "Choice",
+    "scene": "B203_D4",
+    "en": "(Don't believe her words)",
+    "ko": "(그녀의 말을 믿지 않는다)"
+  },
+  {
+    "key": "K07395",
+    "speaker": "Choice",
+    "scene": "B203_D4",
+    "en": "(Ask for proof)",
+    "ko": "(증거를 요구한다)"
+  },
+  {
+    "key": "K07396",
+    "speaker": "Regan",
+    "scene": "B203_D04_Regan",
+    "en": "Monk! It's about time you showed up!",
+    "ko": "수도사! 이제야 나타나다니!"
+  },
+  {
+    "key": "K07397",
+    "speaker": "Philip",
+    "scene": "B203_D04_Regan",
+    "en": "Uh?",
+    "ko": "네?"
+  },
+  {
+    "key": "K07398",
+    "speaker": "Philip",
+    "scene": "B203_D04_Regan",
+    "en": "Regan Hamleigh?",
+    "ko": "리건 햄리 부인?"
+  },
+  {
+    "key": "K07399",
+    "speaker": "Philip",
+    "scene": "B203_D04_Regan",
+    "en": "We have not been formally introduced.",
+    "ko": "정식으로 인사드린 적은 없는데요."
+  },
+  {
+    "key": "K07400",
+    "speaker": "Regan",
+    "scene": "B203_D04_Regan",
+    "en": "You are a fool!",
+    "ko": "멍청이 같으니!"
+  },
+  {
+    "key": "K07401",
+    "speaker": "Regan",
+    "scene": "B203_D04_Regan",
+    "en": "Is that formal enough for you, monk?",
+    "ko": "이 정도면 정식 인사로 충분한가, 수도사?"
+  },
+  {
+    "key": "K07402",
+    "speaker": "Philip",
+    "scene": "B203_D04_Regan",
+    "en": "You’d better call me Father.",
+    "ko": "신부라고 부르시지요."
+  },
+  {
+    "key": "K07403",
+    "speaker": "Regan",
+    "scene": "B203_D04_Regan",
+    "en": "How you let yourself be used by those two greedy bishops I'll never know.",
+    "ko": "그 탐욕스러운 주교 둘한테 어떻게 그렇게 이용당하는지 도무지 모르겠군."
+  },
+  {
+    "key": "K07404",
+    "speaker": "Regan",
+    "scene": "B203_D04_Regan",
+    "en": "Waleran wants the lands of the earldom for himself!",
+    "ko": "월러런은 백작령 땅을 제 차지로 하려는 거야!"
+  },
+  {
+    "key": "K07405",
+    "speaker": "Regan",
+    "scene": "B203_D04_Regan",
+    "en": "Henry knows that.",
+    "ko": "헨리도 알고 있고."
+  },
+  {
+    "key": "K07406",
+    "speaker": "Philip",
+    "scene": "B203_D04_Regan",
+    "en": "How can I help you, Lady Hamleigh?",
+    "ko": "무엇을 도와드릴까요, 햄리 부인?"
+  },
+  {
+    "key": "K07407",
+    "speaker": "Choice",
+    "scene": "B203_D04_Regan",
+    "en": "You don't understand any of this, do you?",
+    "ko": "이게 다 무슨 일인지 하나도 모르는군, 그렇지?"
+  },
+  {
+    "key": "K07408",
+    "speaker": "Choice",
+    "scene": "B203_D04_Regan",
+    "en": "It's as if you have never set a single foot outside your little priory.",
+    "ko": "그 작은 수도원 밖으로 한 발짝도 나가 본 적 없는 사람 같아."
+  },
+  {
+    "key": "K07409",
+    "speaker": "Choice",
+    "scene": "B203_D04_Regan",
+    "en": "Unbelievable.",
+    "ko": "기가 막히는군."
+  },
+  {
+    "key": "K07410",
+    "speaker": "Philip",
+    "scene": "B203_D04_Regan",
+    "en": "You are only worrying about your husband's land.",
+    "ko": "부인은 남편분 땅만 걱정하시는군요."
+  },
+  {
+    "key": "K07411",
+    "speaker": "Regan",
+    "scene": "B203_D04_Regan",
+    "en": "Well of course I am!",
+    "ko": "당연하지!"
+  },
+  {
+    "key": "K07412",
+    "speaker": "Regan",
+    "scene": "B203_D04_Regan",
+    "en": "And you should be, too!",
+    "ko": "그리고 너도 걱정해야 해!"
+  },
+  {
+    "key": "K07413",
+    "speaker": "Regan",
+    "scene": "B203_D04_Regan",
+    "en": "If Waleran wins, we both lose.",
+    "ko": "월러런이 이기면 우리 둘 다 지는 거야."
+  },
+  {
+    "key": "K07414",
+    "speaker": "Philip",
+    "scene": "B203_D04_Regan",
+    "en": "Why would Waleran bring me then?",
+    "ko": "그럼 월러런 주교는 왜 저를 데려왔습니까?"
+  },
+  {
+    "key": "K07415",
+    "speaker": "Regan",
+    "scene": "B203_D04_Regan",
+    "en": "To plead his case.",
+    "ko": "자기 주장을 대신 펴게 하려고."
+  },
+  {
+    "key": "K07416",
+    "speaker": "Regan",
+    "scene": "B203_D04_Regan",
+    "en": "If Stephen had not believed him, Waleran would have sent you forward.",
+    "ko": "스티븐이 그 말을 믿지 않았다면 월러런이 널 앞세웠겠지."
+  },
+  {
+    "key": "K07417",
+    "speaker": "Choice",
+    "scene": "B203_D04_Regan",
+    "en": "Say something!",
+    "ko": "뭐라고 말 좀 해!"
+  },
+  {
+    "key": "K07418",
+    "speaker": "Choice",
+    "scene": "B203_D04_Regan",
+    "en": "You don't believe me, do you, monk?",
+    "ko": "내 말을 안 믿는군, 수도사?"
+  },
+  {
+    "key": "K07419",
+    "speaker": "Regan",
+    "scene": "B203_D04_Regan",
+    "en": "Don't tell me you didn't suspect any of this.",
+    "ko": "설마 이걸 전혀 눈치채지 못했다고 하진 마."
+  },
+  {
+    "key": "K07420",
+    "speaker": "Regan",
+    "scene": "B203_D04_Regan",
+    "en": "This is how politics works.",
+    "ko": "정치란 원래 이런 거야."
+  },
+  {
+    "key": "K07421",
+    "speaker": "Regan",
+    "scene": "B203_D04_Regan",
+    "en": "Of course you don't, you fool.",
+    "ko": "당연히 모르겠지, 멍청이 같으니."
+  },
+  {
+    "key": "K07422",
+    "speaker": "Regan",
+    "scene": "B203_D04_Regan",
+    "en": "Ride with my son, William.",
+    "ko": "내 아들 윌리엄과 같이 말을 타고 가."
+  },
+  {
+    "key": "K07423",
+    "speaker": "Regan",
+    "scene": "B203_D04_Regan",
+    "en": "Just a few hours.",
+    "ko": "몇 시간이면 돼."
+  },
+  {
+    "key": "K07424",
+    "speaker": "Regan",
+    "scene": "B203_D04_Regan",
+    "en": "I will prove to you that Waleran will betray you.",
+    "ko": "월러런이 널 배신할 거라는 걸 증명해 주지."
+  },
+  {
+    "key": "K07425",
+    "speaker": "Philip",
+    "scene": "B203_D04_Regan",
+    "en": "Do you have a way to prove any of this?",
+    "ko": "이 모든 걸 증명할 방법이라도 있습니까?"
+  },
+  {
+    "key": "K07426",
+    "speaker": "Regan",
+    "scene": "B203_D04_Regan",
+    "en": "AYY LMAO",
+    "ko": "AYY LMAO"
+  },
+  {
+    "key": "K07427",
+    "speaker": "Philip",
+    "scene": "B203_D04_Regan",
+    "en": "I will ride with your son. If only to prove you wrong.",
+    "ko": "아드님과 함께 가겠습니다. 부인이 틀렸다는 걸 보여 드리기 위해서라도요."
+  },
+  {
+    "key": "K07428",
+    "speaker": "Regan",
+    "scene": "B203_D04_Regan",
+    "en": "Very well. Maybe you are not a fool after all.",
+    "ko": "좋아. 그렇게 멍청이는 아닌가 보군."
+  },
+  {
+    "key": "K07429",
+    "speaker": "Regan",
+    "scene": "B203_D04_Regan",
+    "en": "But do not let the bishops see you.",
+    "ko": "하지만 주교들 눈에 띄지 않게 해."
+  },
+  {
+    "key": "K07430",
+    "speaker": "Regan",
+    "scene": "B203_D04_Regan",
+    "en": "William!",
+    "ko": "윌리엄!"
+  },
+  {
+    "key": "K07431",
+    "speaker": "Regan",
+    "scene": "B203_D04_Regan",
+    "en": "Ride with Father Philip. Do as I said!",
+    "ko": "필립 신부님과 같이 가라. 내가 말한 대로 해!"
+  },
+  {
+    "key": "K07432",
+    "speaker": "Choice",
+    "scene": "B203_D04_Regan",
+    "en": "I know you don't trust me.",
+    "ko": "날 못 믿는다는 건 알아."
+  },
+  {
+    "key": "K07433",
+    "speaker": "Choice",
+    "scene": "B203_D04_Regan",
+    "en": "But your bishops are no different from me.",
+    "ko": "하지만 네 주교들도 나와 다를 게 없어."
+  },
+  {
+    "key": "K07434",
+    "speaker": "Choice",
+    "scene": "B203_D04_Regan",
+    "en": "You are at a crossroads.",
+    "ko": "넌 갈림길에 서 있어."
+  },
+  {
+    "key": "K07435",
+    "speaker": "Choice",
+    "scene": "B203_D04_Regan",
+    "en": "It is your choice.",
+    "ko": "선택은 네 몫이야."
+  },
+  {
+    "key": "K07436",
+    "speaker": "Choice",
+    "scene": "B203_D5",
+    "en": "”He did.”",
+    "ko": "“그래요.”"
+  },
+  {
+    "key": "K07437",
+    "speaker": "Choice",
+    "scene": "B203_D5",
+    "en": "”He didn't have to say anything.”",
+    "ko": "“아무 말 안 했어도 다 알아요.”"
+  },
+  {
+    "key": "K07438",
+    "speaker": "Choice",
+    "scene": "B203_D5",
+    "en": "”How are you working for the bishop?”",
+    "ko": "“어떻게 주교님 일을 한다는 거죠?”"
+  },
+  {
+    "key": "K07439",
+    "speaker": "Choice",
+    "scene": "B203_D5",
+    "en": "”You are a sinner.”",
+    "ko": "“당신은 죄인이에요.”"
+  },
+  {
+    "key": "K07440",
+    "speaker": "Choice",
+    "scene": "B203_D5",
+    "en": "”I pity you.”",
+    "ko": "“당신이 불쌍하군요.”"
+  },
+  {
+    "key": "K07441",
+    "speaker": "Choice",
+    "scene": "B203_D5",
+    "en": "”It is time for us to leave.”",
+    "ko": "“이제 떠날 시간이에요.”"
+  },
+  {
+    "key": "K07442",
+    "speaker": "Choice",
+    "scene": "B203_D5",
+    "en": "”Not even God could forgive those sins.”",
+    "ko": "“그런 죄는 하느님도 용서하지 않으실 거예요.”"
+  },
+  {
+    "key": "K07443",
+    "speaker": "Choice",
+    "scene": "B203_D5",
+    "en": "”You are not a man. You are a beast.”",
+    "ko": "“당신은 사람이 아니에요. 짐승이에요.”"
+  },
+  {
+    "key": "K07444",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "Ah. The monk.",
+    "ko": "아. 그 수도사로군."
+  },
+  {
+    "key": "K07445",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "Did the boy call you?",
+    "ko": "저 꼬마가 불렀나?"
+  },
+  {
+    "key": "K07446",
+    "speaker": "Philip",
+    "scene": "B203_D05_William",
+    "en": "He did.",
+    "ko": "그래요."
+  },
+  {
+    "key": "K07447",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "I should have knocked your teeth out, boy!",
+    "ko": "네 이빨을 부러뜨려 놨어야 했는데, 꼬마야!"
+  },
+  {
+    "key": "K07448",
+    "speaker": "Philip",
+    "scene": "B203_D05_William",
+    "en": "You should not have.",
+    "ko": "그러지 않길 잘했죠."
+  },
+  {
+    "key": "K07449",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "We are young men, he and I. And I play rough—so what?",
+    "ko": "우린 젊은 남자들이잖아, 저 녀석이랑 나. 내가 좀 거칠게 노는 게 뭐 어때서?"
+  },
+  {
+    "key": "K07450",
+    "speaker": "Timothy",
+    "scene": "B203_D05_William",
+    "en": "I asked you to leave!",
+    "ko": "나가라고 했잖아요!"
+  },
+  {
+    "key": "K07451",
+    "speaker": "Philip",
+    "scene": "B203_D05_William",
+    "en": "And that is what we will do.",
+    "ko": "그럴 거예요."
+  },
+  {
+    "key": "K07452",
+    "speaker": "Philip",
+    "scene": "B203_D05_William",
+    "en": "What will the bishop think of your behaviour?",
+    "ko": "당신이 이러는 걸 주교님이 어떻게 생각하실까요?"
+  },
+  {
+    "key": "K07453",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "Listen, we are all on the same side here.",
+    "ko": "이봐, 우린 다 같은 편이야."
+  },
+  {
+    "key": "K07454",
+    "speaker": "Philip",
+    "scene": "B203_D05_William",
+    "en": "We are not.",
+    "ko": "아니에요."
+  },
+  {
+    "key": "K07455",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "You, me, him. We are all working for the bishop.",
+    "ko": "너, 나, 저 녀석. 우린 다 주교 밑에서 일하잖아."
+  },
+  {
+    "key": "K07456",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "He won't mind.",
+    "ko": "주교는 신경 안 써."
+  },
+  {
+    "key": "K07457",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "I play rough, so what?",
+    "ko": "좀 거칠게 노는 게 뭐 어때서?"
+  },
+  {
+    "key": "K07458",
+    "speaker": "Philip",
+    "scene": "B203_D05_William",
+    "en": "He didn't have to say anything.",
+    "ko": "아무 말 안 했어도 다 알아요."
+  },
+  {
+    "key": "K07459",
+    "speaker": "Philip",
+    "scene": "B203_D05_William",
+    "en": "I knew you would get us in trouble.",
+    "ko": "당신이 사고 칠 줄 알았어요."
+  },
+  {
+    "key": "K07460",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "Trouble? Me?",
+    "ko": "사고? 내가?"
+  },
+  {
+    "key": "K07461",
+    "speaker": "Choice",
+    "scene": "B203_D05_William",
+    "en": "So what? Did he ask you for help?",
+    "ko": "그래서 뭐? 저 녀석이 도와 달래?"
+  },
+  {
+    "key": "K07462",
+    "speaker": "Choice",
+    "scene": "B203_D05_William",
+    "en": "Did he come running to you?",
+    "ko": "쪼르르 달려가던가?"
+  },
+  {
+    "key": "K07463",
+    "speaker": "Choice",
+    "scene": "B203_D05_William",
+    "en": "Come on. Did he tell on me?",
+    "ko": "말해 봐. 저 녀석이 나를 일러바쳤어?"
+  },
+  {
+    "key": "K07464",
+    "speaker": "Philip",
+    "scene": "B203_D05_William",
+    "en": "How are you working for the bishop?",
+    "ko": "어떻게 주교님 일을 한다는 거죠?"
+  },
+  {
+    "key": "K07465",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "You already forgot?",
+    "ko": "벌써 잊었어?"
+  },
+  {
+    "key": "K07466",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "I found you.",
+    "ko": "내가 널 찾아냈잖아."
+  },
+  {
+    "key": "K07467",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "Back in Kingsbridge. When I escorted him—",
+    "ko": "킹스브리지에서. 내가 그분을 호위했을 때—"
+  },
+  {
+    "key": "K07468",
+    "speaker": "Philip",
+    "scene": "B203_D05_William",
+    "en": "You did not find me.",
+    "ko": "당신이 날 찾아낸 게 아니에요."
+  },
+  {
+    "key": "K07469",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "The bishop and I got talking. We have an understanding.",
+    "ko": "주교랑 얘기를 좀 나눴지. 서로 뜻이 맞았어."
+  },
+  {
+    "key": "K07470",
+    "speaker": "Philip",
+    "scene": "B203_D05_William",
+    "en": "An understanding about what?",
+    "ko": "뭐에 대해서요?"
+  },
+  {
+    "key": "K07471",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "I took Earlscastle for him.",
+    "ko": "내가 주교를 위해 얼스캐슬을 쳤지."
+  },
+  {
+    "key": "K07472",
+    "speaker": "Philip",
+    "scene": "B203_D05_William",
+    "en": "Your parents agreed to arrest Bartholomew because they wanted his earldom.",
+    "ko": "당신 부모는 바살러뮤의 백작령이 탐나서 그를 체포하는 데 동의한 거예요."
+  },
+  {
+    "key": "K07473",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "Who cares what they think!",
+    "ko": "그 사람들 생각 따위 알 게 뭐야!"
+  },
+  {
+    "key": "K07474",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "I felled Bartholomew's men with my sword.",
+    "ko": "내 칼로 바살러뮤의 부하들을 베어 버렸어."
+  },
+  {
+    "key": "K07475",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "The old man was begging me for his life. On his knees he begged me.",
+    "ko": "그 늙은이는 살려 달라고 빌었지. 무릎 꿇고 빌더라고."
+  },
+  {
+    "key": "K07476",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "I did it for the bishop.",
+    "ko": "난 주교를 위해 한 거야."
+  },
+  {
+    "key": "K07477",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "But hey. I'm sure you did great things for him as well.",
+    "ko": "그래도 뭐. 너도 주교를 위해 대단한 일을 했겠지."
+  },
+  {
+    "key": "K07478",
+    "speaker": "Philip",
+    "scene": "B203_D05_William",
+    "en": "You are a sinner.",
+    "ko": "당신은 죄인이에요."
+  },
+  {
+    "key": "K07479",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "So what? Everyone is. The bishop told me.",
+    "ko": "그래서 뭐? 다들 그래. 주교가 그러던데."
+  },
+  {
+    "key": "K07480",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "But my sins are forgiven.",
+    "ko": "하지만 내 죄는 용서받았어."
+  },
+  {
+    "key": "K07481",
+    "speaker": "Philip",
+    "scene": "B203_D05_William",
+    "en": "Why would you think that?",
+    "ko": "왜 그렇게 생각하죠?"
+  },
+  {
+    "key": "K07482",
+    "speaker": "Timothy",
+    "scene": "B203_D05_William",
+    "en": "You do sinful things! Sinner!",
+    "ko": "죄 짓는 짓만 하잖아요! 죄인!"
+  },
+  {
+    "key": "K07483",
+    "speaker": "Choice",
+    "scene": "B203_D05_William",
+    "en": "We are all men of God.",
+    "ko": "우린 모두 하느님의 사람이에요."
+  },
+  {
+    "key": "K07484",
+    "speaker": "Choice",
+    "scene": "B203_D05_William",
+    "en": "Well. I'm a man. I don't know what you call yourselves.",
+    "ko": "글쎄. 난 사내야. 너희가 스스로를 뭐라고 부르는지는 모르겠지만."
+  },
+  {
+    "key": "K07485",
+    "speaker": "Choice",
+    "scene": "B203_D05_William",
+    "en": "Just kidding, all right?",
+    "ko": "농담이야, 알았어?"
+  },
+  {
+    "key": "K07486",
+    "speaker": "Philip",
+    "scene": "B203_D05_William",
+    "en": "I pity you.",
+    "ko": "당신이 불쌍하군요."
+  },
+  {
+    "key": "K07487",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "Again? You dare to say that again!",
+    "ko": "또? 또 그 소리를 해!"
+  },
+  {
+    "key": "K07488",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "You pity me? I pity you.",
+    "ko": "내가 불쌍하다고? 난 네가 불쌍하다."
+  },
+  {
+    "key": "K07489",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "You're not a man. Neither of you are.",
+    "ko": "넌 사내가 아니야. 너희 둘 다."
+  },
+  {
+    "key": "K07490",
+    "speaker": "Philip",
+    "scene": "B203_D05_William",
+    "en": "We are men of God.",
+    "ko": "우린 하느님의 사람이에요."
+  },
+  {
+    "key": "K07491",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "A man kills, and a man fucks.",
+    "ko": "사내는 죽이고, 박는 거야."
+  },
+  {
+    "key": "K07492",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "And no one talks down to me. No one.",
+    "ko": "그리고 아무도 날 깔보지 못해. 아무도."
+  },
+  {
+    "key": "K07493",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "I know you saw me and that whore at the river.",
+    "ko": "강가에서 나랑 그 창녀를 본 거 알아."
+  },
+  {
+    "key": "K07494",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "I would have fucked that woman if it hadn't been for you.",
+    "ko": "너만 아니었으면 그 계집을 박았을 거야."
+  },
+  {
+    "key": "K07495",
+    "speaker": "Philip",
+    "scene": "B203_D05_William",
+    "en": "And what would that have achieved?",
+    "ko": "그래서 뭘 얻었을 거죠?"
+  },
+  {
+    "key": "K07496",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "She'd have learned her lesson.",
+    "ko": "그년이 교훈을 얻었겠지."
+  },
+  {
+    "key": "K07497",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "And don't you think I noticed how you spied on me and that horse thief??",
+    "ko": "그리고 네가 나랑 그 말 도둑을 엿본 걸 내가 몰랐을 것 같아??"
+  },
+  {
+    "key": "K07498",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "I should kill you for that. I should.",
+    "ko": "그 일로 널 죽여야 해. 정말로."
+  },
+  {
+    "key": "K07499",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "Let me tell you, I will fuck Bartholomew's whore of a daughter. I will fuck her good.",
+    "ko": "똑똑히 들어, 바살러뮤의 그 창녀 같은 딸년을 박아 버릴 거야. 제대로 박아 주지."
+  },
+  {
+    "key": "K07500",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "I'm a man.",
+    "ko": "난 사내니까."
+  },
+  {
+    "key": "K07501",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "Damn it. I'd fuck the boy if that was the only way to put him in his place.",
+    "ko": "젠장. 저 꼬마 녀석을 박아서라도 주제를 알게 할 수 있다면 그렇게 할 거야."
+  },
+  {
+    "key": "K07502",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "Hell, he looks like he'd enjoy it too!",
+    "ko": "빌어먹을, 저 녀석도 좋아할 것 같은데!"
+  },
+  {
+    "key": "K07503",
+    "speaker": "Philip",
+    "scene": "B203_D05_William",
+    "en": "It is time to leave.",
+    "ko": "이제 떠날 시간이에요."
+  },
+  {
+    "key": "K07504",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "Is it?",
+    "ko": "그래?"
+  },
+  {
+    "key": "K07505",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "This is the second time you've spoken to me as if I was some snot-nosed child.",
+    "ko": "날 코흘리개 애 취급한 게 이번이 두 번째야."
+  },
+  {
+    "key": "K07506",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "”Get on your horse.” Come on, say it again!!",
+    "ko": "“말에 타.” 자, 다시 말해 봐!!"
+  },
+  {
+    "key": "K07507",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "Do you think you get to save people from me?",
+    "ko": "네가 나한테서 사람들을 구할 수 있을 것 같아?"
+  },
+  {
+    "key": "K07508",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "You saw me and that whore at the river.",
+    "ko": "강가에서 나랑 그 창녀를 봤잖아."
+  },
+  {
+    "key": "K07509",
+    "speaker": "Choice",
+    "scene": "B203_D05_William",
+    "en": "You think my father took Earlscastle?",
+    "ko": "우리 아버지가 얼스캐슬을 쳤을 것 같아?"
+  },
+  {
+    "key": "K07510",
+    "speaker": "Choice",
+    "scene": "B203_D05_William",
+    "en": "He's too fat to ride a horse.",
+    "ko": "그 뚱보는 말도 못 타."
+  },
+  {
+    "key": "K07511",
+    "speaker": "Choice",
+    "scene": "B203_D05_William",
+    "en": "Even Mother said I'd be a better earl.",
+    "ko": "어머니조차 내가 더 나은 백작이 될 거라고 했어."
+  },
+  {
+    "key": "K07512",
+    "speaker": "Philip",
+    "scene": "B203_D05_William",
+    "en": "Not even God would forgive those sins.",
+    "ko": "그런 죄는 하느님도 용서하지 않으실 거예요."
+  },
+  {
+    "key": "K07513",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "Of course he would. He already did.",
+    "ko": "당연히 하시지. 이미 하셨어."
+  },
+  {
+    "key": "K07514",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "The bishop told me.",
+    "ko": "주교가 그러던데."
+  },
+  {
+    "key": "K07515",
+    "speaker": "Philip",
+    "scene": "B203_D05_William",
+    "en": "Then the bishop is wrong!",
+    "ko": "그럼 주교님이 틀린 거예요!"
+  },
+  {
+    "key": "K07516",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "Hey, we are on the same side here!",
+    "ko": "이봐, 우린 같은 편이라고!"
+  },
+  {
+    "key": "K07517",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "Now—we will stay here a while longer.",
+    "ko": "자—우린 여기 좀 더 있을 거야."
+  },
+  {
+    "key": "K07518",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "As I've not finished eating.",
+    "ko": "아직 다 못 먹었거든."
+  },
+  {
+    "key": "K07519",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "Shit.",
+    "ko": "제기랄."
+  },
+  {
+    "key": "K07520",
+    "speaker": "Philip",
+    "scene": "B203_D05_William",
+    "en": "You are not a man. You are a beast.",
+    "ko": "당신은 사람이 아니에요. 짐승이에요."
+  },
+  {
+    "key": "K07521",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "Oh, I am a man.",
+    "ko": "아, 난 사내야."
+  },
+  {
+    "key": "K07522",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "But yes. There is a beast in me. It hunts and kills like no other.",
+    "ko": "하지만 그래. 내 안엔 짐승이 있지. 그 무엇보다 잘 사냥하고 죽이는 놈이."
+  },
+  {
+    "key": "K07523",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "I unleashed it for the bishop.",
+    "ko": "주교를 위해 그놈을 풀어놨어."
+  },
+  {
+    "key": "K07524",
+    "speaker": "William",
+    "scene": "B203_D05_William",
+    "en": "And my sins are forgiven.",
+    "ko": "그리고 내 죄는 용서받았어."
+  },
+  {
+    "key": "K07525",
+    "speaker": "Choice",
+    "scene": "B203_D6",
+    "en": "”A construction site.”",
+    "ko": "“공사 현장이요.”"
+  },
+  {
+    "key": "K07526",
+    "speaker": "Choice",
+    "scene": "B203_D6",
+    "en": "(Not sure)",
+    "ko": "(잘 모르겠다)"
+  },
+  {
+    "key": "K07527",
+    "speaker": "Choice",
+    "scene": "B203_D6",
+    "en": "(Agree to the deal)",
+    "ko": "(거래에 동의한다)"
+  },
+  {
+    "key": "K07528",
+    "speaker": "Choice",
+    "scene": "B203_D6",
+    "en": "(Decline and haggle for a better deal)",
+    "ko": "(거절하고 더 나은 조건을 흥정한다)"
+  },
+  {
+    "key": "K07529",
+    "speaker": "Choice",
+    "scene": "B203_D6",
+    "en": "”Your offer is not enough.”",
+    "ko": "“제안이 부족합니다.”"
+  },
+  {
+    "key": "K07530",
+    "speaker": "Choice",
+    "scene": "B203_D6",
+    "en": "”You need me.”",
+    "ko": "“제가 필요하실 텐데요.”"
+  },
+  {
+    "key": "K07531",
+    "speaker": "Choice",
+    "scene": "B203_D6",
+    "en": "(Divide the earldom)",
+    "ko": "(백작령을 나눈다)"
+  },
+  {
+    "key": "K07532",
+    "speaker": "Choice (Exit)",
+    "scene": "B203_D6",
+    "en": "(Don't make a deal and leave)",
+    "ko": "(거래하지 않고 떠난다)"
+  }
+]

@@ -1,0 +1,1535 @@
+[
+  {
+    "key": "K04634",
+    "speaker": "Object",
+    "scene": "2010_kingsbridge_main",
+    "en": "Hole in ice",
+    "ko": "얼음 구멍"
+  },
+  {
+    "key": "K04635",
+    "speaker": "Object",
+    "scene": "2010_kingsbridge_main",
+    "en": "Hut",
+    "ko": "오두막"
+  },
+  {
+    "key": "K04636",
+    "speaker": "Object",
+    "scene": "2010_kingsbridge_main",
+    "en": "Road toward the south",
+    "ko": "남쪽으로 향하는 길"
+  },
+  {
+    "key": "K04637",
+    "speaker": "",
+    "scene": "2010_kingsbridge_main",
+    "en": "Road into Kingsbridge",
+    "ko": "킹스브리지로 들어가는 길"
+  },
+  {
+    "key": "K04638",
+    "speaker": "Object",
+    "scene": "2010_kingsbridge_main",
+    "en": "Path to the mill",
+    "ko": "방앗간으로 가는 길"
+  },
+  {
+    "key": "K04639",
+    "speaker": "Object",
+    "scene": "2010_kingsbridge_main",
+    "en": "Monastery",
+    "ko": "수도원"
+  },
+  {
+    "key": "K04640",
+    "speaker": "",
+    "scene": "2010_kingsbridge_main",
+    "en": "Path between trees",
+    "ko": "나무 사이의 길"
+  },
+  {
+    "key": "K04641",
+    "speaker": "",
+    "scene": "2014_kingsbridge_main",
+    "en": "The road into Kingsbridge",
+    "ko": "킹스브리지로 들어가는 길"
+  },
+  {
+    "key": "K04642",
+    "speaker": "",
+    "scene": "2015_kingsbridge_main",
+    "en": "Path to Jack's quarry",
+    "ko": "잭의 채석장으로 가는 길"
+  },
+  {
+    "key": "K04643",
+    "speaker": "",
+    "scene": "2015_kingsbridge_main",
+    "en": "Paul and novice",
+    "ko": "폴과 수련 수사"
+  },
+  {
+    "key": "K04644",
+    "speaker": "Object",
+    "scene": "2015_kingsbridge_main",
+    "en": "Road to the south",
+    "ko": "남쪽으로 가는 길"
+  },
+  {
+    "key": "K04645",
+    "speaker": "Object",
+    "scene": "2015_kingsbridge_main",
+    "en": "Cathedral and priory",
+    "ko": "대성당과 수도원"
+  },
+  {
+    "key": "K04646",
+    "speaker": "Object",
+    "scene": "2020_kingsbridge_cathedral_front",
+    "en": "Collapsed tower",
+    "ko": "무너진 탑"
+  },
+  {
+    "key": "K04647",
+    "speaker": "Object",
+    "scene": "2020_kingsbridge_cathedral_front",
+    "en": "Cathedral main gate",
+    "ko": "대성당 정문"
+  },
+  {
+    "key": "K04648",
+    "speaker": "",
+    "scene": "2020_kingsbridge_cathedral_front",
+    "en": "Milius and Cuthbert",
+    "ko": "밀리우스와 커스버트"
+  },
+  {
+    "key": "K04649",
+    "speaker": "Object",
+    "scene": "2020_kingsbridge_cathedral_front",
+    "en": "Door to the cloister",
+    "ko": "회랑으로 통하는 문"
+  },
+  {
+    "key": "K04650",
+    "speaker": "Object",
+    "scene": "2020_kingsbridge_cathedral_front",
+    "en": "Kitchen door",
+    "ko": "주방 문"
+  },
+  {
+    "key": "K04651",
+    "speaker": "",
+    "scene": "2020_kingsbridge_cathedral_front",
+    "en": "Path around the cathedral",
+    "ko": "대성당을 도는 길"
+  },
+  {
+    "key": "K04652",
+    "speaker": "Object",
+    "scene": "2021_kingsbridge_cathedral_front_night",
+    "en": "Big door",
+    "ko": "큰 문"
+  },
+  {
+    "key": "K04653",
+    "speaker": "",
+    "scene": "2021_kingsbridge_cathedral_front_night",
+    "en": "Path around the back",
+    "ko": "뒤로 돌아가는 길"
+  },
+  {
+    "key": "K04654",
+    "speaker": "",
+    "scene": "2021_kingsbridge_cathedral_front_night",
+    "en": "Mother and Tom",
+    "ko": "어머니와 톰"
+  },
+  {
+    "key": "K04655",
+    "speaker": "Object",
+    "scene": "2023_kingsbridge_cathedral_front",
+    "en": "Hole in the ground",
+    "ko": "땅에 파인 구덩이"
+  },
+  {
+    "key": "K04656",
+    "speaker": "Object",
+    "scene": "2023_kingsbridge_cathedral_front",
+    "en": "Philip's crowd",
+    "ko": "필립을 따르는 무리"
+  },
+  {
+    "key": "K04657",
+    "speaker": "Object",
+    "scene": "2023_kingsbridge_cathedral_front",
+    "en": "Unfriendly monks",
+    "ko": "불친절한 수도사들"
+  },
+  {
+    "key": "K04658",
+    "speaker": "",
+    "scene": "2024_kingsbridge_cathedral_front",
+    "en": "Stone masons",
+    "ko": "석공들"
+  },
+  {
+    "key": "K04659",
+    "speaker": "",
+    "scene": "2024_kingsbridge_cathedral_front",
+    "en": "Worker and wife",
+    "ko": "일꾼과 아내"
+  },
+  {
+    "key": "K04660",
+    "speaker": "Object",
+    "scene": "2024_kingsbridge_cathedral_front",
+    "en": "Market",
+    "ko": "시장"
+  },
+  {
+    "key": "K04661",
+    "speaker": "Object",
+    "scene": "2024_kingsbridge_cathedral_front",
+    "en": "Colourful cloth",
+    "ko": "형형색색의 천"
+  },
+  {
+    "key": "K04662",
+    "speaker": "Object",
+    "scene": "2024_kingsbridge_cathedral_front",
+    "en": "Into the cathedral",
+    "ko": "대성당 안으로"
+  },
+  {
+    "key": "K04663",
+    "speaker": "",
+    "scene": "2029_kingsbridge_cathedral_front",
+    "en": "Leave priory",
+    "ko": "수도원 나가기"
+  },
+  {
+    "key": "K04664",
+    "speaker": "Object",
+    "scene": "2030_kingsbridge_cathedral_interior",
+    "en": "James' grave",
+    "ko": "제임스의 무덤"
+  },
+  {
+    "key": "K04665",
+    "speaker": "Object",
+    "scene": "2030_kingsbridge_cathedral_interior",
+    "en": "Altar",
+    "ko": "제단"
+  },
+  {
+    "key": "K04666",
+    "speaker": "Object",
+    "scene": "2030_kingsbridge_cathedral_interior",
+    "en": "Crack in the wall",
+    "ko": "벽에 난 틈"
+  },
+  {
+    "key": "K04667",
+    "speaker": "Object",
+    "scene": "2030_kingsbridge_cathedral_interior",
+    "en": "Cathedra",
+    "ko": "주교의 의자"
+  },
+  {
+    "key": "K04668",
+    "speaker": "",
+    "scene": "2030_kingsbridge_cathedral_interior",
+    "en": "Main gate",
+    "ko": "정문"
+  },
+  {
+    "key": "K04669",
+    "speaker": "",
+    "scene": "2030_kingsbridge_cathedral_interior",
+    "en": "Crypt of Saint Adolphus",
+    "ko": "성 아돌푸스의 지하 묘소"
+  },
+  {
+    "key": "K04670",
+    "speaker": "Object",
+    "scene": "2030_kingsbridge_cathedral_interior",
+    "en": "Candle",
+    "ko": "양초"
+  },
+  {
+    "key": "K04671",
+    "speaker": "",
+    "scene": "2030_kingsbridge_cathedral_interior",
+    "en": "Cantor and his choir",
+    "ko": "선창 수사와 성가대"
+  },
+  {
+    "key": "K04672",
+    "speaker": "Object",
+    "scene": "2030_kingsbridge_cathedral_interior",
+    "en": "Way to the cloister",
+    "ko": "회랑으로 가는 길"
+  },
+  {
+    "key": "K04673",
+    "speaker": "Object",
+    "scene": "2030_kingsbridge_cathedral_interior",
+    "en": "Door to staircase",
+    "ko": "계단으로 통하는 문"
+  },
+  {
+    "key": "K04674",
+    "speaker": "Object",
+    "scene": "2030_kingsbridge_cathedral_interior",
+    "en": "Holy Water font",
+    "ko": "성수반"
+  },
+  {
+    "key": "K04675",
+    "speaker": "",
+    "scene": "2031_kingsbridge_cathedral_interior_night",
+    "en": "Staircase down",
+    "ko": "내려가는 계단"
+  },
+  {
+    "key": "K04676",
+    "speaker": "Object",
+    "scene": "2031_kingsbridge_cathedral_interior_night",
+    "en": "Slabs",
+    "ko": "돌판들"
+  },
+  {
+    "key": "K04677",
+    "speaker": "Object",
+    "scene": "2031_kingsbridge_cathedral_interior_night",
+    "en": "Chair",
+    "ko": "의자"
+  },
+  {
+    "key": "K04678",
+    "speaker": "",
+    "scene": "2031_kingsbridge_cathedral_interior_night",
+    "en": "Staircase up",
+    "ko": "올라가는 계단"
+  },
+  {
+    "key": "K04679",
+    "speaker": "Object",
+    "scene": "2031_kingsbridge_cathedral_interior_night",
+    "en": "Water bowl",
+    "ko": "물그릇"
+  },
+  {
+    "key": "K04680",
+    "speaker": "Object",
+    "scene": "2033_kingsbridge_cathedral_construct_day",
+    "en": "Unfinished corbel",
+    "ko": "미완성 코벨"
+  },
+  {
+    "key": "K04681",
+    "speaker": "Object",
+    "scene": "2033_kingsbridge_cathedral_construct_day",
+    "en": "Grave",
+    "ko": "무덤"
+  },
+  {
+    "key": "K04682",
+    "speaker": "Object",
+    "scene": "2033_kingsbridge_cathedral_construct_day",
+    "en": "Workers on scaffold",
+    "ko": "비계 위의 일꾼들"
+  },
+  {
+    "key": "K04683",
+    "speaker": "Object",
+    "scene": "2033_kingsbridge_cathedral_construct_day",
+    "en": "Tympanum",
+    "ko": "팀파눔"
+  },
+  {
+    "key": "K04684",
+    "speaker": "Object",
+    "scene": "2033_kingsbridge_cathedral_construct_day",
+    "en": "Crack",
+    "ko": "균열"
+  },
+  {
+    "key": "K04685",
+    "speaker": "",
+    "scene": "2033_kingsbridge_cathedral_construct_day",
+    "en": "To the market",
+    "ko": "시장으로"
+  },
+  {
+    "key": "K04686",
+    "speaker": "",
+    "scene": "2033_kingsbridge_cathedral_construct_day",
+    "en": "Into the crypt",
+    "ko": "지하 묘소 안으로"
+  },
+  {
+    "key": "K04687",
+    "speaker": "Object",
+    "scene": "2033_kingsbridge_cathedral_construct_day",
+    "en": "Wasp's nest",
+    "ko": "말벌집"
+  },
+  {
+    "key": "K04688",
+    "speaker": "Current character",
+    "scene": "2038_cs_entry",
+    "en": "The End.",
+    "ko": "끝."
+  },
+  {
+    "key": "K04689",
+    "speaker": "Object",
+    "scene": "2040_kingsbridge_cemetery",
+    "en": "Graves",
+    "ko": "무덤들"
+  },
+  {
+    "key": "K04690",
+    "speaker": "Object",
+    "scene": "2040_kingsbridge_cemetery",
+    "en": "Fresh grave",
+    "ko": "새 무덤"
+  },
+  {
+    "key": "K04691",
+    "speaker": "",
+    "scene": "2040_kingsbridge_cemetery",
+    "en": "Novices",
+    "ko": "수련 수사들"
+  },
+  {
+    "key": "K04692",
+    "speaker": "Object",
+    "scene": "2041_kingsbridge_cemetery_night",
+    "en": "Loose earth",
+    "ko": "파헤쳐진 흙"
+  },
+  {
+    "key": "K04693",
+    "speaker": "Object",
+    "scene": "2041_kingsbridge_cemetery_night",
+    "en": "House",
+    "ko": "집"
+  },
+  {
+    "key": "K04694",
+    "speaker": "",
+    "scene": "2043_kingsbridge_cemetery",
+    "en": "Brother Arnaldus sleeping by Cuthbert's grave",
+    "ko": "커스버트의 무덤 곁에서 자고 있는 아르날두스 수사"
+  },
+  {
+    "key": "K04695",
+    "speaker": "Object",
+    "scene": "2043_kingsbridge_cemetery",
+    "en": "Apse",
+    "ko": "후진"
+  },
+  {
+    "key": "K04696",
+    "speaker": "Object",
+    "scene": "2043_kingsbridge_cemetery",
+    "en": "Prior's house and scriptorium",
+    "ko": "수도원장의 집과 필사실"
+  },
+  {
+    "key": "K04697",
+    "speaker": "",
+    "scene": "2043_kingsbridge_cemetery",
+    "en": "Way back",
+    "ko": "돌아가는 길"
+  },
+  {
+    "key": "K04698",
+    "speaker": "Object",
+    "scene": "2043_kingsbridge_cemetery",
+    "en": "Entrance",
+    "ko": "입구"
+  },
+  {
+    "key": "K04699",
+    "speaker": "",
+    "scene": "2043_kingsbridge_cemetery",
+    "en": "Arguing workers",
+    "ko": "다투는 일꾼들"
+  },
+  {
+    "key": "K04700",
+    "speaker": "",
+    "scene": "2043_kingsbridge_cemetery",
+    "en": "Remigius and arguing workers",
+    "ko": "레미기우스와 다투는 일꾼들"
+  },
+  {
+    "key": "K04701",
+    "speaker": "",
+    "scene": "2048_kingsbridge_cemetery",
+    "en": "To the cloister",
+    "ko": "회랑으로"
+  },
+  {
+    "key": "K04702",
+    "speaker": "Object",
+    "scene": "2050_kingsbridge_cloister",
+    "en": "Garden",
+    "ko": "정원"
+  },
+  {
+    "key": "K04703",
+    "speaker": "",
+    "scene": "2050_kingsbridge_cloister",
+    "en": "Path to the cemetery",
+    "ko": "묘지로 가는 길"
+  },
+  {
+    "key": "K04704",
+    "speaker": "",
+    "scene": "2050_kingsbridge_cloister",
+    "en": "Francis and strangers",
+    "ko": "프랜시스와 낯선 이들"
+  },
+  {
+    "key": "K04705",
+    "speaker": "Object",
+    "scene": "2050_kingsbridge_cloister",
+    "en": "Door to the front of the cathedral",
+    "ko": "대성당 앞으로 통하는 문"
+  },
+  {
+    "key": "K04706",
+    "speaker": "",
+    "scene": "2050_kingsbridge_cloister",
+    "en": "Young monks",
+    "ko": "젊은 수도사들"
+  },
+  {
+    "key": "K04707",
+    "speaker": "Object",
+    "scene": "2050_kingsbridge_cloister",
+    "en": "Door into the cathedral",
+    "ko": "대성당으로 들어가는 문"
+  },
+  {
+    "key": "K04708",
+    "speaker": "",
+    "scene": "2051_kingsbridge_cloister_night",
+    "en": "Door inside",
+    "ko": "안으로 통하는 문"
+  },
+  {
+    "key": "K04709",
+    "speaker": "",
+    "scene": "2055_kingsbridge_cloister",
+    "en": "Group of people",
+    "ko": "사람들 무리"
+  },
+  {
+    "key": "K04710",
+    "speaker": "",
+    "scene": "2056_kingsbridge_cloister",
+    "en": "Return to roof",
+    "ko": "지붕으로 돌아가기"
+  },
+  {
+    "key": "K04711",
+    "speaker": "Object",
+    "scene": "2056_kingsbridge_cloister",
+    "en": "Tree",
+    "ko": "나무"
+  },
+  {
+    "key": "K04712",
+    "speaker": "Object",
+    "scene": "2060_kingsbridge_kitchen",
+    "en": "Kitchen utensils",
+    "ko": "주방 도구"
+  },
+  {
+    "key": "K04713",
+    "speaker": "Object",
+    "scene": "2060_kingsbridge_kitchen",
+    "en": "Exit",
+    "ko": "출구"
+  },
+  {
+    "key": "K04714",
+    "speaker": "Object",
+    "scene": "2060_kingsbridge_kitchen",
+    "en": "Stove and hot stones",
+    "ko": "화덕과 뜨거운 돌"
+  },
+  {
+    "key": "K04715",
+    "speaker": "Object",
+    "scene": "2060_kingsbridge_kitchen",
+    "en": "Painted pot",
+    "ko": "그림이 그려진 단지"
+  },
+  {
+    "key": "K04716",
+    "speaker": "Object",
+    "scene": "2062_kingsbridge_kitchen",
+    "en": "Mortar",
+    "ko": "절구"
+  },
+  {
+    "key": "K04717",
+    "speaker": "Object",
+    "scene": "2070_kingsbridge_chapter",
+    "en": "Benches",
+    "ko": "긴 의자"
+  },
+  {
+    "key": "K04718",
+    "speaker": "Object",
+    "scene": "2080_kingsbridge_prior",
+    "en": "Tablet",
+    "ko": "서판"
+  },
+  {
+    "key": "K04719",
+    "speaker": "Object",
+    "scene": "2080_kingsbridge_prior",
+    "en": "Barrel",
+    "ko": "나무통"
+  },
+  {
+    "key": "K04720",
+    "speaker": "Object",
+    "scene": "2080_kingsbridge_prior",
+    "en": "Tome",
+    "ko": "두꺼운 책"
+  },
+  {
+    "key": "K04721",
+    "speaker": "",
+    "scene": "2083_kingsbridge_prior",
+    "en": "Leave scriptorium",
+    "ko": "필사실 나가기"
+  },
+  {
+    "key": "K04722",
+    "speaker": "Object",
+    "scene": "2083_kingsbridge_prior",
+    "en": "Model",
+    "ko": "모형"
+  },
+  {
+    "key": "K04723",
+    "speaker": "",
+    "scene": "2084_kingsbridge_prior",
+    "en": "Leave prior's room",
+    "ko": "수도원장의 방 나가기"
+  },
+  {
+    "key": "K04724",
+    "speaker": "Object",
+    "scene": "2084_kingsbridge_prior",
+    "en": "Notes",
+    "ko": "기록"
+  },
+  {
+    "key": "K04725",
+    "speaker": "Object",
+    "scene": "2090_kingsbridge_crypt",
+    "en": "Iron gate",
+    "ko": "철문"
+  },
+  {
+    "key": "K04726",
+    "speaker": "Object",
+    "scene": "2090_kingsbridge_crypt",
+    "en": "Sarcophagus",
+    "ko": "석관"
+  },
+  {
+    "key": "K04727",
+    "speaker": "Object",
+    "scene": "2090_kingsbridge_crypt",
+    "en": "Darkness",
+    "ko": "어둠"
+  },
+  {
+    "key": "K04728",
+    "speaker": "Object",
+    "scene": "2090_kingsbridge_crypt",
+    "en": "Owl",
+    "ko": "부엉이"
+  },
+  {
+    "key": "K04729",
+    "speaker": "Object",
+    "scene": "2090_kingsbridge_crypt",
+    "en": "Strange being",
+    "ko": "기이한 존재"
+  },
+  {
+    "key": "K04730",
+    "speaker": "",
+    "scene": "2090_kingsbridge_crypt",
+    "en": "Leave crypt",
+    "ko": "지하 묘소 나가기"
+  },
+  {
+    "key": "K04731",
+    "speaker": "Object",
+    "scene": "2090_kingsbridge_crypt",
+    "en": "Shape",
+    "ko": "형체"
+  },
+  {
+    "key": "K04732",
+    "speaker": "Object",
+    "scene": "2090_kingsbridge_crypt",
+    "en": "Saint Adolphus",
+    "ko": "성 아돌푸스"
+  },
+  {
+    "key": "K04733",
+    "speaker": "Object",
+    "scene": "2090_kingsbridge_crypt",
+    "en": "Plans",
+    "ko": "설계도"
+  },
+  {
+    "key": "K04734",
+    "speaker": "Object",
+    "scene": "2090_kingsbridge_crypt",
+    "en": "Rats",
+    "ko": "쥐들"
+  },
+  {
+    "key": "K04735",
+    "speaker": "Object",
+    "scene": "2090_kingsbridge_crypt",
+    "en": "Wall",
+    "ko": "벽"
+  },
+  {
+    "key": "K04736",
+    "speaker": "Object",
+    "scene": "2091_kingsbridge_crypt",
+    "en": "Relic",
+    "ko": "성유물"
+  },
+  {
+    "key": "K04737",
+    "speaker": "Object",
+    "scene": "2091_kingsbridge_crypt",
+    "en": "Coffin?",
+    "ko": "관?"
+  },
+  {
+    "key": "K04738",
+    "speaker": "Object",
+    "scene": "2091_kingsbridge_crypt",
+    "en": "Sand",
+    "ko": "모래"
+  },
+  {
+    "key": "K04739",
+    "speaker": "Object",
+    "scene": "2091_kingsbridge_crypt",
+    "en": "Chalice",
+    "ko": "성배"
+  },
+  {
+    "key": "K04740",
+    "speaker": "Object",
+    "scene": "2091_kingsbridge_crypt",
+    "en": "Whip",
+    "ko": "채찍"
+  },
+  {
+    "key": "K04741",
+    "speaker": "Object",
+    "scene": "2091_kingsbridge_crypt",
+    "en": "Wooden cup?",
+    "ko": "나무 잔?"
+  },
+  {
+    "key": "K04742",
+    "speaker": "Object",
+    "scene": "2091_kingsbridge_crypt",
+    "en": "Brush?",
+    "ko": "솔?"
+  },
+  {
+    "key": "K04743",
+    "speaker": "Object",
+    "scene": "2100_kingsbridge_jail",
+    "en": "Walls",
+    "ko": "벽"
+  },
+  {
+    "key": "K04744",
+    "speaker": "Object",
+    "scene": "2100_kingsbridge_jail",
+    "en": "Opening",
+    "ko": "구멍"
+  },
+  {
+    "key": "K04745",
+    "speaker": "Object",
+    "scene": "2100_kingsbridge_jail",
+    "en": "Another stone slab",
+    "ko": "또 다른 돌판"
+  },
+  {
+    "key": "K04746",
+    "speaker": "Object",
+    "scene": "2100_kingsbridge_jail",
+    "en": "Small stone slab",
+    "ko": "작은 돌판"
+  },
+  {
+    "key": "K04747",
+    "speaker": "Object",
+    "scene": "2100_kingsbridge_jail",
+    "en": "Big stone slab",
+    "ko": "큰 돌판"
+  },
+  {
+    "key": "K04748",
+    "speaker": "",
+    "scene": "2114_kingsbridge_market",
+    "en": "Way into the cathedral",
+    "ko": "대성당으로 들어가는 길"
+  },
+  {
+    "key": "K04749",
+    "speaker": "Object",
+    "scene": "2114_kingsbridge_market",
+    "en": "Fleece fair",
+    "ko": "양모 시장"
+  },
+  {
+    "key": "K04750",
+    "speaker": "",
+    "scene": "2114_kingsbridge_market",
+    "en": "Martha and Aliena",
+    "ko": "마사와 알리에나"
+  },
+  {
+    "key": "K04751",
+    "speaker": "",
+    "scene": "2117_kingsbridge_main_CU",
+    "en": "Ellen and Remigius",
+    "ko": "엘런과 레미기우스"
+  },
+  {
+    "key": "K04752",
+    "speaker": "",
+    "scene": "2117_kingsbridge_main_CU",
+    "en": "Road across bridge",
+    "ko": "다리를 건너는 길"
+  },
+  {
+    "key": "K04753",
+    "speaker": "",
+    "scene": "2117_kingsbridge_main_CU",
+    "en": "Martha and Mary",
+    "ko": "마사와 메리"
+  },
+  {
+    "key": "K04754",
+    "speaker": "",
+    "scene": "2122_kingsbridge_main",
+    "en": "Walk home",
+    "ko": "집으로 가기"
+  },
+  {
+    "key": "K04755",
+    "speaker": "Object",
+    "scene": "2129_kingsbridge_cathedral_front",
+    "en": "Prior",
+    "ko": "수도원장"
+  },
+  {
+    "key": "K04756",
+    "speaker": "Object",
+    "scene": "2130_kingsbridge_old_mill",
+    "en": "Manger",
+    "ko": "구유"
+  },
+  {
+    "key": "K04757",
+    "speaker": "",
+    "scene": "2130_kingsbridge_old_mill",
+    "en": "Path to the bridge",
+    "ko": "다리로 가는 길"
+  },
+  {
+    "key": "K04758",
+    "speaker": "",
+    "scene": "2130_kingsbridge_old_mill",
+    "en": "Path to the cloister",
+    "ko": "회랑으로 가는 길"
+  },
+  {
+    "key": "K04759",
+    "speaker": "Object",
+    "scene": "2130_kingsbridge_old_mill",
+    "en": "Mill door",
+    "ko": "방앗간 문"
+  },
+  {
+    "key": "K04760",
+    "speaker": "",
+    "scene": "2130_kingsbridge_old_mill",
+    "en": "Path to the village",
+    "ko": "마을로 가는 길"
+  },
+  {
+    "key": "K04761",
+    "speaker": "Object",
+    "scene": "2131_kingsbridge_old_mill_spring_day",
+    "en": "Brook",
+    "ko": "시냇물"
+  },
+  {
+    "key": "K04762",
+    "speaker": "Object",
+    "scene": "2131_kingsbridge_old_mill_spring_day",
+    "en": "Willow tree",
+    "ko": "버드나무"
+  },
+  {
+    "key": "K04763",
+    "speaker": "Object",
+    "scene": "2131_kingsbridge_old_mill_spring_day",
+    "en": "Millwheel",
+    "ko": "물레방아"
+  },
+  {
+    "key": "K04764",
+    "speaker": "Object",
+    "scene": "2132_kingsbridge_old_mill",
+    "en": "Wheel",
+    "ko": "바퀴"
+  },
+  {
+    "key": "K04765",
+    "speaker": "",
+    "scene": "2132_kingsbridge_old_mill",
+    "en": "To the village",
+    "ko": "마을로"
+  },
+  {
+    "key": "K04766",
+    "speaker": "Object",
+    "scene": "2140_kingsbridge_aliena",
+    "en": "Wool baskets",
+    "ko": "양모 바구니"
+  },
+  {
+    "key": "K04767",
+    "speaker": "Object",
+    "scene": "2140_kingsbridge_aliena",
+    "en": "Outside",
+    "ko": "바깥"
+  },
+  {
+    "key": "K04768",
+    "speaker": "Object",
+    "scene": "2140_kingsbridge_aliena",
+    "en": "Bedroom",
+    "ko": "침실"
+  },
+  {
+    "key": "K04769",
+    "speaker": "Object",
+    "scene": "2140_kingsbridge_aliena",
+    "en": "Coat-of-arms",
+    "ko": "가문의 문장"
+  },
+  {
+    "key": "K04770",
+    "speaker": "Object",
+    "scene": "2140_kingsbridge_aliena",
+    "en": "Spices",
+    "ko": "향신료"
+  },
+  {
+    "key": "K04771",
+    "speaker": "Object",
+    "scene": "2140_kingsbridge_aliena",
+    "en": "Eggs in a basket",
+    "ko": "바구니에 담긴 달걀"
+  },
+  {
+    "key": "K04772",
+    "speaker": "Object",
+    "scene": "2140_kingsbridge_aliena",
+    "en": "Cooking pot",
+    "ko": "요리 솥"
+  },
+  {
+    "key": "K04773",
+    "speaker": "Object",
+    "scene": "2140_kingsbridge_aliena",
+    "en": "Pottage",
+    "ko": "스튜"
+  },
+  {
+    "key": "K04774",
+    "speaker": "Object",
+    "scene": "2140_kingsbridge_aliena",
+    "en": "Loom",
+    "ko": "베틀"
+  },
+  {
+    "key": "K04775",
+    "speaker": "Object",
+    "scene": "2140_kingsbridge_aliena",
+    "en": "My first profit",
+    "ko": "내 첫 수익"
+  },
+  {
+    "key": "K04776",
+    "speaker": "Object",
+    "scene": "2150_kingsbridge_cathedral_roof",
+    "en": "Nest",
+    "ko": "둥지"
+  },
+  {
+    "key": "K04777",
+    "speaker": "",
+    "scene": "2150_kingsbridge_cathedral_roof",
+    "en": "Go back down",
+    "ko": "다시 내려가기"
+  },
+  {
+    "key": "K04778",
+    "speaker": "Object",
+    "scene": "2150_kingsbridge_cathedral_roof",
+    "en": "Writing",
+    "ko": "글씨"
+  },
+  {
+    "key": "K04779",
+    "speaker": "",
+    "scene": "2151_kingsbridge_cathedral_roof_fire",
+    "en": "Hole in wall",
+    "ko": "벽의 구멍"
+  },
+  {
+    "key": "K04780",
+    "speaker": "",
+    "scene": "2160_kingsbridge_mill_int",
+    "en": "Leave the mill",
+    "ko": "방앗간 나가기"
+  },
+  {
+    "key": "K04781",
+    "speaker": "Object",
+    "scene": "2160_kingsbridge_mill_int",
+    "en": "Weathered carvings",
+    "ko": "풍화된 조각"
+  },
+  {
+    "key": "K04782",
+    "speaker": "Object",
+    "scene": "2160_kingsbridge_mill_int",
+    "en": "Millworks",
+    "ko": "방앗간 장치"
+  },
+  {
+    "key": "K04783",
+    "speaker": "Object",
+    "scene": "2160_kingsbridge_mill_int",
+    "en": "Jonathan playing with ants",
+    "ko": "개미를 가지고 노는 조너선"
+  },
+  {
+    "key": "K04784",
+    "speaker": "Object",
+    "scene": "2161_kingsbridge_old_mill_int",
+    "en": "Carvings",
+    "ko": "조각"
+  },
+  {
+    "key": "K04785",
+    "speaker": "Object",
+    "scene": "2161_kingsbridge_old_mill_int",
+    "en": "Cloth",
+    "ko": "천"
+  },
+  {
+    "key": "K04786",
+    "speaker": "Object",
+    "scene": "2170_kingsbridge_forest_day",
+    "en": "Carving",
+    "ko": "조각"
+  },
+  {
+    "key": "K04787",
+    "speaker": "Object",
+    "scene": "2172_kingsbridge_forest",
+    "en": "Limestone",
+    "ko": "석회암"
+  },
+  {
+    "key": "K04788",
+    "speaker": "Object",
+    "scene": "2172_kingsbridge_forest",
+    "en": "Beech nuts",
+    "ko": "너도밤나무 열매"
+  },
+  {
+    "key": "K04789",
+    "speaker": "",
+    "scene": "2192_kingsbridge_main_backview",
+    "en": "Building by the fields",
+    "ko": "들판 옆 건물"
+  },
+  {
+    "key": "K04790",
+    "speaker": "Object",
+    "scene": "2192_kingsbridge_main_backview",
+    "en": "Road toward the north",
+    "ko": "북쪽으로 향하는 길"
+  },
+  {
+    "key": "K04791",
+    "speaker": "",
+    "scene": "2192_kingsbridge_main_backview",
+    "en": "Refugees at mill",
+    "ko": "방앗간의 난민들"
+  },
+  {
+    "key": "K04792",
+    "speaker": "",
+    "scene": "2192_kingsbridge_main_backview",
+    "en": "Group of refugees",
+    "ko": "난민 무리"
+  },
+  {
+    "key": "K04793",
+    "speaker": "",
+    "scene": "2192_kingsbridge_main_backview",
+    "en": "Hungry women and children",
+    "ko": "굶주린 여인들과 아이들"
+  },
+  {
+    "key": "K04794",
+    "speaker": "",
+    "scene": "2192_kingsbridge_main_backview",
+    "en": "Injured people",
+    "ko": "다친 사람들"
+  },
+  {
+    "key": "K04795",
+    "speaker": "",
+    "scene": "2192_kingsbridge_main_backview",
+    "en": "Dying man with child",
+    "ko": "아이와 함께 있는 죽어 가는 남자"
+  },
+  {
+    "key": "K04796",
+    "speaker": "",
+    "scene": "2192_kingsbridge_main_backview",
+    "en": "Children without parents",
+    "ko": "부모 없는 아이들"
+  },
+  {
+    "key": "K04797",
+    "speaker": "",
+    "scene": "2193_kingsbridge_main_CU_backview",
+    "en": "Road to bridge",
+    "ko": "다리로 가는 길"
+  },
+  {
+    "key": "K04798",
+    "speaker": "Object",
+    "scene": "2193_kingsbridge_main_CU_backview",
+    "en": "The town of Kingsbridge",
+    "ko": "킹스브리지 마을"
+  },
+  {
+    "key": "K04799",
+    "speaker": "",
+    "scene": "2193_kingsbridge_main_CU_backview",
+    "en": "Go to monastery",
+    "ko": "수도원으로 가기"
+  },
+  {
+    "key": "K04800",
+    "speaker": "",
+    "scene": "2193_kingsbridge_main_CU_backview",
+    "en": "To the mill",
+    "ko": "방앗간으로"
+  },
+  {
+    "key": "K04801",
+    "speaker": "",
+    "scene": "2193_kingsbridge_main_CU_backview",
+    "en": "Fullers",
+    "ko": "축융공들"
+  },
+  {
+    "key": "K04802",
+    "speaker": "",
+    "scene": "2200_Kingsbridge_Drawing",
+    "en": "Elevation",
+    "ko": "입면도"
+  },
+  {
+    "key": "K04803",
+    "speaker": "",
+    "scene": "2200_Kingsbridge_Drawing",
+    "en": "Section",
+    "ko": "단면도"
+  },
+  {
+    "key": "K04804",
+    "speaker": "",
+    "scene": "2200_Kingsbridge_Drawing",
+    "en": "Floor plan",
+    "ko": "평면도"
+  },
+  {
+    "key": "K04805",
+    "speaker": "Object",
+    "scene": "2200_Kingsbridge_Drawing",
+    "en": "Clerestory",
+    "ko": "고창층"
+  },
+  {
+    "key": "K04806",
+    "speaker": "Object",
+    "scene": "2200_Kingsbridge_Drawing",
+    "en": "Tribune gallery",
+    "ko": "이층 회랑"
+  },
+  {
+    "key": "K04807",
+    "speaker": "Object",
+    "scene": "2200_Kingsbridge_Drawing",
+    "en": "Arcade",
+    "ko": "아케이드"
+  },
+  {
+    "key": "K04808",
+    "speaker": "Object",
+    "scene": "2200_Kingsbridge_Drawing",
+    "en": "Nave",
+    "ko": "신랑"
+  },
+  {
+    "key": "K04809",
+    "speaker": "Object",
+    "scene": "2200_Kingsbridge_Drawing",
+    "en": "Tower",
+    "ko": "탑"
+  },
+  {
+    "key": "K04810",
+    "speaker": "Object",
+    "scene": "2200_Kingsbridge_Drawing",
+    "en": "Aisles",
+    "ko": "측랑"
+  },
+  {
+    "key": "K04811",
+    "speaker": "Object",
+    "scene": "2200_Kingsbridge_Drawing",
+    "en": "Buttresses",
+    "ko": "부벽"
+  },
+  {
+    "key": "K04812",
+    "speaker": "Object",
+    "scene": "2200_Kingsbridge_Drawing",
+    "en": "Foundation",
+    "ko": "기초"
+  },
+  {
+    "key": "K04813",
+    "speaker": "Object",
+    "scene": "2200_Kingsbridge_Drawing",
+    "en": "Roof",
+    "ko": "지붕"
+  },
+  {
+    "key": "K04814",
+    "speaker": "Object",
+    "scene": "2200_Kingsbridge_Drawing",
+    "en": "Chancel",
+    "ko": "내진"
+  },
+  {
+    "key": "K04815",
+    "speaker": "Object",
+    "scene": "2200_Kingsbridge_Drawing",
+    "en": "Transept",
+    "ko": "익랑"
+  },
+  {
+    "key": "K04816",
+    "speaker": "Object",
+    "scene": "2200_Kingsbridge_Drawing",
+    "en": "Overview",
+    "ko": "전체 보기"
+  },
+  {
+    "key": "K04817",
+    "speaker": "Object",
+    "scene": "2300_beyond_kingsbridge",
+    "en": "Beyond the hills",
+    "ko": "언덕 너머"
+  },
+  {
+    "key": "K04818",
+    "speaker": "Object",
+    "scene": "2300_beyond_kingsbridge",
+    "en": "Sheep pastures",
+    "ko": "양 목초지"
+  },
+  {
+    "key": "K04819",
+    "speaker": "Object",
+    "scene": "2300_beyond_kingsbridge",
+    "en": "Riverside",
+    "ko": "강변"
+  },
+  {
+    "key": "K04820",
+    "speaker": "Object",
+    "scene": "2300_beyond_kingsbridge",
+    "en": "Surrounding forests",
+    "ko": "주변 숲"
+  },
+  {
+    "key": "K04821",
+    "speaker": "Object",
+    "scene": "2300_beyond_kingsbridge",
+    "en": "New construction site",
+    "ko": "새 건축 현장"
+  },
+  {
+    "key": "K04822",
+    "speaker": "Object",
+    "scene": "2400_kingsbridge_ruin",
+    "en": "Ruins",
+    "ko": "폐허"
+  },
+  {
+    "key": "K04823",
+    "speaker": "Object",
+    "scene": "2992_Kingsbridge_main_backview",
+    "en": "Vaulting",
+    "ko": "궁륭 천장"
+  },
+  {
+    "key": "K04824",
+    "speaker": "Object",
+    "scene": "2992_Kingsbridge_main_backview",
+    "en": "Wooden beams",
+    "ko": "나무 들보"
+  },
+  {
+    "key": "K04825",
+    "speaker": "Object",
+    "scene": "2992_Kingsbridge_main_backview",
+    "en": "Storm",
+    "ko": "폭풍"
+  },
+  {
+    "key": "K04826",
+    "speaker": "",
+    "scene": "2992_Kingsbridge_main_backview",
+    "en": "Leave roof",
+    "ko": "지붕 나가기"
+  },
+  {
+    "key": "K04827",
+    "speaker": "Object",
+    "scene": "4060_courtyard",
+    "en": "Keep",
+    "ko": "중앙 성채"
+  },
+  {
+    "key": "K04828",
+    "speaker": "Object",
+    "scene": "4070_winchester_market",
+    "en": "Vegetable stall",
+    "ko": "채소 가판대"
+  },
+  {
+    "key": "K04829",
+    "speaker": "Object",
+    "scene": "4070_winchester_market",
+    "en": "Market stall",
+    "ko": "시장 가판대"
+  },
+  {
+    "key": "K04830",
+    "speaker": "",
+    "scene": "4070_winchester_market",
+    "en": "Leave marketplace",
+    "ko": "시장 나가기"
+  },
+  {
+    "key": "K04831",
+    "speaker": "Location",
+    "scene": "B200_TravelHeaders",
+    "en": "On the Monk's Trail",
+    "ko": "수도사의 흔적을 따라"
+  },
+  {
+    "key": "K04832",
+    "speaker": "Location",
+    "scene": "B200_TravelHeaders",
+    "en": "The River",
+    "ko": "강"
+  },
+  {
+    "key": "K04833",
+    "speaker": "Location",
+    "scene": "B200_TravelHeaders",
+    "en": "Nightfall",
+    "ko": "해 질 녘"
+  },
+  {
+    "key": "K04834",
+    "speaker": "Location",
+    "scene": "B200_TravelHeaders",
+    "en": "Los Arcos",
+    "ko": "로스아르코스"
+  },
+  {
+    "key": "K04835",
+    "speaker": "Location",
+    "scene": "B200_TravelHeaders",
+    "en": "Astorga",
+    "ko": "아스토르가"
+  },
+  {
+    "key": "K04836",
+    "speaker": "Location",
+    "scene": "B200_TravelHeaders",
+    "en": "On the way to Paris",
+    "ko": "파리로 가는 길"
+  },
+  {
+    "key": "K04837",
+    "speaker": "Location",
+    "scene": "B200_TravelHeaders",
+    "en": "Road to Shiring",
+    "ko": "샤이어링으로 가는 길"
+  },
+  {
+    "key": "K04838",
+    "speaker": "Location",
+    "scene": "B200_TravelHeaders",
+    "en": "Sally's Quarry",
+    "ko": "샐리의 채석장"
+  },
+  {
+    "key": "K04839",
+    "speaker": "Ugly",
+    "scene": "B201_3022_Earlscastle_Yard1",
+    "en": "I have to say, that battle was a bit short for my taste.",
+    "ko": "솔직히 이번 싸움은 내 취향엔 좀 짧았어."
+  },
+  {
+    "key": "K04840",
+    "speaker": "Ugly",
+    "scene": "B201_3022_Earlscastle_Yard1",
+    "en": "The knights weren't prepared and the peasants scattered like chicken.",
+    "ko": "기사 놈들은 대비도 안 돼 있었고, 농민 놈들은 닭 떼처럼 흩어져 버렸지."
+  },
+  {
+    "key": "K04841",
+    "speaker": "Ugly",
+    "scene": "B201_3022_Earlscastle_Yard1",
+    "en": "What I wouldn't do for a good kill right now.",
+    "ko": "지금 당장 누구 하나 제대로 찔러 죽일 수만 있다면 뭐든 하겠는데."
+  },
+  {
+    "key": "K04842",
+    "speaker": "Hugh",
+    "scene": "B201_3022_Earlscastle_Yard1",
+    "en": "Guess you will have to wait.",
+    "ko": "좀 기다려야 할걸."
+  },
+  {
+    "key": "K04843",
+    "speaker": "Ugly",
+    "scene": "B201_3022_Earlscastle_Yard1",
+    "en": "Bloody itch. Just can't shake it off.",
+    "ko": "빌어먹을, 손이 근질거려 미치겠군. 도무지 가라앉지가 않아."
+  },
+  {
+    "key": "K04844",
+    "speaker": "Ugly",
+    "scene": "B201_3022_Earlscastle_Yard1",
+    "en": "What if we had some fun with the boy.",
+    "ko": "저 꼬마 놈 가지고 좀 놀아 보면 어떨까."
+  },
+  {
+    "key": "K04845",
+    "speaker": "Ugly",
+    "scene": "B201_3022_Earlscastle_Yard1",
+    "en": "There's not much left of him anyway. He's as good as dead.",
+    "ko": "어차피 성한 데도 별로 없잖아. 이미 죽은 목숨이나 다름없어."
+  },
+  {
+    "key": "K04846",
+    "speaker": "Hugh",
+    "scene": "B201_3022_Earlscastle_Yard1",
+    "en": "William wants that one for himself.",
+    "ko": "윌리엄이 그 놈은 자기가 직접 처리하고 싶어 해."
+  },
+  {
+    "key": "K04847",
+    "speaker": "Hugh",
+    "scene": "B201_3022_Earlscastle_Yard1",
+    "en": "Says it will be part of his revenge against the girl.",
+    "ko": "그 계집애한테 복수하는 데 쓸 거라더군."
+  },
+  {
+    "key": "K04848",
+    "speaker": "Ugly",
+    "scene": "B201_3022_Earlscastle_Yard1",
+    "en": "He could at least let us help him.",
+    "ko": "적어도 우리가 좀 거들게는 해 줄 수 있잖아."
+  },
+  {
+    "key": "K04849",
+    "speaker": "Ugly",
+    "scene": "B201_3022_Earlscastle_Yard1",
+    "en": "If we take our time with him, there'd be enough fun for all of us.",
+    "ko": "천천히 시간을 두고 다루면 우리 모두가 즐길 만큼 충분할 텐데."
+  },
+  {
+    "key": "K04850",
+    "speaker": "Aliena",
+    "scene": "B201_3022_Earlscastle_Yard1",
+    "en": "I found it. Matthew's piece of cloth.",
+    "ko": "찾았어. 매슈의 천 조각이야."
+  },
+  {
+    "key": "K04851",
+    "speaker": "Aliena",
+    "scene": "B201_3022_Earlscastle_Yard1",
+    "en": "There used to be all kinds of weapons here—along with Father's knights.",
+    "ko": "예전엔 여기 온갖 무기가 놓여 있었는데—아버지의 기사들과 함께."
+  },
+  {
+    "key": "K04852",
+    "speaker": "Aliena",
+    "scene": "B201_3022_Earlscastle_Yard1",
+    "en": "Now, there is nothing.",
+    "ko": "지금은 아무것도 없어."
+  }
+]

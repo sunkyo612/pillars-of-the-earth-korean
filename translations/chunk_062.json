@@ -1,0 +1,1850 @@
+[
+  {
+    "key": "K13001",
+    "speaker": "Ellen",
+    "scene": "B402_2134_Kingsbridge_Old_Mill",
+    "en": "Tell me.",
+    "ko": "말해 봐."
+  },
+  {
+    "key": "K13002",
+    "speaker": "Ellen",
+    "scene": "B402_2134_Kingsbridge_Old_Mill",
+    "en": "Was it about Aliena?",
+    "ko": "알리에나 일이니?"
+  },
+  {
+    "key": "K13003",
+    "speaker": "Ellen",
+    "scene": "B402_2134_Kingsbridge_Old_Mill",
+    "en": "I know about you two. I have known for a long time.",
+    "ko": "너희 둘 일은 알아. 오래전부터 알고 있었어."
+  },
+  {
+    "key": "K13004",
+    "speaker": "Jack",
+    "scene": "B402_2134_Kingsbridge_Old_Mill",
+    "en": "And how did you know how to get out of that cell?",
+    "ko": "그럼 그 감방에서 나가는 법은 어떻게 아셨어요?"
+  },
+  {
+    "key": "K13005",
+    "speaker": "Jack",
+    "scene": "B402_2134_Kingsbridge_Old_Mill",
+    "en": "How did you know?",
+    "ko": "어떻게 아셨어요?"
+  },
+  {
+    "key": "K13006",
+    "speaker": "Ellen",
+    "scene": "B402_2134_Kingsbridge_Old_Mill",
+    "en": "Your father.",
+    "ko": "네 아버지."
+  },
+  {
+    "key": "K13007",
+    "speaker": "Ellen",
+    "scene": "B402_2134_Kingsbridge_Old_Mill",
+    "en": "He was locked up in there as well.",
+    "ko": "그이도 거기 갇혀 있었거든."
+  },
+  {
+    "key": "K13008",
+    "speaker": "Jack",
+    "scene": "B402_2134_Kingsbridge_Old_Mill",
+    "en": "Was he a monk?",
+    "ko": "수도사였어요?"
+  },
+  {
+    "key": "K13009",
+    "speaker": "Ellen",
+    "scene": "B402_2134_Kingsbridge_Old_Mill",
+    "en": "They said he was a thief.",
+    "ko": "사람들은 그이를 도둑이라고 했지."
+  },
+  {
+    "key": "K13010",
+    "speaker": "Ellen",
+    "scene": "B402_2134_Kingsbridge_Old_Mill",
+    "en": "But he was not.",
+    "ko": "하지만 아니었어."
+  },
+  {
+    "key": "K13011",
+    "speaker": "Jack",
+    "scene": "B402_2134_Kingsbridge_Old_Mill",
+    "en": "Is it true then? What they say?",
+    "ko": "그럼 사실이에요? 사람들 말이?"
+  },
+  {
+    "key": "K13012",
+    "speaker": "Jack",
+    "scene": "B402_2134_Kingsbridge_Old_Mill",
+    "en": "That he was hanged in Shiring?",
+    "ko": "샤이어링에서 교수형을 당했다는 거요?"
+  },
+  {
+    "key": "K13013",
+    "speaker": "Ellen",
+    "scene": "B402_2134_Kingsbridge_Old_Mill",
+    "en": "They hanged him.",
+    "ko": "그자들이 그이를 목매달았어."
+  },
+  {
+    "key": "K13014",
+    "speaker": "Ellen",
+    "scene": "B402_2134_Kingsbridge_Old_Mill",
+    "en": "But he was innocent.",
+    "ko": "하지만 그이는 죄가 없었어."
+  },
+  {
+    "key": "K13015",
+    "speaker": "Jack",
+    "scene": "B402_2134_Kingsbridge_Old_Mill",
+    "en": "How did it happen?",
+    "ko": "어떻게 된 일이에요?"
+  },
+  {
+    "key": "K13016",
+    "speaker": "Ellen",
+    "scene": "B402_2134_Kingsbridge_Old_Mill",
+    "en": "Someone here in Kingsbridge gave him a jeweled cup and told him he could go.",
+    "ko": "여기 킹스브리지의 누군가가 성배를 주면서 가도 된다고 했지."
+  },
+  {
+    "key": "K13017",
+    "speaker": "Ellen",
+    "scene": "B402_2134_Kingsbridge_Old_Mill",
+    "en": "A mile down the road, he was arrested and accused of theft.",
+    "ko": "길을 1마일쯤 갔을 때 붙잡혀서 도둑으로 몰렸어."
+  },
+  {
+    "key": "K13018",
+    "speaker": "Jack",
+    "scene": "B402_2134_Kingsbridge_Old_Mill",
+    "en": "Once you told me my father was a jongleur.",
+    "ko": "전에 아버지가 유랑 예인이었다고 하셨잖아요."
+  },
+  {
+    "key": "K13019",
+    "speaker": "Jack",
+    "scene": "B402_2134_Kingsbridge_Old_Mill",
+    "en": "That he came from France.",
+    "ko": "프랑스에서 왔다고요."
+  },
+  {
+    "key": "K13020",
+    "speaker": "Ellen",
+    "scene": "B402_2134_Kingsbridge_Old_Mill",
+    "en": "That is what he told me.",
+    "ko": "그이가 그렇게 말했어."
+  },
+  {
+    "key": "K13021",
+    "speaker": "Ellen",
+    "scene": "B402_2134_Kingsbridge_Old_Mill",
+    "en": "You want to leave.",
+    "ko": "떠나고 싶은 거구나."
+  },
+  {
+    "key": "K13022",
+    "speaker": "Jack",
+    "scene": "B402_2134_Kingsbridge_Old_Mill",
+    "en": "What if I have family there?",
+    "ko": "거기 제 가족이 있을지도 모르잖아요."
+  },
+  {
+    "key": "K13023",
+    "speaker": "Jack",
+    "scene": "B402_2134_Kingsbridge_Old_Mill",
+    "en": "There must be someone who remembers Jack Shareburg, right?",
+    "ko": "잭 셰어버그를 기억하는 사람이 분명 있을 거예요, 그렇죠?"
+  },
+  {
+    "key": "K13024",
+    "speaker": "Ellen",
+    "scene": "B402_2134_Kingsbridge_Old_Mill",
+    "en": "I knew this day would come.",
+    "ko": "이날이 올 줄 알았어."
+  },
+  {
+    "key": "K13025",
+    "speaker": "Jack",
+    "scene": "B402_2134_Kingsbridge_Old_Mill",
+    "en": "I am not a monk.",
+    "ko": "전 수도사가 아니에요."
+  },
+  {
+    "key": "K13026",
+    "speaker": "Jack",
+    "scene": "B402_2134_Kingsbridge_Old_Mill",
+    "en": "And I can't work here with Alfred.",
+    "ko": "여기서 앨프리드랑 일할 수도 없고요."
+  },
+  {
+    "key": "K13027",
+    "speaker": "Ellen",
+    "scene": "B402_2134_Kingsbridge_Old_Mill",
+    "en": "You really love her, don't you.",
+    "ko": "그 애를 정말 사랑하는구나."
+  },
+  {
+    "key": "K13028",
+    "speaker": "Ellen",
+    "scene": "B402_2134_Kingsbridge_Old_Mill",
+    "en": "You truly are his son.",
+    "ko": "넌 정말 그이의 아들이야."
+  },
+  {
+    "key": "K13029",
+    "speaker": "Ellen",
+    "scene": "B402_2134_Kingsbridge_Old_Mill",
+    "en": "This place is too small for you.",
+    "ko": "여긴 너한테 너무 좁아."
+  },
+  {
+    "key": "K13030",
+    "speaker": "Ellen",
+    "scene": "B402_2134_Kingsbridge_Old_Mill",
+    "en": "After your father died, I went into the forest.",
+    "ko": "네 아버지가 죽은 뒤 난 숲으로 들어갔어."
+  },
+  {
+    "key": "K13031",
+    "speaker": "Ellen",
+    "scene": "B402_2134_Kingsbridge_Old_Mill",
+    "en": "To get away from it all.",
+    "ko": "모든 것에서 벗어나려고."
+  },
+  {
+    "key": "K13032",
+    "speaker": "Ellen",
+    "scene": "B402_2134_Kingsbridge_Old_Mill",
+    "en": "But if you live like an animal, then they treat you like one.",
+    "ko": "하지만 짐승처럼 살면 사람들도 짐승 취급을 해."
+  },
+  {
+    "key": "K13033",
+    "speaker": "Ellen",
+    "scene": "B402_2134_Kingsbridge_Old_Mill",
+    "en": "Do not let them. Ever.",
+    "ko": "그렇게 놔두지 마. 절대로."
+  },
+  {
+    "key": "K13034",
+    "speaker": "Ellen",
+    "scene": "B402_2134_Kingsbridge_Old_Mill",
+    "en": "Find your way in the world.",
+    "ko": "세상에서 네 길을 찾으렴."
+  },
+  {
+    "key": "K13035",
+    "speaker": "Ellen",
+    "scene": "B402_2134_Kingsbridge_Old_Mill",
+    "en": "And when it leads you back to me...I want to hear lots of new tales.",
+    "ko": "그리고 그 길이 너를 다시 내게 데려오면...새로운 이야기를 잔뜩 듣고 싶구나."
+  },
+  {
+    "key": "K13036",
+    "speaker": "Jack",
+    "scene": "B402_2134_Kingsbridge_Old_Mill",
+    "en": "(breathes)",
+    "ko": "(숨을 내쉰다)"
+  },
+  {
+    "key": "K13037",
+    "speaker": "Ellen",
+    "scene": "B402_2134_Kingsbridge_Old_Mill",
+    "en": "Those that killed your father.",
+    "ko": "네 아버지를 죽인 자들."
+  },
+  {
+    "key": "K13038",
+    "speaker": "Ellen",
+    "scene": "B402_2134_Kingsbridge_Old_Mill",
+    "en": "The people they killed will return to haunt them.",
+    "ko": "그자들이 죽인 사람들이 돌아와 그자들을 괴롭힐 거야."
+  },
+  {
+    "key": "K13039",
+    "speaker": "Ellen",
+    "scene": "B402_2134_Kingsbridge_Old_Mill",
+    "en": "I promised them.",
+    "ko": "내가 그자들에게 그렇게 약속했어."
+  },
+  {
+    "key": "K13040",
+    "speaker": "Clue/Note",
+    "scene": "B402_Clues",
+    "en": "Mother said one of the stones will sound hollow.",
+    "ko": "어머니 말씀으로는 돌 하나에서 속이 빈 소리가 난다고 했다."
+  },
+  {
+    "key": "K13041",
+    "speaker": "Choice",
+    "scene": "B402_D1",
+    "en": "”Maybe we should have told everyone.”",
+    "ko": "“모두에게 말했어야 했을지도 몰라.”"
+  },
+  {
+    "key": "K13042",
+    "speaker": "Choice",
+    "scene": "B402_D1",
+    "en": "”It's good we didn't tell anyone.”",
+    "ko": "“아무에게도 말하지 않길 잘했어.”"
+  },
+  {
+    "key": "K13043",
+    "speaker": "Aliena",
+    "scene": "B402_D01_Thinking",
+    "en": "Maybe we should have told everyone.",
+    "ko": "모두에게 말했어야 했을지도 몰라."
+  },
+  {
+    "key": "K13044",
+    "speaker": "Aliena",
+    "scene": "B402_D01_Thinking",
+    "en": "While we still could.",
+    "ko": "아직 그럴 수 있었을 때."
+  },
+  {
+    "key": "K13045",
+    "speaker": "Aliena",
+    "scene": "B402_D01_Thinking",
+    "en": "Maybe there would have been ways to make it last.",
+    "ko": "그랬다면 계속 이어 갈 방법이 있었을지도 몰라."
+  },
+  {
+    "key": "K13046",
+    "speaker": "Aliena",
+    "scene": "B402_D01_Thinking",
+    "en": "It's good we didn't tell anyone.",
+    "ko": "아무에게도 말하지 않길 잘했어."
+  },
+  {
+    "key": "K13047",
+    "speaker": "Aliena",
+    "scene": "B402_D01_Thinking",
+    "en": "I am glad for every moment we stole away from the world.",
+    "ko": "세상 몰래 함께한 모든 순간이 고마워."
+  },
+  {
+    "key": "K13048",
+    "speaker": "Choice",
+    "scene": "B402_D2",
+    "en": "”It is a brilliant invention.”",
+    "ko": "“정말 기발한 발명이야.”"
+  },
+  {
+    "key": "K13049",
+    "speaker": "Choice",
+    "scene": "B402_D2",
+    "en": "”I won't be selling wool anymore.”",
+    "ko": "“더는 양모를 팔지 않을 거야.”"
+  },
+  {
+    "key": "K13050",
+    "speaker": "Choice",
+    "scene": "B402_D2",
+    "en": "”William Hamleigh.”",
+    "ko": "“윌리엄 햄리.”"
+  },
+  {
+    "key": "K13051",
+    "speaker": "Choice",
+    "scene": "B402_D2",
+    "en": "”Because there will not be another market.”",
+    "ko": "“시장이 다시는 열리지 않을 테니까.”"
+  },
+  {
+    "key": "K13052",
+    "speaker": "Choice",
+    "scene": "B402_D2",
+    "en": "”We can't meet again. Not like this.”",
+    "ko": "“우린 다시 만날 수 없어. 이런 식으로는.”"
+  },
+  {
+    "key": "K13053",
+    "speaker": "Choice",
+    "scene": "B402_D2",
+    "en": "”I will get married. To support Richard.”",
+    "ko": "“결혼할 거야. 리처드를 뒷바라지하려고.”"
+  },
+  {
+    "key": "K13054",
+    "speaker": "Choice",
+    "scene": "B402_D2",
+    "en": "”I love you. I do.”",
+    "ko": "“사랑해. 정말이야.”"
+  },
+  {
+    "key": "K13055",
+    "speaker": "Choice",
+    "scene": "B402_D2",
+    "en": "”I wish things were different.”",
+    "ko": "“상황이 달랐으면 좋았을 텐데.”"
+  },
+  {
+    "key": "K13056",
+    "speaker": "Choice",
+    "scene": "B402_D2",
+    "en": "(Hide feelings to make clean break)",
+    "ko": "(감정을 숨기고 깨끗이 끝낸다)"
+  },
+  {
+    "key": "K13057",
+    "speaker": "Choice",
+    "scene": "B402_D2",
+    "en": "(Tell him how you truly feel)",
+    "ko": "(진심을 털어놓는다)"
+  },
+  {
+    "key": "K13058",
+    "speaker": "Choice",
+    "scene": "B402_D2",
+    "en": "(Give him hope)",
+    "ko": "(희망을 준다)"
+  },
+  {
+    "key": "K13059",
+    "speaker": "Choice",
+    "scene": "B402_D2",
+    "en": "(Give him closure)",
+    "ko": "(확실히 매듭짓는다)"
+  },
+  {
+    "key": "K13060",
+    "speaker": "Choice",
+    "scene": "B402_D2",
+    "en": "(Tell him he is selfish)",
+    "ko": "(이기적이라고 말한다)"
+  },
+  {
+    "key": "K13061",
+    "speaker": "Choice",
+    "scene": "B402_D2",
+    "en": "(Tell him he is right)",
+    "ko": "(그의 말이 옳다고 한다)"
+  },
+  {
+    "key": "K13062",
+    "speaker": "Choice",
+    "scene": "B402_D2",
+    "en": "”It is not important.”",
+    "ko": "“그건 중요하지 않아.”"
+  },
+  {
+    "key": "K13063",
+    "speaker": "Choice",
+    "scene": "B402_D2",
+    "en": "”I will get married. To support Sir Catface.”",
+    "ko": "“결혼할 거야. 캣페이스 경을 뒷바라지하려고.”"
+  },
+  {
+    "key": "K13064",
+    "speaker": "Jack",
+    "scene": "B402_D02_Jack",
+    "en": "At least I still have my hair.",
+    "ko": "그래도 머리카락은 아직 있잖아."
+  },
+  {
+    "key": "K13065",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "Where can we go from here?",
+    "ko": "이제 우린 어디로 갈 수 있을까?"
+  },
+  {
+    "key": "K13066",
+    "speaker": "Jack",
+    "scene": "B402_D02_Jack",
+    "en": "Anywhere we want.",
+    "ko": "어디든 원하는 곳으로."
+  },
+  {
+    "key": "K13067",
+    "speaker": "Jack",
+    "scene": "B402_D02_Jack",
+    "en": "I told you I had a surprise for you.",
+    "ko": "깜짝 놀랄 게 있다고 했잖아."
+  },
+  {
+    "key": "K13068",
+    "speaker": "Jack",
+    "scene": "B402_D02_Jack",
+    "en": "Remember?",
+    "ko": "기억나?"
+  },
+  {
+    "key": "K13069",
+    "speaker": "NPC",
+    "scene": "B402_D02_Jack",
+    "en": "This is it!",
+    "ko": "바로 이거야!"
+  },
+  {
+    "key": "K13070",
+    "speaker": "Jack",
+    "scene": "B402_D02_Jack",
+    "en": "It is a first version of a fulling mill.",
+    "ko": "축융 방앗간의 첫 시제품이야."
+  },
+  {
+    "key": "K13071",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "It's fulling the cloth all by itself using the motion of the water wheel.",
+    "ko": "물레방아가 도는 힘으로 저절로 천을 축융하고 있어."
+  },
+  {
+    "key": "K13072",
+    "speaker": "Jack",
+    "scene": "B402_D02_Jack",
+    "en": "Yes! What do you think?",
+    "ko": "맞아! 어때?"
+  },
+  {
+    "key": "K13073",
+    "speaker": "Jack",
+    "scene": "B402_D02_Jack",
+    "en": "You'll be able to sell even more cloth. Not just wool. Like you wanted to!",
+    "ko": "이제 천을 훨씬 더 많이 팔 수 있어. 양모만이 아니라. 네가 바라던 대로!"
+  },
+  {
+    "key": "K13074",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "It is a brilliant invention.",
+    "ko": "정말 기발한 발명이야."
+  },
+  {
+    "key": "K13075",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "It is what I always wanted.",
+    "ko": "내가 늘 바라던 거야."
+  },
+  {
+    "key": "K13076",
+    "speaker": "Jack",
+    "scene": "B402_D02_Jack",
+    "en": "Then why do you look so sad?",
+    "ko": "그런데 왜 그렇게 슬퍼 보여?"
+  },
+  {
+    "key": "K13077",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "I won't be selling wool anymore.",
+    "ko": "더는 양모를 팔지 않을 거야."
+  },
+  {
+    "key": "K13078",
+    "speaker": "Jack",
+    "scene": "B402_D02_Jack",
+    "en": "We will go someplace else, then, where he won't find us.",
+    "ko": "그럼 다른 데로 가자. 그자가 못 찾을 곳으로."
+  },
+  {
+    "key": "K13079",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "He will find me, wherever I go.",
+    "ko": "내가 어디로 가든 그자는 날 찾아낼 거야."
+  },
+  {
+    "key": "K13080",
+    "speaker": "Jack",
+    "scene": "B402_D02_Jack",
+    "en": "You can't just give up.",
+    "ko": "이렇게 포기하면 안 돼."
+  },
+  {
+    "key": "K13081",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "I am not giving up.",
+    "ko": "포기하는 거 아니야."
+  },
+  {
+    "key": "K13082",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "And I am not running away.",
+    "ko": "도망치는 것도 아니고."
+  },
+  {
+    "key": "K13083",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "And because I am not running away...",
+    "ko": "도망치지 않을 거니까..."
+  },
+  {
+    "key": "K13084",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "There is something I have to tell you.",
+    "ko": "너한테 꼭 해야 할 말이 있어."
+  },
+  {
+    "key": "K13085",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "It's not what I want to do.",
+    "ko": "내가 원해서 하는 게 아니야."
+  },
+  {
+    "key": "K13086",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "It's what I have to do.",
+    "ko": "해야만 하는 일이야."
+  },
+  {
+    "key": "K13087",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "Because there will not be another market.",
+    "ko": "시장이 다시는 열리지 않을 테니까."
+  },
+  {
+    "key": "K13088",
+    "speaker": "Jack",
+    "scene": "B402_D02_Jack",
+    "en": "No, not in Kingsbridge.",
+    "ko": "그래, 킹스브리지에선 안 열리겠지."
+  },
+  {
+    "key": "K13089",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "We can't meet again. Not like this.",
+    "ko": "우린 다시 만날 수 없어. 이런 식으로는."
+  },
+  {
+    "key": "K13090",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "I am getting married. To support Richard.",
+    "ko": "나 결혼해. 리처드를 뒷바라지하려고."
+  },
+  {
+    "key": "K13091",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "I am getting married. To support Sir Catface.",
+    "ko": "나 결혼해. 캣페이스 경을 뒷바라지하려고."
+  },
+  {
+    "key": "K13092",
+    "speaker": "Jack",
+    "scene": "B402_D02_Jack",
+    "en": "To whom?",
+    "ko": "누구랑?"
+  },
+  {
+    "key": "K13093",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "It's not important.",
+    "ko": "그건 중요하지 않아."
+  },
+  {
+    "key": "K13094",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "William will burn down anything that I build up.",
+    "ko": "내가 뭘 일궈도 윌리엄이 다 불태워 버릴 거야."
+  },
+  {
+    "key": "K13095",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "This is the only choice I have.",
+    "ko": "나한텐 이 길밖에 없어."
+  },
+  {
+    "key": "K13096",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "My husband will pay for Richard's expenses.",
+    "ko": "남편이 리처드에게 드는 비용을 대 줄 거야."
+  },
+  {
+    "key": "K13097",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "My husband will pay for Sir Catface's expenses.",
+    "ko": "남편이 캣페이스 경에게 드는 비용을 대 줄 거야."
+  },
+  {
+    "key": "K13098",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "It is the only way my brother can protect our people.",
+    "ko": "그래야만 동생이 우리 백성을 지킬 수 있어."
+  },
+  {
+    "key": "K13099",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "It is the only way Sir Catface can protect our people.",
+    "ko": "그래야만 캣페이스 경이 우리 백성을 지킬 수 있어."
+  },
+  {
+    "key": "K13100",
+    "speaker": "Jack",
+    "scene": "B402_D02_Jack",
+    "en": "I will marry you.",
+    "ko": "내가 너랑 결혼할게."
+  },
+  {
+    "key": "K13101",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "Jack, I...",
+    "ko": "잭, 난..."
+  },
+  {
+    "key": "K13102",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "I wish things were different.",
+    "ko": "상황이 달랐으면 좋았을 텐데."
+  },
+  {
+    "key": "K13103",
+    "speaker": "Jack",
+    "scene": "B402_D02_Jack",
+    "en": "What things?",
+    "ko": "뭐가?"
+  },
+  {
+    "key": "K13104",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "This is not about what I want.",
+    "ko": "내가 뭘 원하느냐의 문제가 아니야."
+  },
+  {
+    "key": "K13105",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "William Hamleigh did not kill all those people because the bishop told him to...",
+    "ko": "윌리엄 햄리가 그 많은 사람을 죽인 건 주교가 시켜서가 아니야..."
+  },
+  {
+    "key": "K13106",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "Or because of Philip.",
+    "ko": "필립 때문도 아니고."
+  },
+  {
+    "key": "K13107",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "He did it because of me.",
+    "ko": "나 때문이야."
+  },
+  {
+    "key": "K13108",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "I need money to support Richard. Not just any husband.",
+    "ko": "리처드를 뒷바라지하려면 돈이 필요해. 아무 남편이나 되는 게 아니야."
+  },
+  {
+    "key": "K13109",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "I need money to support Sir Catface. Not just any husband.",
+    "ko": "캣페이스 경을 뒷바라지하려면 돈이 필요해. 아무 남편이나 되는 게 아니야."
+  },
+  {
+    "key": "K13110",
+    "speaker": "Jack",
+    "scene": "B402_D02_Jack",
+    "en": "Any husband?",
+    "ko": "아무 남편이나?"
+  },
+  {
+    "key": "K13111",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "This is not just about you and me anymore.",
+    "ko": "이제 너와 나만의 문제가 아니야."
+  },
+  {
+    "key": "K13112",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "Because I was irresponsible.",
+    "ko": "내가 무책임했으니까."
+  },
+  {
+    "key": "K13113",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "I am the daughter of the earl of Shiring.",
+    "ko": "난 샤이어링 백작의 딸이야."
+  },
+  {
+    "key": "K13114",
+    "speaker": "Jack",
+    "scene": "B402_D02_Jack",
+    "en": "No, you are not. You were. Once.",
+    "ko": "아니, 이젠 아니야. 그랬었지. 한때는."
+  },
+  {
+    "key": "K13115",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "What do you want me to do?",
+    "ko": "그럼 나더러 어쩌라는 거야?"
+  },
+  {
+    "key": "K13116",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "Run away and live in the forest? Just you and me?",
+    "ko": "도망쳐서 숲에서 살자고? 너랑 나 둘이서?"
+  },
+  {
+    "key": "K13117",
+    "speaker": "Jack",
+    "scene": "B402_D02_Jack",
+    "en": "Yes. What's wrong with that?",
+    "ko": "응. 그게 뭐 어때서?"
+  },
+  {
+    "key": "K13118",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "I love you Jack.",
+    "ko": "사랑해, 잭."
+  },
+  {
+    "key": "K13119",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "And I always will.",
+    "ko": "앞으로도 언제까지나."
+  },
+  {
+    "key": "K13120",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "But look at yourself.",
+    "ko": "하지만 네 모습을 봐."
+  },
+  {
+    "key": "K13121",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "You are a good man, Jack.",
+    "ko": "넌 좋은 사람이야, 잭."
+  },
+  {
+    "key": "K13122",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "And monks can't marry.",
+    "ko": "그리고 수도사는 결혼 못 해."
+  },
+  {
+    "key": "K13123",
+    "speaker": "Jack",
+    "scene": "B402_D02_Jack",
+    "en": "Then I will stop being a monk.",
+    "ko": "그럼 수도사를 그만둘게."
+  },
+  {
+    "key": "K13124",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "When this is over we can meet again.",
+    "ko": "이 일이 끝나면 다시 만날 수 있어."
+  },
+  {
+    "key": "K13125",
+    "speaker": "Jack",
+    "scene": "B402_D02_Jack",
+    "en": "But not like this.",
+    "ko": "하지만 이런 식으로는 아니겠지."
+  },
+  {
+    "key": "K13126",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "No. Not like this.",
+    "ko": "응. 이런 식으로는 아니야."
+  },
+  {
+    "key": "K13127",
+    "speaker": "Jack",
+    "scene": "B402_D02_Jack",
+    "en": "Then don't say that.",
+    "ko": "그럼 그런 말 하지 마."
+  },
+  {
+    "key": "K13128",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "It is not your fault.",
+    "ko": "네 잘못이 아니야."
+  },
+  {
+    "key": "K13129",
+    "speaker": "Jack",
+    "scene": "B402_D02_Jack",
+    "en": "If I had money, I could support you.",
+    "ko": "나한테 돈이 있으면 널 먹여 살릴 수 있을 텐데."
+  },
+  {
+    "key": "K13130",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "There is only one man to blame.",
+    "ko": "탓할 사람은 딱 한 명뿐이야."
+  },
+  {
+    "key": "K13131",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "Do you think I want this?",
+    "ko": "내가 이걸 원한다고 생각해?"
+  },
+  {
+    "key": "K13132",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "Did you not see what happened here in Kingsbridge?",
+    "ko": "여기 킹스브리지에서 무슨 일이 있었는지 못 봤어?"
+  },
+  {
+    "key": "K13133",
+    "speaker": "Jack",
+    "scene": "B402_D02_Jack",
+    "en": "You know I did!",
+    "ko": "봤다는 거 알잖아!"
+  },
+  {
+    "key": "K13134",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "But you hid for days while we buried the dead.",
+    "ko": "그런데 넌 우리가 죽은 이들을 묻는 동안 며칠이나 숨어 있었지."
+  },
+  {
+    "key": "K13135",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "What for? To build a machine we can't use!",
+    "ko": "뭘 하려고? 쓰지도 못할 기계나 만들려고!"
+  },
+  {
+    "key": "K13136",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "Just doing what you feel like is not the most responsible choice.",
+    "ko": "하고 싶은 대로만 하는 건 책임 있는 선택이 아니야."
+  },
+  {
+    "key": "K13137",
+    "speaker": "Jack",
+    "scene": "B402_D02_Jack",
+    "en": "Who do I owe being responsible?",
+    "ko": "내가 누구한테 책임질 게 있는데?"
+  },
+  {
+    "key": "K13138",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "We owe Kingsbridge, Jack. And I owe my family and my people.",
+    "ko": "우린 킹스브리지에 빚이 있어, 잭. 그리고 난 내 가족과 백성에게 빚이 있고."
+  },
+  {
+    "key": "K13139",
+    "speaker": "Jack",
+    "scene": "B402_D02_Jack",
+    "en": "And what about me?",
+    "ko": "그럼 나는?"
+  },
+  {
+    "key": "K13140",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "You became a bloody monk!",
+    "ko": "넌 빌어먹을 수도사가 됐잖아!"
+  },
+  {
+    "key": "K13141",
+    "speaker": "Jack",
+    "scene": "B402_D02_Jack",
+    "en": "It's the only way they would let me stay.",
+    "ko": "그래야만 여기 있게 해 준다고 했으니까."
+  },
+  {
+    "key": "K13142",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "I know, I know.",
+    "ko": "알아, 알아."
+  },
+  {
+    "key": "K13143",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "I am sorry, Jack.",
+    "ko": "미안해, 잭."
+  },
+  {
+    "key": "K13144",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "If you love me...",
+    "ko": "날 사랑한다면..."
+  },
+  {
+    "key": "K13145",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "Let me fight the only way I can.",
+    "ko": "내가 할 수 있는 유일한 방식으로 싸우게 해 줘."
+  },
+  {
+    "key": "K13146",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "I have a choice.",
+    "ko": "나도 선택할 수 있어."
+  },
+  {
+    "key": "K13147",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "I choose to fight.",
+    "ko": "난 싸우기로 했어."
+  },
+  {
+    "key": "K13148",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "For the people here and in Shiring and for my father.",
+    "ko": "여기와 샤이어링 사람들, 그리고 아버지를 위해."
+  },
+  {
+    "key": "K13149",
+    "speaker": "Jack",
+    "scene": "B402_D02_Jack",
+    "en": "What about us?",
+    "ko": "우리는 어떡하고?"
+  },
+  {
+    "key": "K13150",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "I can't escape who I am.",
+    "ko": "난 내 신분에서 벗어날 수 없어."
+  },
+  {
+    "key": "K13151",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "I tried to, and look where it got us.",
+    "ko": "벗어나려 해 봤지만, 그 결과를 봐."
+  },
+  {
+    "key": "K13152",
+    "speaker": "Jack",
+    "scene": "B402_D02_Jack",
+    "en": "Who are you going to marry?",
+    "ko": "누구랑 결혼하는데?"
+  },
+  {
+    "key": "K13153",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "He has steady income from the houses he builds in Shiring and Winchester.",
+    "ko": "그 사람은 샤이어링이랑 윈체스터에 집을 지어서 고정 수입이 있어."
+  },
+  {
+    "key": "K13154",
+    "speaker": "Aliena",
+    "scene": "B402_D02_Jack",
+    "en": "And he is a master builder now.",
+    "ko": "그리고 이제 건축 장인이야."
+  },
+  {
+    "key": "K13155",
+    "speaker": "Jack",
+    "scene": "B402_D02_Jack",
+    "en": "Don't you think I deserve to know?",
+    "ko": "나도 알 권리는 있지 않아?"
+  },
+  {
+    "key": "K13156",
+    "speaker": "Choice",
+    "scene": "B402_D3",
+    "en": "”I do.”",
+    "ko": "“생각해.”"
+  },
+  {
+    "key": "K13157",
+    "speaker": "Choice",
+    "scene": "B402_D3",
+    "en": "”I do not.”",
+    "ko": "“생각하지 않아.”"
+  },
+  {
+    "key": "K13158",
+    "speaker": "Choice",
+    "scene": "B402_D3",
+    "en": "(Express doubt that God exists)",
+    "ko": "(하느님의 존재를 의심한다)"
+  },
+  {
+    "key": "K13159",
+    "speaker": "Choice",
+    "scene": "B402_D3",
+    "en": "(Express doubt that God cares)",
+    "ko": "(하느님이 우리에게 관심이 있으신지 의심한다)"
+  },
+  {
+    "key": "K13160",
+    "speaker": "Choice",
+    "scene": "B402_D3",
+    "en": "”Most of what Abbot Peter taught us was right.”",
+    "ko": "“피터 대수도원장님의 가르침은 대부분 옳았어.”"
+  },
+  {
+    "key": "K13161",
+    "speaker": "Choice",
+    "scene": "B402_D3",
+    "en": "”What Abbot Peter taught us was wrong.”",
+    "ko": "“피터 대수도원장님의 가르침은 틀렸어.”"
+  },
+  {
+    "key": "K13162",
+    "speaker": "NPC",
+    "scene": "B402_D03_Philip",
+    "en": "Dear Francis.",
+    "ko": "사랑하는 프랜시스에게."
+  },
+  {
+    "key": "K13163",
+    "speaker": "NPC",
+    "scene": "B402_D03_Philip",
+    "en": "I long for the day you can read all the letters I've written.",
+    "ko": "내가 쓴 편지를 네가 전부 읽을 날을 손꼽아 기다려."
+  },
+  {
+    "key": "K13164",
+    "speaker": "NPC",
+    "scene": "B402_D03_Philip",
+    "en": "Once you asked me if I often think of our parents.",
+    "ko": "언젠가 네가 부모님 생각을 자주 하느냐고 물었지."
+  },
+  {
+    "key": "K13165",
+    "speaker": "NPC",
+    "scene": "B402_D03_Philip",
+    "en": "I did not dare to think of them for a long time.",
+    "ko": "오랫동안 감히 떠올리지도 못했어."
+  },
+  {
+    "key": "K13166",
+    "speaker": "NPC",
+    "scene": "B402_D03_Philip",
+    "en": "And I often think of the day they were killed.",
+    "ko": "그리고 두 분이 살해당한 날을 자주 생각해."
+  },
+  {
+    "key": "K13167",
+    "speaker": "NPC",
+    "scene": "B402_D03_Philip",
+    "en": "And of how Abbot Peter took us in.",
+    "ko": "피터 대수도원장님이 우리를 거두어 주신 일도."
+  },
+  {
+    "key": "K13168",
+    "speaker": "NPC",
+    "scene": "B402_D03_Philip",
+    "en": "Peter raised us and taught us about God. We grew up in the safety of the monastery.",
+    "ko": "피터 원장님은 우리를 키우며 하느님에 대해 가르쳐 주셨지. 우리는 수도원의 안전한 울타리 안에서 자랐어."
+  },
+  {
+    "key": "K13169",
+    "speaker": "NPC",
+    "scene": "B402_D03_Philip",
+    "en": "Only now have I begun to understand that outside the priory the killing continued. Every single day.",
+    "ko": "이제야 깨닫기 시작했어. 수도원 밖에서는 살육이 계속되고 있었다는 걸. 하루도 빠짐없이."
+  },
+  {
+    "key": "K13170",
+    "speaker": "NPC",
+    "scene": "B402_D03_Philip",
+    "en": "I do not. I taught myself not to.",
+    "ko": "난 생각하지 않아. 그러지 않도록 스스로를 길들였지."
+  },
+  {
+    "key": "K13171",
+    "speaker": "NPC",
+    "scene": "B402_D03_Philip",
+    "en": "But now the thought of them has found its way into my dreams.",
+    "ko": "그런데 이제 두 분 생각이 꿈속까지 찾아와."
+  },
+  {
+    "key": "K13172",
+    "speaker": "NPC",
+    "scene": "B402_D03_Philip",
+    "en": "Of the day they were killed.",
+    "ko": "두 분이 살해당한 그날의 꿈이."
+  },
+  {
+    "key": "K13173",
+    "speaker": "NPC",
+    "scene": "B402_D03_Philip",
+    "en": "I have come to believe that if God existed he would not allow all the pain and bloodshed.",
+    "ko": "하느님이 존재하신다면 이 모든 고통과 유혈을 허락하지 않으셨을 거라고 믿게 됐어."
+  },
+  {
+    "key": "K13174",
+    "speaker": "NPC",
+    "scene": "B402_D03_Philip",
+    "en": "A few days ago, William Hamleigh and his men attacked us. Many died by their hand.",
+    "ko": "며칠 전 윌리엄 햄리와 그 부하들이 우리를 습격했어. 많은 이가 그들 손에 죽었지."
+  },
+  {
+    "key": "K13175",
+    "speaker": "NPC",
+    "scene": "B402_D03_Philip",
+    "en": "And among them is Milius.",
+    "ko": "그중에는 밀리우스도 있어."
+  },
+  {
+    "key": "K13176",
+    "speaker": "NPC",
+    "scene": "B402_D03_Philip",
+    "en": "First I believed I had brought the devil to Kingsbridge—for I thought I had seen him in Lincoln.",
+    "ko": "처음엔 내가 킹스브리지에 악마를 데려왔다고 믿었어—링컨에서 그를 본 것 같았거든."
+  },
+  {
+    "key": "K13177",
+    "speaker": "NPC",
+    "scene": "B402_D03_Philip",
+    "en": "The last few nights I did not sleep.",
+    "ko": "지난 며칠 밤은 잠을 이루지 못했어."
+  },
+  {
+    "key": "K13178",
+    "speaker": "NPC",
+    "scene": "B402_D03_Philip",
+    "en": "I was afraid that in my dreams I might flee from his grasp. In blind terror. Toward the river. And drown, like Prior James did.",
+    "ko": "꿈속에서 그의 손아귀를 벗어나려 도망칠까 봐 두려웠어. 앞뒤 가리지 못할 공포에 질려서. 강을 향해. 그리고 제임스 수도원장님처럼 물에 빠져 죽을까 봐."
+  },
+  {
+    "key": "K13179",
+    "speaker": "NPC",
+    "scene": "B402_D03_Philip",
+    "en": "But I know this is not the work of the devil.",
+    "ko": "하지만 이건 악마의 짓이 아니라는 걸 알아."
+  },
+  {
+    "key": "K13180",
+    "speaker": "NPC",
+    "scene": "B402_D03_Philip",
+    "en": "But of man.",
+    "ko": "사람의 짓이지."
+  },
+  {
+    "key": "K13181",
+    "speaker": "NPC",
+    "scene": "B402_D03_Philip",
+    "en": "But then, where is God?",
+    "ko": "그렇다면 하느님은 어디 계시는 걸까?"
+  },
+  {
+    "key": "K13182",
+    "speaker": "NPC",
+    "scene": "B402_D03_Philip",
+    "en": "I have come to believe that if God was just he would not allow all the pain and bloodshed.",
+    "ko": "하느님이 정의로우시다면 이 모든 고통과 유혈을 허락하지 않으셨을 거라고 믿게 됐어."
+  },
+  {
+    "key": "K13183",
+    "speaker": "NPC",
+    "scene": "B402_D03_Philip",
+    "en": "Milius is dead.",
+    "ko": "밀리우스가 죽었어."
+  },
+  {
+    "key": "K13184",
+    "speaker": "NPC",
+    "scene": "B402_D03_Philip",
+    "en": "But why does God not put an end to it?",
+    "ko": "그런데 하느님은 왜 이 일을 끝내지 않으시는 걸까?"
+  },
+  {
+    "key": "K13185",
+    "speaker": "NPC",
+    "scene": "B402_D03_Philip",
+    "en": "Most of what Abbot Peter taught us was right.",
+    "ko": "피터 대수도원장님의 가르침은 대부분 옳았어."
+  },
+  {
+    "key": "K13186",
+    "speaker": "NPC",
+    "scene": "B402_D03_Philip",
+    "en": "For he taught us about living in seclusion. Away from sin. Away from want.",
+    "ko": "원장님은 세상과 떨어져 사는 법을 가르쳐 주셨지. 죄에서 멀리. 궁핍에서 멀리."
+  },
+  {
+    "key": "K13187",
+    "speaker": "NPC",
+    "scene": "B402_D03_Philip",
+    "en": "Away from the world that turns man against man.",
+    "ko": "사람과 사람을 맞서게 하는 세상에서 멀리."
+  },
+  {
+    "key": "K13188",
+    "speaker": "NPC",
+    "scene": "B402_D03_Philip",
+    "en": "I know I blamed you for what happened after we got involved with Bishop Waleran.",
+    "ko": "월러런 주교와 엮인 뒤에 벌어진 일로 내가 너를 탓했던 거 알아."
+  },
+  {
+    "key": "K13189",
+    "speaker": "NPC",
+    "scene": "B402_D03_Philip",
+    "en": "I do not anymore.",
+    "ko": "이젠 탓하지 않아."
+  },
+  {
+    "key": "K13190",
+    "speaker": "NPC",
+    "scene": "B402_D03_Philip",
+    "en": "I did not blame you for what happened after we got involved with Bishop Waleran.",
+    "ko": "월러런 주교와 엮인 뒤에 벌어진 일로 너를 탓하지 않았어."
+  },
+  {
+    "key": "K13191",
+    "speaker": "NPC",
+    "scene": "B402_D03_Philip",
+    "en": "I still do not.",
+    "ko": "지금도 마찬가지야."
+  },
+  {
+    "key": "K13192",
+    "speaker": "NPC",
+    "scene": "B402_D03_Philip",
+    "en": "But I blame our church and men like Waleran.",
+    "ko": "하지만 우리 교회와 월러런 같은 자들은 탓해."
+  },
+  {
+    "key": "K13193",
+    "speaker": "NPC",
+    "scene": "B402_D03_Philip",
+    "en": "Because they involve themselves in the bloodshed.",
+    "ko": "그들이 유혈 사태에 스스로 끼어들기 때문이야."
+  },
+  {
+    "key": "K13194",
+    "speaker": "NPC",
+    "scene": "B402_D03_Philip",
+    "en": "As Peter taught us, I will go into seclusion.",
+    "ko": "피터 원장님이 가르쳐 주신 대로, 나는 세상을 등지고 은거하려 해."
+  },
+  {
+    "key": "K13195",
+    "speaker": "NPC",
+    "scene": "B402_D03_Philip",
+    "en": "The answers I seek are not out there.",
+    "ko": "내가 찾는 답은 바깥세상에 없어."
+  },
+  {
+    "key": "K13196",
+    "speaker": "NPC",
+    "scene": "B402_D03_Philip",
+    "en": "Maybe I will find them in here.",
+    "ko": "어쩌면 이 안에서 찾을 수 있겠지."
+  },
+  {
+    "key": "K13197",
+    "speaker": "NPC",
+    "scene": "B402_D03_Philip",
+    "en": "Where are you, Francis?",
+    "ko": "프랜시스, 너는 어디 있니?"
+  },
+  {
+    "key": "K13198",
+    "speaker": "Ellen",
+    "scene": "B402_D03_Philip",
+    "en": "Put that away!",
+    "ko": "그거 치워!"
+  },
+  {
+    "key": "K13199",
+    "speaker": "Andrew Sacrist",
+    "scene": "B402_D03_Philip",
+    "en": "Stop it immediately!",
+    "ko": "당장 그만둬!"
+  },
+  {
+    "key": "K13200",
+    "speaker": "Martha",
+    "scene": "B402_D03_Philip",
+    "en": "No, Jack!",
+    "ko": "안 돼, 잭!"
+  },
+  {
+    "key": "K13201",
+    "speaker": "NPC",
+    "scene": "B402_D03_Philip",
+    "en": "Most of what Abbot Peter taught us was wrong.",
+    "ko": "피터 대수도원장님의 가르침은 대부분 틀렸어."
+  },
+  {
+    "key": "K13202",
+    "speaker": "NPC",
+    "scene": "B402_D03_Philip",
+    "en": "Where is that loving God, to protect us?",
+    "ko": "우리를 지켜 주실 그 자애로운 하느님은 어디 계시지?"
+  },
+  {
+    "key": "K13203",
+    "speaker": "NPC",
+    "scene": "B402_D03_Philip",
+    "en": "But in one thing he was absolutely right.",
+    "ko": "하지만 한 가지만큼은 전적으로 옳으셨어."
+  },
+  {
+    "key": "K13204",
+    "speaker": "",
+    "scene": "B402_findawayout",
+    "en": "Find a way out.",
+    "ko": "나갈 길 찾기"
+  },
+  {
+    "key": "K13205",
+    "speaker": "Item",
+    "scene": "B402_i001_doc_shareburg",
+    "en": "Rumours about Jack's father, early summer of 1141 –<br/><br/>According to Jack's mother, the rumours about his father are true: he really was hanged for theft in Shiring. Yet Ellen claims that Jack Shareburg was no thief. She is convinced that three men were responsible for his death. These men gave him a jeweled cup from the priory of Kingsbridge and later arrested him for theft. Ellen does not want to talk about the men responsible for Jack Shareburg's death. Who were they? And though she had been in love with the French jongleur, the circumstances of how he had come to England and where he had come from remain a mystery even to her.<br/> <br/> <br/> <br/> <br/>",
+    "ko": "잭의 아버지에 관한 소문, 1141년 초여름 –<br/><br/>잭의 어머니에 따르면 잭의 아버지에 관한 소문은 사실이다. 그는 정말로 샤이어링에서 절도죄로 교수형을 당했다. 하지만 엘런은 잭 셰어버그가 도둑이 아니었다고 주장한다. 그녀는 세 남자가 그의 죽음에 책임이 있다고 확신한다. 이들은 킹스브리지 수도원의 성배를 그에게 건네고는 나중에 절도죄로 그를 체포했다. 엘런은 잭 셰어버그를 죽음으로 몬 자들에 대해 말하려 하지 않는다. 그들은 누구였을까? 또한 엘런은 그 프랑스인 유랑 예인을 사랑했지만, 그가 어떻게 잉글랜드에 왔는지, 어디서 왔는지는 그녀에게조차 수수께끼로 남아 있다.<br/> <br/> <br/> <br/> <br/>"
+  },
+  {
+    "key": "K13206",
+    "speaker": "Item",
+    "scene": "B402_Items",
+    "en": "I'm really hungry. But I'm not going to beg.",
+    "ko": "정말 배고파. 하지만 구걸하진 않을 거야."
+  },
+  {
+    "key": "K13207",
+    "speaker": "Item",
+    "scene": "B402_Items",
+    "en": "Who was Jack's father?",
+    "ko": "잭의 아버지는 누구였을까?"
+  },
+  {
+    "key": "K13208",
+    "speaker": "Thought",
+    "scene": "B402_Thoughts",
+    "en": "I'm no monk",
+    "ko": "난 수도사가 아니야"
+  },
+  {
+    "key": "K13209",
+    "speaker": "Thought",
+    "scene": "B402_Thoughts",
+    "en": "once I'm out",
+    "ko": "일단 나가면"
+  },
+  {
+    "key": "K13210",
+    "speaker": "Thought",
+    "scene": "B402_Thoughts",
+    "en": "I will never come back",
+    "ko": "다시는 안 돌아올 거야"
+  },
+  {
+    "key": "K13211",
+    "speaker": "Thought",
+    "scene": "B402_Thoughts",
+    "en": "Philip locked me in",
+    "ko": "필립이 날 가뒀어"
+  },
+  {
+    "key": "K13212",
+    "speaker": "Thought",
+    "scene": "B402_Thoughts",
+    "en": "like an animal",
+    "ko": "짐승처럼"
+  },
+  {
+    "key": "K13213",
+    "speaker": "Thought",
+    "scene": "B402_Thoughts",
+    "en": "they fed me",
+    "ko": "먹이를 던져 줬어"
+  },
+  {
+    "key": "K13214",
+    "speaker": "Thought",
+    "scene": "B402_Thoughts",
+    "en": "like a dog",
+    "ko": "개처럼"
+  },
+  {
+    "key": "K13215",
+    "speaker": "Thought",
+    "scene": "B402_Thoughts",
+    "en": "ate anyway",
+    "ko": "그래도 먹었지"
+  },
+  {
+    "key": "K13216",
+    "speaker": "Thought",
+    "scene": "B402_Thoughts",
+    "en": "won't fit through there",
+    "ko": "저기론 못 지나가"
+  },
+  {
+    "key": "K13217",
+    "speaker": "Thought",
+    "scene": "B402_Thoughts",
+    "en": "not worth trying",
+    "ko": "해 볼 가치도 없어"
+  },
+  {
+    "key": "K13218",
+    "speaker": "Thought",
+    "scene": "B402_Thoughts",
+    "en": "mother only one I can rely on",
+    "ko": "믿을 사람은 어머니뿐이야"
+  },
+  {
+    "key": "K13219",
+    "speaker": "Thought",
+    "scene": "B402_Thoughts",
+    "en": "won't escape through that hole",
+    "ko": "저 구멍으론 못 빠져나가"
+  },
+  {
+    "key": "K13220",
+    "speaker": "Thought",
+    "scene": "B402_Thoughts",
+    "en": "this the one?",
+    "ko": "이건가?"
+  },
+  {
+    "key": "K13221",
+    "speaker": "Thought",
+    "scene": "B402_Thoughts",
+    "en": "how would mother know?",
+    "ko": "어머니가 어떻게 아셨지?"
+  },
+  {
+    "key": "K13222",
+    "speaker": "Thought",
+    "scene": "B402_Thoughts",
+    "en": "Jack is in there",
+    "ko": "잭이 저 안에 있어"
+  },
+  {
+    "key": "K13223",
+    "speaker": "Thought",
+    "scene": "B402_Thoughts",
+    "en": "have not seen him in days",
+    "ko": "며칠째 못 봤어"
+  },
+  {
+    "key": "K13224",
+    "speaker": "Thought",
+    "scene": "B402_Thoughts",
+    "en": "need to tell him",
+    "ko": "말해야 해"
+  },
+  {
+    "key": "K13225",
+    "speaker": "Thought",
+    "scene": "B402_Thoughts",
+    "en": "just keeps turning",
+    "ko": "계속 돌아가기만 해"
+  },
+  {
+    "key": "K13226",
+    "speaker": "Thought",
+    "scene": "B402_Thoughts",
+    "en": "just goes on",
+    "ko": "그냥 계속 흘러가"
+  },
+  {
+    "key": "K13227",
+    "speaker": "Thought",
+    "scene": "B402_Thoughts",
+    "en": "always flows",
+    "ko": "언제나 흘러"
+  },
+  {
+    "key": "K13228",
+    "speaker": "Thought",
+    "scene": "B402_Thoughts",
+    "en": "as if nothing had happened",
+    "ko": "아무 일도 없었다는 듯이"
+  },
+  {
+    "key": "K13229",
+    "speaker": "Item",
+    "scene": "B403_2140_Kingsbridge_Aliena",
+    "en": "Doesn't that go into the pottage?",
+    "ko": "그거 죽에 넣는 거 아니야?"
+  },
+  {
+    "key": "K13230",
+    "speaker": "Item",
+    "scene": "B403_2140_Kingsbridge_Aliena",
+    "en": "It does.",
+    "ko": "맞아."
+  },
+  {
+    "key": "K13231",
+    "speaker": "Alfred",
+    "scene": "B403_2140_Kingsbridge_Aliena",
+    "en": "You need any help?",
+    "ko": "좀 도와줄까?"
+  },
+  {
+    "key": "K13232",
+    "speaker": "Aliena",
+    "scene": "B403_2140_Kingsbridge_Aliena",
+    "en": "You could prepare the meat.",
+    "ko": "고기 손질 좀 해 줄래?"
+  },
+  {
+    "key": "K13233",
+    "speaker": "Alfred",
+    "scene": "B403_2140_Kingsbridge_Aliena",
+    "en": "Erm, how do I do that?",
+    "ko": "어, 그건 어떻게 하는데?"
+  },
+  {
+    "key": "K13234",
+    "speaker": "Aliena",
+    "scene": "B403_2140_Kingsbridge_Aliena",
+    "en": "Never mind. I got it.",
+    "ko": "됐어. 내가 할게."
+  },
+  {
+    "key": "K13235",
+    "speaker": "Item",
+    "scene": "B403_2140_Kingsbridge_Aliena",
+    "en": "I never knew we had such fancy things.",
+    "ko": "우리 집에 이런 고급스러운 게 있는 줄 몰랐네."
+  },
+  {
+    "key": "K13236",
+    "speaker": "Item",
+    "scene": "B403_2140_Kingsbridge_Aliena",
+    "en": "I used to be curious about flavours.",
+    "ko": "예전엔 맛에 관심이 많았지."
+  },
+  {
+    "key": "K13237",
+    "speaker": "Item",
+    "scene": "B403_2140_Kingsbridge_Aliena",
+    "en": "This is what's left from that time.",
+    "ko": "이건 그때 남은 거야."
+  },
+  {
+    "key": "K13238",
+    "speaker": "Aliena",
+    "scene": "B403_2140_Kingsbridge_Aliena",
+    "en": "Brr! It's getting cold.",
+    "ko": "으으! 추워지네."
+  },
+  {
+    "key": "K13239",
+    "speaker": "Aliena",
+    "scene": "B403_2140_Kingsbridge_Aliena",
+    "en": "Nowhere. ",
+    "ko": "아무 데도 안 갔어. "
+  },
+  {
+    "key": "K13240",
+    "speaker": "Aliena",
+    "scene": "B403_2140_Kingsbridge_Aliena",
+    "en": "I just needed some more herbs for the soup.",
+    "ko": "수프에 넣을 향초가 좀 더 필요했을 뿐이야."
+  },
+  {
+    "key": "K13241",
+    "speaker": "Alfred",
+    "scene": "B403_2140_Kingsbridge_Aliena",
+    "en": "Hm, I think everything you need's here.",
+    "ko": "흠, 필요한 건 다 여기 있는 것 같은데."
+  },
+  {
+    "key": "K13242",
+    "speaker": "Object",
+    "scene": "B403_2140_Kingsbridge_Aliena",
+    "en": "I can't believe you two have almost done it! You've almost won your father's earldom back.",
+    "ko": "너희 남매가 거의 해냈다니 믿기지 않아! 아버지의 백작령을 거의 되찾았잖아."
+  },
+  {
+    "key": "K13243",
+    "speaker": "Aliena",
+    "scene": "B403_2140_Kingsbridge_Aliena",
+    "en": "Don't say that until it's actually happened.",
+    "ko": "진짜로 이뤄지기 전엔 그런 말 하지 마."
+  },
+  {
+    "key": "K13244",
+    "speaker": "Aliena",
+    "scene": "B403_2140_Kingsbridge_Aliena",
+    "en": "I will see you later in the evening.",
+    "ko": "저녁에 봐."
+  },
+  {
+    "key": "K13245",
+    "speaker": "Aliena",
+    "scene": "B403_2140_Kingsbridge_Aliena",
+    "en": "I shouldn't weave with the door open. The draught will kill me.",
+    "ko": "문을 열어 둔 채로 베를 짜면 안 돼. 외풍 때문에 얼어 죽겠어."
+  },
+  {
+    "key": "K13246",
+    "speaker": "Aliena",
+    "scene": "B403_2140_Kingsbridge_Aliena",
+    "en": "I can't sleep with the door open.",
+    "ko": "문을 열어 두고는 못 자."
+  },
+  {
+    "key": "K13247",
+    "speaker": "Aliena",
+    "scene": "B403_2140_Kingsbridge_Aliena",
+    "en": "Would you like venison with it?",
+    "ko": "사슴고기도 같이 드릴까요?"
+  },
+  {
+    "key": "K13248",
+    "speaker": "Philip",
+    "scene": "B403_2140_Kingsbridge_Aliena",
+    "en": "No, thank you. I am just here to talk.",
+    "ko": "아니요, 괜찮아요. 이야기하러 왔을 뿐이에요."
+  },
+  {
+    "key": "K13249",
+    "speaker": "Aliena",
+    "scene": "B403_2140_Kingsbridge_Aliena",
+    "en": "Ascetic as always, I see. ",
+    "ko": "여전히 금욕적이시네요. "
+  },
+  {
+    "key": "K13250",
+    "speaker": "Philip",
+    "scene": "B403_2140_Kingsbridge_Aliena",
+    "en": "It just turns more and more into a habit, really.",
+    "ko": "하다 보니 점점 습관이 되더군요."
+  },
+  {
+    "key": "K13251",
+    "speaker": "Alfred",
+    "scene": "B403_2140_Kingsbridge_Aliena",
+    "en": "What're you cooking?",
+    "ko": "뭐 만들어?"
+  },
+  {
+    "key": "K13252",
+    "speaker": "Aliena",
+    "scene": "B403_2140_Kingsbridge_Aliena",
+    "en": "Frumenty.",
+    "ko": "밀죽."
+  },
+  {
+    "key": "K13253",
+    "speaker": "Alfred",
+    "scene": "B403_2140_Kingsbridge_Aliena",
+    "en": "What's going in it?",
+    "ko": "뭐가 들어가는데?"
+  },
+  {
+    "key": "K13254",
+    "speaker": "Aliena",
+    "scene": "B403_2140_Kingsbridge_Aliena",
+    "en": "Wheat and ale, with milk, spices, venison and eggs.",
+    "ko": "밀이랑 에일, 거기에 우유, 향신료, 사슴고기, 달걀."
+  },
+  {
+    "key": "K13255",
+    "speaker": "Alfred",
+    "scene": "B403_2140_Kingsbridge_Aliena",
+    "en": "Well, as long as it tastes good?",
+    "ko": "뭐, 맛만 좋으면 되지?"
+  },
+  {
+    "key": "K13256",
+    "speaker": "Aliena",
+    "scene": "B403_2140_Kingsbridge_Aliena",
+    "en": "Spices. I need to add some spices.",
+    "ko": "향신료. 향신료를 좀 넣어야지."
+  },
+  {
+    "key": "K13257",
+    "speaker": "Aliena",
+    "scene": "B403_2140_Kingsbridge_Aliena",
+    "en": "And I mustn't forget the eggs.",
+    "ko": "달걀도 잊으면 안 돼."
+  },
+  {
+    "key": "K13258",
+    "speaker": "Aliena",
+    "scene": "B403_2140_Kingsbridge_Aliena",
+    "en": "It still lacks spices.",
+    "ko": "아직 향신료가 부족해."
+  },
+  {
+    "key": "K13259",
+    "speaker": "Aliena",
+    "scene": "B403_2140_Kingsbridge_Aliena",
+    "en": "It still needs eggs.",
+    "ko": "아직 달걀을 넣어야 해."
+  },
+  {
+    "key": "K13260",
+    "speaker": "",
+    "scene": "B403_closedoor",
+    "en": "Close the door. It's cold.",
+    "ko": "문 닫기. 날이 춥다."
+  },
+  {
+    "key": "K13261",
+    "speaker": "Choice",
+    "scene": "B403_D1",
+    "en": "(Remain calm)",
+    "ko": "(침착함을 유지한다)"
+  },
+  {
+    "key": "K13262",
+    "speaker": "Choice",
+    "scene": "B403_D1",
+    "en": "(Show your feelings)",
+    "ko": "(감정을 드러낸다)"
+  },
+  {
+    "key": "K13263",
+    "speaker": "Choice",
+    "scene": "B403_D1",
+    "en": "”We have all failed him.”",
+    "ko": "“우리 모두가 잭을 저버린 거예요.”"
+  },
+  {
+    "key": "K13264",
+    "speaker": "Choice",
+    "scene": "B403_D1",
+    "en": "”Well, find him then!”",
+    "ko": "“그럼 찾아내세요!”"
+  }
+]

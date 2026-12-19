@@ -1,0 +1,20 @@
+# original game files are copyrighted: never commit them
+*.vis
+*.vis.*
+backup/
+out/
+work/
+videos/
+
+# large generated extraction files (tools/extract_texts.py)
+data/vbin_texts_full.json
+data/texts_for_translation.*
+data/video_subs/
+
+# build
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+.DS_Store

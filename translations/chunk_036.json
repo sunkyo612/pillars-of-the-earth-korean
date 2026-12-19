@@ -1,0 +1,1738 @@
+[
+  {
+    "key": "K07778",
+    "speaker": "WoolMerchant",
+    "scene": "B204_Cutscenes",
+    "en": "Can I help you?",
+    "ko": "도와드릴까요?"
+  },
+  {
+    "key": "K07779",
+    "speaker": "Philip",
+    "scene": "B204_Cutscenes",
+    "en": "Forgive me, I didn't mean to barge in. But...",
+    "ko": "실례합니다, 끼어들 생각은 없었습니다만..."
+  },
+  {
+    "key": "K07780",
+    "speaker": "Philip",
+    "scene": "B204_Cutscenes",
+    "en": "You are the Lady Aliena of Shiring, are you not?",
+    "ko": "샤이어링의 알리에나 아가씨 맞으시지요?"
+  },
+  {
+    "key": "K07781",
+    "speaker": "Philip",
+    "scene": "B204_Cutscenes",
+    "en": "My name is Philip of Gwynedd. I am the prior of Kingsbridge.",
+    "ko": "저는 귀네드의 필립이라 합니다. 킹스브리지 수도원장입니다."
+  },
+  {
+    "key": "K07782",
+    "speaker": "Aliena",
+    "scene": "B204_Cutscenes",
+    "en": "I've heard of you.",
+    "ko": "말씀은 들었어요."
+  },
+  {
+    "key": "K07783",
+    "speaker": "Aliena",
+    "scene": "B204_Cutscenes",
+    "en": "You helped a lot of people after the Hamleighs attacked my father's castle.",
+    "ko": "햄리 가문이 아버지의 성을 공격했을 때 많은 사람을 도와주셨다고요."
+  },
+  {
+    "key": "K07784",
+    "speaker": "Philip",
+    "scene": "B204_Cutscenes",
+    "en": "We only did what was right. I met your father.",
+    "ko": "마땅히 할 일을 했을 뿐입니다. 부친을 뵌 적이 있습니다."
+  },
+  {
+    "key": "K07785",
+    "speaker": "Aliena",
+    "scene": "B204_Cutscenes",
+    "en": "My father knew many people. Not all of them were his allies.",
+    "ko": "아버지는 아는 사람이 많았어요. 모두가 아버지 편은 아니었지만요."
+  },
+  {
+    "key": "K07786",
+    "speaker": "4070CU Philip",
+    "scene": "B204_Cutscenes",
+    "en": "I'd like to invite you to come to Kingsbridge.",
+    "ko": "킹스브리지로 오시라고 청하고 싶습니다."
+  },
+  {
+    "key": "K07787",
+    "speaker": "4070CU Philip",
+    "scene": "B204_Cutscenes",
+    "en": "Our own wool trade has fallen somewhat into neglect, God forgive. But we have plenty of sheep!",
+    "ko": "부끄럽게도 저희 수도원의 양모 거래는 꽤 소홀해졌습니다. 하지만 양은 많습니다!"
+  },
+  {
+    "key": "K07788",
+    "speaker": "4070CU Philip",
+    "scene": "B204_Cutscenes",
+    "en": "I am sure we could come to an agreement.",
+    "ko": "분명 서로 합의할 수 있을 겁니다."
+  },
+  {
+    "key": "K07789",
+    "speaker": "4070CU Philip",
+    "scene": "B204_Cutscenes",
+    "en": "You wouldn't work for me. You would work with me. I can see that you are not afraid of hard work.",
+    "ko": "저를 위해 일하시는 게 아닙니다. 저와 함께 일하시는 겁니다. 고된 일도 마다하지 않는 분이란 걸 알겠습니다."
+  },
+  {
+    "key": "K07790",
+    "speaker": "4070CU Philip",
+    "scene": "B204_Cutscenes",
+    "en": "I don't know a single novice who would have been willing to pull a cart like that on his own.",
+    "ko": "그런 수레를 혼자 끌려고 할 수련 수사는 하나도 없을 겁니다."
+  },
+  {
+    "key": "K07791",
+    "speaker": "4070CU Philip",
+    "scene": "B204_Cutscenes",
+    "en": "My friend Brother Milius would be delighted to speak with you. He always goes to markets for our priory.",
+    "ko": "제 벗 밀리우스 수사가 기꺼이 이야기를 나눌 겁니다. 늘 수도원을 대신해 시장에 다니거든요."
+  },
+  {
+    "key": "K07792",
+    "speaker": "4070CU Philip",
+    "scene": "B204_Cutscenes",
+    "en": "What do you say?",
+    "ko": "어떠십니까?"
+  },
+  {
+    "key": "K07793",
+    "speaker": "4070CU Aliena",
+    "scene": "B204_Cutscenes",
+    "en": "I'll consider it.",
+    "ko": "생각해 볼게요."
+  },
+  {
+    "key": "K07794",
+    "speaker": "4070CU Philip",
+    "scene": "B204_Cutscenes",
+    "en": "Please do consider my offer. You will be most welcome in Kingsbridge. It is the least I can do.",
+    "ko": "부디 제 제안을 생각해 주십시오. 킹스브리지는 언제든 환영입니다. 이 정도는 해 드려야지요."
+  },
+  {
+    "key": "K07795",
+    "speaker": "Aliena",
+    "scene": "B204_Cutscenes",
+    "en": "Not much later I found a home in Kingsbridge.",
+    "ko": "얼마 지나지 않아 나는 킹스브리지에 자리를 잡았다."
+  },
+  {
+    "key": "K07796",
+    "speaker": "Aliena",
+    "scene": "B204_Cutscenes",
+    "en": "I remember when I got there.",
+    "ko": "그곳에 도착했을 때가 기억난다."
+  },
+  {
+    "key": "K07797",
+    "speaker": "Aliena",
+    "scene": "B204_Cutscenes",
+    "en": "There was Jack.",
+    "ko": "거기엔 잭이 있었다."
+  },
+  {
+    "key": "K07798",
+    "speaker": "Aliena",
+    "scene": "B204_Cutscenes",
+    "en": "And then the days just went by.",
+    "ko": "그리고 하루하루가 그냥 흘러갔다."
+  },
+  {
+    "key": "K07799",
+    "speaker": "Aliena",
+    "scene": "B204_Cutscenes",
+    "en": "Little did I know that the best...",
+    "ko": "그때는 몰랐다. 가장 좋은 일도..."
+  },
+  {
+    "key": "K07800",
+    "speaker": "Aliena",
+    "scene": "B204_Cutscenes",
+    "en": "And the worst...",
+    "ko": "가장 나쁜 일도..."
+  },
+  {
+    "key": "K07801",
+    "speaker": "Aliena",
+    "scene": "B204_Cutscenes",
+    "en": "Was yet to come.",
+    "ko": "아직 오지 않았다는 것을."
+  },
+  {
+    "key": "K07802",
+    "speaker": "Philip",
+    "scene": "B204_Cutscenes",
+    "en": "I must say, that was impressive!",
+    "ko": "정말 대단했습니다!"
+  },
+  {
+    "key": "K07803",
+    "speaker": "Philip",
+    "scene": "B204_Cutscenes",
+    "en": "Don't be so hard on yourself.",
+    "ko": "너무 자책하지 마십시오."
+  },
+  {
+    "key": "K07804",
+    "speaker": "Philip",
+    "scene": "B204_Cutscenes",
+    "en": "My friend Milius says that a good bargain needs a lot of foresight and experience.",
+    "ko": "제 벗 밀리우스 말로는 좋은 거래에는 많은 선견지명과 경험이 필요하답니다."
+  },
+  {
+    "key": "K07805",
+    "speaker": "4070CU Aliena",
+    "scene": "B204_Cutscenes",
+    "en": "But I sold at a loss!",
+    "ko": "하지만 손해를 보고 팔았는걸요!"
+  },
+  {
+    "key": "K07806",
+    "speaker": "4070CU Philip",
+    "scene": "B204_Cutscenes",
+    "en": "You may have made losses, but that only means there is more to learn for you.",
+    "ko": "손해를 보셨을지 몰라도, 그건 그저 배울 게 더 남았다는 뜻입니다."
+  },
+  {
+    "key": "K07807",
+    "speaker": "Aliena",
+    "scene": "B204_Cutscenes",
+    "en": "And who are you?",
+    "ko": "그쪽은 누구시죠?"
+  },
+  {
+    "key": "K07808",
+    "speaker": "4070CU Aliena",
+    "scene": "B204_Cutscenes",
+    "en": "Me? Trading wool for you?",
+    "ko": "제가요? 수도원장님 대신 양모를 사고판다고요?"
+  },
+  {
+    "key": "K07809",
+    "speaker": "4070CU Richard",
+    "scene": "B204_Cutscenes",
+    "en": "You want us to be merchants?",
+    "ko": "우리더러 상인이 되라는 겁니까?"
+  },
+  {
+    "key": "K07810",
+    "speaker": "Aliena",
+    "scene": "B204_Cutscenes",
+    "en": "Yes, I am.",
+    "ko": "네, 맞아요."
+  },
+  {
+    "key": "K07811",
+    "speaker": "Richard",
+    "scene": "B204_Cutscenes",
+    "en": "And I'm Lord Richard, Earl Bartholomew's son.",
+    "ko": "그리고 나는 바살러뮤 백작의 아들, 리처드 경이오."
+  },
+  {
+    "key": "K07812",
+    "speaker": "Aliena",
+    "scene": "B204_Cutscenes",
+    "en": "How's your wound doing?",
+    "ko": "상처는 좀 어때?"
+  },
+  {
+    "key": "K07813",
+    "speaker": "WoolMerchant",
+    "scene": "B204_Cutscenes",
+    "en": "May I ask what you're planning to do with all that wool?",
+    "ko": "그 많은 양모로 뭘 하실 생각인지 여쭤봐도 될까요?"
+  },
+  {
+    "key": "K07814",
+    "speaker": "Richard",
+    "scene": "B204_Cutscenes",
+    "en": "Don't worry. I'm fine.",
+    "ko": "걱정 마. 난 괜찮아."
+  },
+  {
+    "key": "K07815",
+    "speaker": "Aliena",
+    "scene": "B204_Cutscenes",
+    "en": "Looking back we had been lucky that his bones hadn't been broken...",
+    "ko": "돌이켜 보면 그때 동생의 뼈가 부러지지 않은 건 운이 좋았다..."
+  },
+  {
+    "key": "K07816",
+    "speaker": "Aliena",
+    "scene": "B204_Cutscenes",
+    "en": "...and that his ear had healed so quickly after we had burned out the wound.",
+    "ko": "...상처를 불로 지진 뒤 귀가 그렇게 빨리 아문 것도."
+  },
+  {
+    "key": "K07817",
+    "speaker": "Aliena",
+    "scene": "B204_Cutscenes",
+    "en": "Otherwise I am not certain my brother would have survived the attack in Huntleigh.",
+    "ko": "그렇지 않았다면 동생이 헌틀리에서 당한 습격을 이겨 냈을지 모르겠다."
+  },
+  {
+    "key": "K07818",
+    "speaker": "Aliena",
+    "scene": "B204_Cutscenes",
+    "en": "Once he could walk again we gathered the few things we had and headed out...",
+    "ko": "동생이 다시 걸을 수 있게 되자 우리는 얼마 안 되는 짐을 챙겨 길을 나섰다..."
+  },
+  {
+    "key": "K07819",
+    "speaker": "Aliena",
+    "scene": "B204_Cutscenes",
+    "en": "...counting our blessings and preparing to build ourselves a new life.",
+    "ko": "...살아 있음에 감사하며, 새 삶을 일굴 준비를 하면서."
+  },
+  {
+    "key": "K07820",
+    "speaker": "Aliena",
+    "scene": "B204_Cutscenes",
+    "en": "I failed you.",
+    "ko": "내가 널 지키지 못했어."
+  },
+  {
+    "key": "K07821",
+    "speaker": "Aliena",
+    "scene": "B204_Cutscenes",
+    "en": "If only I had run faster.",
+    "ko": "내가 조금만 더 빨리 달렸더라면."
+  },
+  {
+    "key": "K07822",
+    "speaker": "Aliena",
+    "scene": "B204_Cutscenes",
+    "en": "If only I had known how to treat your wounds. Your ear.",
+    "ko": "네 상처를, 네 귀를 치료할 줄만 알았더라면."
+  },
+  {
+    "key": "K07823",
+    "speaker": "Aliena",
+    "scene": "B204_Cutscenes",
+    "en": "If only I had known how to save you.",
+    "ko": "널 살릴 방법만 알았더라면."
+  },
+  {
+    "key": "K07824",
+    "speaker": "Aliena",
+    "scene": "B204_Cutscenes",
+    "en": "But how could I have?",
+    "ko": "하지만 내가 어떻게 알았겠어?"
+  },
+  {
+    "key": "K07825",
+    "speaker": "Aliena",
+    "scene": "B204_Cutscenes",
+    "en": "I had known as little about the world as you had.",
+    "ko": "나도 너만큼이나 세상을 몰랐는데."
+  },
+  {
+    "key": "K07826",
+    "speaker": "Aliena",
+    "scene": "B204_Cutscenes",
+    "en": "Now all that remained for me to do was to stay with you...to hold you...",
+    "ko": "이제 내게 남은 일은 네 곁에 있는 것뿐이었다... 널 안고서..."
+  },
+  {
+    "key": "K07827",
+    "speaker": "Aliena",
+    "scene": "B204_Cutscenes",
+    "en": "...until your skin had gone pale and the burning veins clutching your neck had grown cold.",
+    "ko": "...네 피부가 창백해지고, 목을 휘감던 불타는 핏줄이 차갑게 식을 때까지."
+  },
+  {
+    "key": "K07828",
+    "speaker": "Aliena",
+    "scene": "B204_Cutscenes",
+    "en": "I don’t remember much of the weeks that followed.",
+    "ko": "그 뒤 몇 주는 거의 기억나지 않는다."
+  },
+  {
+    "key": "K07829",
+    "speaker": "Aliena",
+    "scene": "B204_Cutscenes",
+    "en": "Until one day I found myself back in Winchester...",
+    "ko": "어느 날 정신을 차려 보니 나는 다시 윈체스터에 있었다..."
+  },
+  {
+    "key": "K07830",
+    "speaker": "Choice",
+    "scene": "B204_D1",
+    "en": "”How would you stop me?”",
+    "ko": "“어떻게 막을 건데요?”"
+  },
+  {
+    "key": "K07831",
+    "speaker": "Choice",
+    "scene": "B204_D1",
+    "en": "”I came to sell, not to compete.”",
+    "ko": "“경쟁하러 온 게 아니라 팔러 왔어요.”"
+  },
+  {
+    "key": "K07832",
+    "speaker": "Choice",
+    "scene": "B204_D1",
+    "en": "”We came to sell, not to compete.”",
+    "ko": "“우린 경쟁하러 온 게 아니라 팔러 왔어요.”"
+  },
+  {
+    "key": "K07833",
+    "speaker": "Choice",
+    "scene": "B204_D1",
+    "en": "”But this is what I originally paid!”",
+    "ko": "“하지만 제가 처음에 낸 값이 그거예요!”"
+  },
+  {
+    "key": "K07834",
+    "speaker": "Choice",
+    "scene": "B204_D1",
+    "en": "”But I paid more for the wool!”",
+    "ko": "“하지만 양모값으로 그보다 더 냈어요!”"
+  },
+  {
+    "key": "K07835",
+    "speaker": "Choice",
+    "scene": "B204_D1",
+    "en": "”He's dead.”",
+    "ko": "“죽었어요.”"
+  },
+  {
+    "key": "K07836",
+    "speaker": "Choice",
+    "scene": "B204_D1",
+    "en": "”I can't do this.”",
+    "ko": "“더는 못 하겠어요.”"
+  },
+  {
+    "key": "K07837",
+    "speaker": "Choice",
+    "scene": "B204_D1",
+    "en": "”I need that money...”",
+    "ko": "“그 돈이 꼭 필요해요...”"
+  },
+  {
+    "key": "K07838",
+    "speaker": "Choice",
+    "scene": "B204_D1",
+    "en": "”Just take it.”",
+    "ko": "“그냥 가져가세요.”"
+  },
+  {
+    "key": "K07839",
+    "speaker": "Choice",
+    "scene": "B204_D1",
+    "en": "”I'll never fulfill my oath.”",
+    "ko": "“맹세를 끝내 지키지 못하겠구나.”"
+  },
+  {
+    "key": "K07840",
+    "speaker": "Choice",
+    "scene": "B204_D1",
+    "en": "”My brother was stabbed twice to get here.”",
+    "ko": "“동생이 여기 오려고 칼에 두 번이나 찔렸어요.”"
+  },
+  {
+    "key": "K07841",
+    "speaker": "Choice",
+    "scene": "B204_D1",
+    "en": "(let Richard talk)",
+    "ko": "(리처드에게 맡긴다)"
+  },
+  {
+    "key": "K07842",
+    "speaker": "Choice",
+    "scene": "B204_D1",
+    "en": "”My brother died for this.”",
+    "ko": "“동생이 이것 때문에 죽었어요.”"
+  },
+  {
+    "key": "K07843",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D01_Merchant",
+    "en": "Mind showing me a piece of your stock?",
+    "ko": "물건을 좀 보여 주시겠어요?"
+  },
+  {
+    "key": "K07844",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D01_Merchant",
+    "en": "I'd like to establish the quality before I make any promises.",
+    "ko": "약속하기 전에 품질부터 확인하고 싶군요."
+  },
+  {
+    "key": "K07845",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D01_Merchant",
+    "en": "Come on, I need to check the quality.",
+    "ko": "자, 품질을 확인해야 한다니까요."
+  },
+  {
+    "key": "K07846",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D01_Merchant",
+    "en": "I won't take some without your permission.",
+    "ko": "허락 없이 가져가진 않을게요."
+  },
+  {
+    "key": "K07847",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D01_Merchant",
+    "en": "I'll negotiate when you've shown me a sample of your wool.",
+    "ko": "양모 견본을 보여 주시면 흥정하죠."
+  },
+  {
+    "key": "K07848",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D01_Merchant",
+    "en": "Hm. Not bad.",
+    "ko": "흠. 나쁘지 않군요."
+  },
+  {
+    "key": "K07849",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D01_Merchant",
+    "en": "That's quite some wool you've brought along.",
+    "ko": "양모를 꽤 많이 가져오셨네요."
+  },
+  {
+    "key": "K07850",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D01_Merchant",
+    "en": "I hope you're not planning to set up shop here, too.",
+    "ko": "설마 여기서 가게까지 차릴 생각은 아니겠죠."
+  },
+  {
+    "key": "K07851",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D01_Merchant",
+    "en": "Meg would kill me if I let you.",
+    "ko": "그걸 내버려 뒀다간 메그가 날 죽일 거예요."
+  },
+  {
+    "key": "K07852",
+    "speaker": "Aliena",
+    "scene": "B204_D01_Merchant",
+    "en": "How would you stop me if I did?",
+    "ko": "내가 그런다면 어떻게 막을 건데요?"
+  },
+  {
+    "key": "K07853",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D01_Merchant",
+    "en": "It's easy to ruin someone's reputation, and much harder to restore.",
+    "ko": "평판은 망치기는 쉬워도 되살리기는 훨씬 어렵죠."
+  },
+  {
+    "key": "K07854",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D01_Merchant",
+    "en": "The guild has a way. They'd get rid of you and that pile in a jiffy.",
+    "ko": "조합엔 다 방법이 있어요. 당신도, 저 양모 더미도 눈 깜짝할 새에 치워 버릴걸요."
+  },
+  {
+    "key": "K07855",
+    "speaker": "Aliena",
+    "scene": "B204_D01_Merchant",
+    "en": "I came to sell this wool to you. Not to compete with you.",
+    "ko": "이 양모를 팔러 온 거예요. 경쟁하러 온 게 아니라요."
+  },
+  {
+    "key": "K07856",
+    "speaker": "Aliena",
+    "scene": "B204_D01_Merchant",
+    "en": "It comes from the shepherds near Huntleigh.",
+    "ko": "헌틀리 근처 양치기들한테서 받아 온 거예요."
+  },
+  {
+    "key": "K07857",
+    "speaker": "Aliena",
+    "scene": "B204_D01_Merchant",
+    "en": "They gave it to me, so they wouldn't have to come here themselves.",
+    "ko": "양치기들이 직접 여기까지 올 필요 없게 제게 넘겨줬어요."
+  },
+  {
+    "key": "K07858",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D01_Merchant",
+    "en": "I see. All right, I'll give you a pound per sack for this!",
+    "ko": "그렇군요. 좋아요, 한 자루에 1파운드 드리죠!"
+  },
+  {
+    "key": "K07859",
+    "speaker": "Aliena",
+    "scene": "B204_D01_Merchant",
+    "en": "What? Only a pound?!",
+    "ko": "뭐라고요? 겨우 1파운드요?!"
+  },
+  {
+    "key": "K07860",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D01_Merchant",
+    "en": "That's a fair price!",
+    "ko": "적당한 값이에요!"
+  },
+  {
+    "key": "K07861",
+    "speaker": "Aliena",
+    "scene": "B204_D01_Merchant",
+    "en": "We came to sell this wool to you. Not to compete with you.",
+    "ko": "우린 이 양모를 팔러 온 거예요. 경쟁하러 온 게 아니라요."
+  },
+  {
+    "key": "K07862",
+    "speaker": "Aliena",
+    "scene": "B204_D01_Merchant",
+    "en": "But that's what I paid the shepherds!",
+    "ko": "그건 제가 양치기들한테 준 값이에요!"
+  },
+  {
+    "key": "K07863",
+    "speaker": "Aliena",
+    "scene": "B204_D01_Merchant",
+    "en": "This doesn't even make up for the cart, taxes and travelling.",
+    "ko": "수레값, 세금, 여비도 안 나와요."
+  },
+  {
+    "key": "K07864",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D01_Merchant",
+    "en": "Then you've made a bad business decision.",
+    "ko": "그럼 장사를 잘못하신 거죠."
+  },
+  {
+    "key": "K07865",
+    "speaker": "Aliena",
+    "scene": "B204_D01_Merchant",
+    "en": "But I paid more for this! I'd sell at a loss!",
+    "ko": "하지만 이걸 더 비싸게 샀어요! 손해 보고 팔라는 거예요!"
+  },
+  {
+    "key": "K07866",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D01_Merchant",
+    "en": "How much did you pay?",
+    "ko": "얼마 주셨는데요?"
+  },
+  {
+    "key": "K07867",
+    "speaker": "Aliena",
+    "scene": "B204_D01_Merchant",
+    "en": "One and a quarter pounds per sack.",
+    "ko": "한 자루에 1과 4분의 1파운드요."
+  },
+  {
+    "key": "K07868",
+    "speaker": "Aliena",
+    "scene": "B204_D01_Merchant",
+    "en": "One and a half pounds per sack.",
+    "ko": "한 자루에 1파운드 반이요."
+  },
+  {
+    "key": "K07869",
+    "speaker": "Aliena",
+    "scene": "B204_D01_Merchant",
+    "en": "It was almost all I had. The rest I had to spend on the cart and the toll at the gate.",
+    "ko": "가진 돈 거의 전부였어요. 나머지는 수레값이랑 성문 통행료로 다 썼고요."
+  },
+  {
+    "key": "K07870",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D01_Merchant",
+    "en": "Then you let yourself be overcharged.",
+    "ko": "그럼 바가지를 쓰신 거네요."
+  },
+  {
+    "key": "K07871",
+    "speaker": "Aliena",
+    "scene": "B204_D01_Merchant",
+    "en": "All right. One pound per sack then...",
+    "ko": "알겠어요. 그럼 한 자루에 1파운드로..."
+  },
+  {
+    "key": "K07872",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D01_Merchant",
+    "en": "What is it? You don't seem so happy about it.",
+    "ko": "왜 그래요? 별로 기쁘지 않은 얼굴이네요."
+  },
+  {
+    "key": "K07873",
+    "speaker": "Aliena",
+    "scene": "B204_D01_Merchant",
+    "en": "This is as much as I paid the shepherds...",
+    "ko": "양치기들한테 준 값이랑 똑같아서요..."
+  },
+  {
+    "key": "K07874",
+    "speaker": "Aliena",
+    "scene": "B204_D01_Merchant",
+    "en": "This is even less than I paid the shepherds...",
+    "ko": "양치기들한테 준 값보다도 적어서요..."
+  },
+  {
+    "key": "K07875",
+    "speaker": "Aliena",
+    "scene": "B204_D01_Merchant",
+    "en": "I'd be selling at a loss.",
+    "ko": "손해를 보고 파는 거예요."
+  },
+  {
+    "key": "K07876",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D01_Merchant",
+    "en": "I can't pay for your mistakes, can I? You have to handle that yourself.",
+    "ko": "당신 실수까지 내가 물어 줄 순 없잖아요? 그건 직접 감당하셔야죠."
+  },
+  {
+    "key": "K07877",
+    "speaker": "Richard",
+    "scene": "B204_D01_Merchant",
+    "en": "Allie, let me handle this.",
+    "ko": "앨리, 내가 해 볼게."
+  },
+  {
+    "key": "K07878",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D01_Merchant",
+    "en": "Say, erm, where's your brother? Did he not help you?",
+    "ko": "그런데, 어, 남동생은 어디 있어요? 안 도와줬어요?"
+  },
+  {
+    "key": "K07879",
+    "speaker": "Aliena",
+    "scene": "B204_D01_Merchant",
+    "en": "I... Um, well...",
+    "ko": "저... 음, 그게..."
+  },
+  {
+    "key": "K07880",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D01_Merchant",
+    "en": "Well? Do we have a deal?",
+    "ko": "그래서? 거래할 거예요?"
+  },
+  {
+    "key": "K07881",
+    "speaker": "Aliena",
+    "scene": "B204_D01_Merchant",
+    "en": "I'm thinking.",
+    "ko": "생각 중이에요."
+  },
+  {
+    "key": "K07882",
+    "speaker": "Aliena",
+    "scene": "B204_D01_Merchant",
+    "en": "He's... ",
+    "ko": "동생은... "
+  },
+  {
+    "key": "K07883",
+    "speaker": "Aliena",
+    "scene": "B204_D01_Merchant",
+    "en": "He's not here. ",
+    "ko": "여기 없어요. "
+  },
+  {
+    "key": "K07884",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D01_Merchant",
+    "en": "Oh, I'm sorry.",
+    "ko": "아, 저런, 안됐군요."
+  },
+  {
+    "key": "K07885",
+    "speaker": "Aliena",
+    "scene": "B204_D01_Merchant",
+    "en": "I... I can't do this anymore.",
+    "ko": "저... 더는 못 하겠어요."
+  },
+  {
+    "key": "K07886",
+    "speaker": "Aliena",
+    "scene": "B204_D01_Merchant",
+    "en": "I've been on the road for so long. I tried my best. And for what?",
+    "ko": "너무 오래 떠돌았어요. 최선을 다했는데. 그게 다 뭘 위해서였죠?"
+  },
+  {
+    "key": "K07887",
+    "speaker": "Aliena",
+    "scene": "B204_D01_Merchant",
+    "en": "Please, I need that money.",
+    "ko": "제발요, 그 돈이 꼭 필요해요."
+  },
+  {
+    "key": "K07888",
+    "speaker": "Aliena",
+    "scene": "B204_D01_Merchant",
+    "en": "I'll be on the streets if I don't make a profit.",
+    "ko": "이익을 못 내면 길바닥에 나앉게 돼요."
+  },
+  {
+    "key": "K07889",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D01_Merchant",
+    "en": "I could buy your cart off of you as well, if you want.",
+    "ko": "원하면 수레도 사 드릴 수 있어요."
+  },
+  {
+    "key": "K07890",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D01_Merchant",
+    "en": "Fifty-five pence. What do you say?",
+    "ko": "55페니. 어때요?"
+  },
+  {
+    "key": "K07891",
+    "speaker": "Aliena",
+    "scene": "B204_D01_Merchant",
+    "en": "Just...",
+    "ko": "그냥..."
+  },
+  {
+    "key": "K07892",
+    "speaker": "Aliena",
+    "scene": "B204_D01_Merchant",
+    "en": "I'll...",
+    "ko": "저는..."
+  },
+  {
+    "key": "K07893",
+    "speaker": "Aliena",
+    "scene": "B204_D01_Merchant",
+    "en": "My...",
+    "ko": "내..."
+  },
+  {
+    "key": "K07894",
+    "speaker": "Aliena",
+    "scene": "B204_D01_Merchant",
+    "en": "I'll take the wool somewhere else. Shiring, perhaps, or Gloucester.",
+    "ko": "양모는 다른 데로 가져갈게요. 샤이어링이나 글로스터로요."
+  },
+  {
+    "key": "K07895",
+    "speaker": "Aliena",
+    "scene": "B204_D01_Merchant",
+    "en": "I wonder if I'd be luckier anywhere else. Shiring, perhaps, or Gloucester.",
+    "ko": "다른 데서는 운이 좀 나을까요. 샤이어링이나 글로스터라든가."
+  },
+  {
+    "key": "K07896",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D01_Merchant",
+    "en": "I am afraid they won't pay you any more than I can.",
+    "ko": "거기서도 나보다 더 쳐주진 않을 거예요."
+  },
+  {
+    "key": "K07897",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D01_Merchant",
+    "en": "Maybe, erm...maybe even less, once they see your battered hands.",
+    "ko": "어쩌면, 음... 그 상처투성이 손을 보면 더 깎을지도 모르고요."
+  },
+  {
+    "key": "K07898",
+    "speaker": "Aliena",
+    "scene": "B204_D01_Merchant",
+    "en": "I understand. You're probably right.",
+    "ko": "알겠어요. 아마 그 말이 맞겠죠."
+  },
+  {
+    "key": "K07899",
+    "speaker": "Aliena",
+    "scene": "B204_D01_Merchant",
+    "en": "Then I will prove that the wool's quality is worth the price.",
+    "ko": "그럼 이 양모가 그 값어치를 한다는 걸 증명해 보이겠어요."
+  },
+  {
+    "key": "K07900",
+    "speaker": "Aliena",
+    "scene": "B204_D01_Merchant",
+    "en": "Just let me look at it once more.",
+    "ko": "한 번만 더 살펴보게 해 주세요."
+  },
+  {
+    "key": "K07901",
+    "speaker": "Aliena",
+    "scene": "B204_D01_Merchant",
+    "en": "My brother was stabbed twice to get here!",
+    "ko": "동생이 여기 오려고 칼에 두 번이나 찔렸다고요!"
+  },
+  {
+    "key": "K07902",
+    "speaker": "Richard",
+    "scene": "B204_D01_Merchant",
+    "en": "Yes, and if it wasn't for my sister I'd be dead.",
+    "ko": "그렇소. 누이가 아니었다면 난 죽었을 거요."
+  },
+  {
+    "key": "K07903",
+    "speaker": "Richard",
+    "scene": "B204_D01_Merchant",
+    "en": "Your money would not only pay for the wool, but also fund our fight to reclaim our earldom.",
+    "ko": "당신이 낸 돈은 양모값일 뿐 아니라 우리 백작령을 되찾는 싸움의 밑천이 될 거요."
+  },
+  {
+    "key": "K07904",
+    "speaker": "Richard",
+    "scene": "B204_D01_Merchant",
+    "en": "If you pay us more, I shall never forget that courtesy and will greatly repay you once I am back in charge of Shiring.",
+    "ko": "값을 더 쳐준다면 내 그 호의를 결코 잊지 않고, 샤이어링을 되찾는 날 후히 갚겠소."
+  },
+  {
+    "key": "K07905",
+    "speaker": "Richard",
+    "scene": "B204_D01_Merchant",
+    "en": "I may even allow you sole access to our own wool production.",
+    "ko": "어쩌면 우리 영지 양모를 당신만 사들이게 해 줄 수도 있소."
+  },
+  {
+    "key": "K07906",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D01_Merchant",
+    "en": "That's a lofty promise.",
+    "ko": "거창한 약속이군요."
+  },
+  {
+    "key": "K07907",
+    "speaker": "Aliena",
+    "scene": "B204_D01_Merchant",
+    "en": "And it would hardly cost you.",
+    "ko": "게다가 그쪽엔 별로 손해도 아니잖아요."
+  },
+  {
+    "key": "K07908",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D01_Merchant",
+    "en": "So, you two are the son and daughter of the earl of Shiring?",
+    "ko": "그러니까 두 사람이 샤이어링 백작의 아들딸이라고요?"
+  },
+  {
+    "key": "K07909",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D01_Merchant",
+    "en": "But you're just children.",
+    "ko": "하지만 아직 애들이잖아요."
+  },
+  {
+    "key": "K07910",
+    "speaker": "Richard",
+    "scene": "B204_D01_Merchant",
+    "en": "We will make coin and I will become a knight fighting for glory and honour... ",
+    "ko": "우린 돈을 벌 거고, 나는 영광과 명예를 위해 싸우는 기사가 될 거요... "
+  },
+  {
+    "key": "K07911",
+    "speaker": "Richard",
+    "scene": "B204_D01_Merchant",
+    "en": "Until the king grants us back our noble inheritance.",
+    "ko": "왕께서 우리 가문의 귀족 유산을 돌려주실 때까지."
+  },
+  {
+    "key": "K07912",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D01_Merchant",
+    "en": "That may all be very well, but I can't pay you more than what I already offered.",
+    "ko": "다 좋은 얘기지만, 이미 부른 값보다 더 드릴 순 없어요."
+  },
+  {
+    "key": "K07913",
+    "speaker": "Choice",
+    "scene": "B204_D2",
+    "en": "(Suggest price)",
+    "ko": "(값을 제안한다)"
+  },
+  {
+    "key": "K07914",
+    "speaker": "Choice",
+    "scene": "B204_D2",
+    "en": "(Praise wool)",
+    "ko": "(양모를 칭찬한다)"
+  },
+  {
+    "key": "K07915",
+    "speaker": "Choice",
+    "scene": "B204_D2",
+    "en": "(Leave to examine wool)",
+    "ko": "(양모를 살펴보러 간다)"
+  },
+  {
+    "key": "K07916",
+    "speaker": "Choice",
+    "scene": "B204_D2",
+    "en": "(Accept: 1 pound)",
+    "ko": "(수락: 1파운드)"
+  },
+  {
+    "key": "K07917",
+    "speaker": "Choice",
+    "scene": "B204_D2",
+    "en": "(Humble: 1 1/4 pounds)",
+    "ko": "(겸손하게: 1과 4분의 1파운드)"
+  },
+  {
+    "key": "K07918",
+    "speaker": "Choice",
+    "scene": "B204_D2",
+    "en": "(Reasonable: 1 1/2 pounds)",
+    "ko": "(적당하게: 1파운드 반)"
+  },
+  {
+    "key": "K07919",
+    "speaker": "Choice",
+    "scene": "B204_D2",
+    "en": "(Risky: 2 pounds)",
+    "ko": "(과감하게: 2파운드)"
+  },
+  {
+    "key": "K07920",
+    "speaker": "Choice",
+    "scene": "B204_D2",
+    "en": "(Think it over)",
+    "ko": "(다시 생각한다)"
+  },
+  {
+    "key": "K07921",
+    "speaker": "Choice",
+    "scene": "B204_D2",
+    "en": "(Clean)",
+    "ko": "(깨끗함)"
+  },
+  {
+    "key": "K07922",
+    "speaker": "Choice",
+    "scene": "B204_D2",
+    "en": "(Dry)",
+    "ko": "(건조함)"
+  },
+  {
+    "key": "K07923",
+    "speaker": "Choice",
+    "scene": "B204_D2",
+    "en": "(Strong)",
+    "ko": "(질김)"
+  },
+  {
+    "key": "K07924",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D02_Merchant",
+    "en": "Have you thought it over?",
+    "ko": "생각해 봤어요?"
+  },
+  {
+    "key": "K07925",
+    "speaker": "Aliena",
+    "scene": "B204_D02_Merchant",
+    "en": "Give me another minute to think.",
+    "ko": "조금만 더 생각할게요."
+  },
+  {
+    "key": "K07926",
+    "speaker": "Aliena",
+    "scene": "B204_D02_Merchant",
+    "en": "I'll accept your offer. One pound per sack.",
+    "ko": "제안을 받아들일게요. 한 자루에 1파운드."
+  },
+  {
+    "key": "K07927",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D02_Merchant",
+    "en": "Ah, wonderful. I'm glad to hear it!",
+    "ko": "아, 좋아요. 그 말을 들으니 기쁘네요!"
+  },
+  {
+    "key": "K07928",
+    "speaker": "Aliena",
+    "scene": "B204_D02_Merchant",
+    "en": "One pound and sixty pence per sack.",
+    "ko": "한 자루에 1파운드 60페니요."
+  },
+  {
+    "key": "K07929",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D02_Merchant",
+    "en": "Come on, that's close enough to one pound. Just take the pound.",
+    "ko": "에이, 그 정도면 1파운드나 다름없잖아요. 그냥 1파운드 받아요."
+  },
+  {
+    "key": "K07930",
+    "speaker": "Aliena",
+    "scene": "B204_D02_Merchant",
+    "en": "One pound and ten shilling per sack then.",
+    "ko": "그럼 한 자루에 1파운드 10실링이요."
+  },
+  {
+    "key": "K07931",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D02_Merchant",
+    "en": "As I told you before, my mistress gave me clear instructions.",
+    "ko": "아까도 말했듯이, 주인님이 분명하게 일러두셨어요."
+  },
+  {
+    "key": "K07932",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D02_Merchant",
+    "en": "I can give you one pound and nothing more.",
+    "ko": "1파운드 이상은 못 드려요."
+  },
+  {
+    "key": "K07933",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D02_Merchant",
+    "en": "But tell you what, I'll give you one and a quarter pounds for every sack.",
+    "ko": "하지만 이렇게 하죠. 한 자루에 1과 4분의 1파운드 드릴게요."
+  },
+  {
+    "key": "K07934",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D02_Merchant",
+    "en": "You've brought up some good arguments. Your wool is exquisite.",
+    "ko": "말씀에 일리가 있네요. 양모가 정말 훌륭해요."
+  },
+  {
+    "key": "K07935",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D02_Merchant",
+    "en": "Ah, but not a penny more! All right?",
+    "ko": "아, 하지만 한 푼도 더는 안 돼요! 알겠죠?"
+  },
+  {
+    "key": "K07936",
+    "speaker": "Richard",
+    "scene": "B204_D02_Merchant",
+    "en": "Of course it is.",
+    "ko": "당연하지."
+  },
+  {
+    "key": "K07937",
+    "speaker": "Aliena",
+    "scene": "B204_D02_Merchant",
+    "en": "Two pounds per sack.",
+    "ko": "한 자루에 2파운드요."
+  },
+  {
+    "key": "K07938",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D02_Merchant",
+    "en": "Are you insane? That's a little too much.",
+    "ko": "제정신이에요? 그건 좀 너무하네요."
+  },
+  {
+    "key": "K07939",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D02_Merchant",
+    "en": "I'd hardly pay that much for a golden fleece!",
+    "ko": "황금 양털이라도 그 값은 못 쳐주겠어요!"
+  },
+  {
+    "key": "K07940",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D02_Merchant",
+    "en": "Are you done now? One pound, that's my offer.",
+    "ko": "이제 끝났어요? 1파운드, 그게 내 제안이에요."
+  },
+  {
+    "key": "K07941",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D02_Merchant",
+    "en": "Either you sell now, or I'm not buying at all.",
+    "ko": "지금 팔든지, 아니면 아예 안 살 거예요."
+  },
+  {
+    "key": "K07942",
+    "speaker": "Aliena",
+    "scene": "B204_D02_Merchant",
+    "en": "Wait! Please...",
+    "ko": "잠깐만요! 제발..."
+  },
+  {
+    "key": "K07943",
+    "speaker": "Aliena",
+    "scene": "B204_D02_Merchant",
+    "en": "I... I'm selling.",
+    "ko": "파... 팔게요."
+  },
+  {
+    "key": "K07944",
+    "speaker": "Richard",
+    "scene": "B204_D02_Merchant",
+    "en": "Allie, say something!",
+    "ko": "앨리, 뭐라고 말 좀 해 봐!"
+  },
+  {
+    "key": "K07945",
+    "speaker": "Aliena",
+    "scene": "B204_D02_Merchant",
+    "en": "Wool is often full of grease and dirt.",
+    "ko": "양모엔 보통 기름때랑 흙이 잔뜩 묻어 있죠."
+  },
+  {
+    "key": "K07946",
+    "speaker": "Aliena",
+    "scene": "B204_D02_Merchant",
+    "en": "But this batch was scoured very thoroughly. It's very clean and soft.",
+    "ko": "하지만 이건 아주 꼼꼼하게 씻었어요. 정말 깨끗하고 부드러워요."
+  },
+  {
+    "key": "K07947",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D02_Merchant",
+    "en": "Mhh. Even picky customers would be delighted, that is true.",
+    "ko": "음. 까다로운 손님도 좋아하겠네요, 그건 맞아요."
+  },
+  {
+    "key": "K07948",
+    "speaker": "Aliena",
+    "scene": "B204_D02_Merchant",
+    "en": "In this weather, some cartloads of wool would arrive damp.",
+    "ko": "이런 날씨면 젖은 채로 들어오는 양모 수레도 있잖아요."
+  },
+  {
+    "key": "K07949",
+    "speaker": "Aliena",
+    "scene": "B204_D02_Merchant",
+    "en": "I made sure that this is dry and undamaged. It's light and easy to transport.",
+    "ko": "이건 마르고 상한 데 없게 신경 썼어요. 가벼워서 나르기도 쉬워요."
+  },
+  {
+    "key": "K07950",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D02_Merchant",
+    "en": "And customers are hesitant to buy wet wool...",
+    "ko": "하긴 손님들은 젖은 양모를 꺼리죠..."
+  },
+  {
+    "key": "K07951",
+    "speaker": "Aliena",
+    "scene": "B204_D02_Merchant",
+    "en": "Some sheep produce brittle fibre. But this wool is strong.",
+    "ko": "어떤 양은 털이 잘 끊어져요. 하지만 이 양모는 질겨요."
+  },
+  {
+    "key": "K07952",
+    "speaker": "Aliena",
+    "scene": "B204_D02_Merchant",
+    "en": "Its sheep had good, healthy lives.",
+    "ko": "이 양들은 건강하게 잘 자랐거든요."
+  },
+  {
+    "key": "K07953",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D02_Merchant",
+    "en": "It's suitable for finer and durable fabrics...",
+    "ko": "고급스럽고 튼튼한 옷감에 알맞겠네요..."
+  },
+  {
+    "key": "K07954",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D02_Merchant",
+    "en": "All right... What pricing did you have in mind?",
+    "ko": "좋아요... 값은 얼마를 생각했어요?"
+  },
+  {
+    "key": "K07955",
+    "speaker": "Aliena",
+    "scene": "B204_D02_Merchant",
+    "en": "Yes! Agreed, one and a quarter pounds it is.",
+    "ko": "좋아요! 그럼 1과 4분의 1파운드로 하죠."
+  },
+  {
+    "key": "K07956",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D02_Merchant",
+    "en": "Very good.",
+    "ko": "아주 좋아요."
+  },
+  {
+    "key": "K07957",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D02_Merchant",
+    "en": "Just so you know. If my mistress gets angry, I'll have you tell her the same things you've told me.",
+    "ko": "미리 말해 두는데, 주인님이 화내시면 나한테 한 말 그대로 주인님께 하셔야 해요."
+  },
+  {
+    "key": "K07958",
+    "speaker": "Aliena",
+    "scene": "B204_D02_Merchant",
+    "en": "That's not enough. I want one and a half pounds.",
+    "ko": "그걸론 부족해요. 1파운드 반은 받아야겠어요."
+  },
+  {
+    "key": "K07959",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D02_Merchant",
+    "en": "Well you're not getting that. Or would you prefer to get one pound after all?",
+    "ko": "그건 안 되죠. 아니면 결국 1파운드를 받는 게 낫겠어요?"
+  },
+  {
+    "key": "K07960",
+    "speaker": "Aliena",
+    "scene": "B204_D02_Merchant",
+    "en": "I accept your offer.",
+    "ko": "제안을 받아들일게요."
+  },
+  {
+    "key": "K07961",
+    "speaker": "Aliena",
+    "scene": "B204_D02_Merchant",
+    "en": "Thank you for your business.",
+    "ko": "거래해 주셔서 고마워요."
+  },
+  {
+    "key": "K07962",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D02_Merchant",
+    "en": "I'm sorry, Miss Aliena. I can't help that you've made a bad deal.",
+    "ko": "미안해요, 알리에나 아가씨. 거래를 잘못한 건 내가 어쩔 수 없네요."
+  },
+  {
+    "key": "K07963",
+    "speaker": "Aliena",
+    "scene": "B204_D02_Merchant",
+    "en": "I hoped it was going well. But I was wrong.",
+    "ko": "잘 되어 가는 줄 알았는데. 내가 틀렸어."
+  },
+  {
+    "key": "K07964",
+    "speaker": "Richard",
+    "scene": "B204_D02_Merchant",
+    "en": "I can't believe we didn't get more...",
+    "ko": "더 못 받았다니 믿을 수가 없어..."
+  },
+  {
+    "key": "K07965",
+    "speaker": "Aliena",
+    "scene": "B204_D02_Merchant",
+    "en": "I could only sell the wool for the same price that I paid for it...",
+    "ko": "양모를 산 값 그대로밖에 못 팔았다..."
+  },
+  {
+    "key": "K07966",
+    "speaker": "Aliena",
+    "scene": "B204_D02_Merchant",
+    "en": "I could only sell with a loss of sixty pence per sack...",
+    "ko": "한 자루에 60페니씩 손해를 보고 팔 수밖에 없었다..."
+  },
+  {
+    "key": "K07967",
+    "speaker": "Aliena",
+    "scene": "B204_D02_Merchant",
+    "en": "I could only sell with a loss of ten shilling per sack...",
+    "ko": "한 자루에 10실링씩 손해를 보고 팔 수밖에 없었다..."
+  },
+  {
+    "key": "K07968",
+    "speaker": "Richard",
+    "scene": "B204_D02_Merchant",
+    "en": "We've done it, Allie!",
+    "ko": "해냈어, 앨리!"
+  },
+  {
+    "key": "K07969",
+    "speaker": "Aliena",
+    "scene": "B204_D02_Merchant",
+    "en": "We've earned sixty pence for each sack! That's five shilling! A whole crown!",
+    "ko": "한 자루에 60페니씩 벌었어! 5실링이야! 1크라운이나!"
+  },
+  {
+    "key": "K07970",
+    "speaker": "Aliena",
+    "scene": "B204_D02_Merchant",
+    "en": "Well, we've received as much as we had paid.",
+    "ko": "음, 낸 만큼은 돌려받았네."
+  },
+  {
+    "key": "K07971",
+    "speaker": "Aliena",
+    "scene": "B204_D02_Merchant",
+    "en": "Well, we still sold at a loss of sixty pence.",
+    "ko": "음, 그래도 60페니씩 손해 보고 팔았어."
+  },
+  {
+    "key": "K07972",
+    "speaker": "Aliena",
+    "scene": "B204_D02_Merchant",
+    "en": "I've earned sixty pence for each sack!",
+    "ko": "한 자루에 60페니씩 벌었어!"
+  },
+  {
+    "key": "K07973",
+    "speaker": "Aliena",
+    "scene": "B204_D02_Merchant",
+    "en": "I received as much as I paid...",
+    "ko": "낸 만큼은 돌려받았어..."
+  },
+  {
+    "key": "K07974",
+    "speaker": "Aliena",
+    "scene": "B204_D02_Merchant",
+    "en": "I still sold at a loss of sixty pence...",
+    "ko": "그래도 60페니씩 손해 보고 팔았어..."
+  },
+  {
+    "key": "K07975",
+    "speaker": "Aliena",
+    "scene": "B204_D02_Merchant",
+    "en": "But at least I negotiated a better price.",
+    "ko": "그래도 값은 더 좋게 흥정했어."
+  },
+  {
+    "key": "K07976",
+    "speaker": "WoolMerchant",
+    "scene": "B204_D02_Merchant",
+    "en": "I know why Meg likes you, Aliena. You're just as ruthless as her.",
+    "ko": "메그가 왜 당신을 좋아하는지 알겠네요, 알리에나. 메그만큼이나 독하군요."
+  },
+  {
+    "key": "K07977",
+    "speaker": "Aliena",
+    "scene": "B204_D02_Merchant",
+    "en": "Thank you for your business!",
+    "ko": "거래해 주셔서 고마워요!"
+  },
+  {
+    "key": "K07978",
+    "speaker": "Decision",
+    "scene": "B204_Decisions",
+    "en": "You knocked at your old townhouse and found the Hamleighs living in it.",
+    "ko": "옛 저택 문을 두드렸다가 햄리 가문이 살고 있는 것을 알게 되었다."
+  },
+  {
+    "key": "K07979",
+    "speaker": "Decision",
+    "scene": "B204_Decisions",
+    "en": "You did not knock at your old townhouse.",
+    "ko": "옛 저택 문을 두드리지 않았다."
+  },
+  {
+    "key": "K07980",
+    "speaker": "Decision",
+    "scene": "B204_Decisions",
+    "en": "You lied to the monk to get shelter.",
+    "ko": "잠잘 곳을 얻으려고 수도사에게 거짓말을 했다."
+  },
+  {
+    "key": "K07981",
+    "speaker": "Decision",
+    "scene": "B204_Decisions",
+    "en": "You were honest to the monk who gave you shelter.",
+    "ko": "잠잘 곳을 내준 수도사에게 솔직하게 말했다."
+  },
+  {
+    "key": "K07982",
+    "speaker": "Decision",
+    "scene": "B204_Decisions",
+    "en": "You found a place to sleep for the night.",
+    "ko": "하룻밤 묵을 곳을 찾았다."
+  },
+  {
+    "key": "K07983",
+    "speaker": "Decision",
+    "scene": "B204_Decisions",
+    "en": "Your feet ached from the journey.",
+    "ko": "오랜 여정에 발이 아팠다."
+  },
+  {
+    "key": "K07984",
+    "speaker": "Decision",
+    "scene": "B204_Decisions",
+    "en": "You handled the journey well.",
+    "ko": "여정을 잘 견뎌 냈다."
+  },
+  {
+    "key": "K07985",
+    "speaker": "Decision",
+    "scene": "B204_Decisions",
+    "en": "You hesitated before you swore the oath.",
+    "ko": "맹세하기 전에 망설였다."
+  },
+  {
+    "key": "K07986",
+    "speaker": "Decision",
+    "scene": "B204_Decisions",
+    "en": "You confidently swore the oath.",
+    "ko": "당당하게 맹세했다."
+  },
+  {
+    "key": "K07987",
+    "speaker": "Decision",
+    "scene": "B204_Decisions",
+    "en": "You saw your father one last time.",
+    "ko": "마지막으로 아버지를 만났다."
+  },
+  {
+    "key": "K07988",
+    "speaker": "Decision",
+    "scene": "B204_Decisions",
+    "en": "You saved Richard's life—but you're both still in shock.",
+    "ko": "리처드의 목숨을 구했다—하지만 둘 다 아직 충격에서 벗어나지 못했다."
+  },
+  {
+    "key": "K07989",
+    "speaker": "Decision",
+    "scene": "B204_Decisions",
+    "en": "You lost Richard—what becomes of the oath now?",
+    "ko": "리처드를 잃었다—이제 맹세는 어떻게 되는 걸까?"
+  },
+  {
+    "key": "K07990",
+    "speaker": "Decision",
+    "scene": "B204_Decisions",
+    "en": "You paid the shepherd one and a half pounds for each sack of wool.",
+    "ko": "양치기에게 양모 한 자루에 1파운드 반을 주었다."
+  },
+  {
+    "key": "K07991",
+    "speaker": "Decision",
+    "scene": "B204_Decisions",
+    "en": "You paid the shepherd one and a quarter pounds for each sack of wool.",
+    "ko": "양치기에게 양모 한 자루에 1과 4분의 1파운드를 주었다."
+  },
+  {
+    "key": "K07992",
+    "speaker": "Decision",
+    "scene": "B204_Decisions",
+    "en": "You paid the shepherd one pound for each sack of wool.",
+    "ko": "양치기에게 양모 한 자루에 1파운드를 주었다."
+  },
+  {
+    "key": "K07993",
+    "speaker": "Decision",
+    "scene": "B204_Decisions",
+    "en": "You negotiated a better price for the wool and made a profit!",
+    "ko": "양모값을 더 좋게 흥정해 이익을 냈다!"
+  },
+  {
+    "key": "K07994",
+    "speaker": "Decision",
+    "scene": "B204_Decisions",
+    "en": "You negotiated a better price for the wool, but still sold at a loss.",
+    "ko": "양모값을 더 좋게 흥정했지만 그래도 손해를 보고 팔았다."
+  },
+  {
+    "key": "K07995",
+    "speaker": "Decision",
+    "scene": "B204_Decisions",
+    "en": "Philip has invited you to come to Kingsbridge.",
+    "ko": "필립이 킹스브리지로 오라고 청했다."
+  },
+  {
+    "key": "K07996",
+    "speaker": "Decision",
+    "scene": "B204_Decisions",
+    "en": "You accepted a bad price for the wool and sold at a loss.",
+    "ko": "양모를 헐값에 넘겨 손해를 보고 팔았다."
+  },
+  {
+    "key": "K07997",
+    "speaker": "Decision",
+    "scene": "B204_Decisions",
+    "en": "You accepted a bad price for the wool and didn't make any profit.",
+    "ko": "양모를 헐값에 넘겨 이익을 하나도 내지 못했다."
+  },
+  {
+    "key": "K07998",
+    "speaker": "Item",
+    "scene": "B204_i003_doc_trade",
+    "en": "Aliena's notes on trading–<br/><br/>To negotiate a good price and to make a profit, first stress the quality of the goods. Whatever you can think of! Know your goods! And then, once the partner is willing to negotiate, do not ask for too much! Asking twice the amount of the initial offer will likely result in a bad deal. Being too humble on the other hand will make your goods seem cheap and your offer uninteresting. Suggesting a reasonable price somewhat higher than what you really want is likely to result in a counter-offer and a good deal.<br/><br/>Remember: Be smart! Not only when you sell, but also when you buy. Otherwise there will be no profit.<br/><br/><br/><br/>",
+    "ko": "알리에나의 거래 메모–<br/><br/>좋은 값을 흥정해 이익을 내려면 먼저 물건의 품질을 강조할 것. 떠오르는 건 뭐든! 물건을 잘 알아야 한다! 그리고 상대가 흥정할 마음이 생기면 너무 많이 부르지 말 것! 처음 제시한 값의 두 배를 부르면 거래를 망치기 쉽다. 반대로 너무 겸손하게 굴면 물건이 싸구려처럼 보이고 제안도 시시해진다. 실제로 원하는 값보다 조금 높은 적당한 값을 부르면 상대가 역제안을 해 와서 좋은 거래가 되기 쉽다.<br/><br/>명심할 것: 똑똑하게! 팔 때뿐 아니라 살 때도. 그러지 않으면 이익은 없다.<br/><br/><br/><br/>"
+  },
+  {
+    "key": "K07999",
+    "speaker": "Item",
+    "scene": "B204_Items",
+    "en": "A wool sample.",
+    "ko": "양모 견본."
+  },
+  {
+    "key": "K08000",
+    "speaker": "Item",
+    "scene": "B204_Items",
+    "en": "Father's dagger. I'm keeping it.",
+    "ko": "아버지의 단검. 내가 간직할 거야."
+  },
+  {
+    "key": "K08001",
+    "speaker": "Item",
+    "scene": "B204_Items",
+    "en": "Aliena's notes on trading",
+    "ko": "알리에나의 거래 메모"
+  },
+  {
+    "key": "K08002",
+    "speaker": "",
+    "scene": "B204_sellthewool",
+    "en": "Sell the wool.",
+    "ko": "양모를 판다."
+  },
+  {
+    "key": "K08003",
+    "speaker": "Thought",
+    "scene": "B204_Thoughts",
+    "en": "still easily exhausted by hard work",
+    "ko": "고된 일엔 아직 쉽게 지치네"
+  },
+  {
+    "key": "K08004",
+    "speaker": "Thought",
+    "scene": "B204_Thoughts",
+    "en": "but bargaining with the shepherds gave him confidence",
+    "ko": "그래도 양치기들과 흥정하면서 자신감이 붙었어"
+  },
+  {
+    "key": "K08005",
+    "speaker": "Thought",
+    "scene": "B204_Thoughts",
+    "en": "I'm proud of him",
+    "ko": "자랑스러워"
+  },
+  {
+    "key": "K08006",
+    "speaker": "Thought",
+    "scene": "B204_Thoughts",
+    "en": "looks impressed",
+    "ko": "감탄한 눈치네"
+  },
+  {
+    "key": "K08007",
+    "speaker": "Thought",
+    "scene": "B204_Thoughts",
+    "en": "he looks nicer than Ralph",
+    "ko": "랠프보다는 좋은 사람 같아"
+  },
+  {
+    "key": "K08008",
+    "speaker": "Thought",
+    "scene": "B204_Thoughts",
+    "en": "still, I don't trust monks anymore",
+    "ko": "그래도 이제 수도사는 못 믿겠어"
+  },
+  {
+    "key": "K08009",
+    "speaker": "Thought",
+    "scene": "B204_Thoughts",
+    "en": "what is his problem?",
+    "ko": "저 사람 왜 저래?"
+  },
+  {
+    "key": "K08010",
+    "speaker": "Thought",
+    "scene": "B204_Thoughts",
+    "en": "keeps looking over",
+    "ko": "자꾸 이쪽을 쳐다보네"
+  },
+  {
+    "key": "K08011",
+    "speaker": "Thought",
+    "scene": "B204_Thoughts",
+    "en": "will he buy it all?",
+    "ko": "전부 사 줄까?"
+  },
+  {
+    "key": "K08012",
+    "speaker": "Thought",
+    "scene": "B204_Thoughts",
+    "en": "our first big sale",
+    "ko": "우리의 첫 큰 거래야"
+  },
+  {
+    "key": "K08013",
+    "speaker": "Thought",
+    "scene": "B204_Thoughts",
+    "en": "might be valuable trading partner",
+    "ko": "좋은 거래 상대가 될지도 몰라"
+  },
+  {
+    "key": "K08014",
+    "speaker": "Thought",
+    "scene": "B204_Thoughts",
+    "en": "it's too easy to abuse a reputation",
+    "ko": "평판은 너무 쉽게 악용될 수 있어"
+  },
+  {
+    "key": "K08015",
+    "speaker": "Thought",
+    "scene": "B204_Thoughts",
+    "en": "who knows",
+    "ko": "누가 알겠어"
+  },
+  {
+    "key": "K08016",
+    "speaker": "Monk Brother Paul",
+    "scene": "B205_2014_Kingsbridge_Main",
+    "en": "Oh, good day, boy.",
+    "ko": "오, 안녕하냐, 얘야."
+  },
+  {
+    "key": "K08017",
+    "speaker": "Monk Brother Paul",
+    "scene": "B205_2014_Kingsbridge_Main",
+    "en": "If you see your mother, tell her the pain's gotten worse. I think I might take her up on her offer now.",
+    "ko": "네 어미를 보거든 통증이 더 심해졌다고 전해 다오. 이제 그 제안을 받아들여야겠다고."
+  },
+  {
+    "key": "K08018",
+    "speaker": "Monk Brother Paul",
+    "scene": "B205_2014_Kingsbridge_Main",
+    "en": "Oh, don't you ever get as old as I am, boy. 'Tis not natural.",
+    "ko": "아이고, 너는 절대 나만큼 늙지 마라, 얘야. 이건 사람 사는 게 아니야."
+  },
+  {
+    "key": "K08019",
+    "speaker": "Regan Lame",
+    "scene": "B205_2014_Kingsbridge_Main",
+    "en": "(moans)",
+    "ko": "(신음한다)"
+  },
+  {
+    "key": "K08020",
+    "speaker": "Monk Brother Paul",
+    "scene": "B205_2014_Kingsbridge_Main",
+    "en": "Your Mother promised me some relief for the insides.",
+    "ko": "네 어미가 속병에 듣는 걸 주겠다고 약속했단다."
+  },
+  {
+    "key": "K08021",
+    "speaker": "Monk Brother Paul",
+    "scene": "B205_2014_Kingsbridge_Main",
+    "en": "I'd be inclined to call her a good woman, but so far it's only been a promise.",
+    "ko": "좋은 여자라고 해 주고 싶다만, 아직까진 약속뿐이구나."
+  },
+  {
+    "key": "K08022",
+    "speaker": "Monk Brother Paul",
+    "scene": "B205_2014_Kingsbridge_Main",
+    "en": "Well don't just stand there, boy. Make yourself useful!",
+    "ko": "거기 멍하니 서 있지만 말고, 얘야. 쓸모 있는 일 좀 해라!"
+  },
+  {
+    "key": "K08023",
+    "speaker": "Ellen",
+    "scene": "B205_2014_Kingsbridge_Main",
+    "en": "(whimpers)",
+    "ko": "(훌쩍인다)"
+  },
+  {
+    "key": "K08024",
+    "speaker": "Jack",
+    "scene": "B205_2014_Kingsbridge_Main",
+    "en": "No! What am I thinking?",
+    "ko": "안 돼! 내가 무슨 생각을 하는 거지?"
+  },
+  {
+    "key": "K08025",
+    "speaker": "Jack",
+    "scene": "B205_2014_Kingsbridge_Main",
+    "en": "Am I really this bad?",
+    "ko": "내가 정말 이렇게 나쁜 사람인가?"
+  }
+]

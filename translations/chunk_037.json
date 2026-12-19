@@ -1,0 +1,1822 @@
+[
+  {
+    "key": "K08026",
+    "speaker": "Item",
+    "scene": "B205_2023_Kingsbridge_Cathedral",
+    "en": "What've you got there?",
+    "ko": "거기 뭘 들고 있어?"
+  },
+  {
+    "key": "K08027",
+    "speaker": "Item",
+    "scene": "B205_2023_Kingsbridge_Cathedral",
+    "en": "It's sage. It's good for your teeth and breath, if you chew it.",
+    "ko": "세이지야. 씹으면 이랑 입 냄새에 좋아."
+  },
+  {
+    "key": "K08028",
+    "speaker": "Item",
+    "scene": "B205_2023_Kingsbridge_Cathedral",
+    "en": "Yeah, right! Don't mess with me!",
+    "ko": "그래, 퍽이나! 놀리지 마!"
+  },
+  {
+    "key": "K08029",
+    "speaker": "Item",
+    "scene": "B205_2023_Kingsbridge_Cathedral",
+    "en": "Really? Huh. Your mother taught you that?",
+    "ko": "정말? 흠. 너희 엄마가 가르쳐 줬어?"
+  },
+  {
+    "key": "K08030",
+    "speaker": "Item",
+    "scene": "B205_2023_Kingsbridge_Cathedral",
+    "en": "I promised Mother not to fight anymore.",
+    "ko": "엄마한테 이제 안 싸우겠다고 약속했어."
+  },
+  {
+    "key": "K08031",
+    "speaker": "Ellen",
+    "scene": "B205_2023_Kingsbridge_Cathedral",
+    "en": "Off you go, Jack.",
+    "ko": "어서 가 봐, 잭."
+  },
+  {
+    "key": "K08032",
+    "speaker": "Ellen",
+    "scene": "B205_2023_Kingsbridge_Cathedral",
+    "en": "Don't let old Paul wait. He's at the bridge.",
+    "ko": "폴 할아버지 기다리게 하지 마. 다리에 계셔."
+  },
+  {
+    "key": "K08033",
+    "speaker": "Jack",
+    "scene": "B205_2023_Kingsbridge_Cathedral",
+    "en": "Mother, will you hold on to my slingshot?",
+    "ko": "엄마, 내 새총 좀 맡아 줄래?"
+  },
+  {
+    "key": "K08034",
+    "speaker": "Jack",
+    "scene": "B205_2023_Kingsbridge_Cathedral",
+    "en": "I don't want to hurt people anymore.",
+    "ko": "이제 사람들을 다치게 하고 싶지 않아."
+  },
+  {
+    "key": "K08035",
+    "speaker": "Ellen",
+    "scene": "B205_2023_Kingsbridge_Cathedral",
+    "en": "Jack, what did you do?",
+    "ko": "잭, 무슨 짓을 한 거니?"
+  },
+  {
+    "key": "K08036",
+    "speaker": "Jack",
+    "scene": "B205_2023_Kingsbridge_Cathedral",
+    "en": "Nothing. I just don't want to hurt anyone. That's all.",
+    "ko": "아무것도 안 했어. 그냥 아무도 다치게 하고 싶지 않을 뿐이야. 그게 다야."
+  },
+  {
+    "key": "K08037",
+    "speaker": "Ellen",
+    "scene": "B205_2023_Kingsbridge_Cathedral",
+    "en": "You know, if you are capable of hurting people with a slingshot, you can also hurt them without.",
+    "ko": "있잖니, 새총으로 사람을 다치게 할 수 있다면 새총 없이도 다치게 할 수 있어."
+  },
+  {
+    "key": "K08038",
+    "speaker": "Ellen",
+    "scene": "B205_2023_Kingsbridge_Cathedral",
+    "en": "Keep your slingshot and be kind to whomever deserves it. That's the only way to be good.",
+    "ko": "새총은 네가 갖고 있고, 그럴 자격이 있는 사람에게 친절하게 대하렴. 착하게 사는 길은 그것뿐이란다."
+  },
+  {
+    "key": "K08039",
+    "speaker": "Ellen",
+    "scene": "B205_2023_Kingsbridge_Cathedral",
+    "en": "Keep it, Jack. You will do good.",
+    "ko": "갖고 있어, 잭. 넌 잘할 거야."
+  },
+  {
+    "key": "K08040",
+    "speaker": "Item",
+    "scene": "B205_2023_Kingsbridge_Cathedral",
+    "en": "There's nothing left to hit.",
+    "ko": "이제 맞힐 게 남아 있지 않아."
+  },
+  {
+    "key": "K08041",
+    "speaker": "Jack",
+    "scene": "B205_2023_Kingsbridge_Cathedral",
+    "en": "No, the rock could scratch Tom's drawing.",
+    "ko": "안 돼, 돌멩이가 톰 아저씨 그림을 긁을지도 몰라."
+  },
+  {
+    "key": "K08042",
+    "speaker": "Jack",
+    "scene": "B205_2023_Kingsbridge_Cathedral",
+    "en": "I shouldn't. I could destroy something.",
+    "ko": "그러면 안 되지. 뭔가 부숴 버릴 수도 있어."
+  },
+  {
+    "key": "K08043",
+    "speaker": "Jack",
+    "scene": "B205_2023_Kingsbridge_Cathedral",
+    "en": "Hmph, whatever.",
+    "ko": "흥, 됐어."
+  },
+  {
+    "key": "K08044",
+    "speaker": "Jack",
+    "scene": "B205_2023_Kingsbridge_Cathedral",
+    "en": "Hmph, no, I'm done.",
+    "ko": "흥, 아니, 이제 안 할래."
+  },
+  {
+    "key": "K08045",
+    "speaker": "Jack",
+    "scene": "B205_2023_Kingsbridge_Cathedral",
+    "en": "That would be mean. Everyone would hate me.",
+    "ko": "그건 못된 짓이야. 다들 날 싫어할 거야."
+  },
+  {
+    "key": "K08046",
+    "speaker": "Jack",
+    "scene": "B205_2023_Kingsbridge_Cathedral",
+    "en": "I don't think Paul is among them. Mother said he's at the bridge.",
+    "ko": "저 사람들 중에 폴 할아버지는 없는 것 같아. 엄마가 다리에 계신다고 했어."
+  },
+  {
+    "key": "K08047",
+    "speaker": "Jack",
+    "scene": "B205_2023_Kingsbridge_Cathedral",
+    "en": "Mother should take my slingshot away from me!",
+    "ko": "엄마가 내 새총을 빼앗아 가야 해!"
+  },
+  {
+    "key": "K08048",
+    "speaker": "Jack",
+    "scene": "B205_2023_Kingsbridge_Cathedral",
+    "en": "Mother said I have to be kind! No more slingshooting!",
+    "ko": "엄마가 착하게 굴라고 했어! 새총은 이제 그만!"
+  },
+  {
+    "key": "K08049",
+    "speaker": "Tom",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "Look here first.",
+    "ko": "먼저 여기를 보십시오."
+  },
+  {
+    "key": "K08050",
+    "speaker": "Tom",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "Imagine you're standing in the centre of the nave, looking at the wall. This is what you see.",
+    "ko": "신랑 한가운데 서서 벽을 바라보고 있다고 상상해 보십시오. 그러면 이렇게 보입니다."
+  },
+  {
+    "key": "K08051",
+    "speaker": "Philip",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "Are those windows?",
+    "ko": "저게 창문인가?"
+  },
+  {
+    "key": "K08052",
+    "speaker": "Tom",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "Right. But that's not all.",
+    "ko": "그렇습니다. 하지만 그게 다가 아닙니다."
+  },
+  {
+    "key": "K08053",
+    "speaker": "Tom",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "Let me tell you more about the walls.",
+    "ko": "벽에 대해 더 말씀드리겠습니다."
+  },
+  {
+    "key": "K08054",
+    "speaker": "Tom",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "If you were facing the cathedral with the front wall torn down, you would see it like this.",
+    "ko": "정면 벽을 허물고 대성당을 마주 본다면 이렇게 보일 겁니다."
+  },
+  {
+    "key": "K08055",
+    "speaker": "Philip",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "Interesting.",
+    "ko": "흥미롭군."
+  },
+  {
+    "key": "K08056",
+    "speaker": "Philip",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "What's that coming out from above the entrance?",
+    "ko": "입구 위로 솟은 저건 무엇인가?"
+  },
+  {
+    "key": "K08057",
+    "speaker": "Tom",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "If you would look at the second drawing again.",
+    "ko": "두 번째 그림을 다시 봐 주시겠습니까."
+  },
+  {
+    "key": "K08058",
+    "speaker": "Tom",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "When we walk around the site, we mark where the walls will be, the pillars, the doors and buttresses.",
+    "ko": "부지를 돌며 벽, 기둥, 문, 부벽이 들어설 자리를 표시합니다."
+  },
+  {
+    "key": "K08059",
+    "speaker": "Tom",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "Now for that we need a plan like this—to tell us where to place our pegs and string.",
+    "ko": "그러려면 이런 평면도가 필요합니다—말뚝과 줄을 어디에 칠지 알려 주니까요."
+  },
+  {
+    "key": "K08060",
+    "speaker": "Philip",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "Is this how birds would see our church?",
+    "ko": "새가 보면 우리 성당이 이렇게 보이겠군?"
+  },
+  {
+    "key": "K08061",
+    "speaker": "Jack and Aliena",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "Exactly.",
+    "ko": "바로 그렇습니다."
+  },
+  {
+    "key": "K08062",
+    "speaker": "Tom",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "I haven't told you everything about the floor plan yet.",
+    "ko": "평면도에 대해 아직 다 말씀드리지 않았습니다."
+  },
+  {
+    "key": "K08063",
+    "speaker": "Tom",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "On top are the clerestory windows.",
+    "ko": "맨 위에는 고창층 창문이 있습니다."
+  },
+  {
+    "key": "K08064",
+    "speaker": "Tom",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "Shall I go on?",
+    "ko": "계속할까요?"
+  },
+  {
+    "key": "K08065",
+    "speaker": "Philip",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "Yes, yes, of course. I was just thinking. Keep going.",
+    "ko": "그래, 그래, 물론이지. 잠시 생각 중이었네. 계속하게."
+  },
+  {
+    "key": "K08066",
+    "speaker": "Philip",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "I can see you have put a lot of thought into this.",
+    "ko": "많이 고심했다는 게 보이는군."
+  },
+  {
+    "key": "K08067",
+    "speaker": "Philip",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "I was just wondering—",
+    "ko": "그저 궁금했을 뿐인데—"
+  },
+  {
+    "key": "K08068",
+    "speaker": "Tom",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "The clerestory makes up two thirds of the upper half.",
+    "ko": "위쪽 절반 중 3분의 2를 고창층이 차지합니다."
+  },
+  {
+    "key": "K08069",
+    "speaker": "Tom",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "It's important that the wall is well proportioned—to hold and to look beautiful.",
+    "ko": "벽의 비례가 잘 맞아야 합니다—버티기 위해서도, 아름다워 보이기 위해서도요."
+  },
+  {
+    "key": "K08070",
+    "speaker": "Tom",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "Starting right in the middle is the tribune gallery.",
+    "ko": "정확히 한가운데서부터 이층 회랑이 시작됩니다."
+  },
+  {
+    "key": "K08071",
+    "speaker": "Tom",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "Any further questions concerning the gallery?",
+    "ko": "이층 회랑에 대해 더 궁금하신 점이 있습니까?"
+  },
+  {
+    "key": "K08072",
+    "speaker": "Tom",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "On the lowest level are the pillars of the arcade. They're joined by arches making up the bays.",
+    "ko": "가장 아래층에는 아케이드 기둥이 있습니다. 기둥끼리 아치로 이어져 칸을 이룹니다."
+  },
+  {
+    "key": "K08073",
+    "speaker": "Tom",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "Through the archways you can see the windows in the aisle.",
+    "ko": "아치 사이로 측랑의 창문이 보입니다."
+  },
+  {
+    "key": "K08074",
+    "speaker": "Tom",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "The bays of the arcade will all be handled equally.",
+    "ko": "아케이드의 칸은 모두 똑같이 만들 겁니다."
+  },
+  {
+    "key": "K08075",
+    "speaker": "Tom",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "Spanning the length of the entire building.",
+    "ko": "건물 전체 길이에 걸쳐서요."
+  },
+  {
+    "key": "K08076",
+    "speaker": "Tom",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "The nave will be about thirty-two feet high and will appear even higher.",
+    "ko": "신랑은 높이가 32피트쯤 되겠지만 실제보다 훨씬 높아 보일 겁니다."
+  },
+  {
+    "key": "K08077",
+    "speaker": "Philip",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "Drawing the eye heavenward with its loftiness.",
+    "ko": "그 높이로 눈길을 하늘로 이끌겠군."
+  },
+  {
+    "key": "K08078",
+    "speaker": "Tom",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "Well said. A chamber worthy of God.",
+    "ko": "옳은 말씀입니다. 하느님께 걸맞은 공간이지요."
+  },
+  {
+    "key": "K08079",
+    "speaker": "Philip",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "I always wondered how walls this high could hold up so well.",
+    "ko": "이렇게 높은 벽이 어떻게 그리 잘 버티는지 늘 궁금했네."
+  },
+  {
+    "key": "K08080",
+    "speaker": "Philip",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "Held together by the aisles and buttresses. Splendid.",
+    "ko": "측랑과 부벽이 받쳐 주는 거로군. 훌륭하네."
+  },
+  {
+    "key": "K08081",
+    "speaker": "Philip",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "What about the other drawings?",
+    "ko": "다른 그림들은 어떤가?"
+  },
+  {
+    "key": "K08082",
+    "speaker": "Tom",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "The Lord will be satisfied with a nave like this.",
+    "ko": "이런 신랑이라면 주님께서도 흡족해하실 겁니다."
+  },
+  {
+    "key": "K08083",
+    "speaker": "Philip",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "That is only for the Lord to know.",
+    "ko": "그건 주님만이 아실 일이네."
+  },
+  {
+    "key": "K08084",
+    "speaker": "Tom",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "That's the tower, of course.",
+    "ko": "물론 그건 탑입니다."
+  },
+  {
+    "key": "K08085",
+    "speaker": "Philip",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "I thought so but why is it right above the nave? Shouldn't it be closer to the transept?",
+    "ko": "그럴 줄 알았네만, 왜 신랑 바로 위에 있나? 익랑 쪽에 더 가까워야 하지 않나?"
+  },
+  {
+    "key": "K08086",
+    "speaker": "Tom",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "Oh, don't be fooled.",
+    "ko": "아, 속지 마십시오."
+  },
+  {
+    "key": "K08087",
+    "speaker": "Tom",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "The tower is of course farther back, but one cannot show depth in a drawing.",
+    "ko": "탑은 물론 더 뒤쪽에 있지만, 그림으로는 깊이를 보여 줄 수가 없습니다."
+  },
+  {
+    "key": "K08088",
+    "speaker": "Philip",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "Ah, of course.",
+    "ko": "아, 그렇군."
+  },
+  {
+    "key": "K08089",
+    "speaker": "Philip",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "How high will it be?",
+    "ko": "얼마나 높아지나?"
+  },
+  {
+    "key": "K08090",
+    "speaker": "Tom",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "Let me know, when you have decided on the tower's height.",
+    "ko": "탑 높이를 정하시면 알려 주십시오."
+  },
+  {
+    "key": "K08091",
+    "speaker": "Philip",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "Well, first I have to decide if you are even the right man for the job, haven't I?",
+    "ko": "글쎄, 그보다 먼저 자네가 이 일에 맞는 사람인지부터 정해야 하지 않겠나?"
+  },
+  {
+    "key": "K08092",
+    "speaker": "Tom",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "You recognise the aisles?",
+    "ko": "측랑은 알아보시겠습니까?"
+  },
+  {
+    "key": "K08093",
+    "speaker": "Philip",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "Of course. I've been in quite a few churches in my time.",
+    "ko": "물론이지. 나도 지금껏 성당은 꽤 많이 다녀 봤네."
+  },
+  {
+    "key": "K08094",
+    "speaker": "Tom",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "Did you know then that their purpose is to support the nave?",
+    "ko": "측랑이 신랑을 받치려고 있다는 건 알고 계셨습니까?"
+  },
+  {
+    "key": "K08095",
+    "speaker": "Philip",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "Yes, you already mentioned it.",
+    "ko": "그래, 아까 말했지."
+  },
+  {
+    "key": "K08096",
+    "speaker": "Philip",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "Fascinating. I must say, you do know your craft, Master Builder.",
+    "ko": "대단하군. 정말이지 자네는 자기 일을 잘 아는군, 건축 장인."
+  },
+  {
+    "key": "K08097",
+    "speaker": "Tom",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "Not many understand the importance of the aisles.",
+    "ko": "측랑이 얼마나 중요한지 아는 사람은 많지 않습니다."
+  },
+  {
+    "key": "K08098",
+    "speaker": "Philip",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "I can imagine.",
+    "ko": "그렇겠지."
+  },
+  {
+    "key": "K08099",
+    "speaker": "Tom",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "The walls of the nave are held by the aisles and buttresses bearing the pressure from the side.",
+    "ko": "신랑 벽은 옆에서 오는 압력을 견디는 측랑과 부벽이 붙잡아 줍니다."
+  },
+  {
+    "key": "K08100",
+    "speaker": "Philip",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "Very interesting.",
+    "ko": "아주 흥미롭군."
+  },
+  {
+    "key": "K08101",
+    "speaker": "Philip",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "Now tell me more about the construction on top.",
+    "ko": "이제 위쪽 구조를 더 설명해 주게."
+  },
+  {
+    "key": "K08102",
+    "speaker": "Philip",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "The nave is very high, isn't it?",
+    "ko": "신랑이 아주 높군, 그렇지?"
+  },
+  {
+    "key": "K08103",
+    "speaker": "Tom",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "No cathedral could stand without the buttresses and aisles.",
+    "ko": "부벽과 측랑 없이는 어떤 대성당도 서 있을 수 없습니다."
+  },
+  {
+    "key": "K08104",
+    "speaker": "Philip",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "Yes, you mentioned that already.",
+    "ko": "그래, 그건 아까 말했네."
+  },
+  {
+    "key": "K08105",
+    "speaker": "Tom",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "The nave is on the left. It has six bays.",
+    "ko": "왼쪽이 신랑입니다. 여섯 칸입니다."
+  },
+  {
+    "key": "K08106",
+    "speaker": "Philip",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "And the chancel?",
+    "ko": "내진은?"
+  },
+  {
+    "key": "K08107",
+    "speaker": "Philip",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "Hm, hm, hm...",
+    "ko": "흠, 흠, 흠..."
+  },
+  {
+    "key": "K08108",
+    "speaker": "Tom",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "Is there anything more you want to know about the nave?",
+    "ko": "신랑에 대해 더 알고 싶으신 게 있습니까?"
+  },
+  {
+    "key": "K08109",
+    "speaker": "Philip",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "No, go on.",
+    "ko": "아니, 계속하게."
+  },
+  {
+    "key": "K08110",
+    "speaker": "Tom",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "The chancel will have four bays.",
+    "ko": "내진은 네 칸이 될 겁니다."
+  },
+  {
+    "key": "K08111",
+    "speaker": "Philip",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "What about the nave?",
+    "ko": "신랑은 어떤가?"
+  },
+  {
+    "key": "K08112",
+    "speaker": "Tom",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "I understand the chancel is very important. I can assure you, it will be beautiful.",
+    "ko": "내진이 무척 중요하다는 건 압니다. 장담컨대 아름다울 겁니다."
+  },
+  {
+    "key": "K08113",
+    "speaker": "Philip",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "You can read my mind, Master Builder. Go on.",
+    "ko": "내 마음을 읽는군, 건축 장인. 계속하게."
+  },
+  {
+    "key": "K08114",
+    "speaker": "Tom",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "Here you can see the transept.",
+    "ko": "여기가 익랑입니다."
+  },
+  {
+    "key": "K08115",
+    "speaker": "Philip",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "I noticed, yes.",
+    "ko": "그래, 봤네."
+  },
+  {
+    "key": "K08116",
+    "speaker": "Philip",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "It is remarkable how much you can reveal with so few lines.",
+    "ko": "이렇게 적은 선으로 이토록 많은 걸 보여 주다니 놀랍군."
+  },
+  {
+    "key": "K08117",
+    "speaker": "Tom",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "If you have no concerns regarding the transept I would like to move on.",
+    "ko": "익랑에 대해 염려하실 게 없으시면 다음으로 넘어가겠습니다."
+  },
+  {
+    "key": "K08118",
+    "speaker": "Philip",
+    "scene": "B205_2200_Kingsbridge_Drawing",
+    "en": "By all means.",
+    "ko": "물론이지."
+  },
+  {
+    "key": "K08119",
+    "speaker": "",
+    "scene": "B205_construction",
+    "en": "Explore the construction site.",
+    "ko": "공사장 둘러보기"
+  },
+  {
+    "key": "K08120",
+    "speaker": "Cantor",
+    "scene": "B205_Cutscenes",
+    "en": "But how are we to pray and contemplate like this?",
+    "ko": "하지만 이래서야 어떻게 기도하고 묵상하란 말이에요?"
+  },
+  {
+    "key": "K08121",
+    "speaker": "Cantor",
+    "scene": "B205_Cutscenes",
+    "en": "I don't dare even to send my choir out there!",
+    "ko": "성가대를 저기 내보낼 엄두도 안 나요!"
+  },
+  {
+    "key": "K08122",
+    "speaker": "Andrew Sacrist",
+    "scene": "B205_Cutscenes",
+    "en": "We shall get used to it. All of us.",
+    "ko": "익숙해질 거예요. 우리 모두."
+  },
+  {
+    "key": "K08123",
+    "speaker": "Andrew Sacrist",
+    "scene": "B205_Cutscenes",
+    "en": "Is everyone ready?",
+    "ko": "다들 준비됐나요?"
+  },
+  {
+    "key": "K08124",
+    "speaker": "ChoirMonk1",
+    "scene": "B205_Cutscenes",
+    "en": "Yes, everyone will be there.",
+    "ko": "네, 다들 올 거예요."
+  },
+  {
+    "key": "K08125",
+    "speaker": "FishingNovice",
+    "scene": "B205_Cutscenes",
+    "en": "I don't see why I have to come.",
+    "ko": "제가 왜 가야 하는지 모르겠어요."
+  },
+  {
+    "key": "K08126",
+    "speaker": "Andrew Sacrist",
+    "scene": "B205_Cutscenes",
+    "en": "Listen, I know you were the one who stole the keys.",
+    "ko": "잘 듣게. 열쇠를 훔친 게 자네라는 거 알고 있네."
+  },
+  {
+    "key": "K08127",
+    "speaker": "Andrew Sacrist",
+    "scene": "B205_Cutscenes",
+    "en": "Philip knows that as well, but he never told anyone. Not even Remigius.",
+    "ko": "필립 수도원장님도 아시지만 아무에게도 말하지 않으셨지. 레미기우스에게조차."
+  },
+  {
+    "key": "K08128",
+    "speaker": "Andrew Sacrist",
+    "scene": "B205_Cutscenes",
+    "en": "We believe you can do better. You will do better.",
+    "ko": "우린 자네가 더 잘할 수 있다고 믿네. 자넨 더 잘할 걸세."
+  },
+  {
+    "key": "K08129",
+    "speaker": "Andrew Sacrist",
+    "scene": "B205_Cutscenes",
+    "en": "The least you can do now is show respect for our prior. Is that understood, Brother Marcus?",
+    "ko": "지금 자네가 할 수 있는 최소한의 일은 우리 수도원장님께 존경을 표하는 걸세. 알겠나, 마커스 수사?"
+  },
+  {
+    "key": "K08130",
+    "speaker": "FishingNovice",
+    "scene": "B205_Cutscenes",
+    "en": "Yes, of course.",
+    "ko": "네, 물론입니다."
+  },
+  {
+    "key": "K08131",
+    "speaker": "Cuthbert",
+    "scene": "B205_Cutscenes",
+    "en": "We must be thankful for all of this.",
+    "ko": "우리는 이 모든 것에 감사해야 해요."
+  },
+  {
+    "key": "K08132",
+    "speaker": "Cuthbert",
+    "scene": "B205_Cutscenes",
+    "en": "For each noise.",
+    "ko": "소리 하나하나에."
+  },
+  {
+    "key": "K08133",
+    "speaker": "Cuthbert",
+    "scene": "B205_Cutscenes",
+    "en": "Each face that disturbs us here.",
+    "ko": "여기서 우릴 성가시게 하는 얼굴 하나하나에."
+  },
+  {
+    "key": "K08134",
+    "speaker": "2014cu2 Walter",
+    "scene": "B205_Cutscenes",
+    "en": "Shall we go after them?",
+    "ko": "쫓아갈까요?"
+  },
+  {
+    "key": "K08135",
+    "speaker": "2014cu2 William",
+    "scene": "B205_Cutscenes",
+    "en": "No. Now we know where we can find them.",
+    "ko": "아니. 이제 어디 가면 찾을 수 있는지 알았으니까."
+  },
+  {
+    "key": "K08136",
+    "speaker": "2014cu2 William",
+    "scene": "B205_Cutscenes",
+    "en": "Hargh.",
+    "ko": "하르륵."
+  },
+  {
+    "key": "K08137",
+    "speaker": "2014cu2 William",
+    "scene": "B205_Cutscenes",
+    "en": "Ho!",
+    "ko": "호!"
+  },
+  {
+    "key": "K08138",
+    "speaker": "Tom",
+    "scene": "B205_Cutscenes",
+    "en": "We shall start with the chancel, then gradually work our way from east to west.",
+    "ko": "내진부터 시작해서 차츰 동쪽에서 서쪽으로 지어 나가겠습니다."
+  },
+  {
+    "key": "K08139",
+    "speaker": "Tom",
+    "scene": "B205_Cutscenes",
+    "en": "That's the way it's done. The way I was taught to do it.",
+    "ko": "원래 그렇게 하는 겁니다. 저도 그렇게 배웠고요."
+  },
+  {
+    "key": "K08140",
+    "speaker": "Philip",
+    "scene": "B205_Cutscenes",
+    "en": "I value your enthusiasm, my dear mason.",
+    "ko": "자네의 열의는 높이 사네, 석공 양반."
+  },
+  {
+    "key": "K08141",
+    "speaker": "Philip",
+    "scene": "B205_Cutscenes",
+    "en": "But so far we're only cleaning up.",
+    "ko": "하지만 지금은 겨우 잔해를 치우는 중이네."
+  },
+  {
+    "key": "K08142",
+    "speaker": "Philip",
+    "scene": "B205_Cutscenes",
+    "en": "I haven't even considered hiring a master builder yet—neither you, nor anyone else.",
+    "ko": "아직 건축 장인을 고용할 생각조차 안 했네—자네든, 다른 누구든."
+  },
+  {
+    "key": "K08143",
+    "speaker": "Tom",
+    "scene": "B205_Cutscenes",
+    "en": "May I show you some drawings?",
+    "ko": "그림을 좀 보여 드려도 되겠습니까?"
+  },
+  {
+    "key": "K08144",
+    "speaker": "Tom",
+    "scene": "B205_Cutscenes",
+    "en": "Prior?",
+    "ko": "수도원장님?"
+  },
+  {
+    "key": "K08145",
+    "speaker": "Tom",
+    "scene": "B205_Cutscenes",
+    "en": "My first wife, Agnes, she died without a priest, and she's buried in unconsecrated ground.",
+    "ko": "제 첫 아내 애그니스는 사제도 없이 죽었고, 축성되지 않은 땅에 묻혔습니다."
+  },
+  {
+    "key": "K08146",
+    "speaker": "Tom",
+    "scene": "B205_Cutscenes",
+    "en": "Sometimes a man builds a chapel, or founds a monastery, in the hope that in the afterlife God will remember his piety.",
+    "ko": "사람들은 가끔 내세에서 하느님께서 자기 신앙심을 기억해 주시길 바라며 예배당을 짓거나 수도원을 세우지요."
+  },
+  {
+    "key": "K08147",
+    "speaker": "Tom",
+    "scene": "B205_Cutscenes",
+    "en": "I just wonder. Do you think my design might serve to protect Agnes' soul?",
+    "ko": "그래서 여쭙고 싶습니다. 제 설계가 애그니스의 영혼을 지켜 줄 수 있을까요?"
+  },
+  {
+    "key": "K08148",
+    "speaker": "Philip",
+    "scene": "B205_Cutscenes",
+    "en": "God no longer asks for blood sacrifices, for the ultimate sacrifice has already been made.",
+    "ko": "하느님께서는 더 이상 피의 제물을 요구하지 않으시네. 궁극의 제물이 이미 바쳐졌으니까."
+  },
+  {
+    "key": "K08149",
+    "speaker": "Philip",
+    "scene": "B205_Cutscenes",
+    "en": "But the lesson of Abraham's story is that God demands the best we have to offer, that which is most precious to us.",
+    "ko": "하지만 아브라함 이야기가 주는 가르침은, 하느님께서 우리가 바칠 수 있는 가장 좋은 것, 우리에게 가장 소중한 것을 원하신다는 걸세."
+  },
+  {
+    "key": "K08150",
+    "speaker": "Philip",
+    "scene": "B205_Cutscenes",
+    "en": "So you must ask yourself, is this design the best thing you could offer?",
+    "ko": "그러니 스스로 물어보게. 이 설계가 자네가 바칠 수 있는 가장 좋은 것인가?"
+  },
+  {
+    "key": "K08151",
+    "speaker": "Tom",
+    "scene": "B205_Cutscenes",
+    "en": "Except for my children, yes.",
+    "ko": "제 아이들만 빼면, 그렇습니다."
+  },
+  {
+    "key": "K08152",
+    "speaker": "Philip",
+    "scene": "B205_Cutscenes",
+    "en": "Then rest easy, Tom Builder. God will accept it.",
+    "ko": "그렇다면 마음 놓게, 톰 빌더. 하느님께서 받아 주실 걸세."
+  },
+  {
+    "key": "K08153",
+    "speaker": "Ellen",
+    "scene": "B205_Cutscenes",
+    "en": "Jack, do me a favour and give Paul these herbs, will you?",
+    "ko": "잭, 부탁인데 이 약초 좀 폴 수사님께 갖다드리겠니?"
+  },
+  {
+    "key": "K08154",
+    "speaker": "Jack",
+    "scene": "B205_Cutscenes",
+    "en": "But he's a monk! You don't like monks!",
+    "ko": "하지만 그 사람 수도사잖아! 엄마는 수도사 싫어하잖아!"
+  },
+  {
+    "key": "K08155",
+    "speaker": "Ellen",
+    "scene": "B205_Cutscenes",
+    "en": "Well, it turns out, not all of them are bad.",
+    "ko": "음, 알고 보니 다 나쁜 건 아니더라."
+  },
+  {
+    "key": "K08156",
+    "speaker": "Ellen",
+    "scene": "B205_Cutscenes",
+    "en": "Still, be careful before you trust any one of them.",
+    "ko": "그래도 그중 누구든 믿기 전엔 조심해야 해."
+  },
+  {
+    "key": "K08157",
+    "speaker": "Remigius",
+    "scene": "B205_Cutscenes",
+    "en": "Well, your son already trusted me.",
+    "ko": "글쎄, 네 아들은 벌써 나를 믿던데."
+  },
+  {
+    "key": "K08158",
+    "speaker": "Remigius",
+    "scene": "B205_Cutscenes",
+    "en": "Oh yes, I know that the builder is not his father, and I also know about you.",
+    "ko": "오, 그래, 저 건축가가 그 애 아비가 아니란 것도 알고, 너에 대해서도 알지."
+  },
+  {
+    "key": "K08159",
+    "speaker": "Remigius",
+    "scene": "B205_Cutscenes",
+    "en": "It won't be long till they throw you out of Kingsbridge, Witch!",
+    "ko": "머지않아 다들 널 킹스브리지에서 쫓아낼 거다, 마녀야!"
+  },
+  {
+    "key": "K08160",
+    "speaker": "Remigius",
+    "scene": "B205_Cutscenes",
+    "en": "It won't be long till they throw you out of Kingsbridge, witch!",
+    "ko": "머지않아 다들 널 킹스브리지에서 쫓아낼 거다, 마녀야!"
+  },
+  {
+    "key": "K08161",
+    "speaker": "Monk kneeling",
+    "scene": "B205_Cutscenes",
+    "en": "There he is!",
+    "ko": "저기 오신다!"
+  },
+  {
+    "key": "K08162",
+    "speaker": "Monk kneeling",
+    "scene": "B205_Cutscenes",
+    "en": "Give our prior the welcome he deserves!",
+    "ko": "우리 수도원장님께 마땅한 환영을 드립시다!"
+  },
+  {
+    "key": "K08163",
+    "speaker": "Philip",
+    "scene": "B205_Cutscenes",
+    "en": "Oh, erm...",
+    "ko": "아, 음..."
+  },
+  {
+    "key": "K08164",
+    "speaker": "Philip",
+    "scene": "B205_Cutscenes",
+    "en": "You know, I am only following God's will.",
+    "ko": "알다시피, 나는 그저 하느님의 뜻을 따를 뿐이네."
+  },
+  {
+    "key": "K08165",
+    "speaker": "Philip",
+    "scene": "B205_Cutscenes",
+    "en": "Well, erm, thank you.",
+    "ko": "그, 음, 고맙네."
+  },
+  {
+    "key": "K08166",
+    "speaker": "Monk kneeling",
+    "scene": "B205_Cutscenes",
+    "en": "Prepare to raise the bell! Make the prior proud!",
+    "ko": "종을 올릴 준비를 하세요! 수도원장님을 자랑스럽게 해 드립시다!"
+  },
+  {
+    "key": "K08167",
+    "speaker": "Ellen",
+    "scene": "B205_Cutscenes",
+    "en": "Go on, Jack. Don't forget about Paul's herbs.",
+    "ko": "어서 가, 잭. 폴 수사님 약초 잊지 말고."
+  },
+  {
+    "key": "K08168",
+    "speaker": "Remigius",
+    "scene": "B205_Cutscenes",
+    "en": "Where have I seen that woman before?",
+    "ko": "저 여자를 어디서 봤더라?"
+  },
+  {
+    "key": "K08169",
+    "speaker": "Choice",
+    "scene": "B205_D1",
+    "en": "”Twice as high as the rest.”",
+    "ko": "“나머지의 두 배 높이로.”"
+  },
+  {
+    "key": "K08170",
+    "speaker": "Choice",
+    "scene": "B205_D1",
+    "en": "”Three halves of the nave.”",
+    "ko": "“신랑의 한 배 반 높이로.”"
+  },
+  {
+    "key": "K08171",
+    "speaker": "Choice",
+    "scene": "B205_D1",
+    "en": "”How high would you like it to be?”",
+    "ko": "“얼마나 높기를 원하십니까?”"
+  },
+  {
+    "key": "K08172",
+    "speaker": "Choice",
+    "scene": "B205_D1",
+    "en": "”Can you afford to build it bigger?”",
+    "ko": "“더 크게 지을 여유가 있으십니까?”"
+  },
+  {
+    "key": "K08173",
+    "speaker": "Choice",
+    "scene": "B205_D1",
+    "en": "”It would be smaller, but not less impressive.”",
+    "ko": "“작아지지만 웅장함은 덜하지 않습니다.”"
+  },
+  {
+    "key": "K08174",
+    "speaker": "Choice",
+    "scene": "B205_D1",
+    "en": "”No more than three thousand pounds.” (optimistic)",
+    "ko": "“3천 파운드를 넘지 않습니다.” (낙관적)"
+  },
+  {
+    "key": "K08175",
+    "speaker": "Choice",
+    "scene": "B205_D1",
+    "en": "”Three thousand pounds at the least.” (pessimistic)",
+    "ko": "“적어도 3천 파운드는 듭니다.” (비관적)"
+  },
+  {
+    "key": "K08176",
+    "speaker": "Choice",
+    "scene": "B205_D1",
+    "en": "”Fifteen years with thirty masons.”",
+    "ko": "“석공 서른 명으로 15년.”"
+  },
+  {
+    "key": "K08177",
+    "speaker": "Choice",
+    "scene": "B205_D1",
+    "en": "”Eight to ten years with sixty masons.”",
+    "ko": "“석공 예순 명으로 8~10년.”"
+  },
+  {
+    "key": "K08178",
+    "speaker": "Choice",
+    "scene": "B205_D1",
+    "en": "(Warn them of Judgement Day)",
+    "ko": "(최후의 심판을 경고한다)"
+  },
+  {
+    "key": "K08179",
+    "speaker": "Choice",
+    "scene": "B205_D1",
+    "en": "(Remind them of God's mercy)",
+    "ko": "(하느님의 자비를 일깨운다)"
+  },
+  {
+    "key": "K08180",
+    "speaker": "Choice",
+    "scene": "B205_D1",
+    "en": "”Because I've seen it done badly.”",
+    "ko": "“엉망으로 지은 걸 봤으니까요.”"
+  },
+  {
+    "key": "K08181",
+    "speaker": "Choice",
+    "scene": "B205_D1",
+    "en": "”Because I want to fully exercise my skill.”",
+    "ko": "“제 솜씨를 마음껏 펼치고 싶으니까요.”"
+  },
+  {
+    "key": "K08182",
+    "speaker": "Choice",
+    "scene": "B205_D1",
+    "en": "”Because it gives meaning to a man's life.”",
+    "ko": "“사람의 삶에 의미를 주니까요.”"
+  },
+  {
+    "key": "K08183",
+    "speaker": "Choice",
+    "scene": "B205_D1",
+    "en": "”Because it will be beautiful.”",
+    "ko": "“아름다울 테니까요.”"
+  },
+  {
+    "key": "K08184",
+    "speaker": "Tom",
+    "scene": "B205_D01_PhilipTom",
+    "en": "Twice as high as the rest—it makes for quite an awe-inspiring view.",
+    "ko": "나머지의 두 배 높이입니다—아주 경외심이 드는 광경이 될 겁니다."
+  },
+  {
+    "key": "K08185",
+    "speaker": "Philip",
+    "scene": "B205_D01_PhilipTom",
+    "en": "It also sounds very expensive.",
+    "ko": "아주 비싸게도 들리는군."
+  },
+  {
+    "key": "K08186",
+    "speaker": "Philip",
+    "scene": "B205_D01_PhilipTom",
+    "en": "Tell me more about the nave.",
+    "ko": "신랑에 대해 더 말해 주게."
+  },
+  {
+    "key": "K08187",
+    "speaker": "Tom",
+    "scene": "B205_D01_PhilipTom",
+    "en": "Three halves of the nave.",
+    "ko": "신랑의 한 배 반 높이입니다."
+  },
+  {
+    "key": "K08188",
+    "speaker": "Philip",
+    "scene": "B205_D01_PhilipTom",
+    "en": "That sounds reasonably modest.",
+    "ko": "그 정도면 꽤 소박하군."
+  },
+  {
+    "key": "K08189",
+    "speaker": "Tom",
+    "scene": "B205_D01_PhilipTom",
+    "en": "How high would you like it to be?",
+    "ko": "얼마나 높기를 원하십니까?"
+  },
+  {
+    "key": "K08190",
+    "speaker": "Philip",
+    "scene": "B205_D01_PhilipTom",
+    "en": "Oh, I am not looking for another Tower of Babel.",
+    "ko": "아, 또 하나의 바벨탑을 바라는 건 아니네."
+  },
+  {
+    "key": "K08191",
+    "speaker": "Philip",
+    "scene": "B205_D01_PhilipTom",
+    "en": "Just for something modest yet awe inspiring.",
+    "ko": "소박하면서도 경외심이 드는 것이면 되네."
+  },
+  {
+    "key": "K08192",
+    "speaker": "Philip",
+    "scene": "B205_D01_PhilipTom",
+    "en": "Hm, it does look quite high.",
+    "ko": "흠, 꽤 높아 보이긴 하는군."
+  },
+  {
+    "key": "K08193",
+    "speaker": "Philip",
+    "scene": "B205_D01_PhilipTom",
+    "en": "I can see the transept is two bays wide. So it will be twelve in total.",
+    "ko": "익랑이 두 칸 너비로군. 그러면 모두 열두 칸이겠어."
+  },
+  {
+    "key": "K08194",
+    "speaker": "Philip",
+    "scene": "B205_D01_PhilipTom",
+    "en": "It does look splendid, but isn't that rather small?",
+    "ko": "훌륭해 보이긴 하네만, 좀 작지 않나?"
+  },
+  {
+    "key": "K08195",
+    "speaker": "Tom",
+    "scene": "B205_D01_PhilipTom",
+    "en": "Can you afford to build it bigger?",
+    "ko": "더 크게 지을 여유가 있으십니까?"
+  },
+  {
+    "key": "K08196",
+    "speaker": "Philip",
+    "scene": "B205_D01_PhilipTom",
+    "en": "I have trouble affording it at all.",
+    "ko": "이것조차 감당하기 버겁네."
+  },
+  {
+    "key": "K08197",
+    "speaker": "Tom",
+    "scene": "B205_D01_PhilipTom",
+    "en": "It would be smaller, but not less impressive.",
+    "ko": "작아지지만 웅장함은 덜하지 않습니다."
+  },
+  {
+    "key": "K08198",
+    "speaker": "Philip",
+    "scene": "B205_D01_PhilipTom",
+    "en": "I guess a small cathedral would be closer to our means.",
+    "ko": "작은 대성당이 우리 형편에 더 맞겠지."
+  },
+  {
+    "key": "K08199",
+    "speaker": "Philip",
+    "scene": "B205_D01_PhilipTom",
+    "en": "It is still all so uncertain.",
+    "ko": "아직 모든 게 너무 불확실하네."
+  },
+  {
+    "key": "K08200",
+    "speaker": "Philip",
+    "scene": "B205_D01_PhilipTom",
+    "en": "Percy Hamleigh would support us with timber and stone, but how do we pay the workers?",
+    "ko": "퍼시 햄리가 목재와 석재를 대 주겠지만, 일꾼들 품삯은 어떻게 치르나?"
+  },
+  {
+    "key": "K08201",
+    "speaker": "Philip",
+    "scene": "B205_D01_PhilipTom",
+    "en": "The king grants us timber and stone and wool from Shiring's pastures.",
+    "ko": "왕께서 목재와 석재, 그리고 샤이어링 목초지의 양모를 내려 주셨네."
+  },
+  {
+    "key": "K08202",
+    "speaker": "Philip",
+    "scene": "B205_D01_PhilipTom",
+    "en": "But only God knows if it will be enough.",
+    "ko": "하지만 그걸로 충분할지는 하느님만 아시지."
+  },
+  {
+    "key": "K08203",
+    "speaker": "Philip",
+    "scene": "B205_D01_PhilipTom",
+    "en": "I don't suppose you have any idea how much this would cost.",
+    "ko": "이게 얼마나 들지 자네도 짐작이 안 가겠지."
+  },
+  {
+    "key": "K08204",
+    "speaker": "Tom",
+    "scene": "B205_D01_PhilipTom",
+    "en": "I know exactly how much this would cost.",
+    "ko": "얼마가 들지 정확히 압니다."
+  },
+  {
+    "key": "K08205",
+    "speaker": "Tom",
+    "scene": "B205_D01_PhilipTom",
+    "en": "It would be no more than three thousand pounds.",
+    "ko": "3천 파운드를 넘지 않을 겁니다."
+  },
+  {
+    "key": "K08206",
+    "speaker": "Tom",
+    "scene": "B205_D01_PhilipTom",
+    "en": "You never know what might happen.",
+    "ko": "무슨 일이 생길지는 아무도 모릅니다."
+  },
+  {
+    "key": "K08207",
+    "speaker": "Tom",
+    "scene": "B205_D01_PhilipTom",
+    "en": "But give or take we will need at least three thousand pounds.",
+    "ko": "하지만 대략 적어도 3천 파운드는 필요할 겁니다."
+  },
+  {
+    "key": "K08208",
+    "speaker": "Philip",
+    "scene": "B205_D01_PhilipTom",
+    "en": "I've spent the last few weeks working out the annual income of the priory.",
+    "ko": "지난 몇 주 동안 수도원의 연 수입을 따져 봤네."
+  },
+  {
+    "key": "K08209",
+    "speaker": "Philip",
+    "scene": "B205_D01_PhilipTom",
+    "en": "Here's the answer. Three hundred pounds a year. And we spend every penny.",
+    "ko": "답은 이렇네. 한 해에 3백 파운드. 그리고 한 푼도 남김없이 다 쓰지."
+  },
+  {
+    "key": "K08210",
+    "speaker": "Philip",
+    "scene": "B205_D01_PhilipTom",
+    "en": "Go on now. Show me the rest of your drawing.",
+    "ko": "자, 계속하게. 나머지 그림도 보여 주게."
+  },
+  {
+    "key": "K08211",
+    "speaker": "Philip",
+    "scene": "B205_D01_PhilipTom",
+    "en": "How long would this take to build?",
+    "ko": "짓는 데 얼마나 걸리겠나?"
+  },
+  {
+    "key": "K08212",
+    "speaker": "Philip",
+    "scene": "B205_D01_PhilipTom",
+    "en": "You can take your time with that answer.",
+    "ko": "천천히 생각하고 대답해도 되네."
+  },
+  {
+    "key": "K08213",
+    "speaker": "Tom",
+    "scene": "B205_D01_PhilipTom",
+    "en": "That depends on how many people you employ.",
+    "ko": "사람을 얼마나 쓰시느냐에 달렸습니다."
+  },
+  {
+    "key": "K08214",
+    "speaker": "Tom",
+    "scene": "B205_D01_PhilipTom",
+    "en": "If you hire thirty masons, with enough labourers, apprentices, carpenters and smiths, they would be done in fifteen years.",
+    "ko": "석공 서른 명에 일꾼, 도제, 목수, 대장장이를 넉넉히 쓰시면 15년이면 끝납니다."
+  },
+  {
+    "key": "K08215",
+    "speaker": "Tom",
+    "scene": "B205_D01_PhilipTom",
+    "en": "If you can afford sixty masons, you could build the whole church at once, instead of working from east to west.",
+    "ko": "석공 예순 명을 쓰실 수 있다면 동쪽에서 서쪽으로 짓는 대신 성당 전체를 한꺼번에 지을 수 있습니다."
+  },
+  {
+    "key": "K08216",
+    "speaker": "Tom",
+    "scene": "B205_D01_PhilipTom",
+    "en": "That might take eight years. Maybe ten.",
+    "ko": "그러면 8년쯤 걸릴 겁니다. 10년일 수도 있고요."
+  },
+  {
+    "key": "K08217",
+    "speaker": "Philip",
+    "scene": "B205_D01_PhilipTom",
+    "en": "I wish my monastic officials had your ability to think ahead and calculate.",
+    "ko": "우리 수도원 직책 맡은 수사들도 자네처럼 앞을 내다보고 계산할 줄 알면 좋으련만."
+  },
+  {
+    "key": "K08218",
+    "speaker": "Philip",
+    "scene": "B205_D01_PhilipTom",
+    "en": "So I need to find two hundred pounds a year. It doesn't sound so bad when you put it that way.",
+    "ko": "그러니까 한 해에 2백 파운드를 마련해야 한다는 거군. 그렇게 말하니 그리 나쁘게 들리지 않는군."
+  },
+  {
+    "key": "K08219",
+    "speaker": "Philip",
+    "scene": "B205_D01_PhilipTom",
+    "en": "You really want to build this cathedral yourself, don't you?",
+    "ko": "자넨 이 대성당을 정말 직접 짓고 싶은 거로군, 그렇지?"
+  },
+  {
+    "key": "K08220",
+    "speaker": "Tom",
+    "scene": "B205_D01_PhilipTom",
+    "en": "Yes, Father. I want you to appoint me master builder.",
+    "ko": "네, 신부님. 저를 건축 장인으로 임명해 주십시오."
+  },
+  {
+    "key": "K08221",
+    "speaker": "Martha",
+    "scene": "B205_D01_PhilipTom",
+    "en": "Because he wants to give people hope.",
+    "ko": "사람들에게 희망을 주고 싶으셔서요."
+  },
+  {
+    "key": "K08222",
+    "speaker": "Martha",
+    "scene": "B205_D01_PhilipTom",
+    "en": "Because he wants to teach people awe.",
+    "ko": "사람들에게 경외심을 가르치고 싶으셔서요."
+  },
+  {
+    "key": "K08223",
+    "speaker": "Philip",
+    "scene": "B205_D01_PhilipTom",
+    "en": "Then answer me this one last question.",
+    "ko": "그럼 마지막으로 하나만 대답해 보게."
+  },
+  {
+    "key": "K08224",
+    "speaker": "Philip",
+    "scene": "B205_D01_PhilipTom",
+    "en": "If people were to enter your church, what image would they see crowning the tympanum above the entrance?",
+    "ko": "사람들이 자네 성당에 들어설 때, 입구 위 팀파눔에는 어떤 그림이 새겨져 있겠나?"
+  },
+  {
+    "key": "K08225",
+    "speaker": "Philip",
+    "scene": "B205_D01_PhilipTom",
+    "en": "One of Judgement Day to teach people to be good?",
+    "ko": "사람들에게 선하게 살라고 가르치는 최후의 심판인가?"
+  },
+  {
+    "key": "K08226",
+    "speaker": "Philip",
+    "scene": "B205_D01_PhilipTom",
+    "en": "Or one of paradise to remind them of God's mercy?",
+    "ko": "아니면 하느님의 자비를 일깨우는 낙원인가?"
+  },
+  {
+    "key": "K08227",
+    "speaker": "Martha",
+    "scene": "B205_D01_PhilipTom",
+    "en": "Show them hell, so that they are afraid to do bad things.",
+    "ko": "지옥을 보여 줘요. 그래야 나쁜 짓을 하는 걸 무서워하죠."
+  },
+  {
+    "key": "K08228",
+    "speaker": "Jack",
+    "scene": "B205_D01_PhilipTom",
+    "en": "Hm, I'd rather see trees and animals.",
+    "ko": "흠, 난 나무랑 동물이 더 좋은데."
+  },
+  {
+    "key": "K08229",
+    "speaker": "Tom",
+    "scene": "B205_D01_PhilipTom",
+    "en": "It should be a promise that evil will be punished.",
+    "ko": "악은 벌을 받는다는 약속이 되어야 합니다."
+  },
+  {
+    "key": "K08230",
+    "speaker": "Tom",
+    "scene": "B205_D01_PhilipTom",
+    "en": "Therefore it will show the day of judgement.",
+    "ko": "그러니 최후의 심판을 새기겠습니다."
+  },
+  {
+    "key": "K08231",
+    "speaker": "Tom",
+    "scene": "B205_D01_PhilipTom",
+    "en": "It should be the promise of a better life.",
+    "ko": "더 나은 삶에 대한 약속이 되어야 합니다."
+  },
+  {
+    "key": "K08232",
+    "speaker": "Tom",
+    "scene": "B205_D01_PhilipTom",
+    "en": "Therefore it will show heaven.",
+    "ko": "그러니 천국을 새기겠습니다."
+  },
+  {
+    "key": "K08233",
+    "speaker": "Philip",
+    "scene": "B205_D01_PhilipTom",
+    "en": "Milius, is there news of my brother?",
+    "ko": "밀리우스, 내 동생 소식은 있나?"
+  },
+  {
+    "key": "K08234",
+    "speaker": "Milius holding baby",
+    "scene": "B205_D01_PhilipTom",
+    "en": "No, unfortunately not. No one has seen or heard from him since the bishop and Percy Hamleigh were here.",
+    "ko": "아니요, 안타깝게도 없습니다. 주교와 퍼시 햄리가 다녀간 뒤로 아무도 그를 보지도, 소식을 듣지도 못했습니다."
+  },
+  {
+    "key": "K08235",
+    "speaker": "Francis holding baby",
+    "scene": "B205_D01_PhilipTom",
+    "en": "This is quite exciting, isn't it, Brother?",
+    "ko": "정말 설레는 일이야, 그렇지, 형?"
+  },
+  {
+    "key": "K08236",
+    "speaker": "Philip",
+    "scene": "B205_D01_PhilipTom",
+    "en": "Let's not get ahead of ourselves, Francis.",
+    "ko": "너무 앞서가지 말자, 프랜시스."
+  },
+  {
+    "key": "K08237",
+    "speaker": "Francis holding baby",
+    "scene": "B205_D01_PhilipTom",
+    "en": "I'm just glad that I can be a part of this.",
+    "ko": "난 그저 내가 여기 함께할 수 있어서 기뻐."
+  },
+  {
+    "key": "K08238",
+    "speaker": "Francis holding baby",
+    "scene": "B205_D01_PhilipTom",
+    "en": "In the past year I was often afraid that my involvement in politics might turn out...well...",
+    "ko": "지난 한 해 동안 내가 정치에 엮인 게 혹시...음...그렇게 될까 봐 자주 두려웠거든."
+  },
+  {
+    "key": "K08239",
+    "speaker": "Francis holding baby",
+    "scene": "B205_D01_PhilipTom",
+    "en": "Let's just say that I'm glad that I can still be by your side, Philip.",
+    "ko": "그냥, 아직 형 곁에 있을 수 있어서 기쁘다고 해 두자."
+  },
+  {
+    "key": "K08240",
+    "speaker": "Francis holding baby",
+    "scene": "B205_D01_PhilipTom",
+    "en": "And for that I thank God and I thank you, too.",
+    "ko": "그 일로 하느님께 감사하고, 형한테도 고마워."
+  },
+  {
+    "key": "K08241",
+    "speaker": "Martha",
+    "scene": "B205_D01_PhilipTom",
+    "en": "Papa, will there be statues inside?",
+    "ko": "아빠, 안에 조각상도 있어요?"
+  },
+  {
+    "key": "K08242",
+    "speaker": "Jack",
+    "scene": "B205_D01_PhilipTom",
+    "en": "Statues?",
+    "ko": "조각상?"
+  },
+  {
+    "key": "K08243",
+    "speaker": "Tom",
+    "scene": "B205_D01_PhilipTom",
+    "en": "That's enough, children.",
+    "ko": "그만하면 됐다, 얘들아."
+  },
+  {
+    "key": "K08244",
+    "speaker": "Tom",
+    "scene": "B205_D01_PhilipTom",
+    "en": "It's time you went out and played.",
+    "ko": "이제 나가서 놀거라."
+  },
+  {
+    "key": "K08245",
+    "speaker": "Choice",
+    "scene": "B205_D2",
+    "en": "”I want to help.”",
+    "ko": "“나도 돕고 싶어.”"
+  },
+  {
+    "key": "K08246",
+    "speaker": "Choice",
+    "scene": "B205_D2",
+    "en": "(Ignore him)",
+    "ko": "(무시한다)"
+  },
+  {
+    "key": "K08247",
+    "speaker": "Choice",
+    "scene": "B205_D2",
+    "en": "”I could set fire to you!”",
+    "ko": "“너한테 불을 질러 버릴 수도 있어!”"
+  },
+  {
+    "key": "K08248",
+    "speaker": "Choice",
+    "scene": "B205_D2",
+    "en": "”Nothing.”",
+    "ko": "“아무것도.”"
+  },
+  {
+    "key": "K08249",
+    "speaker": "Alfred",
+    "scene": "B205_D02_Alfred",
+    "en": "Erm, hey.",
+    "ko": "어, 야."
+  },
+  {
+    "key": "K08250",
+    "speaker": "Alfred",
+    "scene": "B205_D02_Alfred",
+    "en": "I'm supervising. Tom asked me to.",
+    "ko": "나 감독하는 중이야. 톰이 부탁했어."
+  },
+  {
+    "key": "K08251",
+    "speaker": "Alfred",
+    "scene": "B205_D02_Alfred",
+    "en": "We see eye-to-eye now, you know. He asks me things, and I can say yes or no.",
+    "ko": "우리 이제 말이 잘 통하거든. 톰이 나한테 이것저것 물어보면, 내가 된다 안 된다 말할 수 있어."
+  },
+  {
+    "key": "K08252",
+    "speaker": "Jack",
+    "scene": "B205_D02_Alfred",
+    "en": "Huh.",
+    "ko": "흥."
+  },
+  {
+    "key": "K08253",
+    "speaker": "Alfred",
+    "scene": "B205_D02_Alfred",
+    "en": "Ey, did you tell him that I had trouble with him?",
+    "ko": "야, 내가 톰이랑 사이가 안 좋았다고 일렀어?"
+  },
+  {
+    "key": "K08254",
+    "speaker": "Alfred",
+    "scene": "B205_D02_Alfred",
+    "en": "You bastard! I told you not to.",
+    "ko": "이 자식! 그러지 말랬잖아."
+  },
+  {
+    "key": "K08255",
+    "speaker": "Alfred",
+    "scene": "B205_D02_Alfred",
+    "en": "Fine, then don't answer, you little bastard.",
+    "ko": "좋아, 그럼 대답하지 마, 이 꼬맹이 자식아."
+  },
+  {
+    "key": "K08256",
+    "speaker": "Alfred",
+    "scene": "B205_D02_Alfred",
+    "en": "I have to carve up some stakes later.",
+    "ko": "이따가 말뚝을 좀 깎아야 하거든."
+  },
+  {
+    "key": "K08257",
+    "speaker": "Alfred",
+    "scene": "B205_D02_Alfred",
+    "en": "If you want you can help me.",
+    "ko": "원하면 도와도 돼."
+  },
+  {
+    "key": "K08258",
+    "speaker": "Alfred",
+    "scene": "B205_D02_Alfred",
+    "en": "Or you can do whatever the hell it is you're doing all day. It's your call.",
+    "ko": "아니면 네가 온종일 하는 그 빌어먹을 짓이나 하든가. 네 맘대로 해."
+  },
+  {
+    "key": "K08259",
+    "speaker": "Jack",
+    "scene": "B205_D02_Alfred",
+    "en": "I want to help.",
+    "ko": "나도 돕고 싶어."
+  },
+  {
+    "key": "K08260",
+    "speaker": "Alfred",
+    "scene": "B205_D02_Alfred",
+    "en": "Too bad, there's nothing you can do.",
+    "ko": "아쉽게 됐네. 네가 할 일은 없어."
+  },
+  {
+    "key": "K08261",
+    "speaker": "Alfred",
+    "scene": "B205_D02_Alfred",
+    "en": "I don't get why Tom likes you.",
+    "ko": "톰이 왜 널 좋아하는지 모르겠어."
+  },
+  {
+    "key": "K08262",
+    "speaker": "Alfred",
+    "scene": "B205_D02_Alfred",
+    "en": "You useless, little turd.",
+    "ko": "이 쓸모없는 꼬맹이 똥덩어리 같으니."
+  },
+  {
+    "key": "K08263",
+    "speaker": "Alfred",
+    "scene": "B205_D02_Alfred",
+    "en": "For all I know you are behind that fire.",
+    "ko": "그 불도 네 짓인지 누가 알아."
+  },
+  {
+    "key": "K08264",
+    "speaker": "Alfred",
+    "scene": "B205_D02_Alfred",
+    "en": "What...what is it?",
+    "ko": "뭐...뭐야?"
+  },
+  {
+    "key": "K08265",
+    "speaker": "Jack",
+    "scene": "B205_D02_Alfred",
+    "en": "I could set fire to you, if I wanted to!",
+    "ko": "내가 마음만 먹으면 너한테 불을 질러 버릴 수도 있어!"
+  },
+  {
+    "key": "K08266",
+    "speaker": "Jack",
+    "scene": "B205_D02_Alfred",
+    "en": "I'm leaving now.",
+    "ko": "나 이제 갈래."
+  },
+  {
+    "key": "K08267",
+    "speaker": "Jack",
+    "scene": "B205_D03_Aliena",
+    "en": "This is from my mother.",
+    "ko": "이거 우리 엄마가 보낸 거예요."
+  },
+  {
+    "key": "K08268",
+    "speaker": "Monk Brother Paul",
+    "scene": "B205_D03_Aliena",
+    "en": "Oh, bless her!",
+    "ko": "오, 그분께 축복을!"
+  },
+  {
+    "key": "K08269",
+    "speaker": "Monk Brother Paul",
+    "scene": "B205_D03_Aliena",
+    "en": "Boy, whatever Remigius says, your mother is a saint.",
+    "ko": "얘야, 레미기우스가 뭐라고 하든 네 어머니는 성인이란다."
+  },
+  {
+    "key": "K08270",
+    "speaker": "Paul",
+    "scene": "B205_D03_Aliena",
+    "en": "Oh, is that the bell?",
+    "ko": "오, 저게 종이냐?"
+  },
+  {
+    "key": "K08271",
+    "speaker": "Paul",
+    "scene": "B205_D03_Aliena",
+    "en": "Can you see it from here?",
+    "ko": "여기서 보이니?"
+  },
+  {
+    "key": "K08272",
+    "speaker": "Paul",
+    "scene": "B205_D03_Aliena",
+    "en": "A bell without a cathedral. Your father certainly has strange ideas.",
+    "ko": "대성당도 없는 종이라니. 네 아버지는 참 별난 생각을 하는구나."
+  },
+  {
+    "key": "K08273",
+    "speaker": "Jack",
+    "scene": "B205_D03_Aliena",
+    "en": "It...might be.",
+    "ko": "그...럴지도요."
+  },
+  {
+    "key": "K08274",
+    "speaker": "Jack",
+    "scene": "B205_D03_Aliena",
+    "en": "What's a bell?",
+    "ko": "종이 뭐예요?"
+  },
+  {
+    "key": "K08275",
+    "speaker": "2014cu Aliena talk",
+    "scene": "B205_D03_Aliena",
+    "en": "You. I remember you!",
+    "ko": "그쪽. 기억나요!"
+  },
+  {
+    "key": "K08276",
+    "speaker": "2014cu Aliena talk",
+    "scene": "B205_D03_Aliena",
+    "en": "You're the boy with no father.",
+    "ko": "아버지 없는 그 아이죠."
+  },
+  {
+    "key": "K08277",
+    "speaker": "2014cu Jack talk",
+    "scene": "B205_D03_Aliena",
+    "en": "Actually, I have two fathers now.",
+    "ko": "사실 이제 아버지가 둘이에요."
+  },
+  {
+    "key": "K08278",
+    "speaker": "2014cu3 Jack talk",
+    "scene": "B205_D03_Aliena",
+    "en": "Yes, Tom Builder and Jack Shareburg.",
+    "ko": "네, 톰 빌더랑 잭 셰어버그요."
+  },
+  {
+    "key": "K08279",
+    "speaker": "2014cu3 Aliena talk",
+    "scene": "B205_D03_Aliena",
+    "en": "I thought you weren't the builder's son.",
+    "ko": "건축가 아들은 아니라고 생각했는데요."
+  },
+  {
+    "key": "K08280",
+    "speaker": "2014cu3 Jack talk",
+    "scene": "B205_D03_Aliena",
+    "en": "Well... I am now.",
+    "ko": "음... 이제는 그래요."
+  },
+  {
+    "key": "K08281",
+    "speaker": "Aliena Woolcart",
+    "scene": "B205_D03_Aliena",
+    "en": "I have to say, Prior Philip told me there would be a lot of sheep here. I can see he wasn't exaggerating.",
+    "ko": "필립 수도원장님이 여기 양이 많을 거라고 하셨는데, 과장이 아니었네요."
+  },
+  {
+    "key": "K08282",
+    "speaker": "Jack",
+    "scene": "B205_D03_Aliena",
+    "en": "You know Philip, too?",
+    "ko": "필립도 알아요?"
+  },
+  {
+    "key": "K08283",
+    "speaker": "Aliena Woolcart",
+    "scene": "B205_D03_Aliena",
+    "en": "I do. He's the reason I am here. Is he around?",
+    "ko": "알아요. 그분 때문에 여기 온 거예요. 근처에 계세요?"
+  },
+  {
+    "key": "K08284",
+    "speaker": "Monk Brother Paul",
+    "scene": "B205_D03_Aliena",
+    "en": "He should be around somewhere. Busy man, that fellow.",
+    "ko": "어딘가 계실 겁니다. 바쁜 양반이라서요."
+  },
+  {
+    "key": "K08285",
+    "speaker": "Monk Brother Paul",
+    "scene": "B205_D03_Aliena",
+    "en": "But don't worry, you probably won't have to look for him for long.",
+    "ko": "하지만 걱정 마세요, 아마 오래 찾지 않으셔도 될 거예요."
+  }
+]

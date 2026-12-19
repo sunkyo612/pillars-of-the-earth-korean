@@ -1,0 +1,1675 @@
+[
+  {
+    "key": "K12762",
+    "speaker": "monk choir c top",
+    "scene": "B401_D03_Philip",
+    "en": "We must ask the bishop for help.",
+    "ko": "주교께 도움을 청해야 해요."
+  },
+  {
+    "key": "K12763",
+    "speaker": "monk choir b top",
+    "scene": "B401_D03_Philip",
+    "en": "The bishop? Are you mad?",
+    "ko": "주교께요? 제정신이에요?"
+  },
+  {
+    "key": "K12764",
+    "speaker": "monk choir b top",
+    "scene": "B401_D03_Philip",
+    "en": "I heard he is behind this.",
+    "ko": "이번 일의 배후가 그분이라고 들었어요."
+  },
+  {
+    "key": "K12765",
+    "speaker": "Andrew Sacrist",
+    "scene": "B401_D03_Philip",
+    "en": "Shh!",
+    "ko": "쉿!"
+  },
+  {
+    "key": "K12766",
+    "speaker": "peasant a top",
+    "scene": "B401_D03_Philip",
+    "en": "How? How can we go on living in Kingsbridge now?",
+    "ko": "어떻게요? 이제 킹스브리지에서 어떻게 살아가란 말이에요?"
+  },
+  {
+    "key": "K12767",
+    "speaker": "Civilian2",
+    "scene": "B401_D03_Philip",
+    "en": "Will the cathedral still be built?",
+    "ko": "대성당은 그래도 계속 짓는 건가요?"
+  },
+  {
+    "key": "K12768",
+    "speaker": "peasant b c top",
+    "scene": "B401_D03_Philip",
+    "en": "Not without the market.",
+    "ko": "시장 없이는 못 지어요."
+  },
+  {
+    "key": "K12769",
+    "speaker": "peasant a top",
+    "scene": "B401_D03_Philip",
+    "en": "It must be or there'll be no work for us.",
+    "ko": "계속 지어야 해요, 안 그러면 우린 일거리가 없어요."
+  },
+  {
+    "key": "K12770",
+    "speaker": "Andrew Sacrist",
+    "scene": "B401_D03_Philip",
+    "en": "Our prior will answer all of your questions.",
+    "ko": "수도원장님께서 여러분의 질문에 모두 답해 주실 거예요."
+  },
+  {
+    "key": "K12771",
+    "speaker": "Remigius",
+    "scene": "B401_D03_Philip",
+    "en": "Philip, they are waiting for you.",
+    "ko": "필립, 사람들이 기다리고 있어요."
+  },
+  {
+    "key": "K12772",
+    "speaker": "Remigius",
+    "scene": "B401_D03_Philip",
+    "en": "My prior.",
+    "ko": "수도원장님."
+  },
+  {
+    "key": "K12773",
+    "speaker": "Philip",
+    "scene": "B401_D03_Philip",
+    "en": "This attack—",
+    "ko": "이번 습격은—"
+  },
+  {
+    "key": "K12774",
+    "speaker": "Remigius",
+    "scene": "B401_D03_Philip",
+    "en": "Shall I continue for you, my prior?",
+    "ko": "제가 대신 이어서 말씀드릴까요, 수도원장님?"
+  },
+  {
+    "key": "K12775",
+    "speaker": "Remigius",
+    "scene": "B401_D03_Philip",
+    "en": "Do you want to do this another time?",
+    "ko": "다음에 하시겠어요?"
+  },
+  {
+    "key": "K12776",
+    "speaker": "Philip",
+    "scene": "B401_D03_Philip",
+    "en": "This attack was a great tragedy.",
+    "ko": "이번 습격은 크나큰 비극이었습니다."
+  },
+  {
+    "key": "K12777",
+    "speaker": "Philip",
+    "scene": "B401_D03_Philip",
+    "en": "I cannot think of why anyone would do that to us.",
+    "ko": "어째서 누가 우리에게 이런 짓을 저질렀는지 도무지 알 수 없습니다."
+  },
+  {
+    "key": "K12778",
+    "speaker": "Philip",
+    "scene": "B401_D03_Philip",
+    "en": "It is impossible to grasp how these men could just—",
+    "ko": "저 자들이 어찌 그리 무자비하게—"
+  },
+  {
+    "key": "K12779",
+    "speaker": "monk choir c top",
+    "scene": "B401_D03_Philip",
+    "en": "You went against the earl of Shiring!",
+    "ko": "샤이어링 백작에게 맞서셨잖아요!"
+  },
+  {
+    "key": "K12780",
+    "speaker": "peasant a top",
+    "scene": "B401_D03_Philip",
+    "en": "He said you defied him.",
+    "ko": "수도원장님이 자기에게 대들었다고 했어요."
+  },
+  {
+    "key": "K12781",
+    "speaker": "Andrew Sacrist",
+    "scene": "B401_D03_Philip",
+    "en": "Philip was in the right. We had a market licence.",
+    "ko": "필립이 옳았어요. 우린 시장 허가가 있었어요."
+  },
+  {
+    "key": "K12782",
+    "speaker": "Remigius",
+    "scene": "B401_D03_Philip",
+    "en": "Our prior was in the right, but we all knew what kind of man William Hamleigh is.",
+    "ko": "수도원장님께서 옳으셨습니다만, 우리 모두 윌리엄 햄리가 어떤 자인지 알고 있었습니다."
+  },
+  {
+    "key": "K12783",
+    "speaker": "Remigius",
+    "scene": "B401_D03_Philip",
+    "en": "Defiance will only lead to more grief.",
+    "ko": "맞서 봐야 더 큰 슬픔만 부를 뿐입니다."
+  },
+  {
+    "key": "K12784",
+    "speaker": "Civilian2",
+    "scene": "B401_D03_Philip",
+    "en": "You should have been more careful!",
+    "ko": "좀 더 조심하셨어야죠!"
+  },
+  {
+    "key": "K12785",
+    "speaker": "peasant a top",
+    "scene": "B401_D03_Philip",
+    "en": "We must never again hold a market!",
+    "ko": "다시는 시장을 열면 안 돼요!"
+  },
+  {
+    "key": "K12786",
+    "speaker": "Philip",
+    "scene": "B401_D03_Philip",
+    "en": "No we must not.",
+    "ko": "그렇습니다, 다시는 열지 말아야 합니다."
+  },
+  {
+    "key": "K12787",
+    "speaker": "monk choir b top",
+    "scene": "B401_D03_Philip",
+    "en": "Will Saint Adolphus protect us?",
+    "ko": "성 아돌푸스께서 우리를 지켜 주실까요?"
+  },
+  {
+    "key": "K12788",
+    "speaker": "monk choir c top",
+    "scene": "B401_D03_Philip",
+    "en": "He was stolen!",
+    "ko": "도난당했어요!"
+  },
+  {
+    "key": "K12789",
+    "speaker": "peasant a top",
+    "scene": "B401_D03_Philip",
+    "en": "Is that true? Has the saint been stolen?",
+    "ko": "정말이에요? 성인을 도난당했다고요?"
+  },
+  {
+    "key": "K12790",
+    "speaker": "Civilian2",
+    "scene": "B401_D03_Philip",
+    "en": "The earl stole the saint, because of Philip.",
+    "ko": "필립 때문에 백작이 성인을 훔쳐 갔어요."
+  },
+  {
+    "key": "K12791",
+    "speaker": "peasant b c top",
+    "scene": "B401_D03_Philip",
+    "en": "But it's not his fault, is it?",
+    "ko": "하지만 수도원장님 잘못은 아니잖아요?"
+  },
+  {
+    "key": "K12792",
+    "speaker": "monk choir a",
+    "scene": "B401_D03_Philip",
+    "en": "What about Tom Builder?",
+    "ko": "톰 빌더는 어떻게 됐나요?"
+  },
+  {
+    "key": "K12793",
+    "speaker": "monk choir a",
+    "scene": "B401_D03_Philip",
+    "en": "Was he hurt?",
+    "ko": "다쳤나요?"
+  },
+  {
+    "key": "K12794",
+    "speaker": "monk choir a",
+    "scene": "B401_D03_Philip",
+    "en": "They all had to die for the market.",
+    "ko": "다 그 시장 때문에 죽어야 했어요."
+  },
+  {
+    "key": "K12795",
+    "speaker": "Philip",
+    "scene": "B401_D03_Philip",
+    "en": "Too many people have died.",
+    "ko": "너무 많은 이들이 목숨을 잃었습니다."
+  },
+  {
+    "key": "K12796",
+    "speaker": "Philip",
+    "scene": "B401_D03_Philip",
+    "en": "Many were injured.",
+    "ko": "다친 이들도 많습니다."
+  },
+  {
+    "key": "K12797",
+    "speaker": "Philip",
+    "scene": "B401_D03_Philip",
+    "en": "Among the injured was our master builder Tom.",
+    "ko": "부상자 중에는 우리 건축 장인 톰도 있습니다."
+  },
+  {
+    "key": "K12798",
+    "speaker": "Philip",
+    "scene": "B401_D03_Philip",
+    "en": "He protected our little Jonathan.",
+    "ko": "어린 조너선을 지켜 주었습니다."
+  },
+  {
+    "key": "K12799",
+    "speaker": "Jack",
+    "scene": "B401_D03_Philip",
+    "en": "It will take time but I am sure he will recover.",
+    "ko": "시간이 걸리겠지만 꼭 회복하실 거예요."
+  },
+  {
+    "key": "K12800",
+    "speaker": "monk choir b top",
+    "scene": "B401_D03_Philip",
+    "en": "Thank God.",
+    "ko": "하느님, 감사합니다."
+  },
+  {
+    "key": "K12801",
+    "speaker": "monk choir c top",
+    "scene": "B401_D03_Philip",
+    "en": "Tom's alive!",
+    "ko": "톰이 살아 있어요!"
+  },
+  {
+    "key": "K12802",
+    "speaker": "Philip",
+    "scene": "B401_D03_Philip",
+    "en": "Among the dead is Tom Builder.",
+    "ko": "죽은 이들 중에는 톰 빌더도 있습니다."
+  },
+  {
+    "key": "K12803",
+    "speaker": "Philip",
+    "scene": "B401_D03_Philip",
+    "en": "He died protecting our little Jonathan.",
+    "ko": "어린 조너선을 지키다 목숨을 잃었습니다."
+  },
+  {
+    "key": "K12804",
+    "speaker": "Philip",
+    "scene": "B401_D03_Philip",
+    "en": "For which I will be eternally grateful.",
+    "ko": "그 은혜에 영원히 감사할 것입니다."
+  },
+  {
+    "key": "K12805",
+    "speaker": "monk choir a",
+    "scene": "B401_D03_Philip",
+    "en": "Tom Builder is dead.",
+    "ko": "톰 빌더가 죽었대요."
+  },
+  {
+    "key": "K12806",
+    "speaker": "monk choir b top",
+    "scene": "B401_D03_Philip",
+    "en": "What will happen to our cathedral now?",
+    "ko": "이제 우리 대성당은 어떻게 되는 건가요?"
+  },
+  {
+    "key": "K12807",
+    "speaker": "Philip",
+    "scene": "B401_D03_Philip",
+    "en": "Two of our brothers have perished.",
+    "ko": "우리 형제 둘이 목숨을 잃었습니다."
+  },
+  {
+    "key": "K12808",
+    "speaker": "Philip",
+    "scene": "B401_D03_Philip",
+    "en": "And Brother Milius.",
+    "ko": "그리고 밀리우스 수사도 잃었습니다."
+  },
+  {
+    "key": "K12809",
+    "speaker": "Philip",
+    "scene": "B401_D03_Philip",
+    "en": "He rests by Cuthbert's side now.",
+    "ko": "이제 커스버트 곁에서 안식하고 있습니다."
+  },
+  {
+    "key": "K12810",
+    "speaker": "Philip",
+    "scene": "B401_D03_Philip",
+    "en": "And eight more lives were taken.",
+    "ko": "그 밖에도 여덟 명이 목숨을 잃었습니다."
+  },
+  {
+    "key": "K12811",
+    "speaker": "monk choir a",
+    "scene": "B401_D03_Philip",
+    "en": "Will the earl of Shiring be judged for what he did?",
+    "ko": "샤이어링 백작이 저지른 짓에 대해 심판받게 될까요?"
+  },
+  {
+    "key": "K12812",
+    "speaker": "peasant a top",
+    "scene": "B401_D03_Philip",
+    "en": "He must be!",
+    "ko": "당연히 심판받아야 해요!"
+  },
+  {
+    "key": "K12813",
+    "speaker": "Civilian2",
+    "scene": "B401_D03_Philip",
+    "en": "Yes, he must!",
+    "ko": "맞아요, 그래야 해요!"
+  },
+  {
+    "key": "K12814",
+    "speaker": "monk choir a",
+    "scene": "B401_D03_Philip",
+    "en": "William Hamleigh killed them.",
+    "ko": "윌리엄 햄리가 그들을 죽였어요."
+  },
+  {
+    "key": "K12815",
+    "speaker": "peasant a top",
+    "scene": "B401_D03_Philip",
+    "en": "What if he comes back?",
+    "ko": "그자가 다시 돌아오면 어떡해요?"
+  },
+  {
+    "key": "K12816",
+    "speaker": "monk choir c top",
+    "scene": "B401_D03_Philip",
+    "en": "Where is the saint?",
+    "ko": "성인은 어디에 계신가요?"
+  },
+  {
+    "key": "K12817",
+    "speaker": "peasant b c top",
+    "scene": "B401_D03_Philip",
+    "en": "Adolphus will protect us!",
+    "ko": "아돌푸스께서 우리를 지켜 주실 거예요!"
+  },
+  {
+    "key": "K12818",
+    "speaker": "Remigius",
+    "scene": "B401_D03_Philip",
+    "en": "Please, let your prior speak.",
+    "ko": "제발, 수도원장님께서 말씀하시게 해 주십시오."
+  },
+  {
+    "key": "K12819",
+    "speaker": "Remigius",
+    "scene": "B401_D03_Philip",
+    "en": "It would be better if you answer their questions.",
+    "ko": "저들의 질문에 답해 주시는 게 좋겠어요."
+  },
+  {
+    "key": "K12820",
+    "speaker": "Philip",
+    "scene": "B401_D03_Philip",
+    "en": "Three of our brothers have perished.",
+    "ko": "우리 형제 셋이 목숨을 잃었습니다."
+  },
+  {
+    "key": "K12821",
+    "speaker": "Philip",
+    "scene": "B401_D03_Philip",
+    "en": "We have also lost Brother Marcus.",
+    "ko": "마커스 수사도 잃었습니다."
+  },
+  {
+    "key": "K12822",
+    "speaker": "Philip",
+    "scene": "B401_D03_Philip",
+    "en": "The rumours you have heard are true.",
+    "ko": "여러분이 들은 소문은 사실입니다."
+  },
+  {
+    "key": "K12823",
+    "speaker": "Philip",
+    "scene": "B401_D03_Philip",
+    "en": "The remains of Saint Adolphus were stolen from this crypt.",
+    "ko": "성 아돌푸스의 유해가 이 지하 묘소에서 도난당했습니다."
+  },
+  {
+    "key": "K12824",
+    "speaker": "Choice",
+    "scene": "B401_D03_Philip",
+    "en": "The saint's gone.",
+    "ko": "성인이 사라졌어요."
+  },
+  {
+    "key": "K12825",
+    "speaker": "monk choir a",
+    "scene": "B401_D03_Philip",
+    "en": "Who took him?",
+    "ko": "누가 가져갔나요?"
+  },
+  {
+    "key": "K12826",
+    "speaker": "peasant b c top",
+    "scene": "B401_D03_Philip",
+    "en": "Was it the earl of Shiring?",
+    "ko": "샤이어링 백작 짓인가요?"
+  },
+  {
+    "key": "K12827",
+    "speaker": "monk choir a",
+    "scene": "B401_D03_Philip",
+    "en": "Why would he do that?",
+    "ko": "왜 그런 짓을 했을까요?"
+  },
+  {
+    "key": "K12828",
+    "speaker": "peasant a top",
+    "scene": "B401_D03_Philip",
+    "en": "It was them.",
+    "ko": "그놈들이에요."
+  },
+  {
+    "key": "K12829",
+    "speaker": "peasant a top",
+    "scene": "B401_D03_Philip",
+    "en": "William Hamleigh stole him!",
+    "ko": "윌리엄 햄리가 훔쳐 갔어요!"
+  },
+  {
+    "key": "K12830",
+    "speaker": "Civilian2",
+    "scene": "B401_D03_Philip",
+    "en": "Why? Why?",
+    "ko": "왜요? 왜요?"
+  },
+  {
+    "key": "K12831",
+    "speaker": "monk choir a",
+    "scene": "B401_D03_Philip",
+    "en": "Is Tom Builder all right?",
+    "ko": "톰 빌더는 무사한가요?"
+  },
+  {
+    "key": "K12832",
+    "speaker": "monk choir b top",
+    "scene": "B401_D03_Philip",
+    "en": "What happened to Brother Milius?",
+    "ko": "밀리우스 수사는 어떻게 됐나요?"
+  },
+  {
+    "key": "K12833",
+    "speaker": "Choice",
+    "scene": "B401_D03_Philip",
+    "en": "Milius died to protect the saint. I saw it.",
+    "ko": "밀리우스 수사는 성인을 지키다 죽었어요. 제가 봤어요."
+  },
+  {
+    "key": "K12834",
+    "speaker": "Philip",
+    "scene": "B401_D03_Philip",
+    "en": "Brother Andrew is overseeing the repairs.",
+    "ko": "앤드루 수사가 복구 작업을 감독하고 있습니다."
+  },
+  {
+    "key": "K12835",
+    "speaker": "Philip",
+    "scene": "B401_D03_Philip",
+    "en": "And—",
+    "ko": "그리고—"
+  },
+  {
+    "key": "K12836",
+    "speaker": "Philip",
+    "scene": "B401_D03_Philip",
+    "en": "We will be able to continue the construction of our cathedral.",
+    "ko": "우리 대성당 건축은 계속할 수 있을 것입니다."
+  },
+  {
+    "key": "K12837",
+    "speaker": "Philip",
+    "scene": "B401_D03_Philip",
+    "en": "Tom Builder's son Alfred will take over the position of master builder.",
+    "ko": "톰 빌더의 아들 앨프리드가 건축 장인 자리를 이어받을 것입니다."
+  },
+  {
+    "key": "K12838",
+    "speaker": "Philip",
+    "scene": "B401_D03_Philip",
+    "en": "Though it will take longer...",
+    "ko": "시간은 더 오래 걸리겠지만..."
+  },
+  {
+    "key": "K12839",
+    "speaker": "Philip",
+    "scene": "B401_D03_Philip",
+    "en": "For we will not hold a market again.",
+    "ko": "다시는 시장을 열지 않을 것이기 때문입니다."
+  },
+  {
+    "key": "K12840",
+    "speaker": "Philip",
+    "scene": "B401_D03_Philip",
+    "en": "And I am happy to welcome a new novice...",
+    "ko": "그리고 새 수련 수사를 맞이하게 되어 기쁩니다..."
+  },
+  {
+    "key": "K12841",
+    "speaker": "Philip",
+    "scene": "B401_D03_Philip",
+    "en": "Most of us are familiar with him, so I'm sure we all can share the sentiment that he will be very welcome in our priory.",
+    "ko": "대부분 잘 아는 사람이니, 우리 수도원에 온 것을 모두 진심으로 환영하리라 믿습니다."
+  },
+  {
+    "key": "K12842",
+    "speaker": "Philip",
+    "scene": "B401_D03_Philip",
+    "en": "As was Tom's wish.",
+    "ko": "톰의 뜻이기도 했습니다."
+  },
+  {
+    "key": "K12843",
+    "speaker": "peasant b c top",
+    "scene": "B401_D03_Philip",
+    "en": "Why were we attacked?",
+    "ko": "왜 우리가 습격당한 건가요?"
+  },
+  {
+    "key": "K12844",
+    "speaker": "monk choir a",
+    "scene": "B401_D03_Philip",
+    "en": "Was that really the earl of Shiring?",
+    "ko": "정말 샤이어링 백작이었나요?"
+  },
+  {
+    "key": "K12845",
+    "speaker": "monk choir b top",
+    "scene": "B401_D03_Philip",
+    "en": "And the saint?",
+    "ko": "성인은요?"
+  },
+  {
+    "key": "K12846",
+    "speaker": "peasant a top",
+    "scene": "B401_D03_Philip",
+    "en": "Yes yes—what about the saint?",
+    "ko": "그래요, 그래요—성인은 어떻게 됐나요?"
+  },
+  {
+    "key": "K12847",
+    "speaker": "monk choir a",
+    "scene": "B401_D03_Philip",
+    "en": "How many have died?",
+    "ko": "몇 명이나 죽었나요?"
+  },
+  {
+    "key": "K12848",
+    "speaker": "monk choir a",
+    "scene": "B401_D03_Philip",
+    "en": "How many were wounded?",
+    "ko": "다친 사람은 몇 명인가요?"
+  },
+  {
+    "key": "K12849",
+    "speaker": "Remigius",
+    "scene": "B401_D03_Philip",
+    "en": "He will answer your questions. All of them.",
+    "ko": "수도원장님께서 질문에 답해 주실 것입니다. 하나도 빠짐없이 말입니다."
+  },
+  {
+    "key": "K12850",
+    "speaker": "Remigius",
+    "scene": "B401_D03_Philip",
+    "en": "We will answer your questions. All of them.",
+    "ko": "저희가 질문에 답해 드리겠습니다. 하나도 빠짐없이 말입니다."
+  },
+  {
+    "key": "K12851",
+    "speaker": "monk choir b top",
+    "scene": "B401_D03_Philip",
+    "en": "Why is he not saying anything?",
+    "ko": "왜 아무 말씀도 안 하시죠?"
+  },
+  {
+    "key": "K12852",
+    "speaker": "peasant a top",
+    "scene": "B401_D03_Philip",
+    "en": "How will we go on?",
+    "ko": "앞으로 어떻게 살아가야 하나요?"
+  },
+  {
+    "key": "K12853",
+    "speaker": "peasant b c top",
+    "scene": "B401_D03_Philip",
+    "en": "Why is God doing this to us?",
+    "ko": "하느님은 왜 우리에게 이런 시련을 주시는 건가요?"
+  },
+  {
+    "key": "K12854",
+    "speaker": "Remigius",
+    "scene": "B401_D03_Philip",
+    "en": "Answer them.",
+    "ko": "답해 주세요."
+  },
+  {
+    "key": "K12855",
+    "speaker": "Remigius",
+    "scene": "B401_D03_Philip",
+    "en": "Give our prior a moment, please.",
+    "ko": "수도원장님께 잠시 시간을 주십시오."
+  },
+  {
+    "key": "K12856",
+    "speaker": "Philip",
+    "scene": "B401_D03_Philip",
+    "en": "I cannot give you confidence.",
+    "ko": "여러분께 용기를 드릴 수가 없습니다."
+  },
+  {
+    "key": "K12857",
+    "speaker": "Philip",
+    "scene": "B401_D03_Philip",
+    "en": "The stories of how God tested the faith of his followers—",
+    "ko": "하느님께서 신자들의 믿음을 시험하신 이야기들—"
+  },
+  {
+    "key": "K12858",
+    "speaker": "Philip",
+    "scene": "B401_D03_Philip",
+    "en": "I see now how true they are.",
+    "ko": "이제야 그 이야기들이 얼마나 진실인지 깨닫습니다."
+  },
+  {
+    "key": "K12859",
+    "speaker": "Philip",
+    "scene": "B401_D03_Philip",
+    "en": "I think you do as well.",
+    "ko": "여러분도 마찬가지일 것입니다."
+  },
+  {
+    "key": "K12860",
+    "speaker": "Philip",
+    "scene": "B401_D03_Philip",
+    "en": "I am asking myself.",
+    "ko": "저 역시 스스로에게 묻고 있습니다."
+  },
+  {
+    "key": "K12861",
+    "speaker": "Philip",
+    "scene": "B401_D03_Philip",
+    "en": "Where is God? Why did he not prevent all this?",
+    "ko": "하느님은 어디에 계신가? 어째서 이 모든 일을 막지 않으셨는가?"
+  },
+  {
+    "key": "K12862",
+    "speaker": "Philip",
+    "scene": "B401_D03_Philip",
+    "en": "I do not know.",
+    "ko": "저는 모릅니다."
+  },
+  {
+    "key": "K12863",
+    "speaker": "Philip",
+    "scene": "B401_D03_Philip",
+    "en": "I have no answer.",
+    "ko": "드릴 답이 없습니다."
+  },
+  {
+    "key": "K12864",
+    "speaker": "Remigius",
+    "scene": "B401_D03_Philip",
+    "en": "Ergh.",
+    "ko": "으흠."
+  },
+  {
+    "key": "K12865",
+    "speaker": "Remigius",
+    "scene": "B401_D03_Philip",
+    "en": "One day, God said to Satan, ”Look at my man Job. There’s a good man, if ever I saw one.”",
+    "ko": "어느 날 하느님께서 사탄에게 말씀하셨습니다. “내 사람 욥을 보아라. 저토록 선한 사람은 어디에도 없을 것이다.”"
+  },
+  {
+    "key": "K12866",
+    "speaker": "Remigius",
+    "scene": "B401_D03_Philip",
+    "en": "So Satan said: ”You've given him everything. That's why he's a good man.”",
+    "ko": "그러자 사탄이 말했습니다. “주께서 모든 것을 주셨기 때문입니다. 그래서 선한 것입니다.”"
+  },
+  {
+    "key": "K12867",
+    "speaker": "Remigius",
+    "scene": "B401_D03_Philip",
+    "en": "But God said: ”Even if he were to lose everything he has, his faith in me would not falter. And I will prove it to you.”",
+    "ko": "하지만 하느님께서는 이렇게 말씀하셨습니다. “가진 것을 모두 잃더라도 나를 향한 그의 믿음은 흔들리지 않을 것이다. 내가 네게 증명해 보이겠다.”"
+  },
+  {
+    "key": "K12868",
+    "speaker": "Choice",
+    "scene": "B401_D03_Philip",
+    "en": "Can we stay in Kingsbridge?",
+    "ko": "킹스브리지에 계속 머물 수 있나요?"
+  },
+  {
+    "key": "K12869",
+    "speaker": "Choice",
+    "scene": "B401_D03_Philip",
+    "en": "Or must we move on?",
+    "ko": "아니면 떠나야 하나요?"
+  },
+  {
+    "key": "K12870",
+    "speaker": "Choice",
+    "scene": "B401_D03_Philip",
+    "en": "Please, tell us what to do.",
+    "ko": "제발, 어떻게 해야 할지 말씀해 주세요."
+  },
+  {
+    "key": "K12871",
+    "speaker": "Choice",
+    "scene": "B401_D03_Philip",
+    "en": "Is he not well?",
+    "ko": "어디 편찮으신가요?"
+  },
+  {
+    "key": "K12872",
+    "speaker": "Choice",
+    "scene": "B401_D03_Philip",
+    "en": "He looks pale.",
+    "ko": "안색이 창백해요."
+  },
+  {
+    "key": "K12873",
+    "speaker": "Choice",
+    "scene": "B401_D03_Philip",
+    "en": "Please tell us.",
+    "ko": "제발 말씀해 주세요."
+  },
+  {
+    "key": "K12874",
+    "speaker": "Choice",
+    "scene": "B401_D03_Philip",
+    "en": "Tell us what will happen with us.",
+    "ko": "저희가 어떻게 될지 말씀해 주세요."
+  },
+  {
+    "key": "K12875",
+    "speaker": "Choice",
+    "scene": "B401_D03_Philip",
+    "en": "With Kingsbridge.",
+    "ko": "킹스브리지는요."
+  },
+  {
+    "key": "K12876",
+    "speaker": "Choice",
+    "scene": "B401_D03_Philip",
+    "en": "Why is he not answering?",
+    "ko": "왜 대답을 안 하시죠?"
+  },
+  {
+    "key": "K12877",
+    "speaker": "Choice",
+    "scene": "B401_D03_Philip",
+    "en": "Please, answer.",
+    "ko": "제발, 대답해 주세요."
+  },
+  {
+    "key": "K12878",
+    "speaker": "Remigius",
+    "scene": "B401_D03_Philip",
+    "en": "These people deserve an answer.",
+    "ko": "이 사람들에겐 답을 들을 권리가 있어요."
+  },
+  {
+    "key": "K12879",
+    "speaker": "Remigius",
+    "scene": "B401_D03_Philip",
+    "en": "The people deserve an answer.",
+    "ko": "사람들에겐 답을 들을 권리가 있어요."
+  },
+  {
+    "key": "K12880",
+    "speaker": "Martha",
+    "scene": "B401_D03_Philip",
+    "en": "For goodness' sake, give him a moment!",
+    "ko": "제발, 잠시만 시간을 주세요!"
+  },
+  {
+    "key": "K12881",
+    "speaker": "Andrew Sacrist",
+    "scene": "B401_D03_Philip",
+    "en": "This is not easy for any of us.",
+    "ko": "우리 모두에게 쉽지 않은 일이에요."
+  },
+  {
+    "key": "K12882",
+    "speaker": "Cantor",
+    "scene": "B401_D03_Philip",
+    "en": "Give our prior a moment to contemplate.",
+    "ko": "수도원장님께 잠시 생각할 시간을 드립시다."
+  },
+  {
+    "key": "K12883",
+    "speaker": "Remigius",
+    "scene": "B401_D03_Philip",
+    "en": "We should not put our prior under pressure.",
+    "ko": "수도원장님께 부담을 드려서는 안 됩니다."
+  },
+  {
+    "key": "K12884",
+    "speaker": "Remigius",
+    "scene": "B401_D03_Philip",
+    "en": "Give him the time he needs.",
+    "ko": "필요한 만큼 시간을 드리십시오."
+  },
+  {
+    "key": "K12885",
+    "speaker": "Remigius",
+    "scene": "B401_D03_Philip",
+    "en": "You have decided against my advice more than once.",
+    "ko": "제 조언을 한두 번 거스르신 게 아니에요."
+  },
+  {
+    "key": "K12886",
+    "speaker": "Remigius",
+    "scene": "B401_D03_Philip",
+    "en": "This time you are on your own.",
+    "ko": "이번엔 혼자 감당하세요."
+  },
+  {
+    "key": "K12887",
+    "speaker": "Decision",
+    "scene": "B401_Decisions",
+    "en": "You were undecided whether Jack should become a novice.",
+    "ko": "잭이 수련 수사가 될지 말지 결정하지 못했다."
+  },
+  {
+    "key": "K12888",
+    "speaker": "Decision",
+    "scene": "B401_Decisions",
+    "en": "You decided that Jack should become a novice.",
+    "ko": "잭이 수련 수사가 되도록 결정했다."
+  },
+  {
+    "key": "K12889",
+    "speaker": "Decision",
+    "scene": "B401_Decisions",
+    "en": "Tom is hurt, but alive! William did not kill him.",
+    "ko": "톰은 다쳤지만 살아 있다! 윌리엄이 죽이지 못했다."
+  },
+  {
+    "key": "K12890",
+    "speaker": "Decision",
+    "scene": "B401_Decisions",
+    "en": "William killed Tom, because you gave away that he was still alive.",
+    "ko": "톰이 아직 살아 있다는 사실을 무심코 드러내는 바람에 윌리엄이 톰을 죽였다."
+  },
+  {
+    "key": "K12891",
+    "speaker": "Decision",
+    "scene": "B401_Decisions",
+    "en": "William Hamleigh killed Tom, because he knew Timothy had failed.",
+    "ko": "윌리엄 햄리는 티머시가 실패했다는 것을 알고 톰을 죽였다."
+  },
+  {
+    "key": "K12892",
+    "speaker": "Decision",
+    "scene": "B401_Decisions",
+    "en": "You refused Ellen's herbs and calmed Mary with prayer.",
+    "ko": "엘런의 약초를 거절하고 기도로 메리를 진정시켰다."
+  },
+  {
+    "key": "K12893",
+    "speaker": "Decision",
+    "scene": "B401_Decisions",
+    "en": "You calmed Mary with Ellen's herbs instead of prayers.",
+    "ko": "기도 대신 엘런의 약초로 메리를 진정시켰다."
+  },
+  {
+    "key": "K12894",
+    "speaker": "Decision",
+    "scene": "B401_Decisions",
+    "en": "Milius, Brother Marcus and many others died in the attack on Kingsbridge.",
+    "ko": "킹스브리지 습격으로 밀리우스, 마커스 수사 등 많은 이들이 목숨을 잃었다."
+  },
+  {
+    "key": "K12895",
+    "speaker": "Decision",
+    "scene": "B401_Decisions",
+    "en": "Milius and many others died in the attack on Kingsbridge.",
+    "ko": "킹스브리지 습격으로 밀리우스 등 많은 이들이 목숨을 잃었다."
+  },
+  {
+    "key": "K12896",
+    "speaker": "Decision",
+    "scene": "B401_Decisions",
+    "en": "Thanks to Ellen, William believed Tom had already been killed.",
+    "ko": "엘런 덕분에 윌리엄은 톰이 이미 죽었다고 믿었다."
+  },
+  {
+    "key": "K12897",
+    "speaker": "Item",
+    "scene": "B401_Items",
+    "en": "Ellen proposes we use this herb to calm Mary.",
+    "ko": "엘런은 메리를 진정시키는 데 이 약초를 쓰자고 한다."
+  },
+  {
+    "key": "K12898",
+    "speaker": "",
+    "scene": "B401_savejonathan",
+    "en": "Save Jonathan!",
+    "ko": "조너선 구하기!"
+  },
+  {
+    "key": "K12899",
+    "speaker": "Thought",
+    "scene": "B401_Thoughts",
+    "en": "leads toward the mill",
+    "ko": "방앗간 쪽으로 이어져 있어"
+  },
+  {
+    "key": "K12900",
+    "speaker": "Thought",
+    "scene": "B401_Thoughts",
+    "en": "Jonathan is out there",
+    "ko": "조너선이 저 밖에 있어"
+  },
+  {
+    "key": "K12901",
+    "speaker": "Thought",
+    "scene": "B401_Thoughts",
+    "en": "have to find him",
+    "ko": "찾아야 해"
+  },
+  {
+    "key": "K12902",
+    "speaker": "Thought",
+    "scene": "B401_Thoughts",
+    "en": "a dead end",
+    "ko": "막다른 길이야"
+  },
+  {
+    "key": "K12903",
+    "speaker": "Thought",
+    "scene": "B401_Thoughts",
+    "en": "won't hide in here",
+    "ko": "여기 숨어 있진 않을 거야"
+  },
+  {
+    "key": "K12904",
+    "speaker": "Thought",
+    "scene": "B401_Thoughts",
+    "en": "others need help",
+    "ko": "다른 이들이 도움이 필요해"
+  },
+  {
+    "key": "K12905",
+    "speaker": "Thought",
+    "scene": "B401_Thoughts",
+    "en": "Jack is right to worry",
+    "ko": "잭이 걱정하는 것도 당연해"
+  },
+  {
+    "key": "K12906",
+    "speaker": "Thought",
+    "scene": "B401_Thoughts",
+    "en": "Aliena and the others are out there",
+    "ko": "알리에나와 다른 이들이 저 밖에 있어"
+  },
+  {
+    "key": "K12907",
+    "speaker": "Thought",
+    "scene": "B401_Thoughts",
+    "en": "need to find a way out",
+    "ko": "나갈 길을 찾아야 해"
+  },
+  {
+    "key": "K12908",
+    "speaker": "Thought",
+    "scene": "B401_Thoughts",
+    "en": "won't let me leave",
+    "ko": "나가지 못하게 막고 있어"
+  },
+  {
+    "key": "K12909",
+    "speaker": "Thought",
+    "scene": "B401_Thoughts",
+    "en": "maybe he is right",
+    "ko": "그 말이 맞을지도 몰라"
+  },
+  {
+    "key": "K12910",
+    "speaker": "Thought",
+    "scene": "B401_Thoughts",
+    "en": "but I have to find Jonathan",
+    "ko": "하지만 조너선을 찾아야 해"
+  },
+  {
+    "key": "K12911",
+    "speaker": "Thought",
+    "scene": "B401_Thoughts",
+    "en": "afraid",
+    "ko": "겁에 질려 있어"
+  },
+  {
+    "key": "K12912",
+    "speaker": "Thought",
+    "scene": "B401_Thoughts",
+    "en": "where is our faith now?",
+    "ko": "우리의 믿음은 지금 어디에 있지?"
+  },
+  {
+    "key": "K12913",
+    "speaker": "Thought",
+    "scene": "B401_Thoughts",
+    "en": "won't be much help",
+    "ko": "별 도움이 되지 않을 거야"
+  },
+  {
+    "key": "K12914",
+    "speaker": "Thought",
+    "scene": "B401_Thoughts",
+    "en": "they are barely men",
+    "ko": "아직 어른도 안 된 아이들이야"
+  },
+  {
+    "key": "K12915",
+    "speaker": "Thought",
+    "scene": "B401_Thoughts",
+    "en": "didn't deserve this",
+    "ko": "이런 일을 당할 이유가 없었어"
+  },
+  {
+    "key": "K12916",
+    "speaker": "Thought",
+    "scene": "B401_Thoughts",
+    "en": "wanted to shield them from harm",
+    "ko": "해코지로부터 지켜 주고 싶었는데"
+  },
+  {
+    "key": "K12917",
+    "speaker": "Thought",
+    "scene": "B401_Thoughts",
+    "en": "can't protect their bodies",
+    "ko": "육신도 지켜 주지 못하고"
+  },
+  {
+    "key": "K12918",
+    "speaker": "Thought",
+    "scene": "B401_Thoughts",
+    "en": "can't even protect their souls",
+    "ko": "영혼조차 지켜 주지 못했어"
+  },
+  {
+    "key": "K12919",
+    "speaker": "Thought",
+    "scene": "B401_Thoughts",
+    "en": "they came for the market",
+    "ko": "시장을 보러 왔던 건데"
+  },
+  {
+    "key": "K12920",
+    "speaker": "Thought",
+    "scene": "B401_Thoughts",
+    "en": "as did William",
+    "ko": "윌리엄도 마찬가지였어"
+  },
+  {
+    "key": "K12921",
+    "speaker": "Thought",
+    "scene": "B401_Thoughts",
+    "en": "I brought the war from Lincoln",
+    "ko": "내가 링컨에서 전쟁을 끌고 온 거야"
+  },
+  {
+    "key": "K12922",
+    "speaker": "Thought",
+    "scene": "B401_Thoughts",
+    "en": "he is holding something",
+    "ko": "뭔가를 쥐고 있어"
+  },
+  {
+    "key": "K12923",
+    "speaker": "Thought",
+    "scene": "B401_Thoughts",
+    "en": "came for fleece fair?",
+    "ko": "양모 시장에 왔던 건가?"
+  },
+  {
+    "key": "K12924",
+    "speaker": "Thought",
+    "scene": "B401_Thoughts",
+    "en": "never liked me",
+    "ko": "날 좋아한 적이 없지"
+  },
+  {
+    "key": "K12925",
+    "speaker": "Thought",
+    "scene": "B401_Thoughts",
+    "en": "always causing trouble",
+    "ko": "언제나 말썽만 일으켜"
+  },
+  {
+    "key": "K12926",
+    "speaker": "Thought",
+    "scene": "B401_Thoughts",
+    "en": "he is dead",
+    "ko": "죽었어"
+  },
+  {
+    "key": "K12927",
+    "speaker": "Thought",
+    "scene": "B401_Thoughts",
+    "en": "Mary can't let go",
+    "ko": "메리가 놓아 주지 못하고 있어"
+  },
+  {
+    "key": "K12928",
+    "speaker": "Thought",
+    "scene": "B401_Thoughts",
+    "en": "Martha is right—must get her away from here",
+    "ko": "마사 말이 맞아—여기서 데리고 나가야 해"
+  },
+  {
+    "key": "K12929",
+    "speaker": "Thought",
+    "scene": "B401_Thoughts",
+    "en": "flows along peacefully",
+    "ko": "평화롭게 흘러가고 있어"
+  },
+  {
+    "key": "K12930",
+    "speaker": "Thought",
+    "scene": "B401_Thoughts",
+    "en": "as if nothing was wrong",
+    "ko": "아무 일도 없다는 듯이"
+  },
+  {
+    "key": "K12931",
+    "speaker": "Thought",
+    "scene": "B401_Thoughts",
+    "en": "God does not care about us",
+    "ko": "하느님은 우리에게 관심이 없으셔"
+  },
+  {
+    "key": "K12932",
+    "speaker": "Thought",
+    "scene": "B401_Thoughts",
+    "en": "no, I will not hide",
+    "ko": "아니, 숨지 않을 거야"
+  },
+  {
+    "key": "K12933",
+    "speaker": "Thought",
+    "scene": "B401_Thoughts",
+    "en": "neither is Jack",
+    "ko": "잭도 마찬가지야"
+  },
+  {
+    "key": "K12934",
+    "speaker": "Thought",
+    "scene": "B401_Thoughts",
+    "en": "why is he not fleeing?",
+    "ko": "왜 도망치지 않는 거지?"
+  },
+  {
+    "key": "K12935",
+    "speaker": "Thought",
+    "scene": "B401_Thoughts",
+    "en": "something wrong with him?",
+    "ko": "무슨 일이라도 있나?"
+  },
+  {
+    "key": "K12936",
+    "speaker": "Thought",
+    "scene": "B401_Thoughts",
+    "en": "needs to seek shelter",
+    "ko": "몸을 숨겨야 할 텐데"
+  },
+  {
+    "key": "K12937",
+    "speaker": "Thought",
+    "scene": "B401_Thoughts",
+    "en": "Jack's mother",
+    "ko": "잭의 어머니야"
+  },
+  {
+    "key": "K12938",
+    "speaker": "Thought",
+    "scene": "B401_Thoughts",
+    "en": "does not like monks",
+    "ko": "수도사들을 좋아하지 않지"
+  },
+  {
+    "key": "K12939",
+    "speaker": "Thought",
+    "scene": "B401_Thoughts",
+    "en": "but we get along now",
+    "ko": "그래도 지금은 잘 지내"
+  },
+  {
+    "key": "K12940",
+    "speaker": "Ellen",
+    "scene": "B402_06_event_c0",
+    "en": "³ They claimed he had sold the chalice.",
+    "ko": "그자들은 그이가 성배를 팔아넘겼다고 주장했어."
+  },
+  {
+    "key": "K12941",
+    "speaker": "Ellen",
+    "scene": "B402_06_event_c0",
+    "en": "³ But he didn't even know what he was accused of.",
+    "ko": "하지만 그이는 자기가 무슨 죄로 몰렸는지도 몰랐지."
+  },
+  {
+    "key": "K12942",
+    "speaker": "Ellen",
+    "scene": "B402_06_event_c0",
+    "en": "³ We only found out later.",
+    "ko": "우리도 나중에야 알았어."
+  },
+  {
+    "key": "K12943",
+    "speaker": "Ellen",
+    "scene": "B402_06_event_c0",
+    "en": "³ The nameless prisoner of Kingsbridge.",
+    "ko": "킹스브리지의 이름 없는 죄수였어."
+  },
+  {
+    "key": "K12944",
+    "speaker": "Ellen",
+    "scene": "B402_06_event_c0",
+    "en": "³ I heard the story and had to find out what he looked like.",
+    "ko": "그 이야기를 듣고 어떻게 생겼는지 꼭 보고 싶었지."
+  },
+  {
+    "key": "K12945",
+    "speaker": "Ellen",
+    "scene": "B402_06_event_c0",
+    "en": "³ He told me his name.",
+    "ko": "그이가 내게 이름을 알려 주었어."
+  },
+  {
+    "key": "K12946",
+    "speaker": "Ellen",
+    "scene": "B402_06_event_c0",
+    "en": "³ I fell in love.",
+    "ko": "난 사랑에 빠졌어."
+  },
+  {
+    "key": "K12947",
+    "speaker": "Ellen",
+    "scene": "B402_06_event_c0",
+    "en": "³ I helped him escape.",
+    "ko": "그이가 탈출하도록 도와주었지."
+  },
+  {
+    "key": "K12948",
+    "speaker": "Ellen",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "Pst.",
+    "ko": "쉿."
+  },
+  {
+    "key": "K12949",
+    "speaker": "Jack",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "Mother!",
+    "ko": "어머니!"
+  },
+  {
+    "key": "K12950",
+    "speaker": "Ellen",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "The water duct runs right under the cell.",
+    "ko": "감방 바로 아래로 수로가 지나가."
+  },
+  {
+    "key": "K12951",
+    "speaker": "Ellen",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "Look for a loose stone in the floor.",
+    "ko": "바닥에서 헐거운 돌을 찾아봐."
+  },
+  {
+    "key": "K12952",
+    "speaker": "Ellen",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "It'll sound hollow.",
+    "ko": "속이 빈 소리가 날 거야."
+  },
+  {
+    "key": "K12953",
+    "speaker": "Jack",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "How do you know that??",
+    "ko": "그걸 어떻게 아세요??"
+  },
+  {
+    "key": "K12954",
+    "speaker": "Item",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "I just want to get out and then walk away and never come back.",
+    "ko": "그냥 여기서 빠져나가서 두 번 다시 돌아오지 않을 거야."
+  },
+  {
+    "key": "K12955",
+    "speaker": "Clue/Note",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "Mother said to check the floor.",
+    "ko": "어머니가 바닥을 살펴보라고 하셨어."
+  },
+  {
+    "key": "K12956",
+    "speaker": "Clue/Note",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "Not the wall.",
+    "ko": "벽이 아니라."
+  },
+  {
+    "key": "K12957",
+    "speaker": "Jack",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "That's what you get for helping to build walls.",
+    "ko": "벽 쌓는 걸 도운 대가가 이거라니."
+  },
+  {
+    "key": "K12958",
+    "speaker": "Jack",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "They put one right in front of you.",
+    "ko": "코앞에 벽을 세워 가둬 버리네."
+  },
+  {
+    "key": "K12959",
+    "speaker": "Clue/Note",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "I don't want anyone to come.",
+    "ko": "아무도 안 왔으면 좋겠어."
+  },
+  {
+    "key": "K12960",
+    "speaker": "Clue/Note",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "I'm done with them.",
+    "ko": "저 사람들과는 끝이야."
+  },
+  {
+    "key": "K12961",
+    "speaker": "Jack",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "I don't care who's on the other side.",
+    "ko": "건너편에 누가 있든 상관없어."
+  },
+  {
+    "key": "K12962",
+    "speaker": "Jack",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "I have nothing to say to them.",
+    "ko": "할 말 없어."
+  },
+  {
+    "key": "K12963",
+    "speaker": "Clue/Note",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "No need. I know the bowl is hollow.",
+    "ko": "그럴 필요 없어. 그릇 속이 빈 건 아니까."
+  },
+  {
+    "key": "K12964",
+    "speaker": "Item",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "Better not, I might need it.",
+    "ko": "그만두자, 쓸 데가 있을지도 몰라."
+  },
+  {
+    "key": "K12965",
+    "speaker": "Item",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "No, I might need it.",
+    "ko": "안 돼, 쓸 데가 있을지도 몰라."
+  },
+  {
+    "key": "K12966",
+    "speaker": "Clue/Note",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "That's a way out, all right.",
+    "ko": "나갈 길이긴 하네."
+  },
+  {
+    "key": "K12967",
+    "speaker": "Clue/Note",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "But there's no way I'd fit through there.",
+    "ko": "하지만 저기로 빠져나갈 순 없어."
+  },
+  {
+    "key": "K12968",
+    "speaker": "Jack",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "I won't fit through there.",
+    "ko": "저기론 몸이 안 들어가."
+  },
+  {
+    "key": "K12969",
+    "speaker": "Item",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "If I hit someone I'll be in here even longer.",
+    "ko": "누군가를 맞히면 여기 더 오래 갇혀 있을 거야."
+  },
+  {
+    "key": "K12970",
+    "speaker": "Item",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "The bowl would crack. The slab's too heavy.",
+    "ko": "그릇이 깨질 거야. 돌판이 너무 무거워."
+  },
+  {
+    "key": "K12971",
+    "speaker": "Clue/Note",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "This could be it.",
+    "ko": "이거일 수도 있어."
+  },
+  {
+    "key": "K12972",
+    "speaker": "Clue/Note",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "Mother was right. It sounds hollow.",
+    "ko": "어머니 말씀이 맞았어. 속이 빈 소리가 나."
+  },
+  {
+    "key": "K12973",
+    "speaker": "Jack",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "The cracks are too narrow to pry it out with my hands.",
+    "ko": "틈이 너무 좁아서 맨손으론 들어 올릴 수가 없어."
+  },
+  {
+    "key": "K12974",
+    "speaker": "Jack",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "That won't work.",
+    "ko": "그건 안 통하겠어."
+  },
+  {
+    "key": "K12975",
+    "speaker": "Jack",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "With that hole I can lift the slab out.",
+    "ko": "저 구멍이 있으면 돌판을 들어 올릴 수 있어."
+  },
+  {
+    "key": "K12976",
+    "speaker": "Jack",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "She was right.",
+    "ko": "어머니 말씀이 맞았어."
+  },
+  {
+    "key": "K12977",
+    "speaker": "Clue/Note",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "Would be too small to escape through anyway.",
+    "ko": "어차피 빠져나가기엔 너무 좁아."
+  },
+  {
+    "key": "K12978",
+    "speaker": "Jack",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "This one looks easy to pry out.",
+    "ko": "이건 쉽게 빼낼 수 있을 것 같은데."
+  },
+  {
+    "key": "K12979",
+    "speaker": "Jack",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "But not with bare hands.",
+    "ko": "하지만 맨손으론 안 돼."
+  },
+  {
+    "key": "K12980",
+    "speaker": "Item",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "The slingshot won't help.",
+    "ko": "새총은 소용없어."
+  },
+  {
+    "key": "K12981",
+    "speaker": "Item",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "The slab is too heavy to pry out with this.",
+    "ko": "이걸로 들어 올리기엔 돌판이 너무 무거워."
+  },
+  {
+    "key": "K12982",
+    "speaker": "Item",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "No, the bowl would break.",
+    "ko": "안 돼, 그릇이 깨질 거야."
+  },
+  {
+    "key": "K12983",
+    "speaker": "Clue/Note",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "Hm. Doesn't sound hollow.",
+    "ko": "흠. 속이 빈 소리가 안 나네."
+  },
+  {
+    "key": "K12984",
+    "speaker": "Jack",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "I can't just lift it up.",
+    "ko": "그냥 들어 올릴 순 없어."
+  },
+  {
+    "key": "K12985",
+    "speaker": "Jack",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "The cracks between the slabs are too narrow.",
+    "ko": "돌판 사이 틈이 너무 좁아."
+  },
+  {
+    "key": "K12986",
+    "speaker": "Item",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "That would break the bowl.",
+    "ko": "그러면 그릇이 깨질 거야."
+  },
+  {
+    "key": "K12987",
+    "speaker": "Item",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "The slab is too heavy to pry out with the bowl.",
+    "ko": "그릇으로 들어 올리기엔 돌판이 너무 무거워."
+  },
+  {
+    "key": "K12988",
+    "speaker": "Jack",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "Won't be able to lift it like this.",
+    "ko": "이대로는 못 들어 올려."
+  },
+  {
+    "key": "K12989",
+    "speaker": "Jack",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "Not as long as there's no place to fit my hands under the slab.",
+    "ko": "돌판 밑으로 손을 넣을 틈이 없는 한."
+  },
+  {
+    "key": "K12990",
+    "speaker": "Item",
+    "scene": "B402_2100_Kingsbridge_Jail",
+    "en": "Not this time.",
+    "ko": "이번에는 안 돼."
+  },
+  {
+    "key": "K12991",
+    "speaker": "Aliena",
+    "scene": "B402_2132_Kingsbridge_Old_Mill",
+    "en": "I need to tell Jack, now.",
+    "ko": "잭에게 지금 말해야 해."
+  },
+  {
+    "key": "K12992",
+    "speaker": "Aliena",
+    "scene": "B402_2132_Kingsbridge_Old_Mill",
+    "en": "Or I'll never tell him.",
+    "ko": "아니면 영영 말 못 할 거야."
+  },
+  {
+    "key": "K12993",
+    "speaker": "Aliena",
+    "scene": "B402_2132_Kingsbridge_Old_Mill",
+    "en": "I won't run away.",
+    "ko": "도망치지 않을 거야."
+  },
+  {
+    "key": "K12994",
+    "speaker": "Aliena",
+    "scene": "B402_2132_Kingsbridge_Old_Mill",
+    "en": "He deserves to know.",
+    "ko": "잭은 알 권리가 있어."
+  },
+  {
+    "key": "K12995",
+    "speaker": "Aliena",
+    "scene": "B402_2132_Kingsbridge_Old_Mill",
+    "en": "I can't just leave him like this.",
+    "ko": "이대로 그냥 떠날 순 없어."
+  },
+  {
+    "key": "K12996",
+    "speaker": "Aliena",
+    "scene": "B402_2132_Kingsbridge_Old_Mill",
+    "en": "What is he doing in there?",
+    "ko": "저 안에서 뭘 하고 있는 거지?"
+  },
+  {
+    "key": "K12997",
+    "speaker": "NPC",
+    "scene": "B402_2132_Kingsbridge_Old_Mill",
+    "en": "JACK!",
+    "ko": "잭!"
+  },
+  {
+    "key": "K12998",
+    "speaker": "Aliena",
+    "scene": "B402_2132_Kingsbridge_Old_Mill",
+    "en": "No, they told me Jack was here.",
+    "ko": "아니, 잭이 여기 있다고 했어."
+  },
+  {
+    "key": "K12999",
+    "speaker": "Aliena",
+    "scene": "B402_2132_Kingsbridge_Old_Mill",
+    "en": "No. Jack is here.",
+    "ko": "아니. 잭은 여기 있어."
+  },
+  {
+    "key": "K13000",
+    "speaker": "Aliena",
+    "scene": "B402_2132_Kingsbridge_Old_Mill",
+    "en": "It's probably him making all that noise.",
+    "ko": "저 소란을 피우는 게 분명 잭일 거야."
+  }
+]

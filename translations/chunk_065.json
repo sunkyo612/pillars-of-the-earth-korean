@@ -1,0 +1,1633 @@
+[
+  {
+    "key": "K13791",
+    "speaker": "Object",
+    "scene": "5030_cherbourg",
+    "en": "Our carriage",
+    "ko": "우리 마차"
+  },
+  {
+    "key": "K13792",
+    "speaker": "Object",
+    "scene": "5030_cherbourg",
+    "en": "Our chest",
+    "ko": "우리 상자"
+  },
+  {
+    "key": "K13793",
+    "speaker": "Object",
+    "scene": "5030_cherbourg",
+    "en": "Angry mob",
+    "ko": "성난 군중"
+  },
+  {
+    "key": "K13794",
+    "speaker": "Object",
+    "scene": "5030_cherbourg",
+    "en": "Ship",
+    "ko": "배"
+  },
+  {
+    "key": "K13795",
+    "speaker": "Object",
+    "scene": "5030_cherbourg",
+    "en": "Stall",
+    "ko": "노점"
+  },
+  {
+    "key": "K13796",
+    "speaker": "Object",
+    "scene": "5030_cherbourg",
+    "en": "Shady spot",
+    "ko": "그늘진 곳"
+  },
+  {
+    "key": "K13797",
+    "speaker": "",
+    "scene": "5040_tours_cathedral",
+    "en": "Leave the construction site",
+    "ko": "공사장 떠나기"
+  },
+  {
+    "key": "K13798",
+    "speaker": "Object",
+    "scene": "5040_tours_cathedral",
+    "en": "Statue of Mother Mary",
+    "ko": "성모 마리아상"
+  },
+  {
+    "key": "K13799",
+    "speaker": "Object",
+    "scene": "5040_tours_cathedral",
+    "en": "Pointy arch",
+    "ko": "뾰족한 아치"
+  },
+  {
+    "key": "K13800",
+    "speaker": "Object",
+    "scene": "5040_tours_cathedral",
+    "en": "Church design",
+    "ko": "성당 설계도"
+  },
+  {
+    "key": "K13801",
+    "speaker": "Object",
+    "scene": "5040_tours_cathedral",
+    "en": "Corbel",
+    "ko": "코벨"
+  },
+  {
+    "key": "K13802",
+    "speaker": "",
+    "scene": "5060_puenta_camp",
+    "en": "Down the riverside",
+    "ko": "강가로 내려가기"
+  },
+  {
+    "key": "K13803",
+    "speaker": "Object",
+    "scene": "5060_puenta_camp",
+    "en": "Path leading away from camp",
+    "ko": "야영지에서 벗어나는 길"
+  },
+  {
+    "key": "K13804",
+    "speaker": "Object",
+    "scene": "5060_puenta_camp",
+    "en": "German pilgrims",
+    "ko": "독일인 순례자들"
+  },
+  {
+    "key": "K13805",
+    "speaker": "Object",
+    "scene": "5070_puenta_river",
+    "en": "The River Arga",
+    "ko": "아르가강"
+  },
+  {
+    "key": "K13806",
+    "speaker": "Object",
+    "scene": "5070_puenta_river",
+    "en": "The Camino",
+    "ko": "순례길"
+  },
+  {
+    "key": "K13807",
+    "speaker": "Object",
+    "scene": "5070_puenta_river",
+    "en": "Search for ring",
+    "ko": "반지 찾기"
+  },
+  {
+    "key": "K13808",
+    "speaker": "",
+    "scene": "5070_puenta_river",
+    "en": "Back to campfire",
+    "ko": "모닥불로 돌아가기"
+  },
+  {
+    "key": "K13809",
+    "speaker": "Object",
+    "scene": "5080_compostela_street",
+    "en": "Point at Cathedral",
+    "ko": "대성당 가리키기"
+  },
+  {
+    "key": "K13810",
+    "speaker": "Object",
+    "scene": "5080_compostela_street",
+    "en": "Point at inn",
+    "ko": "여관 가리키기"
+  },
+  {
+    "key": "K13811",
+    "speaker": "Object",
+    "scene": "5080_compostela_street",
+    "en": "Point at jars",
+    "ko": "항아리 가리키기"
+  },
+  {
+    "key": "K13812",
+    "speaker": "Object",
+    "scene": "5080_compostela_street",
+    "en": "Jars",
+    "ko": "항아리"
+  },
+  {
+    "key": "K13813",
+    "speaker": "Object",
+    "scene": "5090_Toledo_Ext",
+    "en": "Fountain",
+    "ko": "분수"
+  },
+  {
+    "key": "K13814",
+    "speaker": "Object",
+    "scene": "5090_Toledo_Ext",
+    "en": "Pointed arches",
+    "ko": "첨두아치"
+  },
+  {
+    "key": "K13815",
+    "speaker": "Object",
+    "scene": "5090_Toledo_Ext",
+    "en": "Pillars",
+    "ko": "기둥"
+  },
+  {
+    "key": "K13816",
+    "speaker": "",
+    "scene": "5090_Toledo_Ext",
+    "en": "Take a peek inside",
+    "ko": "안쪽 엿보기"
+  },
+  {
+    "key": "K13817",
+    "speaker": "",
+    "scene": "5090_Toledo_Ext",
+    "en": "Go inside",
+    "ko": "안으로 들어가기"
+  },
+  {
+    "key": "K13818",
+    "speaker": "Object",
+    "scene": "5100_Toledo_Int",
+    "en": "Songbird device",
+    "ko": "노래하는 새 장치"
+  },
+  {
+    "key": "K13819",
+    "speaker": "Object",
+    "scene": "5100_Toledo_Int",
+    "en": "Statuette of a lady",
+    "ko": "여인 조각상"
+  },
+  {
+    "key": "K13820",
+    "speaker": "Object",
+    "scene": "5100_Toledo_Int",
+    "en": "Small container",
+    "ko": "작은 용기"
+  },
+  {
+    "key": "K13821",
+    "speaker": "Object",
+    "scene": "5100_Toledo_Int",
+    "en": "Mount for water bowl",
+    "ko": "물그릇 받침대"
+  },
+  {
+    "key": "K13822",
+    "speaker": "Object",
+    "scene": "5100_Toledo_Int",
+    "en": "Bowl with water",
+    "ko": "물이 담긴 그릇"
+  },
+  {
+    "key": "K13823",
+    "speaker": "Object",
+    "scene": "5100_Toledo_Int",
+    "en": "Vault",
+    "ko": "궁륭"
+  },
+  {
+    "key": "K13824",
+    "speaker": "Object",
+    "scene": "5100_Toledo_Int",
+    "en": "Slingshot",
+    "ko": "새총"
+  },
+  {
+    "key": "K13825",
+    "speaker": "Object",
+    "scene": "5100_Toledo_Int",
+    "en": "Small table",
+    "ko": "작은 탁자"
+  },
+  {
+    "key": "K13826",
+    "speaker": "Object",
+    "scene": "5100_Toledo_Int",
+    "en": "Donkey device",
+    "ko": "당나귀 장치"
+  },
+  {
+    "key": "K13827",
+    "speaker": "Object",
+    "scene": "5100_Toledo_Int",
+    "en": "Raschid and his friends",
+    "ko": "라시드와 친구들"
+  },
+  {
+    "key": "K13828",
+    "speaker": "Object",
+    "scene": "5110_paris_cathedral_int",
+    "en": "Cathedral gate",
+    "ko": "대성당 문"
+  },
+  {
+    "key": "K13829",
+    "speaker": "Object",
+    "scene": "5110_paris_cathedral_int",
+    "en": "Stones",
+    "ko": "돌"
+  },
+  {
+    "key": "K13830",
+    "speaker": "Object",
+    "scene": "5110_paris_cathedral_int",
+    "en": "Masons",
+    "ko": "석공들"
+  },
+  {
+    "key": "K13831",
+    "speaker": "",
+    "scene": "5110_paris_cathedral_int",
+    "en": "Colorful light from windows",
+    "ko": "창문에서 들어오는 형형색색의 빛"
+  },
+  {
+    "key": "K13832",
+    "speaker": "Item",
+    "scene": "B501_5030_Cherbourg",
+    "en": "It's no use. There are better ways to identify Jack.",
+    "ko": "소용없어. 잭을 알아볼 더 나은 방법이 있을 텐데."
+  },
+  {
+    "key": "K13833",
+    "speaker": "Item",
+    "scene": "B501_5030_Cherbourg",
+    "en": "Your father uses tools like this too.",
+    "ko": "네 아버지도 이런 도구를 쓴단다."
+  },
+  {
+    "key": "K13834",
+    "speaker": "Clue/Note",
+    "scene": "B501_5030_Cherbourg",
+    "en": "He's only just arrived, too. I should ask locals.",
+    "ko": "저 사람도 막 도착했을 뿐이야. 현지 사람들에게 물어봐야겠어."
+  },
+  {
+    "key": "K13835",
+    "speaker": "Item",
+    "scene": "B501_5030_Cherbourg",
+    "en": "Look, he has hair like you.",
+    "ko": "보렴, 너랑 머리카락이 같구나."
+  },
+  {
+    "key": "K13836",
+    "speaker": "Item",
+    "scene": "B501_5030_Cherbourg",
+    "en": "I don't think this will tell him anything.",
+    "ko": "이걸 보여 줘도 별 도움이 안 될 것 같아."
+  },
+  {
+    "key": "K13837",
+    "speaker": "Clue/Note",
+    "scene": "B501_5030_Cherbourg",
+    "en": "What's the way to Lessay?",
+    "ko": "레세로 가는 길은 어디인가요?"
+  },
+  {
+    "key": "K13838",
+    "speaker": "Clue/Note",
+    "scene": "B501_5030_Cherbourg",
+    "en": "That's quite far. Ask Amée to take you there by coach.",
+    "ko": "꽤 멀어요. 아메에게 마차로 태워 달라고 부탁해 보세요."
+  },
+  {
+    "key": "K13839",
+    "speaker": "Clue/Note",
+    "scene": "B501_5030_Cherbourg",
+    "en": "How do I get to Harfleur?",
+    "ko": "아르플뢰르에는 어떻게 가나요?"
+  },
+  {
+    "key": "K13840",
+    "speaker": "Aliena",
+    "scene": "B501_5040_Tours_Cathedral",
+    "en": "What am I doing?",
+    "ko": "내가 지금 뭘 하고 있는 거지?"
+  },
+  {
+    "key": "K13841",
+    "speaker": "Aliena",
+    "scene": "B501_5040_Tours_Cathedral",
+    "en": "Before I leave, I need to ask if anyone has seen Jack.",
+    "ko": "떠나기 전에 잭을 본 사람이 있는지 물어봐야 해."
+  },
+  {
+    "key": "K13842",
+    "speaker": "Aliena",
+    "scene": "B501_5040_Tours_Cathedral",
+    "en": "I should thank the Lord first.",
+    "ko": "먼저 주님께 감사드려야겠어."
+  },
+  {
+    "key": "K13843",
+    "speaker": "Aliena",
+    "scene": "B501_5040_Tours_Cathedral",
+    "en": "He wasn't much help.",
+    "ko": "별로 도움이 안 됐네."
+  },
+  {
+    "key": "K13844",
+    "speaker": "",
+    "scene": "B501_askaroundforjack",
+    "en": "Ask around if anyone has seen Jack.",
+    "ko": "잭을 본 사람이 있는지 주변에 물어보기."
+  },
+  {
+    "key": "K13845",
+    "speaker": "Clue/Note",
+    "scene": "B501_Clues",
+    "en": "Will I ever find Jack again?",
+    "ko": "내가 정말 잭을 다시 찾을 수 있을까?"
+  },
+  {
+    "key": "K13846",
+    "speaker": "Clue/Note",
+    "scene": "B501_Clues",
+    "en": "Maybe Jack went to see the abbey in LESSAY.",
+    "ko": "어쩌면 잭은 레세의 대수도원을 보러 갔을지도 몰라."
+  },
+  {
+    "key": "K13847",
+    "speaker": "Clue/Note",
+    "scene": "B501_Clues",
+    "en": "Maybe in BARFLEUR someone saw Jack.",
+    "ko": "어쩌면 바르플뢰르에서 누군가 잭을 봤을지도 몰라."
+  },
+  {
+    "key": "K13848",
+    "speaker": "Clue/Note",
+    "scene": "B501_Clues",
+    "en": "Jack might have landed in BARFLEUR or HARFLEUR.",
+    "ko": "잭은 바르플뢰르나 아르플뢰르에 상륙했을지도 몰라."
+  },
+  {
+    "key": "K13849",
+    "speaker": "Clue/Note",
+    "scene": "B501_Clues",
+    "en": "I need to thank the Lord for sparing our baby's life.",
+    "ko": "우리 아기의 목숨을 살려 주신 주님께 감사드려야 해."
+  },
+  {
+    "key": "K13850",
+    "speaker": "",
+    "scene": "B501_continuejourney",
+    "en": "Continue your journey.",
+    "ko": "여정을 계속하기."
+  },
+  {
+    "key": "K13851",
+    "speaker": "Coachwoman",
+    "scene": "B501_Cutscenes",
+    "en": "Let me know when you've made up your mind.",
+    "ko": "마음이 정해지면 말씀해 주세요."
+  },
+  {
+    "key": "K13852",
+    "speaker": "NPC",
+    "scene": "B501_Cutscenes",
+    "en": "In the late summer of 1142 I had left my home country England for good.",
+    "ko": "1142년 늦여름, 나는 조국 잉글랜드를 영영 떠났다."
+  },
+  {
+    "key": "K13853",
+    "speaker": "NPC",
+    "scene": "B501_Cutscenes",
+    "en": "My old life lay in shambles, as did my former home of Kingsbridge.",
+    "ko": "내 지난 삶은 예전 보금자리였던 킹스브리지처럼 산산조각 나 있었다."
+  },
+  {
+    "key": "K13854",
+    "speaker": "NPC",
+    "scene": "B501_Cutscenes",
+    "en": "Having failed both my friends and family, I had set out to find my baby's father—the man I still loved with all my heart—Jack Jackson.",
+    "ko": "친구들도 가족도 지키지 못한 채, 나는 아기의 아버지이자 여전히 온 마음을 다해 사랑하는 남자—잭 잭슨을 찾아 나섰다."
+  },
+  {
+    "key": "K13855",
+    "speaker": "NPC",
+    "scene": "B501_Cutscenes",
+    "en": "And so early one morning in July I finally arrived on the shores of Normandy...",
+    "ko": "그렇게 7월의 어느 이른 아침, 나는 마침내 노르망디 해안에 도착했다..."
+  },
+  {
+    "key": "K13856",
+    "speaker": "NPC",
+    "scene": "B501_Cutscenes",
+    "en": "...with nothing on me but a pouch of coin and a young curious face yet unnamed, who was just as unfamiliar to this new world as was I.",
+    "ko": "...몸에 지닌 것이라곤 동전 주머니 하나와, 아직 이름도 없는 호기심 어린 작은 얼굴뿐이었다. 나만큼이나 이 새로운 세상이 낯선 아이였다."
+  },
+  {
+    "key": "K13857",
+    "speaker": "Aliena",
+    "scene": "B501_Cutscenes",
+    "en": "I thank you, dear Lord.",
+    "ko": "사랑하는 주님, 감사드립니다."
+  },
+  {
+    "key": "K13858",
+    "speaker": "Foreman",
+    "scene": "B501_Cutscenes",
+    "en": "All right, steady now. ",
+    "ko": "좋아, 조심해서 천천히. "
+  },
+  {
+    "key": "K13859",
+    "speaker": "Aliena",
+    "scene": "B501_Cutscenes",
+    "en": "I thank you for having spared my child.",
+    "ko": "제 아이를 살려 주셔서 감사드립니다."
+  },
+  {
+    "key": "K13860",
+    "speaker": "Foreman",
+    "scene": "B501_Cutscenes",
+    "en": "Don't let go until it's done.",
+    "ko": "끝날 때까지 놓지 마."
+  },
+  {
+    "key": "K13861",
+    "speaker": "Aliena",
+    "scene": "B501_Cutscenes",
+    "en": "I thank you for—for—",
+    "ko": "감사드립니다, 또—또—"
+  },
+  {
+    "key": "K13862",
+    "speaker": "Aliena",
+    "scene": "B501_Cutscenes",
+    "en": "But why are you showing mercy on me?",
+    "ko": "하지만 왜 제게 자비를 베푸시는 겁니까?"
+  },
+  {
+    "key": "K13863",
+    "speaker": "Aliena",
+    "scene": "B501_Cutscenes",
+    "en": "I failed everyone I cared about.",
+    "ko": "저는 소중한 사람들을 모두 저버렸습니다."
+  },
+  {
+    "key": "K13864",
+    "speaker": "Aliena",
+    "scene": "B501_Cutscenes",
+    "en": "I failed Jack. I failed my brother.",
+    "ko": "잭도 저버렸고, 동생도 저버렸습니다."
+  },
+  {
+    "key": "K13865",
+    "speaker": "Aliena",
+    "scene": "B501_Cutscenes",
+    "en": "And if I never return I would also break the oath I had given Father.",
+    "ko": "그리고 영영 돌아가지 않는다면 아버지께 드린 맹세마저 깨뜨리는 셈입니다."
+  },
+  {
+    "key": "K13866",
+    "speaker": "Aliena",
+    "scene": "B501_Cutscenes",
+    "en": "It's just—",
+    "ko": "그저—"
+  },
+  {
+    "key": "K13867",
+    "speaker": "Aliena",
+    "scene": "B501_Cutscenes",
+    "en": "It's just that I feel like I never had a life of my own—",
+    "ko": "그저 단 한 번도 제 자신의 삶을 살아 본 적이 없는 것 같아서—"
+  },
+  {
+    "key": "K13868",
+    "speaker": "Aliena",
+    "scene": "B501_Cutscenes",
+    "en": "—I've always fought for others—",
+    "ko": "—늘 남들을 위해서만 싸워 왔고—"
+  },
+  {
+    "key": "K13869",
+    "speaker": "Aliena",
+    "scene": "B501_Cutscenes",
+    "en": "—and this may be the very first time that I fight for something that I only want for myself.",
+    "ko": "—오직 저 자신을 위해 원하는 무언가를 두고 싸우는 건 어쩌면 이번이 처음일지도 모릅니다."
+  },
+  {
+    "key": "K13870",
+    "speaker": "Aliena",
+    "scene": "B501_Cutscenes",
+    "en": "Maybe I should just go back and help rebuild Kingsbridge.",
+    "ko": "어쩌면 그냥 돌아가서 킹스브리지를 다시 짓는 걸 도와야 할지도 몰라."
+  },
+  {
+    "key": "K13871",
+    "speaker": "Aliena",
+    "scene": "B501_Cutscenes",
+    "en": "Maybe Jack doesn't even care for me anymore.",
+    "ko": "어쩌면 잭은 더 이상 날 생각하지도 않을 텐데."
+  },
+  {
+    "key": "K13872",
+    "speaker": "Aliena",
+    "scene": "B501_Cutscenes",
+    "en": "I've seen one of those before...",
+    "ko": "저런 걸 전에도 본 적이 있는데..."
+  },
+  {
+    "key": "K13873",
+    "speaker": "Choice",
+    "scene": "B501_D1",
+    "en": "”I'm looking for someone.”",
+    "ko": "“누군가를 찾고 있어요.”"
+  },
+  {
+    "key": "K13874",
+    "speaker": "Choice",
+    "scene": "B501_D1",
+    "en": "”I had no reason to stay.”",
+    "ko": "“남아 있을 이유가 없었어요.”"
+  },
+  {
+    "key": "K13875",
+    "speaker": "Choice",
+    "scene": "B501_D1",
+    "en": "”Excited?”",
+    "ko": "“설레나요?”"
+  },
+  {
+    "key": "K13876",
+    "speaker": "Choice",
+    "scene": "B501_D1",
+    "en": "”Hopeful?”",
+    "ko": "“기대되나요?”"
+  },
+  {
+    "key": "K13877",
+    "speaker": "Choice",
+    "scene": "B501_D1",
+    "en": "”Desperate?”",
+    "ko": "“절박한가요?”"
+  },
+  {
+    "key": "K13878",
+    "speaker": "Choice",
+    "scene": "B501_D1",
+    "en": "”You'll see what happens.”",
+    "ko": "“두고 보면 알겠죠.”"
+  },
+  {
+    "key": "K13879",
+    "speaker": "Aristocrat",
+    "scene": "B501_D01_Passage",
+    "en": "You are forgetting one important detail.",
+    "ko": "중요한 사실 하나를 빼먹었군."
+  },
+  {
+    "key": "K13880",
+    "speaker": "Aristocrat",
+    "scene": "B501_D01_Passage",
+    "en": "Not only these monks but also Stephen of Blois, the king's nephew, left the ship before it embarked. They say he got ill.",
+    "ko": "그 수도사들뿐만 아니라 왕의 조카인 블루아의 스티븐도 배가 출항하기 전에 내렸지. 병이 났다고 하더군."
+  },
+  {
+    "key": "K13881",
+    "speaker": "Storyteller Old Seaman",
+    "scene": "B501_D01_Passage",
+    "en": "That old rumour.",
+    "ko": "그 해묵은 소문 말이군요."
+  },
+  {
+    "key": "K13882",
+    "speaker": "Aristocrat",
+    "scene": "B501_D01_Passage",
+    "en": "The same Stephen who calls himself the king of the English now.",
+    "ko": "지금 스스로를 잉글랜드의 왕이라 부르는 바로 그 스티븐 말일세."
+  },
+  {
+    "key": "K13883",
+    "speaker": "Mason",
+    "scene": "B501_D01_Passage",
+    "en": "What? That cannot be a coincidence!",
+    "ko": "뭐라고요? 그건 우연일 리가 없잖아요!"
+  },
+  {
+    "key": "K13884",
+    "speaker": "Storyteller Old Seaman",
+    "scene": "B501_D01_Passage",
+    "en": "Yes it can be. Of course he is king now. He survived. He is the king's nephew.",
+    "ko": "우연일 수도 있죠. 당연히 지금 왕이 됐겠지. 살아남았으니까요. 왕의 조카였잖아요."
+  },
+  {
+    "key": "K13885",
+    "speaker": "Mason",
+    "scene": "B501_D01_Passage",
+    "en": "What do you think, my lord?",
+    "ko": "영주님께서는 어떻게 생각하십니까?"
+  },
+  {
+    "key": "K13886",
+    "speaker": "Aristocrat",
+    "scene": "B501_D01_Passage",
+    "en": "I think Stephen is a clever man. Clever enough to have his whole family perish.",
+    "ko": "내 생각에 스티븐은 영리한 자일세. 일가족이 몰살당하게 둘 만큼 영리하지."
+  },
+  {
+    "key": "K13887",
+    "speaker": "Aristocrat",
+    "scene": "B501_D01_Passage",
+    "en": "But why he would want to rule that God-forsaken rock, I will never understand.",
+    "ko": "하지만 왜 하필 그 신에게 버림받은 바위섬을 다스리고 싶어 하는지 도무지 이해할 수 없군."
+  },
+  {
+    "key": "K13888",
+    "speaker": "Mason",
+    "scene": "B501_D01_Passage",
+    "en": "What makes you say that? I love my country.",
+    "ko": "어찌 그런 말씀을 하십니까? 저는 제 조국을 사랑합니다."
+  },
+  {
+    "key": "K13889",
+    "speaker": "Aristocrat",
+    "scene": "B501_D01_Passage",
+    "en": "Then why are you leaving?",
+    "ko": "그럼 왜 떠나고 있는 건가?"
+  },
+  {
+    "key": "K13890",
+    "speaker": "Mason",
+    "scene": "B501_D01_Passage",
+    "en": "Because I want to see something new.",
+    "ko": "새로운 걸 보고 싶어서입니다."
+  },
+  {
+    "key": "K13891",
+    "speaker": "Aristocrat",
+    "scene": "B501_D01_Passage",
+    "en": "I'll tell you what you are going to see. A proper country, where people know how to behave.",
+    "ko": "자네가 뭘 보게 될지 알려 주지. 사람들이 예의범절을 아는 제대로 된 나라를 보게 될 걸세."
+  },
+  {
+    "key": "K13892",
+    "speaker": "Mason",
+    "scene": "B501_D01_Passage",
+    "en": "What about you? Why are you leaving?",
+    "ko": "당신은요? 왜 떠나시는 건가요?"
+  },
+  {
+    "key": "K13893",
+    "speaker": "Aliena",
+    "scene": "B501_D01_Passage",
+    "en": "I'm looking for someone.",
+    "ko": "누군가를 찾고 있어요."
+  },
+  {
+    "key": "K13894",
+    "speaker": "Mason",
+    "scene": "B501_D01_Passage",
+    "en": "For who?",
+    "ko": "누구를요?"
+  },
+  {
+    "key": "K13895",
+    "speaker": "Aliena",
+    "scene": "B501_D01_Passage",
+    "en": "I had no reason to stay.",
+    "ko": "남아 있을 이유가 없었어요."
+  },
+  {
+    "key": "K13896",
+    "speaker": "Mason",
+    "scene": "B501_D01_Passage",
+    "en": "Really? Huh.",
+    "ko": "정말요? 흐음."
+  },
+  {
+    "key": "K13897",
+    "speaker": "Mason",
+    "scene": "B501_D01_Passage",
+    "en": "Er, I guess I should stay out of other people's business. Forgive me.",
+    "ko": "어, 남의 일에 참견하지 말아야겠네요. 실례했습니다."
+  },
+  {
+    "key": "K13898",
+    "speaker": "Aristocrat",
+    "scene": "B501_D01_Passage",
+    "en": "You English do talk a lot, don't you?",
+    "ko": "잉글랜드인들은 참 말이 많군, 안 그런가?"
+  },
+  {
+    "key": "K13899",
+    "speaker": "Mason",
+    "scene": "B501_D01_Passage",
+    "en": "I just don't know how to feel about leaving my country for the first time.",
+    "ko": "난생처음 조국을 떠나려니 어떤 기분이어야 할지 잘 모르겠어요."
+  },
+  {
+    "key": "K13900",
+    "speaker": "Mason",
+    "scene": "B501_D01_Passage",
+    "en": "I mean, how should anyone feel?",
+    "ko": "그러니까, 보통 이럴 때 어떤 기분이 드는 걸까요?"
+  },
+  {
+    "key": "K13901",
+    "speaker": "Aliena",
+    "scene": "B501_D01_Passage",
+    "en": "Excited?",
+    "ko": "설레나요?"
+  },
+  {
+    "key": "K13902",
+    "speaker": "Aliena",
+    "scene": "B501_D01_Passage",
+    "en": "Hopeful?",
+    "ko": "기대되나요?"
+  },
+  {
+    "key": "K13903",
+    "speaker": "Aliena",
+    "scene": "B501_D01_Passage",
+    "en": "Desperate?",
+    "ko": "절박한가요?"
+  },
+  {
+    "key": "K13904",
+    "speaker": "Aliena",
+    "scene": "B501_D01_Passage",
+    "en": "You'll see what happens.",
+    "ko": "두고 보면 알겠죠."
+  },
+  {
+    "key": "K13905",
+    "speaker": "Mason",
+    "scene": "B501_D01_Passage",
+    "en": "I don't know. Maybe I'm just running away.",
+    "ko": "모르겠어요. 어쩌면 그냥 도망치는 걸지도요."
+  },
+  {
+    "key": "K13906",
+    "speaker": "Storyteller Old Seaman",
+    "scene": "B501_D01_Passage",
+    "en": "You all should get some rest.",
+    "ko": "다들 눈 좀 붙이시는 게 좋겠어요."
+  },
+  {
+    "key": "K13907",
+    "speaker": "Storyteller Old Seaman",
+    "scene": "B501_D01_Passage",
+    "en": "It will not be long now till we reach Cherbourg.",
+    "ko": "이제 곧 셰르부르에 도착할 겁니다."
+  },
+  {
+    "key": "K13908",
+    "speaker": "Aristocrat",
+    "scene": "B501_D01_Passage",
+    "en": "Thank the Lord! I can't wait to be back!",
+    "ko": "주님 감사합니다! 빨리 돌아가고 싶어 죽겠군!"
+  },
+  {
+    "key": "K13909",
+    "speaker": "Choice",
+    "scene": "B501_D2",
+    "en": "”You're a mason, right?”",
+    "ko": "“석공이시죠, 맞죠?”"
+  },
+  {
+    "key": "K13910",
+    "speaker": "Choice",
+    "scene": "B501_D2",
+    "en": "”I left my old life as well.”",
+    "ko": "“저도 지난 삶을 떠나왔어요.”"
+  },
+  {
+    "key": "K13911",
+    "speaker": "Choice",
+    "scene": "B501_D2",
+    "en": "”Where would a mason go to find work?”",
+    "ko": "“석공은 일자리를 찾으러 어디로 가나요?”"
+  },
+  {
+    "key": "K13912",
+    "speaker": "Choice",
+    "scene": "B501_D2",
+    "en": "”Do many masons go to Lessay?”",
+    "ko": "“석공들이 레세로 많이 가나요?”"
+  },
+  {
+    "key": "K13913",
+    "speaker": "Choice",
+    "scene": "B501_D2",
+    "en": "”I am looking for someone.”",
+    "ko": "“누군가를 찾고 있어요.”"
+  },
+  {
+    "key": "K13914",
+    "speaker": "Aliena",
+    "scene": "B501_D02_Mason",
+    "en": "You're still here?",
+    "ko": "아직 여기 계시네요?"
+  },
+  {
+    "key": "K13915",
+    "speaker": "Mason",
+    "scene": "B501_D02_Mason",
+    "en": "I'm just trying to get my feet used to good solid ground again.",
+    "ko": "단단한 땅에 두 발을 다시 익숙하게 하려고요."
+  },
+  {
+    "key": "K13916",
+    "speaker": "Mason",
+    "scene": "B501_D02_Mason",
+    "en": "The last bit of our voyage wasn't exactly my pint of ale.",
+    "ko": "항해 막바지는 영 제 체질이 아니었거든요."
+  },
+  {
+    "key": "K13917",
+    "speaker": "Mason",
+    "scene": "B501_D02_Mason",
+    "en": "I really should stay away from boats.",
+    "ko": "배는 정말 멀리해야겠어요."
+  },
+  {
+    "key": "K13918",
+    "speaker": "Mason",
+    "scene": "B501_D02_Mason",
+    "en": "I'm still all to and fro on the inside.",
+    "ko": "속이 아직도 울렁거리네요."
+  },
+  {
+    "key": "K13919",
+    "speaker": "Aliena",
+    "scene": "B501_D02_Mason",
+    "en": "That hammer you're carrying—do you happen to be a mason?",
+    "ko": "들고 계신 그 망치—혹시 석공이신가요?"
+  },
+  {
+    "key": "K13920",
+    "speaker": "Mason",
+    "scene": "B501_D02_Mason",
+    "en": "Actually, I am. You have a keen eye, mistress.",
+    "ko": "맞아요. 눈썰미가 좋으시네요, 부인."
+  },
+  {
+    "key": "K13921",
+    "speaker": "Aliena",
+    "scene": "B501_D02_Mason",
+    "en": "I guess I just know a mason when I see one.",
+    "ko": "석공은 척 보면 알아보는 편이라서요."
+  },
+  {
+    "key": "K13922",
+    "speaker": "Mason",
+    "scene": "B501_D02_Mason",
+    "en": "To be honest, I haven't been one long. Just finished my apprenticeship in Salisbury.",
+    "ko": "솔직히 말하면 석공이 된 지는 얼마 안 됐어요. 솔즈베리에서 막 견습을 마쳤거든요."
+  },
+  {
+    "key": "K13923",
+    "speaker": "Mason",
+    "scene": "B501_D02_Mason",
+    "en": "Before that I used to shear sheep with my parents, but I guess that wasn't really for me.",
+    "ko": "그전에는 부모님과 양털을 깎았는데, 아무래도 제 적성은 아니었나 봐요."
+  },
+  {
+    "key": "K13924",
+    "speaker": "Mason",
+    "scene": "B501_D02_Mason",
+    "en": "Father still hates me for leaving, though.",
+    "ko": "그래도 아버지는 제가 떠난 걸 아직도 미워하시지만요."
+  },
+  {
+    "key": "K13925",
+    "speaker": "Aliena",
+    "scene": "B501_D02_Mason",
+    "en": "I left my old life as well.",
+    "ko": "저도 지난 삶을 떠나왔어요."
+  },
+  {
+    "key": "K13926",
+    "speaker": "Mason",
+    "scene": "B501_D02_Mason",
+    "en": "Scary, isn't it? To start afresh and all that.",
+    "ko": "무섭지 않나요? 모든 걸 새로 시작한다는 게."
+  },
+  {
+    "key": "K13927",
+    "speaker": "Aliena",
+    "scene": "B501_D02_Mason",
+    "en": "Well, you definitely sound more excited than scared.",
+    "ko": "글쎄요, 무섭다기보다는 훨씬 들떠 보이시는데요."
+  },
+  {
+    "key": "K13928",
+    "speaker": "Mason",
+    "scene": "B501_D02_Mason",
+    "en": "Oh, I am excited. Wouldn't anyone be?",
+    "ko": "아, 설레긴 하죠. 누구라도 그렇지 않을까요?"
+  },
+  {
+    "key": "K13929",
+    "speaker": "Aliena",
+    "scene": "B501_D02_Mason",
+    "en": "I don't know. Maybe.",
+    "ko": "글쎄요. 그럴지도요."
+  },
+  {
+    "key": "K13930",
+    "speaker": "Aliena",
+    "scene": "B501_D02_Mason",
+    "en": "What will you do to find work here, as a mason?",
+    "ko": "여기서 석공으로 일자리는 어떻게 찾으실 건가요?"
+  },
+  {
+    "key": "K13931",
+    "speaker": "Mason",
+    "scene": "B501_D02_Mason",
+    "en": "Don't know. That's for me to find out.",
+    "ko": "모르겠어요. 그건 직접 알아봐야죠."
+  },
+  {
+    "key": "K13932",
+    "speaker": "Mason",
+    "scene": "B501_D02_Mason",
+    "en": "All I heard was that the wages are better over here.",
+    "ko": "제가 들은 건 이쪽 품삯이 더 좋다는 것뿐이에요."
+  },
+  {
+    "key": "K13933",
+    "speaker": "Aliena",
+    "scene": "B501_D02_Mason",
+    "en": "So, you'll just travel from town to town and look for employment?",
+    "ko": "그럼 이 마을 저 마을 돌아다니며 일자리를 찾으실 건가요?"
+  },
+  {
+    "key": "K13934",
+    "speaker": "Mason",
+    "scene": "B501_D02_Mason",
+    "en": "Right. And I'll start in Lessay.",
+    "ko": "맞아요. 일단 레세부터 시작하려고요."
+  },
+  {
+    "key": "K13935",
+    "speaker": "Mason",
+    "scene": "B501_D02_Mason",
+    "en": "A fellow mason told me about the abbey there.",
+    "ko": "동료 석공이 그곳 대수도원 얘기를 해 줬거든요."
+  },
+  {
+    "key": "K13936",
+    "speaker": "Mason",
+    "scene": "B501_D02_Mason",
+    "en": "He said these Normans build their churches quite differently than we do back home.",
+    "ko": "노르만 사람들은 우리 고향과는 아주 다르게 교회를 짓는다고 하더라고요."
+  },
+  {
+    "key": "K13937",
+    "speaker": "Mason",
+    "scene": "B501_D02_Mason",
+    "en": "I need to see that with my own eyes. Maybe learn a thing or two.",
+    "ko": "제 눈으로 직접 봐야겠어요. 뭐라도 한두 가지 배울 수 있을지도 모르잖아요."
+  },
+  {
+    "key": "K13938",
+    "speaker": "Aliena",
+    "scene": "B501_D02_Mason",
+    "en": "Do many masons go to Lessay?",
+    "ko": "석공들이 레세로 많이 가나요?"
+  },
+  {
+    "key": "K13939",
+    "speaker": "Mason",
+    "scene": "B501_D02_Mason",
+    "en": "I don't know. It's really just a tiny town.",
+    "ko": "잘 모르겠어요. 정말 작은 마을이거든요."
+  },
+  {
+    "key": "K13940",
+    "speaker": "Mason",
+    "scene": "B501_D02_Mason",
+    "en": "The mason who told me just happened to do some repairs there once.",
+    "ko": "제게 말해 준 석공도 예전에 우연히 거기서 보수 공사를 한 적이 있을 뿐이에요."
+  },
+  {
+    "key": "K13941",
+    "speaker": "Mason",
+    "scene": "B501_D02_Mason",
+    "en": "It's likely he told others as well. ",
+    "ko": "다른 사람들에게도 얘기했을 가능성이 크겠죠. "
+  },
+  {
+    "key": "K13942",
+    "speaker": "Aliena",
+    "scene": "B501_D02_Mason",
+    "en": "I'm looking for someone. A red-haired mason called Jack Jackson.",
+    "ko": "누군가를 찾고 있어요. 잭 잭슨이라는 빨간 머리 석공이에요."
+  },
+  {
+    "key": "K13943",
+    "speaker": "Aliena",
+    "scene": "B501_D02_Mason",
+    "en": "He came to France about a year ago or so.",
+    "ko": "일 년쯤 전에 프랑스로 왔어요."
+  },
+  {
+    "key": "K13944",
+    "speaker": "Mason",
+    "scene": "B501_D02_Mason",
+    "en": "A fellow mason, great!",
+    "ko": "동료 석공이라니, 반갑네요!"
+  },
+  {
+    "key": "K13945",
+    "speaker": "Mason",
+    "scene": "B501_D02_Mason",
+    "en": "Unfortunately I wouldn't know a thing. After all I just arrived here with you.",
+    "ko": "안타깝지만 아는 게 없어요. 저도 방금 부인과 함께 도착했으니까요."
+  },
+  {
+    "key": "K13946",
+    "speaker": "Aliena",
+    "scene": "B501_D02_Mason",
+    "en": "I know. But should you meet someone like that on your journey—",
+    "ko": "알아요. 그래도 혹시 여행하다가 그런 사람을 만나면—"
+  },
+  {
+    "key": "K13947",
+    "speaker": "Aliena",
+    "scene": "B501_D02_Mason",
+    "en": "—tell him Aliena of Shiring is looking for him.",
+    "ko": "—샤이어링의 알리에나가 찾고 있다고 전해 주세요."
+  },
+  {
+    "key": "K13948",
+    "speaker": "Mason",
+    "scene": "B501_D02_Mason",
+    "en": "All right. Jack Jackson. I'll keep an eye out for you.",
+    "ko": "알겠습니다. 잭 잭슨. 잘 눈여겨봐 둘게요."
+  },
+  {
+    "key": "K13949",
+    "speaker": "Aliena",
+    "scene": "B501_D02_Mason",
+    "en": "Have a safe journey.",
+    "ko": "안전한 여행 되세요."
+  },
+  {
+    "key": "K13950",
+    "speaker": "Mason",
+    "scene": "B501_D02_Mason",
+    "en": "Oh, thank you. You too!",
+    "ko": "아, 고맙습니다. 부인도요!"
+  },
+  {
+    "key": "K13951",
+    "speaker": "Choice",
+    "scene": "B501_D3",
+    "en": "”He looks a bit like you, actually.”",
+    "ko": "“사실 당신이랑 좀 닮았어요.”"
+  },
+  {
+    "key": "K13952",
+    "speaker": "Choice",
+    "scene": "B501_D3",
+    "en": "”I'm looking for the boy's father.”",
+    "ko": "“이 아이의 아버지를 찾고 있어요.”"
+  },
+  {
+    "key": "K13953",
+    "speaker": "Choice",
+    "scene": "B501_D3",
+    "en": "”Is Barfleur the only port here?”",
+    "ko": "“이 근방 항구는 바르플뢰르뿐인가요?”"
+  },
+  {
+    "key": "K13954",
+    "speaker": "Aliena",
+    "scene": "B501_D03_NotJack",
+    "en": "I am looking for someone. A traveller who came through here last summer.",
+    "ko": "누군가를 찾고 있어요. 지난여름에 여기를 지나간 여행자예요."
+  },
+  {
+    "key": "K13955",
+    "speaker": "B501 Baby",
+    "scene": "B501_D03_NotJack",
+    "en": "(starts crying)",
+    "ko": "(울기 시작한다)"
+  },
+  {
+    "key": "K13956",
+    "speaker": "Aliena",
+    "scene": "B501_D03_NotJack",
+    "en": "Hush, now. I need to talk to this man.",
+    "ko": "쉬이, 뚝. 저분과 이야기해야 한단다."
+  },
+  {
+    "key": "K13957",
+    "speaker": "5030CU Notjack",
+    "scene": "B501_D03_NotJack",
+    "en": "Looks young.",
+    "ko": "아주 어리네요."
+  },
+  {
+    "key": "K13958",
+    "speaker": "Aliena",
+    "scene": "B501_D03_NotJack",
+    "en": "He was born at the beginning of summer.",
+    "ko": "초여름에 태어났어요."
+  },
+  {
+    "key": "K13959",
+    "speaker": "5030CU Notjack",
+    "scene": "B501_D03_NotJack",
+    "en": "What's his name?",
+    "ko": "이름이 뭐예요?"
+  },
+  {
+    "key": "K13960",
+    "speaker": "Aliena",
+    "scene": "B501_D03_NotJack",
+    "en": "I haven't given him one yet.",
+    "ko": "아직 지어 주지 못했어요."
+  },
+  {
+    "key": "K13961",
+    "speaker": "5030CU Notjack",
+    "scene": "B501_D03_NotJack",
+    "en": "You should. He needs to know who he is.",
+    "ko": "지어 주셔야죠. 자기가 누군지는 알아야 하니까요."
+  },
+  {
+    "key": "K13962",
+    "speaker": "5030CU Notjack",
+    "scene": "B501_D03_NotJack",
+    "en": "Makes growing up a lot easier.",
+    "ko": "그래야 크는 게 훨씬 수월해지죠."
+  },
+  {
+    "key": "K13963",
+    "speaker": "5030CU Notjack",
+    "scene": "B501_D03_NotJack",
+    "en": "You said you're looking for someone?",
+    "ko": "누군가를 찾고 있다고 하셨죠?"
+  },
+  {
+    "key": "K13964",
+    "speaker": "Notjack",
+    "scene": "B501_D03_NotJack",
+    "en": "Talk to Amée—the coach woman. Maybe she can help.",
+    "ko": "마부 아메에게 물어보세요. 도움이 될지도 몰라요."
+  },
+  {
+    "key": "K13965",
+    "speaker": "Aliena",
+    "scene": "B501_D03_NotJack",
+    "en": "The man I am looking for looks a bit like you, actually. A bit more boyish, though.",
+    "ko": "사실 제가 찾는 사람은 당신이랑 좀 닮았어요. 조금 더 소년 같긴 하지만요."
+  },
+  {
+    "key": "K13966",
+    "speaker": "Notjack",
+    "scene": "B501_D03_NotJack",
+    "en": "So he has red hair, but no beard?",
+    "ko": "그러니까 빨간 머리에 수염이 없는 사람이라고요?"
+  },
+  {
+    "key": "K13967",
+    "speaker": "Aliena",
+    "scene": "B501_D03_NotJack",
+    "en": "I'm looking for the boy's father.",
+    "ko": "이 아이의 아버지를 찾고 있어요."
+  },
+  {
+    "key": "K13968",
+    "speaker": "Notjack",
+    "scene": "B501_D03_NotJack",
+    "en": "From the look of your baby I reckon his father has red hair like me, right?",
+    "ko": "아기를 보니 아버지도 저처럼 빨간 머리인가 보죠?"
+  },
+  {
+    "key": "K13969",
+    "speaker": "5030CU Notjack",
+    "scene": "B501_D03_NotJack",
+    "en": "Well, I don't know every redhead around these parts. There are quite a few of us.",
+    "ko": "글쎄요, 이 근방 빨간 머리를 다 알지는 못해서요. 꽤 많거든요."
+  },
+  {
+    "key": "K13970",
+    "speaker": "Aliena",
+    "scene": "B501_D03_NotJack",
+    "en": "His name is Jack Jackson, and he is a mason.",
+    "ko": "이름은 잭 잭슨이고, 석공이에요."
+  },
+  {
+    "key": "K13971",
+    "speaker": "5030CU Notjack",
+    "scene": "B501_D03_NotJack",
+    "en": "No. No, sorry. I haven't seen him. And I come here every day.",
+    "ko": "아니요. 죄송하지만 못 봤어요. 매일 여기 나오는데도요."
+  },
+  {
+    "key": "K13972",
+    "speaker": "5030CU Notjack",
+    "scene": "B501_D03_NotJack",
+    "en": "Maybe Amée saw him. She helps the sailors get their cargo to the nearby towns. Carries travellers, too.",
+    "ko": "어쩌면 아메가 봤을지도 몰라요. 선원들 짐을 인근 마을로 나르는 일을 하거든요. 여행자들도 태워 주고요."
+  },
+  {
+    "key": "K13973",
+    "speaker": "Aliena",
+    "scene": "B501_D03_NotJack",
+    "en": "I'll ask her. Thank you.",
+    "ko": "물어볼게요. 고맙습니다."
+  },
+  {
+    "key": "K13974",
+    "speaker": "5030CU Notjack",
+    "scene": "B501_D03_NotJack",
+    "en": "Most of my family here in Cherbourg is ginger.",
+    "ko": "셰르부르에 있는 우리 가족 대부분이 빨간 머리예요."
+  },
+  {
+    "key": "K13975",
+    "speaker": "Aliena",
+    "scene": "B501_D03_NotJack",
+    "en": "Apart from Barfleur, what other ports do people commonly use to get into France?",
+    "ko": "바르플뢰르 말고, 사람들이 프랑스로 들어올 때 주로 이용하는 다른 항구가 있나요?"
+  },
+  {
+    "key": "K13976",
+    "speaker": "5030CU Notjack",
+    "scene": "B501_D03_NotJack",
+    "en": "Apart from Barfleur?",
+    "ko": "바르플뢰르 말고요?"
+  },
+  {
+    "key": "K13977",
+    "speaker": "5030CU Notjack",
+    "scene": "B501_D03_NotJack",
+    "en": "Well, there's Harfleur. Sometimes people even go through Honfleur, which is close by.",
+    "ko": "글쎄요, 아르플뢰르가 있죠. 가끔은 바로 근처에 있는 옹플뢰르로 들어오기도 하고요."
+  },
+  {
+    "key": "K13978",
+    "speaker": "Clue/Note",
+    "scene": "B501_D03_NotJack",
+    "en": "You could ask Amée to take you. ",
+    "ko": "아메에게 태워 달라고 부탁해 보세요. "
+  },
+  {
+    "key": "K13979",
+    "speaker": "Aliena",
+    "scene": "B501_D03_NotJack",
+    "en": "I might. Thank you for your help.",
+    "ko": "그래야겠네요. 도와주셔서 고맙습니다."
+  },
+  {
+    "key": "K13980",
+    "speaker": "Notjack",
+    "scene": "B501_D03_NotJack",
+    "en": "(grunts in acknowledgement)",
+    "ko": "(알았다는 듯 웅얼거린다)"
+  },
+  {
+    "key": "K13981",
+    "speaker": "Aliena",
+    "scene": "B501_D03_NotJack",
+    "en": "I am afraid I cannot help it. You really are quite like him.",
+    "ko": "어쩔 수가 없네요. 정말 그 사람과 많이 닮으셨어요."
+  },
+  {
+    "key": "K13982",
+    "speaker": "5030CU Notjack",
+    "scene": "B501_D03_NotJack",
+    "en": "Maybe I should become a mason then. Would definitely pay more than being a fisherman.",
+    "ko": "그럼 저도 석공이나 되어 볼까요. 어부 노릇보다는 분명 돈이 더 될 텐데."
+  },
+  {
+    "key": "K13983",
+    "speaker": "Choice",
+    "scene": "B501_D4",
+    "en": "”I don't know where I'm going.”",
+    "ko": "“어디로 가야 할지 모르겠어요.”"
+  },
+  {
+    "key": "K13984",
+    "speaker": "Choice",
+    "scene": "B501_D4",
+    "en": "”Do you know the road to Lessay?”",
+    "ko": "“레세로 가는 길을 아시나요?”"
+  },
+  {
+    "key": "K13985",
+    "speaker": "Choice",
+    "scene": "B501_D4",
+    "en": "”I am ready to leave Cherbourg.”",
+    "ko": "“셰르부르를 떠날 준비가 됐어요.”"
+  },
+  {
+    "key": "K13986",
+    "speaker": "Choice",
+    "scene": "B501_D4",
+    "en": "”Have you seen a red-headed mason?”",
+    "ko": "“빨간 머리 석공을 보신 적 있나요?”"
+  },
+  {
+    "key": "K13987",
+    "speaker": "Choice",
+    "scene": "B501_D4",
+    "en": "”What other routes are there?”",
+    "ko": "“다른 길은 뭐가 있나요?”"
+  },
+  {
+    "key": "K13988",
+    "speaker": "Choice",
+    "scene": "B501_D4",
+    "en": "(Leave conversation)",
+    "ko": "(대화 끝내기)"
+  },
+  {
+    "key": "K13989",
+    "speaker": "Coachwoman",
+    "scene": "B501_D04_Coachwoman",
+    "en": "That's quite a bundle you got there. Where are you headed?",
+    "ko": "꽤 소중한 보따리를 안고 계시네요. 어디로 가시나요?"
+  },
+  {
+    "key": "K13990",
+    "speaker": "Coachwoman",
+    "scene": "B501_D04_Coachwoman",
+    "en": "Changed your mind, madame? ",
+    "ko": "마음이 바뀌셨나요, 부인? "
+  },
+  {
+    "key": "K13991",
+    "speaker": "Coachwoman",
+    "scene": "B501_D04_Coachwoman",
+    "en": "You know, I reserved a cozy spot just for you.",
+    "ko": "부인만을 위해 아늑한 자리를 비워 뒀거든요."
+  },
+  {
+    "key": "K13992",
+    "speaker": "Coachwoman",
+    "scene": "B501_D04_Coachwoman",
+    "en": "Where do you need to be?",
+    "ko": "어디로 가셔야 하죠?"
+  },
+  {
+    "key": "K13993",
+    "speaker": "Aliena",
+    "scene": "B501_D04_Coachwoman",
+    "en": "I don't know where I'm going.",
+    "ko": "어디로 가야 할지 모르겠어요."
+  },
+  {
+    "key": "K13994",
+    "speaker": "Coachwoman",
+    "scene": "B501_D04_Coachwoman",
+    "en": "You came a long way to figure that one out.",
+    "ko": "그걸 알아내려고 꽤 먼 길을 오셨네요."
+  },
+  {
+    "key": "K13995",
+    "speaker": "Coachwoman",
+    "scene": "B501_D04_Coachwoman",
+    "en": "Well, as soon as you know what you want, give me a whistle.",
+    "ko": "뭐, 원하는 게 정해지면 언제든 휘파람 불어 주세요."
+  },
+  {
+    "key": "K13996",
+    "speaker": "Aliena",
+    "scene": "B501_D04_Coachwoman",
+    "en": "Do you know the road to Lessay?",
+    "ko": "레세로 가는 길을 아시나요?"
+  },
+  {
+    "key": "K13997",
+    "speaker": "Coachwoman",
+    "scene": "B501_D04_Coachwoman",
+    "en": "Been there, seen it.",
+    "ko": "가 보기도 했고, 훤히 알죠."
+  },
+  {
+    "key": "K13998",
+    "speaker": "Coachwoman",
+    "scene": "B501_D04_Coachwoman",
+    "en": "But I hope you're not planning to go there on foot.",
+    "ko": "설마 거기까지 걸어가실 생각은 아니시겠죠."
+  },
+  {
+    "key": "K13999",
+    "speaker": "Coachwoman",
+    "scene": "B501_D04_Coachwoman",
+    "en": "Tell you what. You give me some coins and I'll treat you to my wagon.",
+    "ko": "이렇게 하죠. 동전 몇 닢만 주시면 제 마차에 태워 드릴게요."
+  },
+  {
+    "key": "K14000",
+    "speaker": "Coachwoman",
+    "scene": "B501_D04_Coachwoman",
+    "en": "You can even change your destination once we're on the road. Whadaya say?",
+    "ko": "길을 나선 뒤에 목적지를 바꾸셔도 돼요. 어때요?"
+  },
+  {
+    "key": "K14001",
+    "speaker": "Aliena",
+    "scene": "B501_D04_Coachwoman",
+    "en": "All right. Take me out of town.",
+    "ko": "좋아요. 마을 밖으로 데려다주세요."
+  },
+  {
+    "key": "K14002",
+    "speaker": "Coachwoman",
+    "scene": "B501_D04_Coachwoman",
+    "en": "All right. Where do you need to be?",
+    "ko": "좋아요. 어디로 가셔야 하죠?"
+  },
+  {
+    "key": "K14003",
+    "speaker": "Aliena",
+    "scene": "B501_D04_Coachwoman",
+    "en": "Have you seen a red-haired mason?",
+    "ko": "빨간 머리 석공을 보신 적 있나요?"
+  },
+  {
+    "key": "K14004",
+    "speaker": "Aliena",
+    "scene": "B501_D04_Coachwoman",
+    "en": "He must have landed here sometime late last summer.",
+    "ko": "작년 늦여름쯤 여기 상륙했을 거예요."
+  },
+  {
+    "key": "K14005",
+    "speaker": "Coachwoman",
+    "scene": "B501_D04_Coachwoman",
+    "en": "Another ginger in Normandy? I wouldn't have noticed, even if he was carrying a hammer instead of a fishing rod.",
+    "ko": "노르망디에 흔해 빠진 빨간 머리요? 낚싯대 대신 망치를 들고 있었더라도 눈여겨보지 않았을걸요."
+  },
+  {
+    "key": "K14006",
+    "speaker": "Coachwoman",
+    "scene": "B501_D04_Coachwoman",
+    "en": "Maybe you should ask someone in Barfleur. That's where all the travellers come through—the pilgrims and kings.",
+    "ko": "바르플뢰르에서 물어보시는 게 나을 거예요. 순례자든 왕이든 여행자들은 다 거기로 들어오거든요."
+  },
+  {
+    "key": "K14007",
+    "speaker": "Coachwoman",
+    "scene": "B501_D04_Coachwoman",
+    "en": "Their lot rarely lands in Cherbourg with the fortress passing back and forth between Stephen of Blois and Geoffrey of Anjou.",
+    "ko": "요새가 블루아의 스티븐과 앙주의 조프루아 손을 오가는 판이라, 그런 사람들은 셰르부르에 좀처럼 안 내려요."
+  },
+  {
+    "key": "K14008",
+    "speaker": "Coachwoman",
+    "scene": "B501_D04_Coachwoman",
+    "en": "Why you even came to Cherbourg in the first place baffles me.",
+    "ko": "애초에 왜 셰르부르로 오셨는지도 의아하네요."
+  },
+  {
+    "key": "K14009",
+    "speaker": "Aliena",
+    "scene": "B501_D04_Coachwoman",
+    "en": "It was the earliest ship I could get.",
+    "ko": "가장 먼저 탈 수 있는 배였거든요."
+  },
+  {
+    "key": "K14010",
+    "speaker": "Coachwoman",
+    "scene": "B501_D04_Coachwoman",
+    "en": "You must be in some hurry, madame.",
+    "ko": "어지간히 급하셨나 보군요, 부인."
+  },
+  {
+    "key": "K14011",
+    "speaker": "Aliena",
+    "scene": "B501_D04_Coachwoman",
+    "en": "Let's just say I needed to get away before I changed my mind.",
+    "ko": "그냥 마음이 바뀌기 전에 떠나야 했다고 해 두죠."
+  },
+  {
+    "key": "K14012",
+    "speaker": "Coachwoman",
+    "scene": "B501_D04_Coachwoman",
+    "en": "Fine with me. Who am I to judge?",
+    "ko": "전 괜찮아요. 제가 뭐라고 이래라저래라하겠어요?"
+  },
+  {
+    "key": "K14013",
+    "speaker": "Aliena",
+    "scene": "B501_D04_Coachwoman",
+    "en": "What other routes are there, besides going through Barfleur?",
+    "ko": "바르플뢰르를 거치는 것 말고 다른 길은 뭐가 있나요?"
+  },
+  {
+    "key": "K14014",
+    "speaker": "Coachwoman",
+    "scene": "B501_D04_Coachwoman",
+    "en": "Ah, I don't know, really. You need to ask the locals about that.",
+    "ko": "아, 글쎄요. 그건 현지 사람들에게 물어보셔야 해요."
+  },
+  {
+    "key": "K14015",
+    "speaker": "Coachwoman",
+    "scene": "B501_D04_Coachwoman",
+    "en": "But Barfleur sounds like a good place to start.",
+    "ko": "그래도 바르플뢰르에서 시작하는 게 좋아 보이는데요."
+  },
+  {
+    "key": "K14016",
+    "speaker": "Coachwoman",
+    "scene": "B501_D04_Coachwoman",
+    "en": "Shake my hand and I'll take you there.",
+    "ko": "거래하시죠, 제가 데려다드릴게요."
+  },
+  {
+    "key": "K14017",
+    "speaker": "Coachwoman",
+    "scene": "B501_D04_Coachwoman",
+    "en": "Travelling by coach is a lot less strenuous than walking.",
+    "ko": "마차를 타고 가면 걷는 것보다 훨씬 덜 고되잖아요."
+  },
+  {
+    "key": "K14018",
+    "speaker": "Coachwoman",
+    "scene": "B501_D04_Coachwoman",
+    "en": "Your little worm deserves some warmth and a rocking carriage.",
+    "ko": "그 조그만 아기에게도 따스함과 흔들리는 마차가 필요하잖아요."
+  },
+  {
+    "key": "K14019",
+    "speaker": "Choice",
+    "scene": "B501_D5",
+    "en": "”I was told he came here.”",
+    "ko": "“그 사람이 여기 왔었다고 들었어요.”"
+  },
+  {
+    "key": "K14020",
+    "speaker": "Choice",
+    "scene": "B501_D5",
+    "en": "”Are there other construction sites around Tours?”",
+    "ko": "“투르 주변에 다른 공사장도 있나요?”"
+  },
+  {
+    "key": "K14021",
+    "speaker": "Choice",
+    "scene": "B501_D5",
+    "en": "”May I talk to your workers?”",
+    "ko": "“일꾼들과 이야기를 나눠 봐도 될까요?”"
+  },
+  {
+    "key": "K14022",
+    "speaker": "Choice",
+    "scene": "B501_D5",
+    "en": "”You hesitated when I mentioned a redhead.”",
+    "ko": "“빨간 머리 얘기를 꺼내니까 망설이셨잖아요.”"
+  },
+  {
+    "key": "K14023",
+    "speaker": "Choice",
+    "scene": "B501_D5",
+    "en": "”I don't believe you.”",
+    "ko": "“당신 말을 못 믿겠어요.”"
+  }
+]

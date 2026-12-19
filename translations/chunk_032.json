@@ -1,0 +1,1381 @@
+[
+  {
+    "key": "K06857",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "looks busy",
+    "ko": "북적이네"
+  },
+  {
+    "key": "K06858",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "William's men!",
+    "ko": "윌리엄의 부하들이야!"
+  },
+  {
+    "key": "K06859",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "we must be careful",
+    "ko": "조심해야 해"
+  },
+  {
+    "key": "K06860",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "they're with William!",
+    "ko": "윌리엄 쪽 사람들이야!"
+  },
+  {
+    "key": "K06861",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "we cannot let them see us",
+    "ko": "우릴 보게 해선 안 돼"
+  },
+  {
+    "key": "K06862",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "dear God, it's William's men",
+    "ko": "맙소사, 윌리엄의 부하들이야"
+  },
+  {
+    "key": "K06863",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "they're looking for us",
+    "ko": "우릴 찾고 있어"
+  },
+  {
+    "key": "K06864",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "one",
+    "ko": "하나"
+  },
+  {
+    "key": "K06865",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "two",
+    "ko": "둘"
+  },
+  {
+    "key": "K06866",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "three",
+    "ko": "셋"
+  },
+  {
+    "key": "K06867",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "four",
+    "ko": "넷"
+  },
+  {
+    "key": "K06868",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "five",
+    "ko": "다섯"
+  },
+  {
+    "key": "K06869",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "six",
+    "ko": "여섯"
+  },
+  {
+    "key": "K06870",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "seven",
+    "ko": "일곱"
+  },
+  {
+    "key": "K06871",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "eight",
+    "ko": "여덟"
+  },
+  {
+    "key": "K06872",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "nine",
+    "ko": "아홉"
+  },
+  {
+    "key": "K06873",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "ten",
+    "ko": "열"
+  },
+  {
+    "key": "K06874",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "eleven",
+    "ko": "열하나"
+  },
+  {
+    "key": "K06875",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "twelve",
+    "ko": "열둘"
+  },
+  {
+    "key": "K06876",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "thirteen",
+    "ko": "열셋"
+  },
+  {
+    "key": "K06877",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "fourteen",
+    "ko": "열넷"
+  },
+  {
+    "key": "K06878",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "fifteen",
+    "ko": "열다섯"
+  },
+  {
+    "key": "K06879",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "sixteen",
+    "ko": "열여섯"
+  },
+  {
+    "key": "K06880",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "seventeen",
+    "ko": "열일곱"
+  },
+  {
+    "key": "K06881",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "eighteen",
+    "ko": "열여덟"
+  },
+  {
+    "key": "K06882",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "nineteen",
+    "ko": "열아홉"
+  },
+  {
+    "key": "K06883",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "twenty",
+    "ko": "스물"
+  },
+  {
+    "key": "K06884",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "twenty-one",
+    "ko": "스물하나"
+  },
+  {
+    "key": "K06885",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "twenty-two",
+    "ko": "스물둘"
+  },
+  {
+    "key": "K06886",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "twenty-three",
+    "ko": "스물셋"
+  },
+  {
+    "key": "K06887",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "twenty-four",
+    "ko": "스물넷"
+  },
+  {
+    "key": "K06888",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "did I count correctly?",
+    "ko": "제대로 센 건가?"
+  },
+  {
+    "key": "K06889",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "it's either twenty-four or twenty-three",
+    "ko": "스물넷 아니면 스물셋이야"
+  },
+  {
+    "key": "K06890",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "did I count too many?",
+    "ko": "너무 많이 셌나?"
+  },
+  {
+    "key": "K06891",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "damn, where was I?",
+    "ko": "젠장, 어디까지 셌지?"
+  },
+  {
+    "key": "K06892",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "wait, I'm not sure anymore",
+    "ko": "잠깐, 이제 잘 모르겠어"
+  },
+  {
+    "key": "K06893",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "no, that can't be right",
+    "ko": "아니, 그럴 리가 없어"
+  },
+  {
+    "key": "K06894",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "did I miscount?",
+    "ko": "잘못 셌나?"
+  },
+  {
+    "key": "K06895",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "he was never good with numbers",
+    "ko": "그 애는 원래 셈에 약했지"
+  },
+  {
+    "key": "K06896",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "where's that water coming from?",
+    "ko": "저 물은 어디서 흘러오는 거지?"
+  },
+  {
+    "key": "K06897",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "it doesn't smell as horrible as everything else",
+    "ko": "다른 데만큼 지독한 냄새는 안 나"
+  },
+  {
+    "key": "K06898",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "looks clean",
+    "ko": "깨끗해 보여"
+  },
+  {
+    "key": "K06899",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "I had the shepherd load the wool onto it",
+    "ko": "양치기한테 양모를 여기 실어 달라고 했지"
+  },
+  {
+    "key": "K06900",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "still room for more",
+    "ko": "아직 더 실을 수 있어"
+  },
+  {
+    "key": "K06901",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "where did Edith and Simon go?",
+    "ko": "이디스 숙모랑 사이먼 삼촌은 어디로 가신 거지?"
+  },
+  {
+    "key": "K06902",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "shepherd said knights did this",
+    "ko": "양치기 말로는 기사들 짓이래"
+  },
+  {
+    "key": "K06903",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "hope Edith and Simon got away...",
+    "ko": "숙모랑 삼촌이 무사히 피하셨어야 할 텐데..."
+  },
+  {
+    "key": "K06904",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "looks better than the house",
+    "ko": "집보다는 나아 보여"
+  },
+  {
+    "key": "K06905",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "fire didn't spread here",
+    "ko": "불이 여기까진 번지지 않았네"
+  },
+  {
+    "key": "K06906",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "can sleep here tonight",
+    "ko": "오늘 밤은 여기서 잘 수 있겠어"
+  },
+  {
+    "key": "K06907",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "whatever livestock they had",
+    "ko": "기르던 가축이 뭐였든"
+  },
+  {
+    "key": "K06908",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "it's all gone",
+    "ko": "다 사라졌어"
+  },
+  {
+    "key": "K06909",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "many shepherds use these lands",
+    "ko": "여러 양치기들이 이 땅을 써"
+  },
+  {
+    "key": "K06910",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "full of wool",
+    "ko": "양모가 가득해"
+  },
+  {
+    "key": "K06911",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "like the sacks in Meg's stall",
+    "ko": "메그의 가게에 있던 자루들 같아"
+  },
+  {
+    "key": "K06912",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "maybe some even came from here",
+    "ko": "어쩌면 그중 몇은 여기서 온 걸지도"
+  },
+  {
+    "key": "K06913",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "quality of the wool is very mixed",
+    "ko": "양모 품질이 들쭉날쭉해"
+  },
+  {
+    "key": "K06914",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "were once our lands",
+    "ko": "한때 우리 땅이었는데"
+  },
+  {
+    "key": "K06915",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "need to get them back fast",
+    "ko": "얼른 되찾아야 해"
+  },
+  {
+    "key": "K06916",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "lest the Hamleighs may spoil everything",
+    "ko": "햄리 가문이 다 망쳐 놓기 전에"
+  },
+  {
+    "key": "K06917",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "he helped us earlier",
+    "ko": "아까는 우릴 도와줬는데"
+  },
+  {
+    "key": "K06918",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "now he barely notices me",
+    "ko": "이젠 날 본 척도 안 하네"
+  },
+  {
+    "key": "K06919",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "he's entirely lost in his work",
+    "ko": "일에 완전히 빠져 있어"
+  },
+  {
+    "key": "K06920",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "our castle!",
+    "ko": "우리 성이야!"
+  },
+  {
+    "key": "K06921",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "lost in his work",
+    "ko": "일에 빠져 있어"
+  },
+  {
+    "key": "K06922",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "illuminating a text about a voyage to Normandy",
+    "ko": "노르망디 항해 이야기에 채색 장식을 하고 있어"
+  },
+  {
+    "key": "K06923",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "looks unhappy with his sketch",
+    "ko": "자기 밑그림이 마음에 안 드는 눈치야"
+  },
+  {
+    "key": "K06924",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "drawing a desolate place",
+    "ko": "황량한 곳을 그리고 있어"
+  },
+  {
+    "key": "K06925",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "focusing on his task",
+    "ko": "자기 일에 집중하고 있어"
+  },
+  {
+    "key": "K06926",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "is that Lincoln Cathedral?",
+    "ko": "저건 링컨 대성당인가?"
+  },
+  {
+    "key": "K06927",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "doesn't even realise there are visitors",
+    "ko": "손님이 온 줄도 모르네"
+  },
+  {
+    "key": "K06928",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "works on a depiction of a winter forest",
+    "ko": "겨울 숲을 그리고 있어"
+  },
+  {
+    "key": "K06929",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "can't believe it!",
+    "ko": "믿을 수가 없어!"
+  },
+  {
+    "key": "K06930",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "and some scenes from a forest...",
+    "ko": "숲 장면도 몇 개 있네..."
+  },
+  {
+    "key": "K06931",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "places all feel familiar",
+    "ko": "다 낯익은 곳들이야"
+  },
+  {
+    "key": "K06932",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "but I am sure I have never been there",
+    "ko": "분명 가 본 적은 없는데"
+  },
+  {
+    "key": "K06933",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "very strange",
+    "ko": "정말 이상해"
+  },
+  {
+    "key": "K06934",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Kingsbridge Cathedral!",
+    "ko": "킹스브리지 대성당이야!"
+  },
+  {
+    "key": "K06935",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "always went there on holy days",
+    "ko": "축일마다 늘 갔었지"
+  },
+  {
+    "key": "K06936",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "with father...",
+    "ko": "아버지랑..."
+  },
+  {
+    "key": "K06937",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "many people depicted there",
+    "ko": "사람이 많이 그려져 있네"
+  },
+  {
+    "key": "K06938",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "and they all look so strange and colourful",
+    "ko": "다들 참 이상하고 알록달록해"
+  },
+  {
+    "key": "K06939",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "really excited",
+    "ko": "정말 신나 보여"
+  },
+  {
+    "key": "K06940",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "we better just leave",
+    "ko": "그냥 나가는 게 좋겠어"
+  },
+  {
+    "key": "K06941",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Ken Follett and Barbara Follett",
+    "ko": "Ken Follett와 Barbara Follett"
+  },
+  {
+    "key": "K06942",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "The Follett Office",
+    "ko": "The Follett Office"
+  },
+  {
+    "key": "K06943",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Daren Cook for the official logos",
+    "ko": "공식 로고: Daren Cook"
+  },
+  {
+    "key": "K06944",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "The Team's Friends and Family",
+    "ko": "팀원들의 친구와 가족"
+  },
+  {
+    "key": "K06945",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Malin Lövenberg",
+    "ko": "Malin Lövenberg"
+  },
+  {
+    "key": "K06946",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Remus",
+    "ko": "Remus"
+  },
+  {
+    "key": "K06947",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "THE TEAM WISHES TO THANK ...",
+    "ko": "팀이 감사를 전합니다..."
+  },
+  {
+    "key": "K06948",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Gunnar Bergmann wishes to thank:",
+    "ko": "Gunnar Bergmann의 감사 인사:"
+  },
+  {
+    "key": "K06949",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Heidi| Rainer and Ralf| who motivated me to draw stuff",
+    "ko": "Heidi| Rainer와 Ralf| 그림 그릴 의욕을 북돋아 준 이들"
+  },
+  {
+    "key": "K06950",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Tobia Baraccani wishes to thank:",
+    "ko": "Tobia Baraccani의 감사 인사:"
+  },
+  {
+    "key": "K06951",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Cindy| Mada| Marek & Sarah| Taurir| Filippo| Antje & Cirk| Raw| Kilamo",
+    "ko": "Cindy| Mada| Marek & Sarah| Taurir| Filippo| Antje & Cirk| Raw| Kilamo"
+  },
+  {
+    "key": "K06952",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "And all the friends I couldn't fit in here",
+    "ko": "그리고 여기 다 적지 못한 모든 친구들"
+  },
+  {
+    "key": "K06953",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Valeria Böhn-Cruz wishes to thank:",
+    "ko": "Valeria Böhn-Cruz의 감사 인사:"
+  },
+  {
+    "key": "K06954",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Christian Franz| Los Böhns-Cruz-Ramírez| Los Gatos",
+    "ko": "Christian Franz| Los Böhns-Cruz-Ramírez| Los Gatos"
+  },
+  {
+    "key": "K06955",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Ben Brehmer wishes to thank:",
+    "ko": "Ben Brehmer의 감사 인사:"
+  },
+  {
+    "key": "K06956",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "My Mom| Danielle and my Roommate for having my back during crunchtimes",
+    "ko": "엄마| Danielle, 그리고 크런치 기간 내내 힘이 되어 준 룸메이트"
+  },
+  {
+    "key": "K06957",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Kerstin ''Noody'' Buzelan wishes to thank:",
+    "ko": "Kerstin ''Noody'' Buzelan의 감사 인사:"
+  },
+  {
+    "key": "K06958",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Finn-chan| Mama| Papa| Erlon| Oma & Opa| Joschi| Irina ",
+    "ko": "Finn-chan| Mama| Papa| Erlon| Oma & Opa| Joschi| Irina "
+  },
+  {
+    "key": "K06959",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "And of course the entire team for being awesome!",
+    "ko": "그리고 물론 끝내주는 우리 팀 전원!"
+  },
+  {
+    "key": "K06960",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Lukas Deuschel wishes to thank:",
+    "ko": "Lukas Deuschel의 감사 인사:"
+  },
+  {
+    "key": "K06961",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Bettina Schumpelick| Jean-Dominique Deuschel| Nicolas Deuschel",
+    "ko": "Bettina Schumpelick| Jean-Dominique Deuschel| Nicolas Deuschel"
+  },
+  {
+    "key": "K06962",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Elisa Nagel| ihrer Familie und Doris Hubert",
+    "ko": "Elisa Nagel| ihrer Familie und Doris Hubert"
+  },
+  {
+    "key": "K06963",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Jakob H. Andersen| Choronzon| D.A. und die Ente",
+    "ko": "Jakob H. Andersen| Choronzon| D.A. und die Ente"
+  },
+  {
+    "key": "K06964",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Lukas Eickhoff wishes to thank:",
+    "ko": "Lukas Eickhoff의 감사 인사:"
+  },
+  {
+    "key": "K06965",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Mama & Papa",
+    "ko": "Mama & Papa"
+  },
+  {
+    "key": "K06966",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Alice Embruch wishes to thank:",
+    "ko": "Alice Embruch의 감사 인사:"
+  },
+  {
+    "key": "K06967",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Gerd Embruch| Gesine & Michael Wernicke| Nils & Kjeld Gonda",
+    "ko": "Gerd Embruch| Gesine & Michael Wernicke| Nils & Kjeld Gonda"
+  },
+  {
+    "key": "K06968",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "The lunch break team| the beloved rest of my family & friends and thanks for all the fish",
+    "ko": "점심시간 팀| 사랑하는 가족과 친구들, 그리고 물고기는 고마웠어요"
+  },
+  {
+    "key": "K06969",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Grischa Nowak| Timo Beckmann",
+    "ko": "Grischa Nowak| Timo Beckmann"
+  },
+  {
+    "key": "K06970",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Michael Epp wishes to thank:",
+    "ko": "Michael Epp의 감사 인사:"
+  },
+  {
+    "key": "K06971",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Epps&Bauers| Chrepp| Anthony| Adrian| Schiller| Kalle| Michir| Unrau",
+    "ko": "Epps&Bauers| Chrepp| Anthony| Adrian| Schiller| Kalle| Michir| Unrau"
+  },
+  {
+    "key": "K06972",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Timm| Manhart| Kuhn| Noir| Lehmann| my trainer ''Poki''| Coca-Cola",
+    "ko": "Timm| Manhart| Kuhn| Noir| Lehmann| 트레이너 ''Poki''| Coca-Cola"
+  },
+  {
+    "key": "K06973",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Everyone who told me an ''App'' joke| seriously I'm soooo thankful",
+    "ko": "''앱'' 농담을 해 준 모든 분| 진짜 너무너무 고마워요"
+  },
+  {
+    "key": "K06974",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Carsten Fichtelmann wishes to thank:",
+    "ko": "Carsten Fichtelmann의 감사 인사:"
+  },
+  {
+    "key": "K06975",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Tom Janocha| Paul Janocha",
+    "ko": "Tom Janocha| Paul Janocha"
+  },
+  {
+    "key": "K06976",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Simone Grünewald wishes to thank:",
+    "ko": "Simone Grünewald의 감사 인사:"
+  },
+  {
+    "key": "K06977",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "My husband and son| Johannes and Remus Grünewald",
+    "ko": "남편과 아들| Johannes와 Remus Grünewald"
+  },
+  {
+    "key": "K06978",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "And the team for being awesome!",
+    "ko": "그리고 끝내주는 우리 팀!"
+  },
+  {
+    "key": "K06979",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Maik Hildebrandt wishes to thank:",
+    "ko": "Maik Hildebrandt의 감사 인사:"
+  },
+  {
+    "key": "K06980",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Kathrin| Günter| Mandy| Jan| Leo| Josi| Amelie| Melle| Laura| Marianne| Jann",
+    "ko": "Kathrin| Günter| Mandy| Jan| Leo| Josi| Amelie| Melle| Laura| Marianne| Jann"
+  },
+  {
+    "key": "K06981",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Caspar| Kai| Ralf| Timo| Max| Gunnar| Sven| Anja",
+    "ko": "Caspar| Kai| Ralf| Timo| Max| Gunnar| Sven| Anja"
+  },
+  {
+    "key": "K06982",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "All voluntary and involuntary game testers",
+    "ko": "자의든 타의든 게임을 테스트해 준 모든 분"
+  },
+  {
+    "key": "K06983",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Martin Kailuweit wishes to thank:",
+    "ko": "Martin Kailuweit의 감사 인사:"
+  },
+  {
+    "key": "K06984",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "My Family & Colleagues",
+    "ko": "가족과 동료들"
+  },
+  {
+    "key": "K06985",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Lurchmob 3.0",
+    "ko": "Lurchmob 3.0"
+  },
+  {
+    "key": "K06986",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Matt Kempke wishes to thank:",
+    "ko": "Matt Kempke의 감사 인사:"
+  },
+  {
+    "key": "K06987",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Ma and Pa Kempke| Corinna Ertl",
+    "ko": "Ma and Pa Kempke| Corinna Ertl"
+  },
+  {
+    "key": "K06988",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Sebastian Kempke| Aljoscha Jelinek| Greg MacWilliam and Dominic Eoon",
+    "ko": "Sebastian Kempke| Aljoscha Jelinek| Greg MacWilliam와 Dominic Eoon"
+  },
+  {
+    "key": "K06989",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "... and the citizens of Ravenhollow and Mousewood",
+    "ko": "... 그리고 Ravenhollow와 Mousewood의 주민들"
+  },
+  {
+    "key": "K06990",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Thorben Kohler wishes to thank:",
+    "ko": "Thorben Kohler의 감사 인사:"
+  },
+  {
+    "key": "K06991",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Rodja| Anja| Florian| Simon| Hakim| Severin| Urs| Jerome| Lenz| Daniel & Fabian",
+    "ko": "Rodja| Anja| Florian| Simon| Hakim| Severin| Urs| Jerome| Lenz| Daniel & Fabian"
+  },
+  {
+    "key": "K06992",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Moritz Manhart wishes to thank:",
+    "ko": "Moritz Manhart의 감사 인사:"
+  },
+  {
+    "key": "K06993",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Marianne M.| Jürgen M.| Marc M.| Stefan W.| Fabia Z.",
+    "ko": "Marianne M.| Jürgen M.| Marc M.| Stefan W.| Fabia Z."
+  },
+  {
+    "key": "K06994",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Kevin Mentz wishes to thank:",
+    "ko": "Kevin Mentz의 감사 인사:"
+  },
+  {
+    "key": "K06995",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Stephanie Kraus",
+    "ko": "Stephanie Kraus"
+  },
+  {
+    "key": "K06996",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Joachim Mentz| Paul| Maj-Britt Kraus & Felix Kraus",
+    "ko": "Joachim Mentz| Paul| Maj-Britt Kraus & Felix Kraus"
+  },
+  {
+    "key": "K06997",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Josef Flaig| Mathias Mertens| Volker Wortmann",
+    "ko": "Josef Flaig| Mathias Mertens| Volker Wortmann"
+  },
+  {
+    "key": "K06998",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Caspar Michel wishes to thank:",
+    "ko": "Caspar Michel의 감사 인사:"
+  },
+  {
+    "key": "K06999",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Irene| Helmut| Eva & Louis| Janne & Julian| Rabanus & Mucko",
+    "ko": "Irene| Helmut| Eva & Louis| Janne & Julian| Rabanus & Mucko"
+  },
+  {
+    "key": "K07000",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Leopold & Amalia| Franziskus & Antonius",
+    "ko": "Leopold & Amalia| Franziskus & Antonius"
+  },
+  {
+    "key": "K07001",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Dominic Eoon| Laurin Faimann| Thomas Marx| Tarek & Julian Schakib-Ekbatan",
+    "ko": "Dominic Eoon| Laurin Faimann| Thomas Marx| Tarek & Julian Schakib-Ekbatan"
+  },
+  {
+    "key": "K07002",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Chris Hermsdörfer| Marvin Woidt| Leo Helmle| Kai Fiebig| The Biertest",
+    "ko": "Chris Hermsdörfer| Marvin Woidt| Leo Helmle| Kai Fiebig| The Biertest"
+  },
+  {
+    "key": "K07003",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Gabriel Napetschnig wishes to thank:",
+    "ko": "Gabriel Napetschnig의 감사 인사:"
+  },
+  {
+    "key": "K07004",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Mama| John & Becky",
+    "ko": "Mama| John & Becky"
+  },
+  {
+    "key": "K07005",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Mathias Lux & René Schallegger",
+    "ko": "Mathias Lux & René Schallegger"
+  },
+  {
+    "key": "K07006",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Simon Nguyen wishes to thank:",
+    "ko": "Simon Nguyen의 감사 인사:"
+  },
+  {
+    "key": "K07007",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Anja & Elina| Li Oswald| Mama| Karsten ''Muselmann'' Eckner|",
+    "ko": "Anja & Elina| Li Oswald| Mama| Karsten ''Muselmann'' Eckner|"
+  },
+  {
+    "key": "K07008",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Marco Ranger| Linda| Chris Olbrisch| Stevie| Maria Urban| Derk Rohlfs| Da Wilkens",
+    "ko": "Marco Ranger| Linda| Chris Olbrisch| Stevie| Maria Urban| Derk Rohlfs| Da Wilkens"
+  },
+  {
+    "key": "K07009",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "MJ| Sifu Thorsten| Daniel Coppi| Veit Lindau| CrazyBunch & Alex| Terrible Toybox",
+    "ko": "MJ| Sifu Thorsten| Daniel Coppi| Veit Lindau| CrazyBunch & Alex| Terrible Toybox"
+  },
+  {
+    "key": "K07010",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Nick Noah wishes to thank:",
+    "ko": "Nick Noah의 감사 인사:"
+  },
+  {
+    "key": "K07011",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Helen| Jürgen| Robin| Chris",
+    "ko": "Helen| Jürgen| Robin| Chris"
+  },
+  {
+    "key": "K07012",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Rosemarie and Günther Anders",
+    "ko": "Rosemarie와 Günther Anders"
+  },
+  {
+    "key": "K07013",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Berni Wrightson",
+    "ko": "Berni Wrightson"
+  },
+  {
+    "key": "K07014",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Sabrina Nußbaum wishes to thank:",
+    "ko": "Sabrina Nußbaum의 감사 인사:"
+  },
+  {
+    "key": "K07015",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Timo and the Nussis",
+    "ko": "Timo와 Nussis"
+  },
+  {
+    "key": "K07016",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Mike Pegelow wishes to thank:",
+    "ko": "Mike Pegelow의 감사 인사:"
+  },
+  {
+    "key": "K07017",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Mum| Kai Pegelow| Sven Pegelow| Anika Werkmeister & Markus Siegel",
+    "ko": "엄마| Kai Pegelow| Sven Pegelow| Anika Werkmeister & Markus Siegel"
+  },
+  {
+    "key": "K07018",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Bennet Rustler wishes to thank:",
+    "ko": "Bennet Rustler의 감사 인사:"
+  },
+  {
+    "key": "K07019",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Kathi| my family and friends",
+    "ko": "Kathi| 가족과 친구들"
+  },
+  {
+    "key": "K07020",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "our team and Schmoe for dragging me in here!",
+    "ko": "우리 팀, 그리고 날 여기 끌어들인 Schmoe!"
+  },
+  {
+    "key": "K07021",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "The friday folder and every contributor",
+    "ko": "금요일 폴더와 모든 기여자"
+  },
+  {
+    "key": "K07022",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Val Tamer wishes to thank:",
+    "ko": "Val Tamer의 감사 인사:"
+  },
+  {
+    "key": "K07023",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Mum| Mina Hennig| Eliza Bache| Fiona Simpson| Kiara",
+    "ko": "엄마| Mina Hennig| Eliza Bache| Fiona Simpson| Kiara"
+  },
+  {
+    "key": "K07024",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Matt Kempke| Michael T. Bhatty| Frank Hartung & M dot Strange",
+    "ko": "Matt Kempke| Michael T. Bhatty| Frank Hartung & M dot Strange"
+  },
+  {
+    "key": "K07025",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Marcel Timm wishes to thank:",
+    "ko": "Marcel Timm의 감사 인사:"
+  },
+  {
+    "key": "K07026",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Mutti| Rollo| Oma| Peser| Biggi & Peter| the Müllers| the SAKener| Katja",
+    "ko": "Mutti| Rollo| Oma| Peser| Biggi & Peter| the Müllers| the SAKener| Katja"
+  },
+  {
+    "key": "K07027",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Koji Igarashi & Team| Nobuo Uematsu| Daisuke ''Pixel'' Amaya| Billy| EvD",
+    "ko": "Koji Igarashi & Team| Nobuo Uematsu| Daisuke ''Pixel'' Amaya| Billy| EvD"
+  },
+  {
+    "key": "K07028",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Toni Tschöpp wishes to thank:",
+    "ko": "Toni Tschöpp의 감사 인사:"
+  },
+  {
+    "key": "K07029",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Manuela Tschöpp| Klaus Tschöpp| Leona Tschöpp| Ben Tschöpp",
+    "ko": "Manuela Tschöpp| Klaus Tschöpp| Leona Tschöpp| Ben Tschöpp"
+  },
+  {
+    "key": "K07030",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Katja Keil",
+    "ko": "Katja Keil"
+  },
+  {
+    "key": "K07031",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Marie Jo Tucholski wishes to thank:",
+    "ko": "Marie Jo Tucholski의 감사 인사:"
+  },
+  {
+    "key": "K07032",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "The entire team and Fränk",
+    "ko": "팀 전원과 Fränk"
+  },
+  {
+    "key": "K07033",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Manuel Vormwald wishes to thank:",
+    "ko": "Manuel Vormwald의 감사 인사:"
+  },
+  {
+    "key": "K07034",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Michael Vormwald",
+    "ko": "Michael Vormwald"
+  },
+  {
+    "key": "K07035",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Stefan Wefer wishes to thank:",
+    "ko": "Stefan Wefer의 감사 인사:"
+  },
+  {
+    "key": "K07036",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Gaby W.(Mopsi)| Joachim W.| Sarah W.| Anni| Moritz| Lidija| Sabo| Massel",
+    "ko": "Gaby W.(Mopsi)| Joachim W.| Sarah W.| Anni| Moritz| Lidija| Sabo| Massel"
+  },
+  {
+    "key": "K07037",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Gabe| KW| Alice| Noody| Tobia| Die Discord Dudes| Andreas P.",
+    "ko": "Gabe| KW| Alice| Noody| Tobia| Die Discord Dudes| Andreas P."
+  },
+  {
+    "key": "K07038",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Kristina Winter wishes to thank:",
+    "ko": "Kristina Winter의 감사 인사:"
+  },
+  {
+    "key": "K07039",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Preiselbärchen| my parents",
+    "ko": "Preiselbärchen| 부모님"
+  },
+  {
+    "key": "K07040",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Lidija Schnakenberg wishes to thank:",
+    "ko": "Lidija Schnakenberg의 감사 인사:"
+  },
+  {
+    "key": "K07041",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Mathilde Hoffmann wishes to thank:",
+    "ko": "Mathilde Hoffmann의 감사 인사:"
+  },
+  {
+    "key": "K07042",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Amei| August| Greta| Elsa| Felix B. and the other Felix B.",
+    "ko": "Amei| August| Greta| Elsa| Felix B. 그리고 또 다른 Felix B."
+  },
+  {
+    "key": "K07043",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "And the whole Pillars Team",
+    "ko": "그리고 Pillars 팀 전원"
+  },
+  {
+    "key": "K07044",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Ivo Sissolak wishes to thank:",
+    "ko": "Ivo Sissolak의 감사 인사:"
+  },
+  {
+    "key": "K07045",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Gerhard Sissolak| Dagmar Sissolak| Alma Sissolak and Emily Bate",
+    "ko": "Gerhard Sissolak| Dagmar Sissolak| Alma Sissolak와 Emily Bate"
+  },
+  {
+    "key": "K07046",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "once we've sold our wool, we can eat",
+    "ko": "양모를 팔고 나면 뭘 좀 먹을 수 있어"
+  },
+  {
+    "key": "K07047",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "I'm so hungry...",
+    "ko": "너무 배고파..."
+  },
+  {
+    "key": "K07048",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "nothing we could afford right now",
+    "ko": "지금 우리 형편으로 살 수 있는 건 없어"
+  },
+  {
+    "key": "K07049",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "once I've sold the wool, I can eat",
+    "ko": "양모를 팔고 나면 뭘 좀 먹을 수 있어"
+  },
+  {
+    "key": "K07050",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "I have my cart to carry my wares",
+    "ko": "물건 실을 수레는 있어"
+  },
+  {
+    "key": "K07051",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "Jakob| Debbie| Elena| Alexander| Alexandra| Alexander Jr.",
+    "ko": "Jakob| Debbie| Elena| Alexander| Alexandra| Alexander Jr."
+  },
+  {
+    "key": "K07052",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "NO!",
+    "ko": "안 돼!"
+  },
+  {
+    "key": "K07053",
+    "speaker": "Thought",
+    "scene": "B202_Thoughts",
+    "en": "I will count again:",
+    "ko": "다시 세어 볼게:"
+  }
+]

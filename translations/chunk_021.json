@@ -1,0 +1,1304 @@
+[
+  {
+    "key": "K04448",
+    "speaker": "ShovelMonk",
+    "scene": "B107_D06_MonksandJack",
+    "en": "No answer? Huh?",
+    "ko": "대답이 없네? 응?"
+  },
+  {
+    "key": "K04449",
+    "speaker": "ShovelMonk",
+    "scene": "B107_D06_MonksandJack",
+    "en": "Aww. That's not very nice.",
+    "ko": "저런. 그건 별로 친절하지 않구나."
+  },
+  {
+    "key": "K04450",
+    "speaker": "ShovelMonk",
+    "scene": "B107_D06_MonksandJack",
+    "en": "That's good! Good!",
+    "ko": "좋아! 아주 좋아!"
+  },
+  {
+    "key": "K04451",
+    "speaker": "ShovelMonk",
+    "scene": "B107_D06_MonksandJack",
+    "en": "You must not be afraid to die.",
+    "ko": "죽음을 두려워해서는 안 돼."
+  },
+  {
+    "key": "K04452",
+    "speaker": "ShovelMonk",
+    "scene": "B107_D06_MonksandJack",
+    "en": "Death is not the end. There is more after. That's the secret.",
+    "ko": "죽음이 끝이 아니야. 그 뒤에도 무언가가 더 있거든. 그게 바로 비밀이지."
+  },
+  {
+    "key": "K04453",
+    "speaker": "ShovelMonk",
+    "scene": "B107_D06_MonksandJack",
+    "en": "That is what all this here is about, you see?",
+    "ko": "여기 이 모든 게 다 그걸 위한 거란다, 알겠지?"
+  },
+  {
+    "key": "K04454",
+    "speaker": "ChoirMonk2",
+    "scene": "B107_D06_MonksandJack",
+    "en": "Cat got your tongue?",
+    "ko": "말문을 잃었나?"
+  },
+  {
+    "key": "K04455",
+    "speaker": "ChoirMonk2",
+    "scene": "B107_D06_MonksandJack",
+    "en": "I saw you arrive with the others.",
+    "ko": "네가 다른 사람들이랑 같이 오는 걸 봤어."
+  },
+  {
+    "key": "K04456",
+    "speaker": "Jack",
+    "scene": "B107_D06_MonksandJack",
+    "en": "I'm from the forest.",
+    "ko": "난 숲에서 왔어."
+  },
+  {
+    "key": "K04457",
+    "speaker": "ChoirMonk2",
+    "scene": "B107_D06_MonksandJack",
+    "en": "From the forest?",
+    "ko": "숲에서 왔다고?"
+  },
+  {
+    "key": "K04458",
+    "speaker": "ChoirMonk2",
+    "scene": "B107_D06_MonksandJack",
+    "en": "I saw you. You must be a refugee. Don't lie about it.",
+    "ko": "내가 봤어. 넌 난민이 분명해. 거짓말하지 마."
+  },
+  {
+    "key": "K04459",
+    "speaker": "ChoirMonk2",
+    "scene": "B107_D06_MonksandJack",
+    "en": "We monks do not do things like lying.",
+    "ko": "우리 수도사들은 거짓말 같은 건 하지 않아."
+  },
+  {
+    "key": "K04460",
+    "speaker": "ChoirMonk2",
+    "scene": "B107_D06_MonksandJack",
+    "en": "Did you see how they killed people?",
+    "ko": "그 자들이 사람들을 죽이는 걸 봤어?"
+  },
+  {
+    "key": "K04461",
+    "speaker": "ChoirMonk2",
+    "scene": "B107_D06_MonksandJack",
+    "en": "I don't think I could take it.",
+    "ko": "나라면 도저히 견디지 못했을 거야."
+  },
+  {
+    "key": "K04462",
+    "speaker": "ChoirMonk2",
+    "scene": "B107_D06_MonksandJack",
+    "en": "We monks do not do things like killing.",
+    "ko": "우리 수도사들은 살인 같은 건 하지 않아."
+  },
+  {
+    "key": "K04463",
+    "speaker": "Remigius",
+    "scene": "B107_D06_MonksandJack",
+    "en": "Hey, what are you doing here?",
+    "ko": "이봐, 여기서 뭐 하는 거야?"
+  },
+  {
+    "key": "K04464",
+    "speaker": "Philip",
+    "scene": "B107_D06_MonksandJack",
+    "en": "Remigius here is right.",
+    "ko": "레미기우스 말이 맞단다."
+  },
+  {
+    "key": "K04465",
+    "speaker": "Philip",
+    "scene": "B107_D06_MonksandJack",
+    "en": "This is no place for children.",
+    "ko": "여긴 아이들이 있을 곳이 아니야."
+  },
+  {
+    "key": "K04466",
+    "speaker": "Remigius",
+    "scene": "B107_D06_MonksandJack",
+    "en": "Now I remember her!",
+    "ko": "이제 그 여자가 기억납니다!"
+  },
+  {
+    "key": "K04467",
+    "speaker": "Philip",
+    "scene": "B107_D06_MonksandJack",
+    "en": "What is it now, Remigius?",
+    "ko": "이번엔 또 무슨 일인가, 레미기우스?"
+  },
+  {
+    "key": "K04468",
+    "speaker": "Remigius",
+    "scene": "B107_D06_MonksandJack",
+    "en": "This woman. She came with the builder.",
+    "ko": "그 여자 말입니다. 건축 장인과 함께 온 여자요."
+  },
+  {
+    "key": "K04469",
+    "speaker": "Remigius",
+    "scene": "B107_D06_MonksandJack",
+    "en": "She is not a refugee.",
+    "ko": "그 여자는 난민이 아닙니다."
+  },
+  {
+    "key": "K04470",
+    "speaker": "Remigius",
+    "scene": "B107_D06_MonksandJack",
+    "en": "She's an outlaw. She's been here in the past.",
+    "ko": "무법자입니다. 예전에도 여기 온 적이 있었습니다."
+  },
+  {
+    "key": "K04471",
+    "speaker": "Remigius",
+    "scene": "B107_D06_MonksandJack",
+    "en": "Prior James warned me about her.",
+    "ko": "제임스 수도원장께서 그 여자를 조심하라고 경고하셨습니다."
+  },
+  {
+    "key": "K04472",
+    "speaker": "Philip",
+    "scene": "B107_D06_MonksandJack",
+    "en": "Young man.",
+    "ko": "젊은 친구."
+  },
+  {
+    "key": "K04473",
+    "speaker": "Philip",
+    "scene": "B107_D06_MonksandJack",
+    "en": "Are you not the builder's son?",
+    "ko": "건축 장인의 아들이 아니었니?"
+  },
+  {
+    "key": "K04474",
+    "speaker": "Jack",
+    "scene": "B107_D06_MonksandJack",
+    "en": "Jack Jackson.",
+    "ko": "잭 잭슨."
+  },
+  {
+    "key": "K04475",
+    "speaker": "Philip",
+    "scene": "B107_D06_MonksandJack",
+    "en": "Son of Jack?",
+    "ko": "잭의 아들이라고?"
+  },
+  {
+    "key": "K04476",
+    "speaker": "Philip",
+    "scene": "B107_D06_MonksandJack",
+    "en": "Well then, you may go now.",
+    "ko": "그렇다면 이제 가 봐도 좋아."
+  },
+  {
+    "key": "K04477",
+    "speaker": "Choice",
+    "scene": "B107_D06_MonksandJack",
+    "en": "He is not the builder's son... I knew it—he is her son. And of a man called Jack.",
+    "ko": "건축 장인의 아들이 아닙니다... 그럴 줄 알았습니다—저 여자의 아들입니다. 그리고 잭이라는 사내의 아들이고요."
+  },
+  {
+    "key": "K04478",
+    "speaker": "Choice",
+    "scene": "B107_D06_MonksandJack",
+    "en": "Fornicators, that's what they are. Unmarried even! That woman must be expelled from Kingsbridge!",
+    "ko": "음행을 저지르는 자들입니다. 혼인조차 하지 않았습니다! 그 여자는 킹스브리지에서 쫓아내야 합니다!"
+  },
+  {
+    "key": "K04479",
+    "speaker": "Choice",
+    "scene": "B107_D06_MonksandJack",
+    "en": "I had no idea.",
+    "ko": "나는 전혀 몰랐네."
+  },
+  {
+    "key": "K04480",
+    "speaker": "Remigius",
+    "scene": "B107_D06_MonksandJack",
+    "en": "She is not from Earlscastle. She is from the forest.",
+    "ko": "그 여자는 얼스캐슬 출신이 아닙니다. 숲에서 왔습니다."
+  },
+  {
+    "key": "K04481",
+    "speaker": "Philip",
+    "scene": "B107_D06_MonksandJack",
+    "en": "But her husband...",
+    "ko": "하지만 그녀의 남편은..."
+  },
+  {
+    "key": "K04482",
+    "speaker": "Remigius",
+    "scene": "B107_D06_MonksandJack",
+    "en": "I doubt they are married.",
+    "ko": "두 사람이 혼인했을지 의문입니다."
+  },
+  {
+    "key": "K04483",
+    "speaker": "Jack",
+    "scene": "B107_D06_MonksandJack",
+    "en": "Jack Builder.",
+    "ko": "잭 빌더."
+  },
+  {
+    "key": "K04484",
+    "speaker": "Philip",
+    "scene": "B107_D06_MonksandJack",
+    "en": "See, he is the Builder's son.",
+    "ko": "보게, 건축 장인의 아들이 맞지 않은가."
+  },
+  {
+    "key": "K04485",
+    "speaker": "Philip",
+    "scene": "B107_D06_MonksandJack",
+    "en": "Well then, off you go, Jack.",
+    "ko": "자, 이제 가 봐도 좋아, 잭."
+  },
+  {
+    "key": "K04486",
+    "speaker": "Choice",
+    "scene": "B107_D06_MonksandJack",
+    "en": "A strange child.",
+    "ko": "이상한 아이입니다."
+  },
+  {
+    "key": "K04487",
+    "speaker": "Choice",
+    "scene": "B107_D06_MonksandJack",
+    "en": "And as suspicious as his mother!",
+    "ko": "제 어미만큼이나 수상합니다!"
+  },
+  {
+    "key": "K04488",
+    "speaker": "Choice",
+    "scene": "B107_D06_MonksandJack",
+    "en": "When in doubt, we shall believe in the good of man.",
+    "ko": "확신이 서지 않을 때는 인간의 선함을 믿어야 하는 법일세."
+  },
+  {
+    "key": "K04489",
+    "speaker": "Choice",
+    "scene": "B107_D06_MonksandJack",
+    "en": "Fornicators, that's what they are. That woman must be expelled from Kingsbridge!",
+    "ko": "음행을 저지르는 자들입니다. 그 여자는 킹스브리지에서 쫓아내야 합니다!"
+  },
+  {
+    "key": "K04490",
+    "speaker": "Choice",
+    "scene": "B107_D06_MonksandJack",
+    "en": "I will let them prove themselves like everyone else.",
+    "ko": "다른 모든 이들과 마찬가지로 스스로를 증명할 기회를 주겠네."
+  },
+  {
+    "key": "K04491",
+    "speaker": "Choice",
+    "scene": "B107_D7",
+    "en": "”It was the devil's work.”",
+    "ko": "“악마의 짓일세.”"
+  },
+  {
+    "key": "K04492",
+    "speaker": "Choice",
+    "scene": "B107_D7",
+    "en": "”It's God's punishment.”",
+    "ko": "“하느님의 벌일세.”"
+  },
+  {
+    "key": "K04493",
+    "speaker": "Choice",
+    "scene": "B107_D7",
+    "en": "”Someone set fire to the roof.”",
+    "ko": "“누군가 지붕에 불을 질렀네.”"
+  },
+  {
+    "key": "K04494",
+    "speaker": "Choice",
+    "scene": "B107_D7",
+    "en": "”Debris.”",
+    "ko": "“잔해.”"
+  },
+  {
+    "key": "K04495",
+    "speaker": "Choice",
+    "scene": "B107_D7",
+    "en": "”A burned down cathedral.”",
+    "ko": "“불타 버린 대성당.”"
+  },
+  {
+    "key": "K04496",
+    "speaker": "Choice",
+    "scene": "B107_D7",
+    "en": "”Dawn.”",
+    "ko": "“새벽.”"
+  },
+  {
+    "key": "K04497",
+    "speaker": "Tom",
+    "scene": "B107_D07_Tom",
+    "en": "I had the site cleared. It should be safe now.",
+    "ko": "터는 치워 두었습니다. 이제 안전할 겁니다."
+  },
+  {
+    "key": "K04498",
+    "speaker": "Philip",
+    "scene": "B107_D07_Tom",
+    "en": "Good work. Thank you, Master Builder.",
+    "ko": "수고했네. 고맙네, 건축 장인."
+  },
+  {
+    "key": "K04499",
+    "speaker": "Philip",
+    "scene": "B107_D07_Tom",
+    "en": "This concludes a very long night, then.",
+    "ko": "이로써 아주 긴 밤이 끝났군."
+  },
+  {
+    "key": "K04500",
+    "speaker": "Tom",
+    "scene": "B107_D07_Tom",
+    "en": "Many people left already. They asked me to thank you for your kindness.",
+    "ko": "많은 이들이 이미 떠났습니다. 베풀어 주신 친절에 감사드린다고 전해 달라더군요."
+  },
+  {
+    "key": "K04501",
+    "speaker": "Tom",
+    "scene": "B107_D07_Tom",
+    "en": "They are sorry for what happened.",
+    "ko": "일어난 일에 대해 다들 안타까워하고 있습니다."
+  },
+  {
+    "key": "K04502",
+    "speaker": "Philip",
+    "scene": "B107_D07_Tom",
+    "en": "Well, they should thank God for his mercy. No one got hurt. No one died.",
+    "ko": "하느님의 자비에 감사드려야지. 아무도 다치지 않았고, 아무도 죽지 않았네."
+  },
+  {
+    "key": "K04503",
+    "speaker": "Philip",
+    "scene": "B107_D07_Tom",
+    "en": "Forty-five monks and eleven novices—all accounted for. No one's missing.",
+    "ko": "수도사 마흔다섯 명과 수련 수사 열한 명—모두 무사하네. 사라진 사람은 아무도 없네."
+  },
+  {
+    "key": "K04504",
+    "speaker": "Jack",
+    "scene": "B107_D07_Tom",
+    "en": "No one?",
+    "ko": "아무도?"
+  },
+  {
+    "key": "K04505",
+    "speaker": "Philip",
+    "scene": "B107_D07_Tom",
+    "en": "Milius and Cuthbert even saved our saint from the crypt.",
+    "ko": "밀리우스와 커스버트는 지하 묘소에서 우리 성인까지 구해 냈네."
+  },
+  {
+    "key": "K04506",
+    "speaker": "Tom",
+    "scene": "B107_D07_Tom",
+    "en": "Do you know what caused this?",
+    "ko": "화재의 원인은 아십니까?"
+  },
+  {
+    "key": "K04507",
+    "speaker": "Philip",
+    "scene": "B107_D07_Tom",
+    "en": "It was the devil's work.",
+    "ko": "악마의 짓일세."
+  },
+  {
+    "key": "K04508",
+    "speaker": "Tom",
+    "scene": "B107_D07_Tom",
+    "en": "Or maybe it was God's will.",
+    "ko": "어쩌면 하느님의 뜻이었을지도 모릅니다."
+  },
+  {
+    "key": "K04509",
+    "speaker": "Philip",
+    "scene": "B107_D07_Tom",
+    "en": "What makes you say that?",
+    "ko": "어째서 그렇게 말하는가?"
+  },
+  {
+    "key": "K04510",
+    "speaker": "Philip",
+    "scene": "B107_D07_Tom",
+    "en": "It's God's punishment.",
+    "ko": "하느님의 벌일세."
+  },
+  {
+    "key": "K04511",
+    "speaker": "Tom",
+    "scene": "B107_D07_Tom",
+    "en": "Or maybe not.",
+    "ko": "어쩌면 아닐지도 모릅니다."
+  },
+  {
+    "key": "K04512",
+    "speaker": "Philip",
+    "scene": "B107_D07_Tom",
+    "en": "Someone set fire to the roof.",
+    "ko": "누군가 지붕에 불을 질렀네."
+  },
+  {
+    "key": "K04513",
+    "speaker": "Tom",
+    "scene": "B107_D07_Tom",
+    "en": "Do you suspect anyone?",
+    "ko": "의심 가는 자가 있으십니까?"
+  },
+  {
+    "key": "K04514",
+    "speaker": "Philip",
+    "scene": "B107_D07_Tom",
+    "en": "No, the church was empty when we locked the doors.",
+    "ko": "아니, 문을 잠글 때 성당 안은 비어 있었네."
+  },
+  {
+    "key": "K04515",
+    "speaker": "Tom",
+    "scene": "B107_D07_Tom",
+    "en": "No one got hurt. The books were saved. Even the bones of your saint were unharmed.",
+    "ko": "아무도 다치지 않았습니다. 책들도 건졌고, 성인의 유해조차 무사합니다."
+  },
+  {
+    "key": "K04516",
+    "speaker": "Tom",
+    "scene": "B107_D07_Tom",
+    "en": "Maybe this happened for a reason.",
+    "ko": "어쩌면 다 뜻이 있어 일어난 일일지도 모릅니다."
+  },
+  {
+    "key": "K04517",
+    "speaker": "Tom",
+    "scene": "B107_D07_Tom",
+    "en": "Let me show you something.",
+    "ko": "보여 드릴 게 있습니다."
+  },
+  {
+    "key": "K04518",
+    "speaker": "NPC",
+    "scene": "B107_D07_Tom",
+    "en": "Tell me, what do you see?",
+    "ko": "말씀해 보십시오, 무엇이 보이십니까?"
+  },
+  {
+    "key": "K04519",
+    "speaker": "Philip B107CU 2022",
+    "scene": "B107_D07_Tom",
+    "en": "I see ruins.",
+    "ko": "폐허가 보이네."
+  },
+  {
+    "key": "K04520",
+    "speaker": "Tom CU 202",
+    "scene": "B107_D07_Tom",
+    "en": "Yes, but beyond that.",
+    "ko": "예, 하지만 그 너머를 보십시오."
+  },
+  {
+    "key": "K04521",
+    "speaker": "Philip B107CU 2022",
+    "scene": "B107_D07_Tom",
+    "en": "I see a burned down cathedral.",
+    "ko": "불타 버린 대성당이 보이네."
+  },
+  {
+    "key": "K04522",
+    "speaker": "Tom CU 202",
+    "scene": "B107_D07_Tom",
+    "en": "Look further.",
+    "ko": "더 멀리 보십시오."
+  },
+  {
+    "key": "K04523",
+    "speaker": "Philip B107CU 2022",
+    "scene": "B107_D07_Tom",
+    "en": "I see dawn.",
+    "ko": "새벽이 보이네."
+  },
+  {
+    "key": "K04524",
+    "speaker": "Tom",
+    "scene": "B107_D07_Tom",
+    "en": "Prior, I am deeply sorry about what happened to your church.",
+    "ko": "수도원장님, 성당에 일어난 일은 진심으로 유감입니다."
+  },
+  {
+    "key": "K04525",
+    "speaker": "Tom",
+    "scene": "B107_D07_Tom",
+    "en": "But you must remain steadfast.",
+    "ko": "하지만 굳건히 버티셔야 합니다."
+  },
+  {
+    "key": "K04526",
+    "speaker": "Philip B107CU 2022",
+    "scene": "B107_D07_Tom",
+    "en": "And stare at the sunrise?",
+    "ko": "해 뜨는 걸 바라보면서 말인가?"
+  },
+  {
+    "key": "K04527",
+    "speaker": "Tom CU 202",
+    "scene": "B107_D07_Tom",
+    "en": "(laughs) No.",
+    "ko": "(웃는다) 아닙니다."
+  },
+  {
+    "key": "K04528",
+    "speaker": "Tom CU 202",
+    "scene": "B107_D07_Tom",
+    "en": "You're only seeing the sunrise, because you're facing east.",
+    "ko": "일출이 보이는 건 동쪽을 바라보고 계시기 때문입니다."
+  },
+  {
+    "key": "K04529",
+    "speaker": "Tom CU 202",
+    "scene": "B107_D07_Tom",
+    "en": "Straight east. Like a church.",
+    "ko": "정동쪽입니다. 성당처럼요."
+  },
+  {
+    "key": "K04530",
+    "speaker": "Tom CU 202",
+    "scene": "B107_D07_Tom",
+    "en": "Now I know you have no money and that helping people is more important.",
+    "ko": "돈이 없으신 것도, 사람들을 돕는 게 더 중요하다는 것도 압니다."
+  },
+  {
+    "key": "K04531",
+    "speaker": "Tom CU 202",
+    "scene": "B107_D07_Tom",
+    "en": "But we could start right here, take the stones we've got and the people who want to help.",
+    "ko": "하지만 바로 여기서 시작할 수 있습니다. 지금 가진 돌과 돕고 싶어 하는 사람들과 함께요."
+  },
+  {
+    "key": "K04532",
+    "speaker": "Philip B107CU 2022",
+    "scene": "B107_D07_Tom",
+    "en": "So, what is it I am looking at, Tom Builder?",
+    "ko": "그래서 내가 보고 있는 게 무엇인가, 톰 빌더?"
+  },
+  {
+    "key": "K04533",
+    "speaker": "Tom",
+    "scene": "B107_D07_Tom",
+    "en": "It's the aisle of your new cathedral.",
+    "ko": "새 대성당의 통로입니다."
+  },
+  {
+    "key": "K04534",
+    "speaker": "Choice",
+    "scene": "B107_D8",
+    "en": "(Do it for Mother)",
+    "ko": "(어머니를 위해 하기)"
+  },
+  {
+    "key": "K04535",
+    "speaker": "Choice",
+    "scene": "B107_D8",
+    "en": "(Do it for Tom)",
+    "ko": "(톰을 위해 하기)"
+  },
+  {
+    "key": "K04536",
+    "speaker": "Choice",
+    "scene": "B107_D8",
+    "en": "(Don't do it)",
+    "ko": "(하지 않기)"
+  },
+  {
+    "key": "K04537",
+    "speaker": "Jack",
+    "scene": "B107_D08_Jack",
+    "en": "If they need to build a new cathedral, Tom will get work.",
+    "ko": "새 대성당을 지어야 한다면 톰에게 일거리가 생길 거야."
+  },
+  {
+    "key": "K04538",
+    "speaker": "Jack",
+    "scene": "B107_D08_Jack",
+    "en": "And we can stay here.",
+    "ko": "그럼 여기서 계속 살 수 있어."
+  },
+  {
+    "key": "K04539",
+    "speaker": "Jack",
+    "scene": "B107_D08_Jack",
+    "en": "Just like Mother wanted.",
+    "ko": "어머니가 바라셨던 대로."
+  },
+  {
+    "key": "K04540",
+    "speaker": "Jack",
+    "scene": "B107_D08_Jack",
+    "en": "Tom always talks about wanting to work on a cathedral.",
+    "ko": "톰은 늘 대성당 짓는 일을 하고 싶다고 했잖아."
+  },
+  {
+    "key": "K04541",
+    "speaker": "Decision",
+    "scene": "B107_Decisions",
+    "en": "You were in favour of taking the refugees in.",
+    "ko": "난민들을 받아들이는 데 찬성했다."
+  },
+  {
+    "key": "K04542",
+    "speaker": "Decision",
+    "scene": "B107_Decisions",
+    "en": "You were against taking the refugees in.",
+    "ko": "난민들을 받아들이는 데 반대했다."
+  },
+  {
+    "key": "K04543",
+    "speaker": "Decision",
+    "scene": "B107_Decisions",
+    "en": "You considered Francis responsible for the attack on Earlscastle.",
+    "ko": "얼스캐슬 습격의 책임이 프랜시스에게 있다고 여겼다."
+  },
+  {
+    "key": "K04544",
+    "speaker": "Decision",
+    "scene": "B107_Decisions",
+    "en": "You agreed to bury Arnaldus after his death.",
+    "ko": "아르날두스가 죽으면 묻어 주기로 약속했다."
+  },
+  {
+    "key": "K04545",
+    "speaker": "Decision",
+    "scene": "B107_Decisions",
+    "en": "Because of you the monks know that Tom and Ellen are unmarried.",
+    "ko": "당신 때문에 수도사들이 톰과 엘런이 혼인하지 않은 사이라는 것을 알게 되었다."
+  },
+  {
+    "key": "K04546",
+    "speaker": "Decision",
+    "scene": "B107_Decisions",
+    "en": "You considered Francis and Philip responsible for the attack on Earlscastle.",
+    "ko": "얼스캐슬 습격의 책임이 프랜시스와 필립에게 있다고 여겼다."
+  },
+  {
+    "key": "K04547",
+    "speaker": "Decision",
+    "scene": "B107_Decisions",
+    "en": "You didn't consider Francis responsible for the attack on Earlscastle.",
+    "ko": "얼스캐슬 습격의 책임이 프랜시스에게 있다고 여기지 않았다."
+  },
+  {
+    "key": "K04548",
+    "speaker": "Decision",
+    "scene": "B107_Decisions",
+    "en": "You refused to bury Arnaldus after his death.",
+    "ko": "아르날두스가 죽으면 묻어 달라는 부탁을 거절했다."
+  },
+  {
+    "key": "K04549",
+    "speaker": "Decision",
+    "scene": "B107_Decisions",
+    "en": "You didn't reply to Arnaldus' request to be buried.",
+    "ko": "아르날두스가 묻어 달라고 부탁했을 때 대답하지 않았다."
+  },
+  {
+    "key": "K04550",
+    "speaker": "Decision",
+    "scene": "B107_Decisions",
+    "en": "Although Philip learned the truth about Ellen, she is allowed to stay.",
+    "ko": "필립이 엘런에 대한 진실을 알게 되었지만, 그녀는 머무르는 것을 허락받았다."
+  },
+  {
+    "key": "K04551",
+    "speaker": "Decision",
+    "scene": "B107_Decisions",
+    "en": "You agreed with Remigius to expel Ellen from Kingsbridge.",
+    "ko": "엘런을 킹스브리지에서 쫓아내자는 레미기우스의 말에 동의했다."
+  },
+  {
+    "key": "K04552",
+    "speaker": "Decision",
+    "scene": "B107_Decisions",
+    "en": "You burned the cathedral for Tom.",
+    "ko": "톰을 위해 대성당에 불을 질렀다."
+  },
+  {
+    "key": "K04553",
+    "speaker": "Decision",
+    "scene": "B107_Decisions",
+    "en": "You didn't mean to burn the cathedral.",
+    "ko": "일부러 대성당에 불을 지르려 한 것이 아니었다."
+  },
+  {
+    "key": "K04554",
+    "speaker": "Decision",
+    "scene": "B107_Decisions",
+    "en": "You inspired Philip to rebuild Kingsbridge Cathedral.",
+    "ko": "필립이 킹스브리지 대성당을 다시 짓겠다는 뜻을 품게 했다."
+  },
+  {
+    "key": "K04555",
+    "speaker": "Decision",
+    "scene": "B107_Decisions",
+    "en": "You burned the cathedral for Ellen.",
+    "ko": "엘런을 위해 대성당에 불을 질렀다."
+  },
+  {
+    "key": "K04556",
+    "speaker": "",
+    "scene": "B107_getout",
+    "en": "Get out!",
+    "ko": "빠져나가기!"
+  },
+  {
+    "key": "K04557",
+    "speaker": "",
+    "scene": "B107_helptom",
+    "en": "Find a way to help Tom.",
+    "ko": "톰을 도울 방법 찾기"
+  },
+  {
+    "key": "K04558",
+    "speaker": "Item",
+    "scene": "B107_i001_doc_inscriptionRooftop",
+    "en": "Inscription in the attic of Kingsbridge Cathedral found in 1136 –<br/><br/>Guitmund et filius Christianus fecit<br/>1066-1077<br/><br/>Hora fugit, facta manent.<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> ",
+    "ko": "1136년 킹스브리지 대성당 다락방에서 발견된 명문 –<br/><br/>귀트문트와 아들 크리스티아누스가 만들다<br/>1066-1077<br/><br/>시간은 흐르되 행적은 남는다.<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> "
+  },
+  {
+    "key": "K04559",
+    "speaker": "Item",
+    "scene": "B107_i002_doc_messageRefugee",
+    "en": "Philip's notes about the refugees at Kingsbridge, dated January, 1136<br/><br/>I sat with the refugees who had sought shelter at our priory. They told me horrifying stories. Politically, the seizure of Earlscastle was a strategic move to support King Stephen. But for these men, women and children it was a great tragedy.<br/><br/>They told me of William Hamleigh and three other horsemen leading an army of knights. They trampled those who fell, set their houses ablaze, and yelled at them to scream louder. The townspeople fled, with nothing to take with them and nowhere to go.<br/><br/>Just hearing about it sent shivers down my spine. If we had not gotten involved, this would not have happened.<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> ",
+    "ko": "1136년 1월, 킹스브리지의 난민에 관한 필립의 기록<br/><br/>우리 수도원에 피난처를 찾아온 난민들과 마주 앉았다. 그들은 끔찍한 이야기를 들려주었다. 정치적으로 보자면 얼스캐슬 점령은 스티븐 왕을 지지하기 위한 전략적 행보였다. 하지만 이 남자들과 여자들, 아이들에게는 거대한 비극이었다.<br/><br/>그들은 윌리엄 햄리와 다른 기마병 셋이 기사 부대를 이끌고 왔다고 했다. 그들은 쓰러진 이들을 짓밟고 집에 불을 지르며 더 크게 비명을 지르라고 소리쳤다고 한다. 마을 사람들은 아무것도 챙기지 못한 채 갈 곳 없이 도망쳤다.<br/><br/>듣기만 해도 등골이 서늘해졌다. 우리가 개입하지 않았더라면 이런 일은 일어나지 않았을 것이다.<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> "
+  },
+  {
+    "key": "K04560",
+    "speaker": "Richard",
+    "scene": "B107_informfrancis",
+    "en": "What now?",
+    "ko": "이제 어쩌지?"
+  },
+  {
+    "key": "K04561",
+    "speaker": "Item",
+    "scene": "B107_Items",
+    "en": "A candle.",
+    "ko": "양초."
+  },
+  {
+    "key": "K04562",
+    "speaker": "Item",
+    "scene": "B107_Items",
+    "en": "The last bread we have.",
+    "ko": "우리에게 남은 마지막 빵이야."
+  },
+  {
+    "key": "K04563",
+    "speaker": "Item",
+    "scene": "B107_Items",
+    "en": "Inscription",
+    "ko": "명문"
+  },
+  {
+    "key": "K04564",
+    "speaker": "Item",
+    "scene": "B107_Items",
+    "en": "A bowl.",
+    "ko": "그릇."
+  },
+  {
+    "key": "K04565",
+    "speaker": "Item",
+    "scene": "B107_Items",
+    "en": "A bowl with water.",
+    "ko": "물이 담긴 그릇."
+  },
+  {
+    "key": "K04566",
+    "speaker": "Item",
+    "scene": "B107_Items",
+    "en": "For self-defence.",
+    "ko": "호신용."
+  },
+  {
+    "key": "K04567",
+    "speaker": "Item",
+    "scene": "B107_Items",
+    "en": "Philip's notes on the refugees",
+    "ko": "난민에 관한 필립의 기록"
+  },
+  {
+    "key": "K04568",
+    "speaker": "Thought",
+    "scene": "B107_System",
+    "en": "there he is",
+    "ko": "저기 있네"
+  },
+  {
+    "key": "K04569",
+    "speaker": "",
+    "scene": "B107_System",
+    "en": "he looks tired",
+    "ko": "피곤해 보여"
+  },
+  {
+    "key": "K04570",
+    "speaker": "",
+    "scene": "B107_System",
+    "en": "is he running away, too?",
+    "ko": "저 사람도 도망치는 걸까?"
+  },
+  {
+    "key": "K04571",
+    "speaker": "",
+    "scene": "B107_System",
+    "en": "what is this smell?",
+    "ko": "무슨 냄새지?"
+  },
+  {
+    "key": "K04572",
+    "speaker": "",
+    "scene": "B107_System",
+    "en": "a candle?",
+    "ko": "양초인가?"
+  },
+  {
+    "key": "K04573",
+    "speaker": "",
+    "scene": "B107_System",
+    "en": "the child was not hurt",
+    "ko": "아이는 다치지 않았군"
+  },
+  {
+    "key": "K04574",
+    "speaker": "",
+    "scene": "B107_System",
+    "en": "but he seems thoughtful",
+    "ko": "하지만 생각이 많아 보여"
+  },
+  {
+    "key": "K04575",
+    "speaker": "",
+    "scene": "B107_System",
+    "en": "he's been through a lot",
+    "ko": "많은 일을 겪었어"
+  },
+  {
+    "key": "K04576",
+    "speaker": "",
+    "scene": "B107_System",
+    "en": "looks mean",
+    "ko": "심술궂어 보여"
+  },
+  {
+    "key": "K04577",
+    "speaker": "",
+    "scene": "B107_System",
+    "en": "he doesn't like me",
+    "ko": "나를 싫어해"
+  },
+  {
+    "key": "K04578",
+    "speaker": "",
+    "scene": "B107_System",
+    "en": "doesn't like mother either",
+    "ko": "어머니도 싫어해"
+  },
+  {
+    "key": "K04579",
+    "speaker": "",
+    "scene": "B107_System",
+    "en": "does it lead to mother again?",
+    "ko": "다시 어머니한테 가는 길인가?"
+  },
+  {
+    "key": "K04580",
+    "speaker": "",
+    "scene": "B107_System",
+    "en": "so many paths",
+    "ko": "길이 너무 많아"
+  },
+  {
+    "key": "K04581",
+    "speaker": "",
+    "scene": "B107_System",
+    "en": "not sure",
+    "ko": "잘 모르겠어"
+  },
+  {
+    "key": "K04582",
+    "speaker": "",
+    "scene": "B107_System",
+    "en": "this place is confusing",
+    "ko": "여긴 너무 헷갈려"
+  },
+  {
+    "key": "K04583",
+    "speaker": "",
+    "scene": "B107_System",
+    "en": "don't know where it leads",
+    "ko": "어디로 이어지는지 모르겠어"
+  },
+  {
+    "key": "K04584",
+    "speaker": "",
+    "scene": "B107_System",
+    "en": "don't want to get lost",
+    "ko": "길을 잃고 싶지 않아"
+  },
+  {
+    "key": "K04585",
+    "speaker": "",
+    "scene": "B107_System",
+    "en": "i see a stone man lying on a slab",
+    "ko": "돌판 위에 누워 있는 돌사람이 보여"
+  },
+  {
+    "key": "K04586",
+    "speaker": "",
+    "scene": "B107_System",
+    "en": "is this their god they always ramble about?",
+    "ko": "저게 저 사람들이 늘 떠드는 신인가?"
+  },
+  {
+    "key": "K04587",
+    "speaker": "",
+    "scene": "B107_System",
+    "en": "this room is a trap",
+    "ko": "이 방은 함정이야"
+  },
+  {
+    "key": "K04588",
+    "speaker": "",
+    "scene": "B107_System",
+    "en": "I must get up again before the roof collapses",
+    "ko": "지붕이 무너지기 전에 다시 올라가야 해"
+  },
+  {
+    "key": "K04589",
+    "speaker": "",
+    "scene": "description_2_B101_anotherSecret",
+    "en": "Philip unlocked the mill.",
+    "ko": "필립은 방앗간 문을 열었다."
+  },
+  {
+    "key": "K04590",
+    "speaker": "",
+    "scene": "description_3_B101_darkness",
+    "en": "Philip extinguished all candles in the nave of the cathedral.",
+    "ko": "필립은 대성당 신랑의 모든 촛불을 껐다."
+  },
+  {
+    "key": "K04591",
+    "speaker": "",
+    "scene": "description_4_B101_telltale",
+    "en": "Philip reported Brother Marcus' theft.",
+    "ko": "필립은 마커스 수사의 도둑질을 보고했다."
+  },
+  {
+    "key": "K04592",
+    "speaker": "",
+    "scene": "description_5_B101_eden",
+    "en": "Philip found beech nuts for Milius.",
+    "ko": "필립은 밀리우스를 위해 너도밤나무 열매를 찾았다."
+  },
+  {
+    "key": "K04593",
+    "speaker": "",
+    "scene": "description_6_B101_fullhouse",
+    "en": "Philip told everyone about the upcoming chapter meeting.",
+    "ko": "필립은 모두에게 다가오는 수도사 총회를 알렸다."
+  },
+  {
+    "key": "K04594",
+    "speaker": "",
+    "scene": "description_7_B101_silentium",
+    "en": "Philip defeated Remigius by saying nothing.",
+    "ko": "필립은 아무 말도 하지 않고 레미기우스를 이겼다."
+  },
+  {
+    "key": "K04595",
+    "speaker": "",
+    "scene": "description_8_B102_help",
+    "en": "Philip made sure his pony was fed.",
+    "ko": "필립은 자신의 조랑말에게 먹이를 챙겨 주었다."
+  },
+  {
+    "key": "K04596",
+    "speaker": "",
+    "scene": "description_9_B103_politics",
+    "en": "Philip got involved in Francis' plan.",
+    "ko": "필립은 프랜시스의 계획에 관여했다."
+  },
+  {
+    "key": "K04597",
+    "speaker": "",
+    "scene": "description_10_B104_rebelnocause",
+    "en": "Jack got into trouble with the earl of Shiring.",
+    "ko": "잭은 샤이어링 백작과 말썽에 휘말렸다."
+  },
+  {
+    "key": "K04598",
+    "speaker": "",
+    "scene": "description_11_B104_wannabe",
+    "en": "Jack proved himself to the knights.",
+    "ko": "잭은 기사들에게 스스로를 증명했다."
+  },
+  {
+    "key": "K04599",
+    "speaker": "",
+    "scene": "description_12_B104_staring",
+    "en": "Jack won against Sir Catface at first try.",
+    "ko": "잭은 첫 시도에 캣페이스 경을 이겼다."
+  },
+  {
+    "key": "K04600",
+    "speaker": "",
+    "scene": "description_13_B104_lonewolf",
+    "en": "Jack and Alfred became enemies.",
+    "ko": "잭과 앨프리드는 원수가 되었다."
+  },
+  {
+    "key": "K04601",
+    "speaker": "",
+    "scene": "description_14_B104_friends",
+    "en": "Jack and Alfred became friends.",
+    "ko": "잭과 앨프리드는 친구가 되었다."
+  },
+  {
+    "key": "K04602",
+    "speaker": "",
+    "scene": "description_15_B107_brothercare",
+    "en": "Jack taught Martha how to use his slingshot.",
+    "ko": "잭은 마사에게 새총 쓰는 법을 가르쳐 주었다."
+  },
+  {
+    "key": "K04603",
+    "speaker": "",
+    "scene": "description_16_B107_fatetwist",
+    "en": "Jack didn't mean to burn down the cathedral.",
+    "ko": "잭은 일부러 대성당을 불태우려 한 것이 아니었다."
+  },
+  {
+    "key": "K04604",
+    "speaker": "",
+    "scene": "teaserdescription_2_B101_anotherSecret",
+    "en": "Unlock a secret room in Kingsbridge.",
+    "ko": "킹스브리지의 비밀 방을 연다."
+  },
+  {
+    "key": "K04605",
+    "speaker": "",
+    "scene": "teaserdescription_3_B101_darkness",
+    "en": "Dim the lights in the cathedral.",
+    "ko": "대성당의 불빛을 어둡게 한다."
+  },
+  {
+    "key": "K04606",
+    "speaker": "",
+    "scene": "teaserdescription_4_B101_telltale",
+    "en": "Report a crime to the monks in Kingsbridge.",
+    "ko": "킹스브리지의 수도사들에게 범죄를 알린다."
+  },
+  {
+    "key": "K04607",
+    "speaker": "",
+    "scene": "teaserdescription_5_B101_eden",
+    "en": "Support Milius' dream of a garden.",
+    "ko": "정원을 가꾸려는 밀리우스의 꿈을 돕는다."
+  },
+  {
+    "key": "K04608",
+    "speaker": "",
+    "scene": "teaserdescription_6_B101_fullhouse",
+    "en": "Invite everybody to the chapter meeting.",
+    "ko": "모두를 수도사 총회에 부른다."
+  },
+  {
+    "key": "K04609",
+    "speaker": "",
+    "scene": "teaserdescription_7_B101_silentium",
+    "en": "Let the others do the talking.",
+    "ko": "다른 이들이 말하게 둔다."
+  },
+  {
+    "key": "K04610",
+    "speaker": "",
+    "scene": "teaserdescription_8_B102_help",
+    "en": "Take care of your pony.",
+    "ko": "조랑말을 잘 돌본다."
+  },
+  {
+    "key": "K04611",
+    "speaker": "",
+    "scene": "teaserdescription_9_B103_politics",
+    "en": "Get involved in your brother's politics.",
+    "ko": "동생의 정치에 관여한다."
+  },
+  {
+    "key": "K04612",
+    "speaker": "",
+    "scene": "teaserdescription_10_B104_rebelnocause",
+    "en": "Get into trouble with the earl of Shiring.",
+    "ko": "샤이어링 백작과 말썽을 일으킨다."
+  },
+  {
+    "key": "K04613",
+    "speaker": "",
+    "scene": "teaserdescription_11_B104_wannabe",
+    "en": "Try to become a knight.",
+    "ko": "기사가 되려고 해 본다."
+  },
+  {
+    "key": "K04614",
+    "speaker": "",
+    "scene": "teaserdescription_12_B104_staring",
+    "en": "Return the stare.",
+    "ko": "마주 노려본다."
+  },
+  {
+    "key": "K04615",
+    "speaker": "",
+    "scene": "teaserdescription_13_B104_lonewolf",
+    "en": "Become enemies with Alfred.",
+    "ko": "앨프리드와 원수가 된다."
+  },
+  {
+    "key": "K04616",
+    "speaker": "",
+    "scene": "teaserdescription_14_B104_friends",
+    "en": "Become friends with Alfred.",
+    "ko": "앨프리드와 친구가 된다."
+  },
+  {
+    "key": "K04617",
+    "speaker": "",
+    "scene": "teaserdescription_15_B107_brothercare",
+    "en": "Take every opportunity to teach Martha how to use your slingshot.",
+    "ko": "기회가 있을 때마다 마사에게 새총 쓰는 법을 가르쳐 준다."
+  },
+  {
+    "key": "K04618",
+    "speaker": "",
+    "scene": "teaserdescription_16_B107_fatetwist",
+    "en": "Wisen up before you cause great disaster.",
+    "ko": "큰 재앙을 일으키기 전에 마음을 돌린다."
+  },
+  {
+    "key": "K04619",
+    "speaker": "",
+    "scene": "title_2_B101_anotherSecret",
+    "en": "Yet another secret",
+    "ko": "또 하나의 비밀"
+  },
+  {
+    "key": "K04620",
+    "speaker": "",
+    "scene": "title_3_B101_darkness",
+    "en": "Let there be darkness",
+    "ko": "어둠이 있으라"
+  },
+  {
+    "key": "K04621",
+    "speaker": "",
+    "scene": "title_4_B101_telltale",
+    "en": "Tattletale",
+    "ko": "고자질쟁이"
+  },
+  {
+    "key": "K04622",
+    "speaker": "",
+    "scene": "title_5_B101_eden",
+    "en": "Garden of Eden",
+    "ko": "에덴동산"
+  },
+  {
+    "key": "K04623",
+    "speaker": "",
+    "scene": "title_6_B101_fullhouse",
+    "en": "Full house",
+    "ko": "전원 출석"
+  },
+  {
+    "key": "K04624",
+    "speaker": "",
+    "scene": "title_7_B101_silentium",
+    "en": "Silentium est aureum",
+    "ko": "침묵은 금"
+  },
+  {
+    "key": "K04625",
+    "speaker": "",
+    "scene": "title_8_B102_help",
+    "en": "Help an old friend",
+    "ko": "오랜 친구 돕기"
+  },
+  {
+    "key": "K04626",
+    "speaker": "",
+    "scene": "title_9_B103_politics",
+    "en": "Man of politics",
+    "ko": "정치가"
+  },
+  {
+    "key": "K04627",
+    "speaker": "",
+    "scene": "title_10_B104_rebelnocause",
+    "en": "Rebel without a cause",
+    "ko": "이유 없는 반항"
+  },
+  {
+    "key": "K04628",
+    "speaker": "",
+    "scene": "title_11_B104_wannabe",
+    "en": "Wannabe knight",
+    "ko": "기사 지망생"
+  },
+  {
+    "key": "K04629",
+    "speaker": "",
+    "scene": "title_12_B104_staring",
+    "en": "Staring contest champion",
+    "ko": "눈싸움 챔피언"
+  },
+  {
+    "key": "K04630",
+    "speaker": "",
+    "scene": "title_13_B104_lonewolf",
+    "en": "Lone wolf",
+    "ko": "외로운 늑대"
+  },
+  {
+    "key": "K04631",
+    "speaker": "",
+    "scene": "title_14_B104_friends",
+    "en": "Friends of sorts",
+    "ko": "나름대로 친구"
+  },
+  {
+    "key": "K04632",
+    "speaker": "",
+    "scene": "title_15_B107_brothercare",
+    "en": "Care, like a brother cares",
+    "ko": "오빠다운 보살핌"
+  },
+  {
+    "key": "K04633",
+    "speaker": "",
+    "scene": "title_16_B107_fatetwist",
+    "en": "Twist of fate",
+    "ko": "운명의 장난"
+  }
+]

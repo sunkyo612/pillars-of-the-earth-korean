@@ -1,0 +1,1150 @@
+[
+  {
+    "key": "K09021",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "Get up! The mortar won't mix itself!",
+    "ko": "일어나! 회반죽이 저절로 섞이진 않는다고!"
+  },
+  {
+    "key": "K09022",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "The mortar won't complain if it has to wait until I'm done with my break!",
+    "ko": "내 쉬는 시간 끝날 때까지 기다린다고 회반죽이 불평하진 않아!"
+  },
+  {
+    "key": "K09023",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "The mortar won't, but I will!",
+    "ko": "회반죽은 안 하겠지만, 난 할 거야!"
+  },
+  {
+    "key": "K09024",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "Oh yes?!",
+    "ko": "아, 그러셔?!"
+  },
+  {
+    "key": "K09025",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "Did I complain when you disappeared for the better part of the morning?!",
+    "ko": "오전 내내 어디 사라졌을 때 내가 뭐라고 하기라도 했냐?!"
+  },
+  {
+    "key": "K09026",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "That's none of your business!",
+    "ko": "그건 네가 상관할 일 아니야!"
+  },
+  {
+    "key": "K09027",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "Now get to work!",
+    "ko": "이제 일이나 해!"
+  },
+  {
+    "key": "K09028",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "You must be joking!",
+    "ko": "농담하냐!"
+  },
+  {
+    "key": "K09029",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "I'm not joking.",
+    "ko": "농담 아니야."
+  },
+  {
+    "key": "K09030",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "And I'm not coming!",
+    "ko": "그럼 나도 안 가!"
+  },
+  {
+    "key": "K09031",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "And stop yelling!",
+    "ko": "그리고 소리 좀 그만 질러!"
+  },
+  {
+    "key": "K09032",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "I will not!",
+    "ko": "싫어!"
+  },
+  {
+    "key": "K09033",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "You do know that we might all lose our work?",
+    "ko": "우리 다 일자리 잃을 수도 있다는 거 알기는 하냐?"
+  },
+  {
+    "key": "K09034",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "I know!",
+    "ko": "안다고!"
+  },
+  {
+    "key": "K09035",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "And when I am out of work I want at least to be relaxed.",
+    "ko": "그러니까 일자리 잃을 때 잃더라도 마음이라도 편하고 싶다고."
+  },
+  {
+    "key": "K09036",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "And not stressed out!",
+    "ko": "속 끓이지 말고!"
+  },
+  {
+    "key": "K09037",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "By your constant yelling!",
+    "ko": "네가 맨날 소리 질러 대는 바람에 말이야!"
+  },
+  {
+    "key": "K09038",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "If you would do your job then I wouldn't have to yell!",
+    "ko": "네가 일만 제대로 하면 내가 소리 지를 일도 없잖아!"
+  },
+  {
+    "key": "K09039",
+    "speaker": "Remigius",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "Shouting in the cemetery like heathens!",
+    "ko": "이교도들처럼 묘지에서 고함이나 지르다니!"
+  },
+  {
+    "key": "K09040",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "We...",
+    "ko": "저흰..."
+  },
+  {
+    "key": "K09041",
+    "speaker": "Remigius",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "Do you have any idea how hard the work of a sub-prior is?",
+    "ko": "부수도원장 일이 얼마나 고된지 알기나 하나?"
+  },
+  {
+    "key": "K09042",
+    "speaker": "Remigius",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "How much devotion and painful work it takes to teach our novices? Our monks?",
+    "ko": "수련 수사들을, 수사들을 가르치는 데 얼마나 헌신하고 애를 써야 하는지?"
+  },
+  {
+    "key": "K09043",
+    "speaker": "Remigius",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "And you dare call me a fool!",
+    "ko": "그런데 감히 나를 바보라고 불러!"
+  },
+  {
+    "key": "K09044",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "We didn't...",
+    "ko": "저흰 그런..."
+  },
+  {
+    "key": "K09045",
+    "speaker": "Remigius",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "Silence I say!",
+    "ko": "조용히 하라니까!"
+  },
+  {
+    "key": "K09046",
+    "speaker": "Remigius",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "I will think of a way to make you two understand the kind of behaviour I expect in this priory!",
+    "ko": "이 수도원에서 내가 바라는 처신이 어떤 건지 자네 둘이 깨닫게 할 방법을 생각해 내겠네!"
+  },
+  {
+    "key": "K09047",
+    "speaker": "Jack",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "I think they will be busy for a while...",
+    "ko": "한동안 바쁘겠는걸..."
+  },
+  {
+    "key": "K09048",
+    "speaker": "Remigius",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "We place our trust in you.",
+    "ko": "우린 자네들을 믿었네."
+  },
+  {
+    "key": "K09049",
+    "speaker": "Remigius",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "We take you in.",
+    "ko": "받아 주기까지 했지."
+  },
+  {
+    "key": "K09050",
+    "speaker": "Remigius",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "And this is how you thank us.",
+    "ko": "그런데 이렇게 은혜를 갚는군."
+  },
+  {
+    "key": "K09051",
+    "speaker": "Remigius",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "Prior Philip is too forgiving.",
+    "ko": "필립 수도원장은 너무 너그러워."
+  },
+  {
+    "key": "K09052",
+    "speaker": "Remigius",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "The sub-prior has to handle everything he neglects.",
+    "ko": "그분이 소홀히 한 일은 전부 부수도원장이 떠맡아야 하지."
+  },
+  {
+    "key": "K09053",
+    "speaker": "Remigius",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "Everything!",
+    "ko": "전부 다!"
+  },
+  {
+    "key": "K09054",
+    "speaker": "Remigius",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "As sub-prior I have even more responsibilities than the prior himself.",
+    "ko": "부수도원장인 나는 수도원장보다도 책임이 더 무거워."
+  },
+  {
+    "key": "K09055",
+    "speaker": "Remigius",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "And more worries!",
+    "ko": "걱정거리도 더 많고!"
+  },
+  {
+    "key": "K09056",
+    "speaker": "Remigius",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "I just don't see how you can possibly regain our trust.",
+    "ko": "자네들이 어떻게 우리 신뢰를 되찾을 수 있을지 도무지 모르겠군."
+  },
+  {
+    "key": "K09057",
+    "speaker": "Remigius",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "Like heathens.",
+    "ko": "이교도들처럼."
+  },
+  {
+    "key": "K09058",
+    "speaker": "Remigius",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "You are not heathens are you?",
+    "ko": "자네들은 이교도가 아니겠지?"
+  },
+  {
+    "key": "K09059",
+    "speaker": "NPC",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "No, sub-prior.",
+    "ko": "아닙니다, 부수도원장님."
+  },
+  {
+    "key": "K09060",
+    "speaker": "Remigius",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "You are not heathens.",
+    "ko": "이교도가 아니라."
+  },
+  {
+    "key": "K09061",
+    "speaker": "Remigius",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "Then you should know better.",
+    "ko": "그렇다면 더 잘 알아야지."
+  },
+  {
+    "key": "K09062",
+    "speaker": "Jack",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "Remigius won't let me talk to the monks.",
+    "ko": "레미기우스 때문에 수사들한테 말을 걸 수가 없어."
+  },
+  {
+    "key": "K09063",
+    "speaker": "Jack",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "I better don't go in as long as Remigius is in there.",
+    "ko": "레미기우스가 안에 있는 동안엔 들어가지 않는 게 좋겠어."
+  },
+  {
+    "key": "K09064",
+    "speaker": "Jack",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "I have everything I came for. I'm done here.",
+    "ko": "필요한 건 다 챙겼어. 여긴 볼일 끝났어."
+  },
+  {
+    "key": "K09065",
+    "speaker": "Jack",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "Hello Cuthbert.",
+    "ko": "안녕하세요, 커스버트."
+  },
+  {
+    "key": "K09066",
+    "speaker": "Jack",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "I hope you are happy wherever you are.",
+    "ko": "어디에 계시든 행복하시길 바라요."
+  },
+  {
+    "key": "K09067",
+    "speaker": "Arnaldus UPA",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "What do you mean “wherever he is“?",
+    "ko": "“어디에 계시든”이라니 무슨 소린가?"
+  },
+  {
+    "key": "K09068",
+    "speaker": "Arnaldus UPA",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "He's lying right there.",
+    "ko": "바로 저기 누워 있는데."
+  },
+  {
+    "key": "K09069",
+    "speaker": "Arnaldus UPA",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "I made sure his wait for Judgement Day is comfortable.",
+    "ko": "최후의 심판까지 편히 기다리도록 내가 잘 챙겨 두었지."
+  },
+  {
+    "key": "K09070",
+    "speaker": "Jack",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "Philip thinks we might go to heaven when we die.",
+    "ko": "필립 수도원장님은 우리가 죽으면 천국에 갈 수도 있다고 하시던데요."
+  },
+  {
+    "key": "K09071",
+    "speaker": "Arnaldus UPA",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "No. We lie in wait till Judgement Day.",
+    "ko": "아니야. 우린 최후의 심판 날까지 누워서 기다리는 걸세."
+  },
+  {
+    "key": "K09072",
+    "speaker": "Arnaldus UPA",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "That's why I want someone good to bury me.",
+    "ko": "그래서 좋은 사람이 날 묻어 줬으면 하는 거야."
+  },
+  {
+    "key": "K09073",
+    "speaker": "Arnaldus UPA",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "To make sure I lie well.",
+    "ko": "편히 누울 수 있게 말이야."
+  },
+  {
+    "key": "K09074",
+    "speaker": "Arnaldus UPA",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "But I remember you said you won't bury me.",
+    "ko": "그런데 자네는 날 묻어 주지 않겠다고 했던 걸로 기억하네."
+  },
+  {
+    "key": "K09075",
+    "speaker": "Arnaldus UPA",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "I hope you will remember your promise. That you will bury me.",
+    "ko": "약속을 기억해 주게. 날 묻어 주겠다는 약속 말일세."
+  },
+  {
+    "key": "K09076",
+    "speaker": "Arnaldus UPA",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "That's why I wanted you to bury me. Remember?",
+    "ko": "그래서 자네가 날 묻어 줬으면 했던 거야. 기억하나?"
+  },
+  {
+    "key": "K09077",
+    "speaker": "Jack",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "That was a long time ago. My first night in the priory.",
+    "ko": "오래전 일이에요. 제가 수도원에 온 첫날 밤이었죠."
+  },
+  {
+    "key": "K09078",
+    "speaker": "Jack",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "I'll bury you, Brother Arnaldus.",
+    "ko": "제가 묻어 드릴게요, 아르날두스 수사."
+  },
+  {
+    "key": "K09079",
+    "speaker": "Jack",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "Don't worry.",
+    "ko": "걱정 마세요."
+  },
+  {
+    "key": "K09080",
+    "speaker": "Jack",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "And thank you for looking after Cuthbert.",
+    "ko": "그리고 커스버트를 돌봐 주셔서 고마워요."
+  },
+  {
+    "key": "K09081",
+    "speaker": "Jack",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "I think Brother Arnaldus fell asleep.",
+    "ko": "아르날두스 수사가 잠드신 것 같아."
+  },
+  {
+    "key": "K09082",
+    "speaker": "Jack",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "He's snoring.",
+    "ko": "코를 고시네."
+  },
+  {
+    "key": "K09083",
+    "speaker": "Clue/Note",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "As long as the roof doesn't need fixing Alfred is the last person I'd expect to see in the scriptorium.",
+    "ko": "지붕 고칠 일만 없다면 필사실에서 제일 볼 일 없는 사람이 앨프리드인데."
+  },
+  {
+    "key": "K09084",
+    "speaker": "Clue/Note",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "If anyone knows where I can find the “Amores“ then it is the monks from the scriptorium!",
+    "ko": "『사랑의 노래』가 어디 있는지 아는 사람이 있다면 필사실 수사들일 거야!"
+  },
+  {
+    "key": "K09085",
+    "speaker": "Clue/Note",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "They told me we can find a copy of Ovid's “Amores“ in Winchester! I have to tell Allie!",
+    "ko": "오비디우스의 『사랑의 노래』 사본이 윈체스터에 있대! 앨리한테 알려 줘야지!"
+  },
+  {
+    "key": "K09086",
+    "speaker": "Item",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "I tried to return it a few days ago, but Philip didn't let me.",
+    "ko": "며칠 전에 돌려주려고 했는데 필립이 받지 않았어."
+  },
+  {
+    "key": "K09087",
+    "speaker": "Clue/Note",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "Reading and writing is one of the things I could imagine doing for a living.",
+    "ko": "읽고 쓰는 건 내가 먹고살 일로 해 볼 만하다고 생각하는 것 중 하나야."
+  },
+  {
+    "key": "K09088",
+    "speaker": "Clue/Note",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "But only monks are allowed to work in the scriptorium.",
+    "ko": "하지만 필사실에서는 수사들만 일할 수 있어."
+  },
+  {
+    "key": "K09089",
+    "speaker": "Item",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "A very bad idea.",
+    "ko": "아주 나쁜 생각이야."
+  },
+  {
+    "key": "K09090",
+    "speaker": "Clue/Note",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "Using wasps to take revenge?",
+    "ko": "말벌로 복수를?"
+  },
+  {
+    "key": "K09091",
+    "speaker": "Clue/Note",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "No, that would be too much.",
+    "ko": "아니, 그건 너무 심해."
+  },
+  {
+    "key": "K09092",
+    "speaker": "Clue/Note",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "Don't you dare sting Aliena or I won't just tear down your home.",
+    "ko": "알리에나를 쏘기만 해 봐. 그땐 집만 부수고 끝나지 않을 테니까."
+  },
+  {
+    "key": "K09093",
+    "speaker": "Item",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "The ants would lose.",
+    "ko": "개미가 질 거야."
+  },
+  {
+    "key": "K09094",
+    "speaker": "Item",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "I've seen it happen.",
+    "ko": "그러는 걸 본 적 있어."
+  },
+  {
+    "key": "K09095",
+    "speaker": "Item",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "I don't remember what the scripture said about wasps.",
+    "ko": "성경에 말벌 얘기가 뭐라고 나왔는지 기억이 안 나."
+  },
+  {
+    "key": "K09096",
+    "speaker": "Clue/Note",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "I don't believe Tom will hold it against me if I got rid of these pests first.",
+    "ko": "이 해충들을 먼저 없앤다고 톰이 날 탓하진 않겠지."
+  },
+  {
+    "key": "K09097",
+    "speaker": "Clue/Note",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "I believe honey can be used to make balm.",
+    "ko": "꿀로 연고를 만들 수 있었던 것 같은데."
+  },
+  {
+    "key": "K09098",
+    "speaker": "Clue/Note",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "Unfortunately wasps are useless and don't make honey.",
+    "ko": "아쉽게도 말벌은 쓸모가 없어서 꿀을 안 만들지."
+  },
+  {
+    "key": "K09099",
+    "speaker": "Jack",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "I better not get too close.",
+    "ko": "너무 가까이 가지 않는 게 좋겠어."
+  },
+  {
+    "key": "K09100",
+    "speaker": "Jack",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "I need to do better than that.",
+    "ko": "이것보단 잘해야 해."
+  },
+  {
+    "key": "K09101",
+    "speaker": "Jack",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "Missed.",
+    "ko": "빗나갔다."
+  },
+  {
+    "key": "K09102",
+    "speaker": "Jack",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "Ha!",
+    "ko": "하!"
+  },
+  {
+    "key": "K09103",
+    "speaker": "Jack",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "Before him not a single fort remains!",
+    "ko": "그의 앞에 남아난 요새가 하나도 없도다!"
+  },
+  {
+    "key": "K09104",
+    "speaker": "Jack",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "I bet there are more nests around.",
+    "ko": "분명 둥지가 더 있을 거야."
+  },
+  {
+    "key": "K09105",
+    "speaker": "Jack",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "I think that was all of them!",
+    "ko": "이걸로 다 없앤 것 같아!"
+  },
+  {
+    "key": "K09106",
+    "speaker": "Jack",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "I doubt that will reconcile them.",
+    "ko": "저래서는 화해할 것 같지 않은데."
+  },
+  {
+    "key": "K09107",
+    "speaker": "Jack",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "I better keep at a distance. I don't want to be scolded, too.",
+    "ko": "거리를 두는 게 좋겠어. 나까지 혼나긴 싫으니까."
+  },
+  {
+    "key": "K09108",
+    "speaker": "Jack",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "What's the problem?",
+    "ko": "무슨 일이에요?"
+  },
+  {
+    "key": "K09109",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "I'm taking my well-deserved break!",
+    "ko": "마땅히 누려야 할 휴식을 취하는 중이야!"
+  },
+  {
+    "key": "K09110",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "“Well-deserved“!",
+    "ko": "“마땅히”라니!"
+  },
+  {
+    "key": "K09111",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "You deserve a good kicking, you lazy drunk!",
+    "ko": "넌 마땅히 걷어차여야 해, 이 게으른 술주정뱅이야!"
+  },
+  {
+    "key": "K09112",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "Better a drunk than a bearded bastard!",
+    "ko": "수염 난 개자식보단 술주정뱅이가 낫지!"
+  },
+  {
+    "key": "K09113",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "Come on then, kick me! Show me what you got!",
+    "ko": "덤벼 봐, 차 보라고! 어디 한번 해 봐!"
+  },
+  {
+    "key": "K09114",
+    "speaker": "Jack",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "Please. This is leading nowhere.",
+    "ko": "제발요. 이래 봤자 아무 소용 없어요."
+  },
+  {
+    "key": "K09115",
+    "speaker": "Jack",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "Think for a moment what other people would do!",
+    "ko": "다른 사람이라면 어떻게 할지 잠깐 생각해 보세요!"
+  },
+  {
+    "key": "K09116",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "Who?",
+    "ko": "누구?"
+  },
+  {
+    "key": "K09117",
+    "speaker": "Jack",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "I think I know who might be a shining inspiration for both of you!",
+    "ko": "두 분 모두에게 훌륭한 본보기가 될 만한 사람을 알 것 같아요!"
+  },
+  {
+    "key": "K09118",
+    "speaker": "Jack",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "Let me think again.",
+    "ko": "다시 생각해 보자."
+  },
+  {
+    "key": "K09119",
+    "speaker": "Jack",
+    "scene": "B301_2043_Kingsbridge_Cemetery",
+    "en": "Who else might inspire you to work together peacefully...",
+    "ko": "두 사람이 사이좋게 함께 일하도록 본보기가 될 만한 사람이 또 누가 있을까..."
+  },
+  {
+    "key": "K09120",
+    "speaker": "Clue/Note",
+    "scene": "B301_2055_Cloister",
+    "en": "Him? Help? He can't even read.",
+    "ko": "저 녀석이? 도와줘? 글도 못 읽는데."
+  },
+  {
+    "key": "K09121",
+    "speaker": "Alfred",
+    "scene": "B301_2055_Cloister",
+    "en": "Bah!",
+    "ko": "흥!"
+  },
+  {
+    "key": "K09122",
+    "speaker": "Clue/Note",
+    "scene": "B301_2055_Cloister",
+    "en": "He's always distracting me.",
+    "ko": "맨날 날 방해하잖아."
+  },
+  {
+    "key": "K09123",
+    "speaker": "Clue/Note",
+    "scene": "B301_2055_Cloister",
+    "en": "I doubt he would care.",
+    "ko": "신경도 안 쓸걸."
+  },
+  {
+    "key": "K09124",
+    "speaker": "Jack",
+    "scene": "B301_2055_Cloister",
+    "en": "You know what you said!",
+    "ko": "네가 무슨 말 했는지 알잖아!"
+  },
+  {
+    "key": "K09125",
+    "speaker": "Alfred adult UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "Oh, you mean about—Aliena.",
+    "ko": "아, 그거—알리에나 말이구나."
+  },
+  {
+    "key": "K09126",
+    "speaker": "Alfred adult UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "Why do you care? She would never look at you twice!",
+    "ko": "네가 왜 신경 써? 그 여자는 너 같은 건 거들떠보지도 않을 텐데!"
+  },
+  {
+    "key": "K09127",
+    "speaker": "Alfred adult UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "And she would never talk to you.",
+    "ko": "너랑은 말도 안 섞을 거고."
+  },
+  {
+    "key": "K09128",
+    "speaker": "Alfred adult UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "Also—I would hire her. I bet she knows how to please a man.",
+    "ko": "그리고—나라면 그 여자 고용하겠어. 남자 기분 맞춰 주는 법은 잘 알 것 같거든."
+  },
+  {
+    "key": "K09129",
+    "speaker": "Jack",
+    "scene": "B301_2055_Cloister",
+    "en": "You fat stupid pig.",
+    "ko": "이 뚱뚱하고 멍청한 돼지야."
+  },
+  {
+    "key": "K09130",
+    "speaker": "Mischievous Novice B3 head UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "Look at him. He's angry with you.",
+    "ko": "저것 봐. 너한테 화났나 봐."
+  },
+  {
+    "key": "K09131",
+    "speaker": "Alfred adult UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "Piss off, Jack.",
+    "ko": "꺼져, 잭."
+  },
+  {
+    "key": "K09132",
+    "speaker": "Alfred adult UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "Nobody gives a fuck what you want.",
+    "ko": "네가 뭘 원하든 아무도 좆도 신경 안 써."
+  },
+  {
+    "key": "K09133",
+    "speaker": "Alfred adult UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "Apprentice.",
+    "ko": "견습공 주제에."
+  },
+  {
+    "key": "K09134",
+    "speaker": "Alfred adult UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "For what?",
+    "ko": "뭐의 견습공?"
+  },
+  {
+    "key": "K09135",
+    "speaker": "Mischievous Novice B3 head UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "Yeah. For what?",
+    "ko": "그래. 뭐의 견습공인데?"
+  },
+  {
+    "key": "K09136",
+    "speaker": "Alfred adult UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "How about you do some work around here, for a change?",
+    "ko": "너도 웬일로 일 좀 하는 게 어때?"
+  },
+  {
+    "key": "K09137",
+    "speaker": "Alfred adult UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "If you go on like this, Tom will give you to the monastery.",
+    "ko": "계속 이러면 톰이 널 수도원에 넘겨 버릴걸."
+  },
+  {
+    "key": "K09138",
+    "speaker": "Mischievous Novice B3 head UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "Hey! We don't want him!",
+    "ko": "야! 우린 쟤 필요 없어!"
+  },
+  {
+    "key": "K09139",
+    "speaker": "Jack",
+    "scene": "B301_2055_Cloister",
+    "en": "Pig.",
+    "ko": "돼지 새끼."
+  },
+  {
+    "key": "K09140",
+    "speaker": "Alfred adult UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "Oh, now I'm scared.",
+    "ko": "오, 이제 무서워 죽겠네."
+  },
+  {
+    "key": "K09141",
+    "speaker": "Mischievous Novice B3 head UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "What are you doing??",
+    "ko": "뭐 하는 거야??"
+  },
+  {
+    "key": "K09142",
+    "speaker": "Jack",
+    "scene": "B301_2055_Cloister",
+    "en": "I want you to take back what you said about Aliena.",
+    "ko": "알리에나에 대해 한 말 취소해."
+  },
+  {
+    "key": "K09143",
+    "speaker": "Alfred adult UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "So what if I would fuck her. What's it to you?",
+    "ko": "내가 그 여자랑 붙어먹든 말든. 네가 무슨 상관인데?"
+  },
+  {
+    "key": "K09144",
+    "speaker": "Jack",
+    "scene": "B301_2055_Cloister",
+    "en": "How can I if you keep distracting me with that face of yours?",
+    "ko": "네 그 얼굴로 자꾸 방해하는데 어떻게 하겠어?"
+  },
+  {
+    "key": "K09145",
+    "speaker": "Mischievous Novice B3 head UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "Ohoho. That was mean.",
+    "ko": "오호호. 그건 좀 심했다."
+  },
+  {
+    "key": "K09146",
+    "speaker": "Alfred adult UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "You're never going to be a mason!",
+    "ko": "넌 절대 석공 못 될 거야!"
+  },
+  {
+    "key": "K09147",
+    "speaker": "Alfred adult UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "You will end up hung in Shiring.",
+    "ko": "넌 샤이어링에서 목매달리게 될걸."
+  },
+  {
+    "key": "K09148",
+    "speaker": "Alfred adult UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "Like your father, the thief!",
+    "ko": "도둑놈이었던 네 아버지처럼!"
+  },
+  {
+    "key": "K09149",
+    "speaker": "Mischievous Novice B3 head UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "Oh, he doesn't know!",
+    "ko": "오, 쟤 모르나 봐!"
+  },
+  {
+    "key": "K09150",
+    "speaker": "Alfred adult UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "We heard it in a tavern. Your father was a thief! They hanged him!",
+    "ko": "주점에서 들었어. 네 아버지는 도둑이었대! 목매달렸다고!"
+  },
+  {
+    "key": "K09151",
+    "speaker": "Alfred adult UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "Are you going to cry now?",
+    "ko": "이제 울려고?"
+  },
+  {
+    "key": "K09152",
+    "speaker": "Mischievous Novice B3 head UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "Oh, here comes the waterworks.",
+    "ko": "오, 이제 눈물 쏟아지네."
+  },
+  {
+    "key": "K09153",
+    "speaker": "Jack",
+    "scene": "B301_2055_Cloister",
+    "en": "At least I'm no fat pig. And no damn ugly monk!",
+    "ko": "적어도 난 뚱뚱한 돼지는 아니야. 빌어먹게 못생긴 수도사도 아니고!"
+  },
+  {
+    "key": "K09154",
+    "speaker": "Alfred adult UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "Piss off, you bastard.",
+    "ko": "꺼져, 이 개자식아."
+  },
+  {
+    "key": "K09155",
+    "speaker": "Mischievous Novice B3 head UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "And don't steal anything on your way out!",
+    "ko": "나가는 길에 아무것도 훔치지 말고!"
+  },
+  {
+    "key": "K09156",
+    "speaker": "Alfred adult UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "Stop it, goddammit!",
+    "ko": "그만해, 빌어먹을!"
+  },
+  {
+    "key": "K09157",
+    "speaker": "Mischievous Novice B3 head UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "What're you doing?",
+    "ko": "뭐 하는 거야?"
+  },
+  {
+    "key": "K09158",
+    "speaker": "Jack",
+    "scene": "B301_2055_Cloister",
+    "en": "You see what happens, when you mess with me Alfred Builder?",
+    "ko": "나 건드리면 어떻게 되는지 알겠어, 앨프리드 빌더?"
+  },
+  {
+    "key": "K09159",
+    "speaker": "Alfred adult UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "Dammit.",
+    "ko": "젠장."
+  },
+  {
+    "key": "K09160",
+    "speaker": "Alfred adult UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "I take it back!",
+    "ko": "취소할게!"
+  },
+  {
+    "key": "K09161",
+    "speaker": "Alfred adult UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "And now piss off!",
+    "ko": "이제 꺼져!"
+  },
+  {
+    "key": "K09162",
+    "speaker": "Alfred adult UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "Stop laughing!",
+    "ko": "그만 웃어!"
+  },
+  {
+    "key": "K09163",
+    "speaker": "Alfred adult UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "And leave me alone! I've got things to do!",
+    "ko": "그리고 날 좀 내버려 둬! 할 일이 있다고!"
+  },
+  {
+    "key": "K09164",
+    "speaker": "Jack",
+    "scene": "B301_2055_Cloister",
+    "en": "Locked. The monks don't want people to disturb them I guess.",
+    "ko": "잠겼네. 수사들이 방해받고 싶지 않은가 봐."
+  },
+  {
+    "key": "K09165",
+    "speaker": "Object",
+    "scene": "B301_2055_Cloister",
+    "en": "It's blocked. I have to go in through the front.",
+    "ko": "막혀 있어. 앞쪽으로 돌아 들어가야겠어."
+  },
+  {
+    "key": "K09166",
+    "speaker": "Jack",
+    "scene": "B301_2055_Cloister",
+    "en": "Great friends you have here, Alfred.",
+    "ko": "친구들 참 좋다, 앨프리드."
+  },
+  {
+    "key": "K09167",
+    "speaker": "Mischievous Novice B3 head UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "Just because you don't have any?",
+    "ko": "넌 친구가 없어서 그러냐?"
+  },
+  {
+    "key": "K09168",
+    "speaker": "Item",
+    "scene": "B301_2055_Cloister",
+    "en": "I only have enough ants for one face. And that's Alfred's.",
+    "ko": "개미는 얼굴 하나 분량밖에 없어. 그건 앨프리드 몫이야."
+  },
+  {
+    "key": "K09169",
+    "speaker": "Clue/Note",
+    "scene": "B301_2055_Cloister",
+    "en": "Maybe I am wasting my time here.",
+    "ko": "여기서 시간만 낭비하는 건지도 몰라."
+  },
+  {
+    "key": "K09170",
+    "speaker": "Jack",
+    "scene": "B301_2055_Cloister",
+    "en": "You are not much better than him.",
+    "ko": "너도 쟤랑 별반 다를 거 없어."
+  },
+  {
+    "key": "K09171",
+    "speaker": "Monk Choir 4 head UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "What did I do?",
+    "ko": "내가 뭘 했는데?"
+  },
+  {
+    "key": "K09172",
+    "speaker": "Mischievous Novice B3 head UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "Yeah. Leave him out of it.",
+    "ko": "그래. 걔는 끌어들이지 마."
+  },
+  {
+    "key": "K09173",
+    "speaker": "Jack",
+    "scene": "B301_2055_Cloister",
+    "en": "You are even worse, you dwarf. You always talk behind my back.",
+    "ko": "넌 더 나빠, 이 땅꼬마야. 맨날 뒤에서 내 험담이나 하잖아."
+  },
+  {
+    "key": "K09174",
+    "speaker": "Mischievous Novice B3 head UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "Whoa.",
+    "ko": "워."
+  },
+  {
+    "key": "K09175",
+    "speaker": "Monk Choir 4 head UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "Why are you picking on us?",
+    "ko": "왜 우리한테 시비야?"
+  },
+  {
+    "key": "K09176",
+    "speaker": "Mischievous Novice B3 head UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "Your brother was right. You are an ass.",
+    "ko": "네 형 말이 맞네. 넌 머저리야."
+  },
+  {
+    "key": "K09177",
+    "speaker": "Jack",
+    "scene": "B301_2055_Cloister",
+    "en": "I don't want to talk to them.",
+    "ko": "쟤들이랑은 얘기하기 싫어."
+  },
+  {
+    "key": "K09178",
+    "speaker": "Item",
+    "scene": "B301_2055_Cloister",
+    "en": "No. I'll just ignore them.",
+    "ko": "아니. 그냥 무시하자."
+  },
+  {
+    "key": "K09179",
+    "speaker": "Jack youngster kneel head UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "If your brother Alfred won't apologise, then we have to make him.",
+    "ko": "네 형 앨프리드가 사과하지 않겠다면 억지로라도 하게 만들어야지."
+  },
+  {
+    "key": "K09180",
+    "speaker": "Clue/Note",
+    "scene": "B301_2055_Cloister",
+    "en": "What do you think?",
+    "ko": "어떻게 생각해?"
+  },
+  {
+    "key": "K09181",
+    "speaker": "Alfred adult UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "What did he write??",
+    "ko": "뭐라고 썼어??"
+  },
+  {
+    "key": "K09182",
+    "speaker": "Alfred adult UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "Tell me!!",
+    "ko": "말해 봐!!"
+  },
+  {
+    "key": "K09183",
+    "speaker": "Jack",
+    "scene": "B301_2055_Cloister",
+    "en": "Just your name, you pig!",
+    "ko": "네 이름이야, 이 돼지야!"
+  },
+  {
+    "key": "K09184",
+    "speaker": "Monk Choir 4 head UPA",
+    "scene": "B301_2055_Cloister",
+    "en": "He wrote that you are a pig, Alfred.",
+    "ko": "너보고 돼지래, 앨프리드."
+  }
+]

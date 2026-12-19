@@ -1,0 +1,1990 @@
+[
+  {
+    "key": "K19008",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "so this is a cathedral",
+    "ko": "이게 대성당이구나"
+  },
+  {
+    "key": "K19009",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "how did they get those rocks up there?",
+    "ko": "저 돌들을 어떻게 저기까지 올렸지?"
+  },
+  {
+    "key": "K19010",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "do masons learn to fly like birds?",
+    "ko": "석공들은 새처럼 나는 법도 배우나?"
+  },
+  {
+    "key": "K19011",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "it smells like dead fish",
+    "ko": "죽은 생선 냄새가 나"
+  },
+  {
+    "key": "K19012",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "and turnips and onions",
+    "ko": "순무랑 양파 냄새도"
+  },
+  {
+    "key": "K19013",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "words carved in wood",
+    "ko": "나무에 새긴 글귀"
+  },
+  {
+    "key": "K19014",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "a farewell message",
+    "ko": "작별 인사로군"
+  },
+  {
+    "key": "K19015",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "probably beyond repair",
+    "ko": "고치기는 글렀겠어"
+  },
+  {
+    "key": "K19016",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "how much work to build",
+    "ko": "짓는 데 얼마나 공이 들었을까"
+  },
+  {
+    "key": "K19017",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "how much neglect to let it fall apart",
+    "ko": "이렇게 무너지도록 얼마나 내버려 뒀을까"
+  },
+  {
+    "key": "K19018",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "pesky beasts",
+    "ko": "성가신 짐승들"
+  },
+  {
+    "key": "K19019",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "I hope they stay away from our camp",
+    "ko": "우리 야영지엔 오지 말아야 할 텐데"
+  },
+  {
+    "key": "K19020",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "plain snow",
+    "ko": "그냥 눈이야"
+  },
+  {
+    "key": "K19021",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "dirtied with crow muck",
+    "ko": "까마귀 똥으로 더러워졌어"
+  },
+  {
+    "key": "K19022",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "there must be something better",
+    "ko": "더 나은 게 있을 거야"
+  },
+  {
+    "key": "K19023",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "what are they doing here?",
+    "ko": "저들이 여기서 뭘 하는 거지?"
+  },
+  {
+    "key": "K19024",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "are they here for Francis?",
+    "ko": "프랜시스 때문에 온 건가?"
+  },
+  {
+    "key": "K19025",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "has the war started already?",
+    "ko": "벌써 전쟁이 시작된 건가?"
+  },
+  {
+    "key": "K19026",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "they are scared",
+    "ko": "다들 겁에 질렸군"
+  },
+  {
+    "key": "K19027",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "when did the soldiers arrive?",
+    "ko": "병사들이 언제 온 거지?"
+  },
+  {
+    "key": "K19028",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "did they let the soldiers in here?",
+    "ko": "병사들을 이 안에 들인 건가?"
+  },
+  {
+    "key": "K19029",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "even Andrew looks scared",
+    "ko": "앤드루마저 겁먹은 얼굴이군"
+  },
+  {
+    "key": "K19030",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "who was he talking to?",
+    "ko": "누구랑 얘기하던 거지?"
+  },
+  {
+    "key": "K19031",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "what is going on?",
+    "ko": "무슨 일이지?"
+  },
+  {
+    "key": "K19032",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "Milius and Cuthbert look very worried",
+    "ko": "밀리우스와 커스버트가 몹시 걱정스러운 얼굴이군"
+  },
+  {
+    "key": "K19033",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "a bad sign",
+    "ko": "좋지 않은 징조야"
+  },
+  {
+    "key": "K19034",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "a very bad sign",
+    "ko": "아주 좋지 않은 징조야"
+  },
+  {
+    "key": "K19035",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "no, no, no—",
+    "ko": "안 돼, 안 돼, 안 돼—"
+  },
+  {
+    "key": "K19036",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "what is Francis doing here?",
+    "ko": "프랜시스가 왜 여기 있지?"
+  },
+  {
+    "key": "K19037",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "who are these men?",
+    "ko": "이자들은 누구지?"
+  },
+  {
+    "key": "K19038",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "for slingshot practise",
+    "ko": "새총 연습용"
+  },
+  {
+    "key": "K19039",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "nice shot",
+    "ko": "잘 맞혔다"
+  },
+  {
+    "key": "K19040",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "can't build, can't throw",
+    "ko": "짓지도 못하고, 던지지도 못해"
+  },
+  {
+    "key": "K19041",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "too big to be useful",
+    "ko": "너무 커서 쓸모가 없어"
+  },
+  {
+    "key": "K19042",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "the ice broke",
+    "ko": "얼음이 깨졌어"
+  },
+  {
+    "key": "K19043",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "and hasn't mended yet",
+    "ko": "아직 다시 얼지 않았네"
+  },
+  {
+    "key": "K19044",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "I better stay alert",
+    "ko": "정신 바짝 차려야겠어"
+  },
+  {
+    "key": "K19045",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "what is it with mother?",
+    "ko": "엄마가 왜 저러지?"
+  },
+  {
+    "key": "K19046",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "she seems different",
+    "ko": "좀 달라 보여"
+  },
+  {
+    "key": "K19047",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "she's less and more grumpy at the same time",
+    "ko": "덜 툴툴대는데 또 더 툴툴대"
+  },
+  {
+    "key": "K19048",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "he stands in my way",
+    "ko": "저 사람이 길을 막고 있어"
+  },
+  {
+    "key": "K19049",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "this house looks special",
+    "ko": "이 집은 특별해 보여"
+  },
+  {
+    "key": "K19050",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "I hope the others get some rest",
+    "ko": "다들 좀 쉬었으면 좋겠다"
+  },
+  {
+    "key": "K19051",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "the door is open",
+    "ko": "문이 열려 있어"
+  },
+  {
+    "key": "K19052",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "like that mound in the forest",
+    "ko": "숲에 있던 그 둔덕 같아"
+  },
+  {
+    "key": "K19053",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "like the cathedral's little sister",
+    "ko": "대성당의 여동생 같아"
+  },
+  {
+    "key": "K19054",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "I hope Martha is feeling well soon",
+    "ko": "마사가 얼른 나았으면 좋겠다"
+  },
+  {
+    "key": "K19055",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "more monks",
+    "ko": "수도사가 또 있네"
+  },
+  {
+    "key": "K19056",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "mother told me to keep away from them",
+    "ko": "엄마가 저 사람들 가까이 가지 말랬어"
+  },
+  {
+    "key": "K19057",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "they're dangerous",
+    "ko": "위험하대"
+  },
+  {
+    "key": "K19058",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "they put planks in the ground",
+    "ko": "땅에 널빤지를 박아 놨어"
+  },
+  {
+    "key": "K19059",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "do they practice shooting here?",
+    "ko": "여기서 활쏘기 연습을 하나?"
+  },
+  {
+    "key": "K19060",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "why is he so scared?",
+    "ko": "저 사람은 왜 저렇게 겁을 먹었지?"
+  },
+  {
+    "key": "K19061",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "doesn't he live here?",
+    "ko": "여기 사는 사람 아니야?"
+  },
+  {
+    "key": "K19062",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "even ground, still quite soft",
+    "ko": "평평한 땅인데 아직 꽤 물러"
+  },
+  {
+    "key": "K19063",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "are they planting here?",
+    "ko": "여기에 뭘 심는 걸까?"
+  },
+  {
+    "key": "K19064",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "a small forest surrounded by a castle?",
+    "ko": "성으로 둘러싸인 작은 숲?"
+  },
+  {
+    "key": "K19065",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "another entrance",
+    "ko": "또 다른 입구"
+  },
+  {
+    "key": "K19066",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "where does one house end",
+    "ko": "어디까지가 한 집이고"
+  },
+  {
+    "key": "K19067",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "and another start?",
+    "ko": "어디부터가 다른 집이지?"
+  },
+  {
+    "key": "K19068",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "reminder not to stray from the right path",
+    "ko": "바른 길에서 벗어나지 말라는 경고로군"
+  },
+  {
+    "key": "K19069",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "bad feeling about this",
+    "ko": "느낌이 좋지 않아"
+  },
+  {
+    "key": "K19070",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "I pray it was an animal",
+    "ko": "짐승이었기를 빌어야지"
+  },
+  {
+    "key": "K19071",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "only cathedral in Shiring",
+    "ko": "샤이어링의 유일한 대성당"
+  },
+  {
+    "key": "K19072",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "far from any town",
+    "ko": "어느 마을에서든 멀고"
+  },
+  {
+    "key": "K19073",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "visitors only come on holy days",
+    "ko": "축일에만 사람들이 찾아오지"
+  },
+  {
+    "key": "K19074",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "now they pay for using the one in the next village",
+    "ko": "이제는 이웃 마을 것을 돈 내고 쓰는군"
+  },
+  {
+    "key": "K19075",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "something was buried here",
+    "ko": "여기 뭔가 묻혀 있었어"
+  },
+  {
+    "key": "K19076",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "food?",
+    "ko": "먹을 거?"
+  },
+  {
+    "key": "K19077",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "some treasure?",
+    "ko": "보물인가?"
+  },
+  {
+    "key": "K19078",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "I want to go home",
+    "ko": "집에 가고 싶어"
+  },
+  {
+    "key": "K19079",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "snow",
+    "ko": "눈"
+  },
+  {
+    "key": "K19080",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "mother would take better care of her",
+    "ko": "엄마라면 더 잘 돌봐 줄 텐데"
+  },
+  {
+    "key": "K19081",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "he is getting it all wet!",
+    "ko": "저 사람이 다 적시고 있잖아!"
+  },
+  {
+    "key": "K19082",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "it is gone",
+    "ko": "사라졌어"
+  },
+  {
+    "key": "K19083",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "all gone",
+    "ko": "모두 사라졌어"
+  },
+  {
+    "key": "K19084",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "how arrogant I was",
+    "ko": "내가 얼마나 오만했던가"
+  },
+  {
+    "key": "K19085",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "I wanted to make everything better",
+    "ko": "모든 걸 바로잡고 싶었는데"
+  },
+  {
+    "key": "K19086",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "but I made it worse",
+    "ko": "오히려 더 망쳐 버렸어"
+  },
+  {
+    "key": "K19087",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "this was me",
+    "ko": "내가 이렇게 만들었어"
+  },
+  {
+    "key": "K19088",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "this was all me",
+    "ko": "전부 내 탓이야"
+  },
+  {
+    "key": "K19089",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "who am I to judge Prior James",
+    "ko": "내가 무슨 자격으로 제임스 수도원장을 판단했단 말인가"
+  },
+  {
+    "key": "K19090",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "I ruined all he aimed to preserve",
+    "ko": "그분이 지키려던 걸 내가 다 망쳐 놓았어"
+  },
+  {
+    "key": "K19091",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "Philip, you fool",
+    "ko": "필립, 이 어리석은 놈"
+  },
+  {
+    "key": "K19092",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "you did not dare to ask God for forgiveness",
+    "ko": "감히 하느님께 용서를 구하지도 못했지"
+  },
+  {
+    "key": "K19093",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "you lost the way",
+    "ko": "길을 잃은 거야"
+  },
+  {
+    "key": "K19094",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "oh God—",
+    "ko": "오, 하느님—"
+  },
+  {
+    "key": "K19095",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "hear me now",
+    "ko": "제 말을 들어 주십시오"
+  },
+  {
+    "key": "K19096",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "I am ready to hear you",
+    "ko": "이제 주님의 말씀을 들을 준비가 됐습니다"
+  },
+  {
+    "key": "K19097",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "you do thunder with your voice indeed",
+    "ko": "참으로 우레 같은 목소리로 말씀하시는군요"
+  },
+  {
+    "key": "K19098",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "did you strike us down?",
+    "ko": "주께서 저희를 치신 겁니까?"
+  },
+  {
+    "key": "K19099",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "or was it us? again us",
+    "ko": "아니면 저희 탓입니까? 또다시 저희 탓"
+  },
+  {
+    "key": "K19100",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "send me a sign, God",
+    "ko": "하느님, 징표를 보내 주십시오"
+  },
+  {
+    "key": "K19101",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "you have my attention",
+    "ko": "귀 기울이고 있습니다"
+  },
+  {
+    "key": "K19102",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "I was blind and I want to see again",
+    "ko": "눈이 멀었던 제가 다시 보고자 합니다"
+  },
+  {
+    "key": "K19103",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "show me",
+    "ko": "보여 주십시오"
+  },
+  {
+    "key": "K19104",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "what do you want me to do?",
+    "ko": "제가 무엇을 하기를 바라십니까?"
+  },
+  {
+    "key": "K19105",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "what can I do to make things right?",
+    "ko": "어떻게 해야 바로잡을 수 있겠습니까?"
+  },
+  {
+    "key": "K19106",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "I see only destruction",
+    "ko": "보이는 건 폐허뿐이야"
+  },
+  {
+    "key": "K19107",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "rubble",
+    "ko": "잔해"
+  },
+  {
+    "key": "K19108",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "smoke and ashes",
+    "ko": "연기와 재"
+  },
+  {
+    "key": "K19109",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "where the great cathedral stood",
+    "ko": "위대한 대성당이 서 있던 자리"
+  },
+  {
+    "key": "K19110",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "a staff",
+    "ko": "지팡이"
+  },
+  {
+    "key": "K19111",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "how could that help?",
+    "ko": "저게 무슨 도움이 되겠나?"
+  },
+  {
+    "key": "K19112",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "it's nothing more than a walking cane",
+    "ko": "그저 걷는 데 쓰는 지팡이일 뿐인데"
+  },
+  {
+    "key": "K19113",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "he was a great help tonight",
+    "ko": "오늘 밤 큰 도움이 되어 주었지"
+  },
+  {
+    "key": "K19114",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "he and everyone else",
+    "ko": "그도, 다른 모두도"
+  },
+  {
+    "key": "K19115",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "an abandoned birds' nest",
+    "ko": "버려진 새 둥지"
+  },
+  {
+    "key": "K19116",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "made from rope and wood chips",
+    "ko": "밧줄이랑 나뭇조각으로 만들었네"
+  },
+  {
+    "key": "K19117",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "so high up",
+    "ko": "엄청 높은 데 있어"
+  },
+  {
+    "key": "K19118",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "an exit",
+    "ko": "출구다"
+  },
+  {
+    "key": "K19119",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "I don't want to travel with him",
+    "ko": "저 사람이랑 같이 다니기 싫어"
+  },
+  {
+    "key": "K19120",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "there she is...",
+    "ko": "저기 있다..."
+  },
+  {
+    "key": "K19121",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "I am going to see a castle",
+    "ko": "성을 보러 가는 거야"
+  },
+  {
+    "key": "K19122",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "I don't want to leave",
+    "ko": "떠나기 싫어"
+  },
+  {
+    "key": "K19123",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "remember when I was that young",
+    "ko": "나도 저만큼 어렸을 때가 생각나는군"
+  },
+  {
+    "key": "K19124",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "I was full of questions",
+    "ko": "궁금한 게 참 많았지"
+  },
+  {
+    "key": "K19125",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "but this is a place for quiet contemplation",
+    "ko": "하지만 이곳은 조용히 묵상하는 자리야"
+  },
+  {
+    "key": "K19126",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "it's the first tool one would need to build a new church",
+    "ko": "새 성당을 지을 때 가장 먼저 필요한 도구지"
+  },
+  {
+    "key": "K19127",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "used to make sure the construction faces east",
+    "ko": "건물이 동쪽을 향하게 하는 데 쓰는 거야"
+  },
+  {
+    "key": "K19128",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "it's wood has withered, but it would still do the deed",
+    "ko": "나무는 말라 버렸지만 아직 쓸 만해"
+  },
+  {
+    "key": "K19129",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "if I ever get to use it again, that is",
+    "ko": "다시 쓸 날이 온다면 말이지만"
+  },
+  {
+    "key": "K19130",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "if I look around my eyes may adjust",
+    "ko": "둘러보다 보면 눈이 익숙해질지도 몰라"
+  },
+  {
+    "key": "K19131",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "feeling of being watched",
+    "ko": "누가 지켜보는 것 같아"
+  },
+  {
+    "key": "K19132",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "what is that??",
+    "ko": "저게 뭐야??"
+  },
+  {
+    "key": "K19133",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "size of a child",
+    "ko": "애만 한 크기야"
+  },
+  {
+    "key": "K19134",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "but it flew...",
+    "ko": "그런데 날아갔어..."
+  },
+  {
+    "key": "K19135",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "just an owl",
+    "ko": "그냥 올빼미잖아"
+  },
+  {
+    "key": "K19136",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "looking straight at me",
+    "ko": "나를 똑바로 보고 있어"
+  },
+  {
+    "key": "K19137",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "where did it come from?",
+    "ko": "어디서 나타난 거지?"
+  },
+  {
+    "key": "K19138",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "maybe I can escape through this cave",
+    "ko": "이 동굴로 빠져나갈 수 있을지도 몰라"
+  },
+  {
+    "key": "K19139",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "or maybe not",
+    "ko": "아닐 수도 있고"
+  },
+  {
+    "key": "K19140",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "there are not even windows here",
+    "ko": "여긴 창문조차 없어"
+  },
+  {
+    "key": "K19141",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "they let the old mill fall apart",
+    "ko": "낡은 방앗간이 무너지게 내버려 뒀군"
+  },
+  {
+    "key": "K19142",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "someone's whispering inside",
+    "ko": "안에서 누가 속삭이고 있어"
+  },
+  {
+    "key": "K19143",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "he looks so fragile",
+    "ko": "너무 연약해 보여"
+  },
+  {
+    "key": "K19144",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "like dandelion seed",
+    "ko": "민들레 씨앗처럼"
+  },
+  {
+    "key": "K19145",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "better not touch him",
+    "ko": "건드리지 않는 게 좋겠어"
+  },
+  {
+    "key": "K19146",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "a hole in the floor",
+    "ko": "바닥에 구멍이 있어"
+  },
+  {
+    "key": "K19147",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "like the ones outside",
+    "ko": "밖에 있던 것들처럼"
+  },
+  {
+    "key": "K19148",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "a candle",
+    "ko": "양초"
+  },
+  {
+    "key": "K19149",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "the church IS broken!",
+    "ko": "교회가 정말로 부서졌잖아!"
+  },
+  {
+    "key": "K19150",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "a chair",
+    "ko": "의자"
+  },
+  {
+    "key": "K19151",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "so big",
+    "ko": "엄청 크다"
+  },
+  {
+    "key": "K19152",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "many many candles",
+    "ko": "양초가 엄청 많아"
+  },
+  {
+    "key": "K19153",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "only these lie flat",
+    "ko": "이것들만 누워 있어"
+  },
+  {
+    "key": "K19154",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "why did they leave it?",
+    "ko": "왜 이걸 두고 갔지?"
+  },
+  {
+    "key": "K19155",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "there's no one here",
+    "ko": "여긴 아무도 없어"
+  },
+  {
+    "key": "K19156",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "but then why did the monk refuse?",
+    "ko": "그럼 그 수도사는 왜 거절했지?"
+  },
+  {
+    "key": "K19157",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "maybe it's still not enough",
+    "ko": "아직도 모자란가 봐"
+  },
+  {
+    "key": "K19158",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "but no table",
+    "ko": "그런데 탁자가 없네"
+  },
+  {
+    "key": "K19159",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "maybe they eat off the floor?",
+    "ko": "바닥에 놓고 먹나?"
+  },
+  {
+    "key": "K19160",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "if I have a house one day",
+    "ko": "언젠가 내 집이 생기면"
+  },
+  {
+    "key": "K19161",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "I want doors like these",
+    "ko": "이런 문을 달고 싶어"
+  },
+  {
+    "key": "K19162",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "it's all dark down there",
+    "ko": "저 아래는 온통 캄캄해"
+  },
+  {
+    "key": "K19163",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "but not enough to brighten everything",
+    "ko": "그래도 전부 밝히기엔 모자라"
+  },
+  {
+    "key": "K19164",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "the room is that big!",
+    "ko": "방이 그만큼 커!"
+  },
+  {
+    "key": "K19165",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "I lit it",
+    "ko": "내가 불을 붙였어"
+  },
+  {
+    "key": "K19166",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "it's burning",
+    "ko": "타고 있어"
+  },
+  {
+    "key": "K19167",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "that's where I came from",
+    "ko": "내가 저쪽에서 왔어"
+  },
+  {
+    "key": "K19168",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "I need to get out of here!",
+    "ko": "여기서 나가야 해!"
+  },
+  {
+    "key": "K19169",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "what did I do?!",
+    "ko": "내가 무슨 짓을 한 거야?!"
+  },
+  {
+    "key": "K19170",
+    "speaker": "Location",
+    "scene": "Common_System",
+    "en": "Riding with William",
+    "ko": "윌리엄과 말을 타고"
+  },
+  {
+    "key": "K19171",
+    "speaker": "Location",
+    "scene": "Common_System",
+    "en": "The Washer-Women",
+    "ko": "빨래하는 여인들"
+  },
+  {
+    "key": "K19172",
+    "speaker": "Location",
+    "scene": "Common_System",
+    "en": "Overhearing William's Conversation",
+    "ko": "윌리엄의 대화를 엿듣다"
+  },
+  {
+    "key": "K19173",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "by God, James died here",
+    "ko": "맙소사, 제임스 수도원장님이 여기서 돌아가셨지"
+  },
+  {
+    "key": "K19174",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "James' body may still be here",
+    "ko": "시신이 아직 여기 계실지도 모르겠군"
+  },
+  {
+    "key": "K19175",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "Lord, have mercy on his soul",
+    "ko": "주님, 그의 영혼을 불쌍히 여기소서"
+  },
+  {
+    "key": "K19176",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "road to Gloucester",
+    "ko": "글로스터로 가는 길"
+  },
+  {
+    "key": "K19177",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "not many travel along this road",
+    "ko": "이 길로 다니는 사람은 많지 않지"
+  },
+  {
+    "key": "K19178",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "people only come for cathedral",
+    "ko": "사람들은 대성당 때문에만 오는 거야"
+  },
+  {
+    "key": "K19179",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "many of priory's servants gone",
+    "ko": "수도원 일꾼들이 많이 떠났군"
+  },
+  {
+    "key": "K19180",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "village almost deserted",
+    "ko": "마을은 거의 텅 비었고"
+  },
+  {
+    "key": "K19181",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "priory couldn't pay them?",
+    "ko": "수도원이 품삯을 못 준 건가?"
+  },
+  {
+    "key": "K19182",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "this is my fault",
+    "ko": "내 잘못이야"
+  },
+  {
+    "key": "K19183",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "I did this",
+    "ko": "내가 이렇게 만들었어"
+  },
+  {
+    "key": "K19184",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "it was me",
+    "ko": "바로 나였어"
+  },
+  {
+    "key": "K19185",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "**debug",
+    "ko": "**debug"
+  },
+  {
+    "key": "K19186",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "far away from Shiring",
+    "ko": "샤이어링에서 멀리 떨어져 있지"
+  },
+  {
+    "key": "K19187",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "nobles come only on holidays",
+    "ko": "귀족들은 축일에만 오고"
+  },
+  {
+    "key": "K19188",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "wouldn't come if it wasn't for cathedral",
+    "ko": "대성당이 아니었으면 오지도 않았겠지"
+  },
+  {
+    "key": "K19189",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "they are confessing without knowing it",
+    "ko": "자기도 모르게 고해를 하고 있군"
+  },
+  {
+    "key": "K19190",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "lost their way",
+    "ko": "길을 잃었어"
+  },
+  {
+    "key": "K19191",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "not beyond saving",
+    "ko": "하지만 구원받지 못할 정도는 아니야"
+  },
+  {
+    "key": "K19192",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "there is something up there",
+    "ko": "저 위에 뭔가 있어"
+  },
+  {
+    "key": "K19193",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "dear Lord",
+    "ko": "주님"
+  },
+  {
+    "key": "K19194",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "tomes on history and politics",
+    "ko": "역사와 정치에 관한 책들"
+  },
+  {
+    "key": "K19195",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "and the priory's ledgers",
+    "ko": "그리고 수도원 장부"
+  },
+  {
+    "key": "K19196",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "could Kingsbridge flourish again?",
+    "ko": "킹스브리지가 다시 번성할 수 있을까?"
+  },
+  {
+    "key": "K19197",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "James slept here",
+    "ko": "제임스 수도원장님이 여기서 주무셨지"
+  },
+  {
+    "key": "K19198",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "a frail old man",
+    "ko": "노쇠한 노인이"
+  },
+  {
+    "key": "K19199",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "at the mercy of his dreams",
+    "ko": "꿈에 시달리며"
+  },
+  {
+    "key": "K19200",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "a Bible?",
+    "ko": "성경인가?"
+  },
+  {
+    "key": "K19201",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "what a mess",
+    "ko": "엉망이군"
+  },
+  {
+    "key": "K19202",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "disgraceful",
+    "ko": "수치스러운 일이야"
+  },
+  {
+    "key": "K19203",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "Remigius probably listening in",
+    "ko": "레미기우스가 엿듣고 있겠지"
+  },
+  {
+    "key": "K19204",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "why would he burn all this knowledge?",
+    "ko": "그는 왜 이 많은 지식을 불태웠을까?"
+  },
+  {
+    "key": "K19205",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "and why would James ask for it",
+    "ko": "그리고 제임스 수도원장님은 왜 그걸 시키셨을까"
+  },
+  {
+    "key": "K19206",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "people used to say we look alike",
+    "ko": "사람들이 우리가 닮았다고들 했지"
+  },
+  {
+    "key": "K19207",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "do I look like Francis does now?",
+    "ko": "나도 지금의 프랜시스처럼 보일까?"
+  },
+  {
+    "key": "K19208",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "asking Milius would be vanity",
+    "ko": "밀리우스에게 묻는 건 허영이겠지"
+  },
+  {
+    "key": "K19209",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "the choir seems distracted",
+    "ko": "성가대가 산만해 보이는군"
+  },
+  {
+    "key": "K19210",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "the cantor looks morose",
+    "ko": "선창 수사의 얼굴이 침울하군"
+  },
+  {
+    "key": "K19211",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "to the cloister",
+    "ko": "회랑으로"
+  },
+  {
+    "key": "K19212",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "what a large priory",
+    "ko": "큰 수도원이로군"
+  },
+  {
+    "key": "K19213",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "if only it was better kept",
+    "ko": "관리만 잘됐더라면"
+  },
+  {
+    "key": "K19214",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "leads up to the roof",
+    "ko": "지붕으로 이어지는군"
+  },
+  {
+    "key": "K19215",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "never been that high up",
+    "ko": "저렇게 높이 올라가 본 적은 없어"
+  },
+  {
+    "key": "K19216",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "I hope I never have to",
+    "ko": "앞으로도 그럴 일이 없었으면 좋겠군"
+  },
+  {
+    "key": "K19217",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "I can't get through them!",
+    "ko": "못 지나가겠어!"
+  },
+  {
+    "key": "K19218",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "everything's made of rock here!!",
+    "ko": "여긴 전부 돌로 돼 있어!!"
+  },
+  {
+    "key": "K19219",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "come on!",
+    "ko": "제발!"
+  },
+  {
+    "key": "K19220",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "break!!",
+    "ko": "부서져라!!"
+  },
+  {
+    "key": "K19221",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "I have to get out!!!",
+    "ko": "나가야 해!!!"
+  },
+  {
+    "key": "K19222",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "let me out!!",
+    "ko": "꺼내 줘!!"
+  },
+  {
+    "key": "K19223",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "not down!",
+    "ko": "아래로는 안 돼!"
+  },
+  {
+    "key": "K19224",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "I can't hear the monks anymore",
+    "ko": "이제 수도사들 소리가 안 들려"
+  },
+  {
+    "key": "K19225",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "it won't open anymore!",
+    "ko": "이제 안 열려!"
+  },
+  {
+    "key": "K19226",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "**top left",
+    "ko": "**top left"
+  },
+  {
+    "key": "K19227",
+    "speaker": "Location",
+    "scene": "Common_System",
+    "en": "The Journey to Lincoln",
+    "ko": "링컨으로 가는 여정"
+  },
+  {
+    "key": "K19228",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "wonderful",
+    "ko": "훌륭하군"
+  },
+  {
+    "key": "K19229",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "the cathedral makes their voices sound even greater",
+    "ko": "대성당이 그들의 목소리를 한층 웅장하게 울려 주는군"
+  },
+  {
+    "key": "K19230",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "rough stone",
+    "ko": "거친 돌"
+  },
+  {
+    "key": "K19231",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "poking out from the ground",
+    "ko": "땅에서 삐죽 솟아 있군"
+  },
+  {
+    "key": "K19232",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "if I were a mason it might be of use to me",
+    "ko": "내가 석공이라면 쓸모가 있었을지도 모르지"
+  },
+  {
+    "key": "K19233",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "quite a few nuts left",
+    "ko": "견과가 꽤 남았군"
+  },
+  {
+    "key": "K19234",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "but judging by the tracks squirrels are interested as well",
+    "ko": "하지만 발자국을 보니 다람쥐들도 노리고 있어"
+  },
+  {
+    "key": "K19235",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "almost empty",
+    "ko": "거의 비었군"
+  },
+  {
+    "key": "K19236",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "nothing here is in order",
+    "ko": "여긴 제대로 된 게 하나도 없어"
+  },
+  {
+    "key": "K19237",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "a nice pot with some seeds in it",
+    "ko": "씨앗이 든 멋진 단지로군"
+  },
+  {
+    "key": "K19238",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "too nice a pot for a monk?",
+    "ko": "수도사가 쓰기엔 너무 좋은 단지인가?"
+  },
+  {
+    "key": "K19239",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "my beech nuts are in there",
+    "ko": "내 너도밤나무 열매가 저기 들어 있지"
+  },
+  {
+    "key": "K19240",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "Milius wants to plant them some day",
+    "ko": "밀리우스가 언젠가 심고 싶어 하지"
+  },
+  {
+    "key": "K19241",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "and start a new garden",
+    "ko": "새 정원을 꾸미겠다고"
+  },
+  {
+    "key": "K19242",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "I am done here",
+    "ko": "여긴 다 봤어"
+  },
+  {
+    "key": "K19243",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "should be fed soon",
+    "ko": "곧 먹이를 줘야겠군"
+  },
+  {
+    "key": "K19244",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "barrels full of apples",
+    "ko": "사과가 가득 든 통"
+  },
+  {
+    "key": "K19245",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "about to be stored for the winter",
+    "ko": "겨울을 나려고 저장하려는 거군"
+  },
+  {
+    "key": "K19246",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "a lot of hay",
+    "ko": "건초가 많군"
+  },
+  {
+    "key": "K19247",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "bishop gets many visitors?",
+    "ko": "주교를 찾는 손님이 많은가?"
+  },
+  {
+    "key": "K19248",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "all these trees were cut down",
+    "ko": "나무가 전부 베여 있어"
+  },
+  {
+    "key": "K19249",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "why is that?",
+    "ko": "왜 그랬지?"
+  },
+  {
+    "key": "K19250",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "are they building something?",
+    "ko": "뭘 짓는 건가?"
+  },
+  {
+    "key": "K19251",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "we should get going",
+    "ko": "이제 가야겠어"
+  },
+  {
+    "key": "K19252",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "still hungry?",
+    "ko": "아직도 배고파?"
+  },
+  {
+    "key": "K19253",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "someone carved something in here",
+    "ko": "누가 여기에 뭘 새겨 놨어"
+  },
+  {
+    "key": "K19254",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "like I used to do in our cave",
+    "ko": "나도 동굴에서 그러곤 했는데"
+  },
+  {
+    "key": "K19255",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "walls like a ravine",
+    "ko": "협곡 같은 벽"
+  },
+  {
+    "key": "K19256",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "but so straight and even",
+    "ko": "그런데 엄청 곧고 반듯해"
+  },
+  {
+    "key": "K19257",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "must be hard to find stones like that",
+    "ko": "저런 돌은 찾기 어려울 거야"
+  },
+  {
+    "key": "K19258",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "it's made of stone",
+    "ko": "돌로 만들었어"
+  },
+  {
+    "key": "K19259",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "there's water inside",
+    "ko": "안에 물이 있어"
+  },
+  {
+    "key": "K19260",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "what for?",
+    "ko": "뭐에 쓰는 거지?"
+  },
+  {
+    "key": "K19261",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "water!",
+    "ko": "물이다!"
+  },
+  {
+    "key": "K19262",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "a little bowl",
+    "ko": "작은 그릇"
+  },
+  {
+    "key": "K19263",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "do they eat here?",
+    "ko": "여기서 밥을 먹나?"
+  },
+  {
+    "key": "K19264",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "need something to open doors",
+    "ko": "문을 열 뭔가가 필요해"
+  },
+  {
+    "key": "K19265",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "looks heavy",
+    "ko": "무거워 보여"
+  },
+  {
+    "key": "K19266",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "rocks upon rocks",
+    "ko": "돌 위에 또 돌"
+  },
+  {
+    "key": "K19267",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "big gaps between the rocks",
+    "ko": "돌 사이에 틈이 크게 벌어졌어"
+  },
+  {
+    "key": "K19268",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "is it stable?",
+    "ko": "튼튼한 걸까?"
+  },
+  {
+    "key": "K19269",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "dry wood",
+    "ko": "마른 나무"
+  },
+  {
+    "key": "K19270",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "for fire",
+    "ko": "불 피우기 좋겠어"
+  },
+  {
+    "key": "K19271",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "twigs covered in snow",
+    "ko": "눈 덮인 잔가지"
+  },
+  {
+    "key": "K19272",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "perfect for curing",
+    "ko": "훈제하기에 딱이야"
+  },
+  {
+    "key": "K19273",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "something on the ground...",
+    "ko": "바닥에 뭔가 있어..."
+  },
+  {
+    "key": "K19274",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "fell off the table?",
+    "ko": "탁자에서 떨어졌나?"
+  },
+  {
+    "key": "K19275",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "masterfully crafted",
+    "ko": "솜씨 좋게 만들었군"
+  },
+  {
+    "key": "K19276",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "Sally knows what she's doing",
+    "ko": "샐리는 자기가 뭘 하는지 알아"
+  },
+  {
+    "key": "K19277",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "strange when your children surpass you",
+    "ko": "자식이 나를 앞지르다니 기분이 묘해"
+  },
+  {
+    "key": "K19278",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "it's so high!",
+    "ko": "엄청 높아!"
+  },
+  {
+    "key": "K19279",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "but there's another roof underneath",
+    "ko": "그런데 그 아래에 지붕이 또 있어"
+  },
+  {
+    "key": "K19280",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "those were Tom's tools",
+    "ko": "톰의 연장이었지"
+  },
+  {
+    "key": "K19281",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "he wanted me to have them",
+    "ko": "나한테 물려주고 싶어 하셨어"
+  },
+  {
+    "key": "K19282",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "best tools I ever had",
+    "ko": "내가 써 본 최고의 연장이야"
+  },
+  {
+    "key": "K19283",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "not done yet",
+    "ko": "아직 덜 됐어"
+  },
+  {
+    "key": "K19284",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "I'll have to finish it",
+    "ko": "마저 끝내야겠어"
+  },
+  {
+    "key": "K19285",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "almost done",
+    "ko": "거의 다 됐어"
+  },
+  {
+    "key": "K19286",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "my daughter",
+    "ko": "내 딸"
+  },
+  {
+    "key": "K19287",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "as stubborn as me",
+    "ko": "나만큼 고집이 세고"
+  },
+  {
+    "key": "K19288",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "and as stubborn as her mother",
+    "ko": "제 엄마만큼 고집이 세지"
+  },
+  {
+    "key": "K19289",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "what's written on it?",
+    "ko": "뭐라고 적혀 있지?"
+  },
+  {
+    "key": "K19290",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "dusty cloth",
+    "ko": "먼지 앉은 천"
+  },
+  {
+    "key": "K19291",
+    "speaker": "",
+    "scene": "Common_System",
+    "en": "nothing special about it",
+    "ko": "별다를 건 없어"
+  }
+]

@@ -1,0 +1,1850 @@
+[
+  {
+    "key": "K16550",
+    "speaker": "Aliena",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "We are looking for ”The Butcher.”",
+    "ko": "우리는 “도살자”를 찾고 있어요."
+  },
+  {
+    "key": "K16551",
+    "speaker": "Old Woman",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "The butcher of Monksfield has long since moved away.",
+    "ko": "멍크스필드 도살자는 오래전에 떠났어."
+  },
+  {
+    "key": "K16552",
+    "speaker": "Richard",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "Damn, I can't believe it!",
+    "ko": "젠장, 말도 안 돼!"
+  },
+  {
+    "key": "K16553",
+    "speaker": "Old Woman",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "No need for cursing, young man. ",
+    "ko": "욕할 것까진 없잖아, 젊은이."
+  },
+  {
+    "key": "K16554",
+    "speaker": "Old Woman",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "If you bring me an animal, I can prepare it for you.",
+    "ko": "짐승을 가져오면 손질해 줄 수는 있어."
+  },
+  {
+    "key": "K16555",
+    "speaker": "Aliena",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "Do people call you ”The Butcher,” then?",
+    "ko": "그럼 사람들이 당신을 “도살자”라고 부르나요?"
+  },
+  {
+    "key": "K16556",
+    "speaker": "Stock Peasant1",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "Why do you ask? What do you want?",
+    "ko": "왜 묻는 거야? 원하는 게 뭐야?"
+  },
+  {
+    "key": "K16557",
+    "speaker": "Aliena",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "Somebody told us they got meat in Monksfield.",
+    "ko": "멍크스필드에 가면 고기를 구할 수 있다고 들었어요."
+  },
+  {
+    "key": "K16558",
+    "speaker": "Old Woman",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "Oh, dear, I hope you didn't come empty-handed.",
+    "ko": "아이고, 빈손으로 오진 않았길 바라는데."
+  },
+  {
+    "key": "K16559",
+    "speaker": "Old Woman",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "Only if you bring me an animal—then I can prepare it for you. A horse, maybe?",
+    "ko": "짐승을 가져와야만 손질해 줄 수 있어. 말 한 마리라든가?"
+  },
+  {
+    "key": "K16560",
+    "speaker": "Richard",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "So is this horse meat? Where would you find a horse in times like these?",
+    "ko": "그럼 이게 말고기라고? 이런 시절에 말을 어디서 구해?"
+  },
+  {
+    "key": "K16561",
+    "speaker": "Catface",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "Where on Earth would you find horses that aren't mounts?",
+    "ko": "타는 말이 아닌 말을 대체 어디서 구한단 말이오?"
+  },
+  {
+    "key": "K16562",
+    "speaker": "Aliena",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "Do you have a lot of outlaws passing by?",
+    "ko": "무법자들이 많이 지나가나요?"
+  },
+  {
+    "key": "K16563",
+    "speaker": "Old Woman",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "You don't see it in their faces, dear. But we all have been failed by the law and our leaders, don't you agree?",
+    "ko": "얼굴만 봐선 모르지, 아가씨. 하지만 우린 다 법과 윗사람들한테 버림받았잖아, 안 그래?"
+  },
+  {
+    "key": "K16564",
+    "speaker": "Aliena",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "I ask because we feel the same way.",
+    "ko": "저희도 같은 심정이라서 묻는 거예요."
+  },
+  {
+    "key": "K16565",
+    "speaker": "Aliena",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "And we're looking for a way to make things right again.",
+    "ko": "그리고 다시 바로잡을 방법을 찾고 있어요."
+  },
+  {
+    "key": "K16566",
+    "speaker": "Aliena",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "We're looking to build an army. To invade Earlscastle and kill Earl William Hamleigh.",
+    "ko": "군대를 모으려고 해요. 얼스캐슬로 쳐들어가 윌리엄 햄리 백작을 죽이려고요."
+  },
+  {
+    "key": "K16567",
+    "speaker": "Old Woman",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "Oh my...",
+    "ko": "세상에..."
+  },
+  {
+    "key": "K16568",
+    "speaker": "Old Woman",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "If it was that easy, someone would've done that a long time ago.",
+    "ko": "그게 그렇게 쉬운 일이었으면 벌써 오래전에 누가 했겠지."
+  },
+  {
+    "key": "K16569",
+    "speaker": "Old Woman",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "The poor souls I meet...they're just simple people. They're not an army.",
+    "ko": "내가 만나는 딱한 사람들은... 그냥 평범한 사람들이야. 군대가 아니라고."
+  },
+  {
+    "key": "K16570",
+    "speaker": "Aliena",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "We would lead them.",
+    "ko": "우리가 이끌 거예요."
+  },
+  {
+    "key": "K16571",
+    "speaker": "Richard",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "I'm a knight. I know how to turn ordinary men into fighters.",
+    "ko": "난 기사요. 평범한 사람을 싸움꾼으로 만드는 법을 알지."
+  },
+  {
+    "key": "K16572",
+    "speaker": "Old Woman",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "In their condition most of them can barely kill a chicken, let alone a man! These people are mothers, fathers... Hard workers, yes...but they are not soldiers.",
+    "ko": "저 꼴로는 대부분 사람은커녕 닭 한 마리 잡기도 힘들어! 이 사람들은 엄마고 아빠야... 부지런한 일꾼이긴 해도... 군인은 아니라고."
+  },
+  {
+    "key": "K16573",
+    "speaker": "Aliena",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "We'd reward them, if they helped us.",
+    "ko": "도와준다면 보답할게요."
+  },
+  {
+    "key": "K16574",
+    "speaker": "Richard",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "You must know, we are the rightful heirs to Earl Bartholomew of Shiring. And would show ourselves very generous.",
+    "ko": "알아 두시오, 우린 샤이어링의 바살러뮤 백작의 정당한 상속자요. 아주 후하게 보답하겠소."
+  },
+  {
+    "key": "K16575",
+    "speaker": "Catface",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "She and her son are the rightful heirs to the title of earl. If anyone can change things for the bloody better, it's them.",
+    "ko": "이분과 아드님이 백작 작위의 정당한 상속자요. 이 빌어먹을 세상을 바꿀 사람이 있다면 바로 이분들이지."
+  },
+  {
+    "key": "K16576",
+    "speaker": "Stock Peasant1",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "So you're just another pair of nobles who want to use us as pawns in their battle? To die for you?",
+    "ko": "그러니까 당신들도 우릴 싸움판 장기말로 쓰려는 또 다른 귀족 나부랭이라는 거지? 당신들 대신 죽으라고?"
+  },
+  {
+    "key": "K16577",
+    "speaker": "Aliena",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "One of their own should lead them.",
+    "ko": "무리 중 한 사람이 이끌어야 해요."
+  },
+  {
+    "key": "K16578",
+    "speaker": "Aliena",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "Like you. You seem to take great care of your people.",
+    "ko": "당신 같은 사람이요. 사람들을 정말 잘 보살피는 것 같으니까요."
+  },
+  {
+    "key": "K16579",
+    "speaker": "Stock Peasant female1 df",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "She speaks true!",
+    "ko": "맞는 말이야!"
+  },
+  {
+    "key": "K16580",
+    "speaker": "Aliena",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "It is the best chance we have.",
+    "ko": "이게 우리한테 남은 최선의 기회예요."
+  },
+  {
+    "key": "K16581",
+    "speaker": "Aliena",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "This is a battle for the sake of the people of Shiring. For all of us!",
+    "ko": "이건 샤이어링 사람들을 위한 싸움이에요. 우리 모두를 위한!"
+  },
+  {
+    "key": "K16582",
+    "speaker": "Stock Peasant1",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "It's rubbish, that's what it is.",
+    "ko": "헛소리야, 바로 그거라고."
+  },
+  {
+    "key": "K16583",
+    "speaker": "Richard",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "We are offering you a chance to rid the land of Hamleigh! To fight for your freedom!",
+    "ko": "햄리를 이 땅에서 몰아낼 기회를 주겠다는 거요! 자유를 위해 싸울 기회를!"
+  },
+  {
+    "key": "K16584",
+    "speaker": "Old Woman",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "The last time I saw you, you showed kindness toward that young woman who was with you.",
+    "ko": "지난번에 봤을 때 아가씨는 같이 있던 그 젊은 여자한테 친절했지."
+  },
+  {
+    "key": "K16585",
+    "speaker": "Old Woman",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "I am willing to listen to a good soul, but I won't help you blindly.",
+    "ko": "착한 사람 말이라면 들어 줄 생각은 있지만, 무작정 돕지는 않을 거야."
+  },
+  {
+    "key": "K16586",
+    "speaker": "Stock Peasant male2 db",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "That woman that was here. That you helped. That was Hamleigh's wife! His wife, by God! How stupid do you think we are?",
+    "ko": "여기 있던 그 여자. 아가씨가 도와준 그 여자. 그게 햄리 마누라였다고! 마누라, 맙소사! 우릴 얼마나 멍청하게 보는 거야?"
+  },
+  {
+    "key": "K16587",
+    "speaker": "Stock Peasant1",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "Right! It's a trap!",
+    "ko": "그래! 함정이야!"
+  },
+  {
+    "key": "K16588",
+    "speaker": "Old Woman",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "Well. How can these people put their life at risk, if they do not trust you?! You are not like us!",
+    "ko": "글쎄. 믿지도 못하는데 이 사람들이 어떻게 목숨을 걸겠어?! 아가씨는 우리랑 달라!"
+  },
+  {
+    "key": "K16589",
+    "speaker": "Stock Peasant male2 df",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "Yeah...",
+    "ko": "그래..."
+  },
+  {
+    "key": "K16590",
+    "speaker": "Stock Peasant male2 db",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "(mumbles disapprovingly)",
+    "ko": "(못마땅하게 중얼거린다)"
+  },
+  {
+    "key": "K16591",
+    "speaker": "Old Woman",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "The last time we saw you here you were with that young woman.",
+    "ko": "지난번에 여기서 봤을 때 아가씨는 그 젊은 여자랑 같이 있었지."
+  },
+  {
+    "key": "K16592",
+    "speaker": "Old Woman",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "She was freezing, but you didn't care enough to help her.",
+    "ko": "그 여자는 얼어 죽을 지경이었는데 아가씨는 도와줄 생각도 안 했어."
+  },
+  {
+    "key": "K16593",
+    "speaker": "Old Woman",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "Why would you show more kindness towards a group of dirty and unfriendly bastards, if you can't even care for a young helpless girl?",
+    "ko": "의지할 데 없는 어린 여자 하나도 못 챙기면서, 더럽고 사나운 놈들한테 무슨 친절을 더 베풀겠다는 거야?"
+  },
+  {
+    "key": "K16594",
+    "speaker": "Stock Peasant1",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "But that was William's wife! It was good that she didn't pander to her!",
+    "ko": "하지만 그건 윌리엄 마누라였잖아! 비위 안 맞춰 준 게 잘한 거지!"
+  },
+  {
+    "key": "K16595",
+    "speaker": "Stock Peasant female1 df",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "Aye, suited her right!",
+    "ko": "그래, 그 여자한텐 그게 딱이야!"
+  },
+  {
+    "key": "K16596",
+    "speaker": "Old Woman",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "My people seem to trust you. But why should they put their lives at risk?! You are not like us!",
+    "ko": "내 사람들은 아가씨를 믿는 것 같아. 하지만 왜 목숨까지 걸어야 하지?! 아가씨는 우리랑 달라!"
+  },
+  {
+    "key": "K16597",
+    "speaker": "Stock Peasant male2 df",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "Mh-hm. She's right.",
+    "ko": "음. 그 말이 맞아."
+  },
+  {
+    "key": "K16598",
+    "speaker": "Stock Peasant female1 df",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "Aye!",
+    "ko": "그래!"
+  },
+  {
+    "key": "K16599",
+    "speaker": "Aliena",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "I know what it's like to live in poverty.",
+    "ko": "가난하게 사는 게 어떤 건지 나도 알아요."
+  },
+  {
+    "key": "K16600",
+    "speaker": "Richard",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "And just like you, we had William Hamleigh to thank for it.",
+    "ko": "당신들처럼 우리도 그게 다 윌리엄 햄리 덕이었지."
+  },
+  {
+    "key": "K16601",
+    "speaker": "Aliena",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "But I also know that if one fights the right battles, that things can change for the better.",
+    "ko": "하지만 옳은 싸움을 하면 세상이 더 나아질 수 있다는 것도 알아요."
+  },
+  {
+    "key": "K16602",
+    "speaker": "Old Woman",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "But they're starving, my child. They are weakened by poverty, hunger and illness.",
+    "ko": "하지만 다들 굶주리고 있단다, 얘야. 가난과 배고픔과 병으로 다 약해졌어."
+  },
+  {
+    "key": "K16603",
+    "speaker": "Old Woman",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "Who are you, to think you can face William Hamleigh?",
+    "ko": "아가씨가 뭐라고 윌리엄 햄리와 맞설 수 있다고 생각하는 거야?"
+  },
+  {
+    "key": "K16604",
+    "speaker": "Stock Peasant male2 df",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "You! Who do you think you are?",
+    "ko": "너! 네가 뭔데?"
+  },
+  {
+    "key": "K16605",
+    "speaker": "Aliena",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "If you don't help us, we will fight alone.",
+    "ko": "당신들이 안 도와주면 우리끼리 싸울 거예요."
+  },
+  {
+    "key": "K16606",
+    "speaker": "Aliena",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "Even with a new king no one will come to Shiring to remove the Hamleighs.",
+    "ko": "새 왕이 와도 햄리 집안을 몰아내려고 샤이어링까지 올 사람은 없어요."
+  },
+  {
+    "key": "K16607",
+    "speaker": "Old Woman",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "If the mighty and powerful refuse to fight this man, then why should we?",
+    "ko": "힘 있고 높으신 분들도 그자와 싸우길 마다하는데 우리가 왜 싸워야 해?"
+  },
+  {
+    "key": "K16608",
+    "speaker": "Stock Peasant1",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "We are hungry and sick! Do we look like we can fight?",
+    "ko": "우린 배고프고 병들었어! 우리가 싸울 수 있게 보여?"
+  },
+  {
+    "key": "K16609",
+    "speaker": "Old Woman",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "I'm not going to help you lead these people to their death!",
+    "ko": "이 사람들을 죽음으로 끌고 가는 걸 도울 생각은 없어!"
+  },
+  {
+    "key": "K16610",
+    "speaker": "Stock Peasant male2 df",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "I'm with her...",
+    "ko": "난 이분 편이야..."
+  },
+  {
+    "key": "K16611",
+    "speaker": "Stock Peasant female1 df",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "We're staying here.",
+    "ko": "우린 여기 남을래."
+  },
+  {
+    "key": "K16612",
+    "speaker": "Aliena",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "We are the rightful heirs to the earldom of Shiring.",
+    "ko": "우리는 샤이어링 백작령의 정당한 상속자예요."
+  },
+  {
+    "key": "K16613",
+    "speaker": "Richard",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "We were born for this.",
+    "ko": "우린 이걸 위해 태어났소."
+  },
+  {
+    "key": "K16614",
+    "speaker": "Stock Peasant1",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "You think that makes you better than us?!",
+    "ko": "그래서 당신들이 우리보다 잘났다는 거야?!"
+  },
+  {
+    "key": "K16615",
+    "speaker": "Stock Peasant male2 df",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "William Hamleigh is earl, too!",
+    "ko": "윌리엄 햄리도 백작이야!"
+  },
+  {
+    "key": "K16616",
+    "speaker": "Old Woman",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "We won't bow to the current earl. And NEITHER will we bow to you.",
+    "ko": "우린 지금 백작한테 굽실거리지 않아. 그리고 당신들한테도 절대 굽실거리지 않을 거야."
+  },
+  {
+    "key": "K16617",
+    "speaker": "Stock Peasant1",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "Kch.",
+    "ko": "칫."
+  },
+  {
+    "key": "K16618",
+    "speaker": "Stock Peasant female1 df",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "Right...",
+    "ko": "그래..."
+  },
+  {
+    "key": "K16619",
+    "speaker": "Aliena",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "I am the rightful heir to the earl of Shiring...",
+    "ko": "나는 샤이어링 백작의 정당한 상속자예요..."
+  },
+  {
+    "key": "K16620",
+    "speaker": "Aliena",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "I have been born and raised for this, and will raise my son in the same manner.",
+    "ko": "그걸 위해 태어나고 자랐고, 내 아들도 똑같이 키울 거예요."
+  },
+  {
+    "key": "K16621",
+    "speaker": "Aliena",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "We are the children of Bartholomew, earl of Shiring.",
+    "ko": "우리는 샤이어링 백작 바살러뮤의 자식들이에요."
+  },
+  {
+    "key": "K16622",
+    "speaker": "Richard",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "Our father once ruled with a firm but benevolent hand. You must remember how good you had it?",
+    "ko": "아버지는 엄하지만 자애롭게 다스리셨소. 그때가 얼마나 좋았는지 기억할 거 아니오?"
+  },
+  {
+    "key": "K16623",
+    "speaker": "Aliena",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "I am the daughter of Bartholomew, earl of Shiring.",
+    "ko": "나는 샤이어링 백작 바살러뮤의 딸이에요."
+  },
+  {
+    "key": "K16624",
+    "speaker": "Aliena",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "My father ruled with a benevolent hand.",
+    "ko": "아버지는 자애롭게 다스리셨어요."
+  },
+  {
+    "key": "K16625",
+    "speaker": "Stock Peasant1",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "Well...better than now, but that's easy!",
+    "ko": "글쎄... 지금보단 나았지. 근데 그거야 쉽잖아!"
+  },
+  {
+    "key": "K16626",
+    "speaker": "Stock Peasant male2 df",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "He did have guts, though. Trying to take on Stephen.",
+    "ko": "그래도 배짱은 있었지. 스티븐한테 덤비려 했으니."
+  },
+  {
+    "key": "K16627",
+    "speaker": "Old Woman",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "So you are his daughter and son, you say?",
+    "ko": "그럼 당신들이 그분 딸과 아들이라고?"
+  },
+  {
+    "key": "K16628",
+    "speaker": "Richard",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "Yes. All we know we learned from him.",
+    "ko": "그렇소. 우리가 아는 건 다 아버지께 배웠소."
+  },
+  {
+    "key": "K16629",
+    "speaker": "Old Woman",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "So you are his daughter, you say?",
+    "ko": "그럼 아가씨가 그분 딸이라고?"
+  },
+  {
+    "key": "K16630",
+    "speaker": "Aliena",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "All I know I learned from him.",
+    "ko": "제가 아는 건 다 아버지께 배웠어요."
+  },
+  {
+    "key": "K16631",
+    "speaker": "Stock Peasant1",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "Yeah, good point there.",
+    "ko": "그래, 그건 맞는 말이네."
+  },
+  {
+    "key": "K16632",
+    "speaker": "Stock Peasant male2 db",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "(cheers)",
+    "ko": "(환호한다)"
+  },
+  {
+    "key": "K16633",
+    "speaker": "Old Woman",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "There is much truth in your words! But...",
+    "ko": "일리 있는 말이야! 하지만..."
+  },
+  {
+    "key": "K16634",
+    "speaker": "Old Woman",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "Even if we worked together...Hamleigh is too powerful.",
+    "ko": "힘을 합친다 해도... 햄리는 너무 강해."
+  },
+  {
+    "key": "K16635",
+    "speaker": "Stock Peasant1",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "You ask us to sacrifice our lives for your noble cause. These people will die.",
+    "ko": "당신들 고귀한 대의 때문에 목숨을 바치라는 거잖아. 이 사람들은 죽을 거야."
+  },
+  {
+    "key": "K16636",
+    "speaker": "Aliena",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "There is only one person that has to die. William Hamleigh.",
+    "ko": "죽어야 할 사람은 단 한 명이에요. 윌리엄 햄리."
+  },
+  {
+    "key": "K16637",
+    "speaker": "Aliena",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "And we have a plan that will make sure there will be no bloodshed!",
+    "ko": "그리고 피 한 방울 흘리지 않게 할 계획도 있어요!"
+  },
+  {
+    "key": "K16638",
+    "speaker": "Richard",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "It is. ",
+    "ko": "그렇소."
+  },
+  {
+    "key": "K16639",
+    "speaker": "Stock Peasant female1 df",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "I don't believe them. Hamleigh has an entire army, for God's sake!",
+    "ko": "난 저 사람들 못 믿어. 햄리한텐 군대가 통째로 있다고, 제발 좀!"
+  },
+  {
+    "key": "K16640",
+    "speaker": "Stock Peasant male2 df",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "I could never face him!",
+    "ko": "난 절대 그자랑 못 맞서!"
+  },
+  {
+    "key": "K16641",
+    "speaker": "Stock Peasant male2 db",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "Very true...",
+    "ko": "맞는 말이야..."
+  },
+  {
+    "key": "K16642",
+    "speaker": "Aliena",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "We too will make the same sacrifices.",
+    "ko": "우리도 똑같이 희생할 거예요."
+  },
+  {
+    "key": "K16643",
+    "speaker": "Aliena",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "I only ask of you what I myself am willing to give!",
+    "ko": "제가 내놓지 않을 걸 여러분께 요구하지 않아요!"
+  },
+  {
+    "key": "K16644",
+    "speaker": "Aliena",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "If anything happens to you, it will also happen to me.",
+    "ko": "여러분한테 무슨 일이 생기면 저한테도 똑같이 생길 거예요."
+  },
+  {
+    "key": "K16645",
+    "speaker": "Old Woman",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "You have noble principles, I see.",
+    "ko": "뜻이 고결하구먼."
+  },
+  {
+    "key": "K16646",
+    "speaker": "Stock Peasant male2 df",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "Yeah, yeah.",
+    "ko": "그래, 그래."
+  },
+  {
+    "key": "K16647",
+    "speaker": "Stock Peasant female1 df",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "She does!",
+    "ko": "맞아!"
+  },
+  {
+    "key": "K16648",
+    "speaker": "Aliena",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "We already have Kingsbridge on our side, including the bright mind of Prior Philip.",
+    "ko": "킹스브리지는 이미 우리 편이에요. 필립 수도원장님의 명석한 머리도요."
+  },
+  {
+    "key": "K16649",
+    "speaker": "Old Woman",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "Oh, Philip of Kingsbridge... I have heard of him. A wise man. Yes.",
+    "ko": "오, 킹스브리지의 필립... 들어 봤지. 현명한 사람이라고. 그래."
+  },
+  {
+    "key": "K16650",
+    "speaker": "Stock Peasant1",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "He took in the survivors of Hamleigh's raid of Earlscastle.",
+    "ko": "햄리가 얼스캐슬을 쳤을 때 살아남은 사람들을 거둬 준 사람이잖아."
+  },
+  {
+    "key": "K16651",
+    "speaker": "Aliena",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "Yes, and I was one of them.",
+    "ko": "네, 저도 그중 하나였어요."
+  },
+  {
+    "key": "K16652",
+    "speaker": "Stock Peasant male2 df",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "He wouldn't let anybody go into certain death. Their plan must be a good plan!",
+    "ko": "그분은 누구든 죽을 길로 보낼 사람이 아니야. 이 사람들 계획도 틀림없이 괜찮을 거야!"
+  },
+  {
+    "key": "K16653",
+    "speaker": "Old Woman",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "I said it before. We all have lost everything. Except for our lives.",
+    "ko": "전에도 말했지. 우린 다 모든 걸 잃었어. 목숨만 빼고."
+  },
+  {
+    "key": "K16654",
+    "speaker": "Old Woman",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "We don't fight other people's battles.",
+    "ko": "우린 남의 싸움은 안 해."
+  },
+  {
+    "key": "K16655",
+    "speaker": "Stock Peasant1",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "But maybe this is our battle, too.",
+    "ko": "하지만 어쩌면 이건 우리 싸움이기도 해."
+  },
+  {
+    "key": "K16656",
+    "speaker": "Old Woman",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "My people will decide for themselves.",
+    "ko": "우리 사람들이 알아서 정할 거야."
+  },
+  {
+    "key": "K16657",
+    "speaker": "Old Woman",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "But I will tell them, that I believe that it is indeed a battle worth fighting.",
+    "ko": "하지만 정말 싸워 볼 만한 싸움이라고 믿는다고 말해 주지."
+  },
+  {
+    "key": "K16658",
+    "speaker": "Aliena",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "I thank you.",
+    "ko": "고마워요."
+  },
+  {
+    "key": "K16659",
+    "speaker": "Old Woman",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "I pray that it will be worth it.",
+    "ko": "그만한 가치가 있길 기도하마."
+  },
+  {
+    "key": "K16660",
+    "speaker": "Stock Peasant1",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "We will all pray! And then we fight!",
+    "ko": "다 같이 기도하자! 그러고 나서 싸우는 거야!"
+  },
+  {
+    "key": "K16661",
+    "speaker": "Old Woman",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "Listen to yourself. You don't sound any better than the kings and nobles that have stolen from us and forsaken us.",
+    "ko": "당신 말하는 것 좀 들어 봐. 우리 걸 빼앗고 우릴 버린 왕들이나 귀족들이랑 하나도 다를 게 없잖아."
+  },
+  {
+    "key": "K16662",
+    "speaker": "Stock Peasant1",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "Yeah. Get lost!",
+    "ko": "그래. 꺼져!"
+  },
+  {
+    "key": "K16663",
+    "speaker": "Stock Peasant1",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "Didn't you hear? Get out!",
+    "ko": "못 들었어? 나가라고!"
+  },
+  {
+    "key": "K16664",
+    "speaker": "Richard",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "How can you be so dense?! This is your battle, too—",
+    "ko": "어쩜 이렇게 꽉 막혔소?! 이건 당신들 싸움이기도 하단 말이오—"
+  },
+  {
+    "key": "K16665",
+    "speaker": "Aliena",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "We've lost them, Richard. Let's go.",
+    "ko": "이 사람들은 놓쳤어, 리처드. 가자."
+  },
+  {
+    "key": "K16666",
+    "speaker": "Catface",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "Can't blame 'em. Would've been too good to be true.",
+    "ko": "탓할 수도 없지요. 너무 좋아서 믿기 힘든 얘기였을 테니."
+  },
+  {
+    "key": "K16667",
+    "speaker": "Aliena",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "It's probably better this way.",
+    "ko": "차라리 이게 나을지도 몰라."
+  },
+  {
+    "key": "K16668",
+    "speaker": "Aliena",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "We are on our own. If we succeed things will be better. For all of you. I promise.",
+    "ko": "우린 우리끼리 해요. 성공하면 세상이 나아질 거예요. 여러분 모두를 위해서요. 약속해요."
+  },
+  {
+    "key": "K16669",
+    "speaker": "Old Woman",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "I will pray for you, child. It is not too late to stop. Stay away from Earlscastle!",
+    "ko": "널 위해 기도하마, 얘야. 아직 그만두기에 늦지 않았어. 얼스캐슬엔 가지 마!"
+  },
+  {
+    "key": "K16670",
+    "speaker": "Aliena",
+    "scene": "B604_D01_Outlaw_Leader",
+    "en": "For us...there is no turning back.",
+    "ko": "우리한텐... 돌아갈 길이 없어요."
+  },
+  {
+    "key": "K16671",
+    "speaker": "Choice",
+    "scene": "B604_D2",
+    "en": "Aliena: (Blame William)",
+    "ko": "알리에나: (윌리엄 탓을 한다)"
+  },
+  {
+    "key": "K16672",
+    "speaker": "Choice",
+    "scene": "B604_D2",
+    "en": "Philip: (Blame the drought)",
+    "ko": "필립: (가뭄 탓을 한다)"
+  },
+  {
+    "key": "K16673",
+    "speaker": "Choice",
+    "scene": "B604_D2",
+    "en": "Richard: (Blame politics)",
+    "ko": "리처드: (정치 탓을 한다)"
+  },
+  {
+    "key": "K16674",
+    "speaker": "Choice",
+    "scene": "B604_D2",
+    "en": "Catface: (Blame the bloody politics)",
+    "ko": "캣페이스: (빌어먹을 정치 탓을 한다)"
+  },
+  {
+    "key": "K16675",
+    "speaker": "Choice",
+    "scene": "B604_D2",
+    "en": "Jack: (Calm them down)",
+    "ko": "잭: (사람들을 진정시킨다)"
+  },
+  {
+    "key": "K16676",
+    "speaker": "Choice",
+    "scene": "B604_D2",
+    "en": "Martha: (Ask them to stay strong)",
+    "ko": "마사: (마음을 굳게 먹자고 한다)"
+  },
+  {
+    "key": "K16677",
+    "speaker": "Choice",
+    "scene": "B604_D2",
+    "en": "Tom: (Appeal to the new king)",
+    "ko": "톰: (새 왕에게 호소하자고 한다)"
+  },
+  {
+    "key": "K16678",
+    "speaker": "Choice",
+    "scene": "B604_D2",
+    "en": "Richard: (Appeal to the new king)",
+    "ko": "리처드: (새 왕에게 호소하자고 한다)"
+  },
+  {
+    "key": "K16679",
+    "speaker": "Choice",
+    "scene": "B604_D2",
+    "en": "Catface: (Appeal to the new king)",
+    "ko": "캣페이스: (새 왕에게 호소하자고 한다)"
+  },
+  {
+    "key": "K16680",
+    "speaker": "Choice",
+    "scene": "B604_D2",
+    "en": "Ellen: (Defend the outlaws)",
+    "ko": "엘런: (무법자들을 감싼다)"
+  },
+  {
+    "key": "K16681",
+    "speaker": "Choice",
+    "scene": "B604_D2",
+    "en": "Tommy: (Give food to the outlaws)",
+    "ko": "토미: (무법자들에게 음식을 주자고 한다)"
+  },
+  {
+    "key": "K16682",
+    "speaker": "Choice",
+    "scene": "B604_D2",
+    "en": "Jack: (Speak up for the outlaws)",
+    "ko": "잭: (무법자들 편을 든다)"
+  },
+  {
+    "key": "K16683",
+    "speaker": "Choice",
+    "scene": "B604_D2",
+    "en": "Richard: (Turn outlaws against William)",
+    "ko": "리처드: (무법자들을 윌리엄과 싸우게 하자고 한다)"
+  },
+  {
+    "key": "K16684",
+    "speaker": "Choice",
+    "scene": "B604_D2",
+    "en": "Catface: (Turn outlaws against William)",
+    "ko": "캣페이스: (무법자들을 윌리엄과 싸우게 하자고 한다)"
+  },
+  {
+    "key": "K16685",
+    "speaker": "Choice",
+    "scene": "B604_D2",
+    "en": "Philip: (Show compassion)",
+    "ko": "필립: (자비를 베풀자고 한다)"
+  },
+  {
+    "key": "K16686",
+    "speaker": "Choice",
+    "scene": "B604_D2",
+    "en": "Martha: (Fortify Kingsbridge)",
+    "ko": "마사: (킹스브리지 방비를 굳히자고 한다)"
+  },
+  {
+    "key": "K16687",
+    "speaker": "Choice",
+    "scene": "B604_D2",
+    "en": "Aliena: ”I will talk to the outlaws.”",
+    "ko": "알리에나: “내가 무법자들과 얘기해 볼게.”"
+  },
+  {
+    "key": "K16688",
+    "speaker": "Choice",
+    "scene": "B604_D2",
+    "en": "Aliena: ”I will negotiate with Regan Hamleigh.”",
+    "ko": "알리에나: “내가 리건 햄리와 협상할게.”"
+  },
+  {
+    "key": "K16689",
+    "speaker": "B6 Richard",
+    "scene": "B604_D02_Assembly",
+    "en": "So this is what it has come to. Kingsbridge is under attack.",
+    "ko": "결국 이렇게 됐군. 킹스브리지가 공격받다니."
+  },
+  {
+    "key": "K16690",
+    "speaker": "B6 Catface",
+    "scene": "B604_D02_Assembly",
+    "en": "So Kingsbridge was attacked. And you two twigs were our only defence.",
+    "ko": "그러니까 킹스브리지가 공격당했는데, 지킨 거라곤 나뭇가지 같은 두 양반뿐이었다 이거군."
+  },
+  {
+    "key": "K16691",
+    "speaker": "B6 Sally",
+    "scene": "B604_D02_Assembly",
+    "en": "Why didn't Uncle Richard chase them away?",
+    "ko": "리처드 삼촌은 왜 그 사람들을 안 쫓아냈어?"
+  },
+  {
+    "key": "K16692",
+    "speaker": "B6 Sally",
+    "scene": "B604_D02_Assembly",
+    "en": "Why didn't Catman chase them away?",
+    "ko": "고양이 아저씨는 왜 그 사람들을 안 쫓아냈어?"
+  },
+  {
+    "key": "K16693",
+    "speaker": "B6 Jack",
+    "scene": "B604_D02_Assembly",
+    "en": "Sir Cat-face, Sally.",
+    "ko": "캣페이스 경이라고 해야지, 샐리."
+  },
+  {
+    "key": "K16694",
+    "speaker": "B6 Philip",
+    "scene": "B604_D02_Assembly",
+    "en": "Now, now, do not exaggerate.",
+    "ko": "자, 자, 너무 부풀리지 말게."
+  },
+  {
+    "key": "K16695",
+    "speaker": "B6 Philip",
+    "scene": "B604_D02_Assembly",
+    "en": "This is not a siege.",
+    "ko": "포위전이 아니야."
+  },
+  {
+    "key": "K16696",
+    "speaker": "B6 Jack",
+    "scene": "B604_D02_Assembly",
+    "en": "We only saw two of them and one of them was a child.",
+    "ko": "우리가 본 건 둘뿐이었고, 그중 하나는 아이였어."
+  },
+  {
+    "key": "K16697",
+    "speaker": "B6 Martha",
+    "scene": "B604_D02_Assembly",
+    "en": "But they almost killed you! ",
+    "ko": "하지만 너 죽을 뻔했잖아!"
+  },
+  {
+    "key": "K16698",
+    "speaker": "B6 Aliena",
+    "scene": "B604_D02_Assembly",
+    "en": "Our earl of Shiring lets his people starve.",
+    "ko": "샤이어링 백작이란 자가 자기 백성을 굶겨 죽이고 있어요."
+  },
+  {
+    "key": "K16699",
+    "speaker": "B6 Aliena",
+    "scene": "B604_D02_Assembly",
+    "en": "With this drought, a just lord would help.",
+    "ko": "이런 가뭄이면 올바른 영주는 도와줬을 거예요."
+  },
+  {
+    "key": "K16700",
+    "speaker": "B6 Richard",
+    "scene": "B604_D02_Assembly",
+    "en": "But nobody stood up to him. So he burns our last crops, destroys our towns and murders our kin.",
+    "ko": "하지만 아무도 그자에게 맞서지 않았지. 그러니 우리 마지막 곡식을 불태우고, 마을을 부수고, 우리 친족을 죽이는 거야."
+  },
+  {
+    "key": "K16701",
+    "speaker": "B6 Aliena",
+    "scene": "B604_D02_Assembly",
+    "en": "Richard, please. Not now.",
+    "ko": "리처드, 제발. 지금은 그만해."
+  },
+  {
+    "key": "K16702",
+    "speaker": "B6 Catface",
+    "scene": "B604_D02_Assembly",
+    "en": "I should've stuck my blade into him when I was still fighting as a bloody knight.",
+    "ko": "빌어먹을 기사로 싸울 때 그놈한테 칼을 꽂아 버렸어야 했는데."
+  },
+  {
+    "key": "K16703",
+    "speaker": "B6 Philip",
+    "scene": "B604_D02_Assembly",
+    "en": "These poor souls were starving.",
+    "ko": "이 가엾은 사람들은 굶주리고 있었네."
+  },
+  {
+    "key": "K16704",
+    "speaker": "B6 Philip",
+    "scene": "B604_D02_Assembly",
+    "en": "Many are forced to turn to thievery because of the drought.",
+    "ko": "가뭄 때문에 도둑질에 손을 댈 수밖에 없는 사람이 많아."
+  },
+  {
+    "key": "K16705",
+    "speaker": "B6 Martha",
+    "scene": "B604_D02_Assembly",
+    "en": "A true earl's duty should be to protect his people.",
+    "ko": "진정한 백작이라면 백성을 지키는 게 의무여야지."
+  },
+  {
+    "key": "K16706",
+    "speaker": "B6 Richard",
+    "scene": "B604_D02_Assembly",
+    "en": "Yes, that would be nice. Let's ask William Hamleigh for help, shall we?",
+    "ko": "그래, 그럼 참 좋겠지. 윌리엄 햄리한테 도와 달라고 해 볼까?"
+  },
+  {
+    "key": "K16707",
+    "speaker": "B6 Catface",
+    "scene": "B604_D02_Assembly",
+    "en": "You bet your little nose. But it's rare they do. Especially with that charming bastard Lord Hamleigh.",
+    "ko": "두말하면 잔소리지. 하지만 그러는 놈은 드물어. 특히 그 매력 넘치는 개자식 햄리 경은 말할 것도 없고."
+  },
+  {
+    "key": "K16708",
+    "speaker": "B6 Richard",
+    "scene": "B604_D02_Assembly",
+    "en": "Well, it's King Stephen's fault. He wanted a Hamleigh as the new earl and he got one.",
+    "ko": "글쎄, 다 스티븐 왕 탓이야. 햄리를 새 백작으로 원했고, 그렇게 됐지."
+  },
+  {
+    "key": "K16709",
+    "speaker": "B6 Aliena",
+    "scene": "B604_D02_Assembly",
+    "en": "They did nothing to help the people through this drought. They have no other choice but to steal.",
+    "ko": "그자들은 가뭄 동안 백성을 위해 아무것도 안 했어요. 사람들은 훔치는 수밖에 없는 거예요."
+  },
+  {
+    "key": "K16710",
+    "speaker": "B6 Richard",
+    "scene": "B604_D02_Assembly",
+    "en": "These outlaws are turning into a bloody plague! And where they came from there are many more.",
+    "ko": "이 무법자들이 빌어먹을 역병처럼 번지고 있어! 게다가 그놈들 온 데엔 훨씬 더 많아."
+  },
+  {
+    "key": "K16711",
+    "speaker": "B6 Richard",
+    "scene": "B604_D02_Assembly",
+    "en": "If I could've fought for Stephen just a bit longer, he would have made me earl.",
+    "ko": "스티븐 편에서 조금만 더 싸웠으면 날 백작으로 삼았을 텐데."
+  },
+  {
+    "key": "K16712",
+    "speaker": "B6 Aliena",
+    "scene": "B604_D02_Assembly",
+    "en": "Don't delude yourself.",
+    "ko": "착각하지 마."
+  },
+  {
+    "key": "K16713",
+    "speaker": "B6 Catface",
+    "scene": "B604_D02_Assembly",
+    "en": "King Stephen should've never made a Hamleigh an earl. If that Percy shit hadn't snuck up on your father this would never have happened.",
+    "ko": "스티븐 왕은 햄리를 백작으로 삼지 말았어야 했어. 그 퍼시 놈이 네 아버지 뒤통수만 안 쳤어도 이런 일은 없었을 거다."
+  },
+  {
+    "key": "K16714",
+    "speaker": "B6 Jack",
+    "scene": "B604_D02_Assembly",
+    "en": "They were just looking for food. They didn't mean any harm.",
+    "ko": "그냥 먹을 걸 찾던 거야. 해칠 생각은 없었어."
+  },
+  {
+    "key": "K16715",
+    "speaker": "B6 Martha",
+    "scene": "B604_D02_Assembly",
+    "en": "It's the drought. It destroyed all the crops. They must eat something!",
+    "ko": "가뭄 때문이야. 곡식이 다 망가졌잖아. 뭐라도 먹어야지!"
+  },
+  {
+    "key": "K16716",
+    "speaker": "B6 Richard",
+    "scene": "B604_D02_Assembly",
+    "en": "Desperate or not, they're only the vanguard of a full-scale invasion.",
+    "ko": "절박하든 아니든, 그놈들은 본격적인 침략의 선봉일 뿐이야."
+  },
+  {
+    "key": "K16717",
+    "speaker": "B6 Catface",
+    "scene": "B604_D02_Assembly",
+    "en": "The drought it is indeed—meaning that there will be many more.",
+    "ko": "가뭄 탓은 맞지—그 말인즉 앞으로 훨씬 더 많이 몰려온다는 거다."
+  },
+  {
+    "key": "K16718",
+    "speaker": "B6 Aliena",
+    "scene": "B604_D02_Assembly",
+    "en": "If we had a decent earl, the people wouldn't be starving.",
+    "ko": "제대로 된 백작만 있었어도 사람들이 굶주리진 않았을 거예요."
+  },
+  {
+    "key": "K16719",
+    "speaker": "B6 Ellen",
+    "scene": "B604_D02_Assembly",
+    "en": "What a mighty knight you are. Fearing the hungry. It was just a child.",
+    "ko": "참 대단한 기사님이시네요. 굶주린 사람을 겁내다니. 그냥 아이였어요."
+  },
+  {
+    "key": "K16720",
+    "speaker": "B6 Martha",
+    "scene": "B604_D02_Assembly",
+    "en": "Sometimes people have to do bad things when they're starving...",
+    "ko": "굶주리면 사람이 나쁜 짓을 할 때도 있어..."
+  },
+  {
+    "key": "K16721",
+    "speaker": "B6 Tom",
+    "scene": "B604_D02_Assembly",
+    "en": "We've been there ourselves.",
+    "ko": "우리도 그랬었지."
+  },
+  {
+    "key": "K16722",
+    "speaker": "B6 Philip",
+    "scene": "B604_D02_Assembly",
+    "en": "Ellen is right.",
+    "ko": "엘런 말이 맞네."
+  },
+  {
+    "key": "K16723",
+    "speaker": "B6 Philip",
+    "scene": "B604_D02_Assembly",
+    "en": "It is all too easy to blame a desperate child. Forgiveness is much harder.",
+    "ko": "절박한 아이를 탓하기는 너무 쉽지. 용서가 훨씬 어려운 법이야."
+  },
+  {
+    "key": "K16724",
+    "speaker": "B6 Philip",
+    "scene": "B604_D02_Assembly",
+    "en": "But forgive we must.",
+    "ko": "하지만 우리는 용서해야 하네."
+  },
+  {
+    "key": "K16725",
+    "speaker": "B6 Jack",
+    "scene": "B604_D02_Assembly",
+    "en": "Can you?",
+    "ko": "원장님은요?"
+  },
+  {
+    "key": "K16726",
+    "speaker": "B6 Jack",
+    "scene": "B604_D02_Assembly",
+    "en": "Forgive I mean?",
+    "ko": "용서하실 수 있어요?"
+  },
+  {
+    "key": "K16727",
+    "speaker": "B6 Aliena",
+    "scene": "B604_D02_Assembly",
+    "en": "Hamleigh is the reason for this. He is to blame. It is that simple.",
+    "ko": "이게 다 햄리 때문이에요. 그자 잘못이에요. 그렇게 간단해요."
+  },
+  {
+    "key": "K16728",
+    "speaker": "B6 Richard",
+    "scene": "B604_D02_Assembly",
+    "en": "Well he won't be earl for long. The Treaty of Wallingford has been signed at last. It's only a matter of time until things change.",
+    "ko": "뭐, 그자도 오래 백작 노릇은 못 할 거야. 마침내 월링퍼드 조약이 맺어졌으니까. 세상이 바뀌는 건 시간문제야."
+  },
+  {
+    "key": "K16729",
+    "speaker": "B6 Catface",
+    "scene": "B604_D02_Assembly",
+    "en": "Well, there's some good news at least! With the Treaty of Wellingford finally signed, William won't remain earl forever.",
+    "ko": "뭐, 그래도 좋은 소식이 하나는 있군! 월링퍼드 조약이 드디어 맺어졌으니, 윌리엄도 영원히 백작일 순 없지."
+  },
+  {
+    "key": "K16730",
+    "speaker": "B6 Ellen",
+    "scene": "B604_D02_Assembly",
+    "en": "What treaty?",
+    "ko": "무슨 조약이요?"
+  },
+  {
+    "key": "K16731",
+    "speaker": "B6 Aliena",
+    "scene": "B604_D02_Assembly",
+    "en": "Winchester is in turmoil about this right now. ",
+    "ko": "지금 윈체스터가 이 일로 떠들썩해요."
+  },
+  {
+    "key": "K16732",
+    "speaker": "B6 Aliena",
+    "scene": "B604_D02_Assembly",
+    "en": "Stephen and Maud have signed the treaty. Maud's son, Duke Henry, is to be crowned the next king—",
+    "ko": "스티븐과 모드가 조약을 맺었어요. 모드의 아들 헨리 공작이 다음 왕으로 즉위하고—"
+  },
+  {
+    "key": "K16733",
+    "speaker": "B6 Aliena",
+    "scene": "B604_D02_Assembly",
+    "en": "And by agreement, all lands are to be returned to their previous owners.",
+    "ko": "합의에 따라 모든 땅은 원래 주인에게 돌려주기로 했어요."
+  },
+  {
+    "key": "K16734",
+    "speaker": "B6 Jack",
+    "scene": "B604_D02_Assembly",
+    "en": "—but Stephen will continue to rule as long as he lives.",
+    "ko": "—하지만 스티븐이 살아 있는 동안은 계속 다스리고."
+  },
+  {
+    "key": "K16735",
+    "speaker": "B6 Richard",
+    "scene": "B604_D02_Assembly",
+    "en": "The earldom will be ours again!",
+    "ko": "백작령이 다시 우리 거야!"
+  },
+  {
+    "key": "K16736",
+    "speaker": "B6 Catface",
+    "scene": "B604_D02_Assembly",
+    "en": "Meaning that the earldom will go to the next male heir of Lady Aliena's family.",
+    "ko": "그 말인즉 백작령은 알리에나 아가씨 집안의 다음 남자 상속자한테 간다는 거지."
+  },
+  {
+    "key": "K16737",
+    "speaker": "B6 Catface",
+    "scene": "B604_D02_Assembly",
+    "en": "That would be you, Tommy.",
+    "ko": "그게 바로 너다, 토미."
+  },
+  {
+    "key": "K16738",
+    "speaker": "B6 Aliena",
+    "scene": "B604_D02_Assembly",
+    "en": "It will not.",
+    "ko": "그렇게 안 돼요."
+  },
+  {
+    "key": "K16739",
+    "speaker": "B6 Richard",
+    "scene": "B604_D02_Assembly",
+    "en": "Why the bloody hell not?!",
+    "ko": "대체 왜 빌어먹을 안 된다는 거야?!"
+  },
+  {
+    "key": "K16740",
+    "speaker": "B6 Tommy",
+    "scene": "B604_D02_Assembly",
+    "en": "Bloody hell!",
+    "ko": "빌어먹을!"
+  },
+  {
+    "key": "K16741",
+    "speaker": "B6 Martha",
+    "scene": "B604_D02_Assembly",
+    "en": "Language!",
+    "ko": "말버릇!"
+  },
+  {
+    "key": "K16742",
+    "speaker": "B6 Aliena",
+    "scene": "B604_D02_Assembly",
+    "en": "No one will enforce this until Stephen is dead.",
+    "ko": "스티븐이 죽기 전엔 아무도 이걸 집행하지 않을 거예요."
+  },
+  {
+    "key": "K16743",
+    "speaker": "B6 Philip",
+    "scene": "B604_D02_Assembly",
+    "en": "What is to be done, then?",
+    "ko": "그럼 어떻게 해야 하겠나?"
+  },
+  {
+    "key": "K16744",
+    "speaker": "B6 Martha",
+    "scene": "B604_D02_Assembly",
+    "en": "We have to stay strong. Steadfast.",
+    "ko": "마음을 굳게 먹어야 해요. 흔들리지 말고요."
+  },
+  {
+    "key": "K16745",
+    "speaker": "B6 Martha",
+    "scene": "B604_D02_Assembly",
+    "en": "We only have to wait until Hamleigh is stripped of power, right?",
+    "ko": "햄리가 힘을 잃을 때까지 기다리기만 하면 되잖아요, 그렇죠?"
+  },
+  {
+    "key": "K16746",
+    "speaker": "B6 Philip",
+    "scene": "B604_D02_Assembly",
+    "en": "That would take too long. Many more will starve or die by his sword.",
+    "ko": "그건 너무 오래 걸려. 그사이에 더 많은 사람이 굶어 죽거나 그자 칼에 죽을 걸세."
+  },
+  {
+    "key": "K16747",
+    "speaker": "B6 Tom",
+    "scene": "B604_D02_Assembly",
+    "en": "We only have to wait till Maud's son sits on the throne, don't we? ",
+    "ko": "모드의 아들이 왕좌에 앉을 때까지 기다리기만 하면 되잖아요, 안 그래요?"
+  },
+  {
+    "key": "K16748",
+    "speaker": "B6 Tom",
+    "scene": "B604_D02_Assembly",
+    "en": "And then ask him for help.",
+    "ko": "그다음에 도와 달라고 하면 되고요."
+  },
+  {
+    "key": "K16749",
+    "speaker": "B6 Aliena",
+    "scene": "B604_D02_Assembly",
+    "en": "And if Hamleigh were to fight the decision, he would have to face the king's army.",
+    "ko": "그리고 햄리가 그 결정에 맞서려 한다면 왕의 군대와 맞서야 할 거예요."
+  },
+  {
+    "key": "K16750",
+    "speaker": "B6 Richard",
+    "scene": "B604_D02_Assembly",
+    "en": "Henry II will help us.",
+    "ko": "헨리 2세가 우릴 도와줄 거야."
+  },
+  {
+    "key": "K16751",
+    "speaker": "B6 Richard",
+    "scene": "B604_D02_Assembly",
+    "en": "We wait until he's king and then ask for our earldom.",
+    "ko": "그가 왕이 될 때까지 기다렸다가 백작령을 돌려 달라고 하자."
+  },
+  {
+    "key": "K16752",
+    "speaker": "B6 Catface",
+    "scene": "B604_D02_Assembly",
+    "en": "If I see it right, the young Henry has sworn to help us. We only have to wait for his scrawny arse to drop on the throne.",
+    "ko": "내가 제대로 알고 있다면, 젊은 헨리는 우릴 돕겠다고 맹세했지. 그 비쩍 마른 엉덩이가 왕좌에 털썩 앉기만 기다리면 돼."
+  },
+  {
+    "key": "K16753",
+    "speaker": "B6 Catface",
+    "scene": "B604_D02_Assembly",
+    "en": "And it will all be yours again, milady.",
+    "ko": "그럼 다 다시 아가씨 것이 될 겁니다."
+  },
+  {
+    "key": "K16754",
+    "speaker": "B6 Aliena",
+    "scene": "B604_D02_Assembly",
+    "en": "And if Hamleigh were to fight the decision, he'd have to face the king's army.",
+    "ko": "그리고 햄리가 그 결정에 맞서려 한다면 왕의 군대와 맞서야 할 거예요."
+  },
+  {
+    "key": "K16755",
+    "speaker": "B6 Ellen",
+    "scene": "B604_D02_Assembly",
+    "en": "Well for one thing, we shouldn't start blaming the outlaws.",
+    "ko": "글쎄요, 우선 무법자들 탓부터 하면 안 돼요."
+  },
+  {
+    "key": "K16756",
+    "speaker": "B6 Philip",
+    "scene": "B604_D02_Assembly",
+    "en": "I agree—they're not our enemies. The outlaws and us are all sitting at the same table.",
+    "ko": "동감이네—그들은 우리 적이 아니야. 무법자들과 우리는 모두 같은 식탁에 앉아 있네."
+  },
+  {
+    "key": "K16757",
+    "speaker": "B6 Ellen",
+    "scene": "B604_D02_Assembly",
+    "en": "There were times when you monks wouldn't even offer us a chair.",
+    "ko": "당신네 수도사들이 우리한테 의자 하나 내주지 않던 때도 있었죠."
+  },
+  {
+    "key": "K16758",
+    "speaker": "B6 Jack",
+    "scene": "B604_D02_Assembly",
+    "en": "So what do we do now, wait for William to lose the earldom once King Stephen is dead?",
+    "ko": "그럼 이제 어떡해요, 스티븐 왕이 죽어서 윌리엄이 백작령을 잃을 때까지 기다려요?"
+  },
+  {
+    "key": "K16759",
+    "speaker": "B6 Tommy",
+    "scene": "B604_D02_Assembly",
+    "en": "If they're hungry, can't we just give them something to eat?",
+    "ko": "배고프면 그냥 먹을 걸 주면 안 돼?"
+  },
+  {
+    "key": "K16760",
+    "speaker": "B6 Sally",
+    "scene": "B604_D02_Assembly",
+    "en": "I'll share!",
+    "ko": "나도 나눠 줄래!"
+  },
+  {
+    "key": "K16761",
+    "speaker": "B6 Philip",
+    "scene": "B604_D02_Assembly",
+    "en": "We should. And we will. But there are too many to feed them all.",
+    "ko": "그래야지. 그렇게 할 걸세. 하지만 다 먹이기엔 너무 많아."
+  },
+  {
+    "key": "K16762",
+    "speaker": "B6 Jack",
+    "scene": "B604_D02_Assembly",
+    "en": "We must do something.",
+    "ko": "뭐라도 해야 해요."
+  },
+  {
+    "key": "K16763",
+    "speaker": "B6 Aliena",
+    "scene": "B604_D02_Assembly",
+    "en": "Well, I cannot sit quietly and wait until Stephen dies of old age.",
+    "ko": "글쎄, 스티븐이 늙어 죽을 때까지 가만히 앉아 기다릴 순 없어요."
+  },
+  {
+    "key": "K16764",
+    "speaker": "B6 Aliena",
+    "scene": "B604_D02_Assembly",
+    "en": "The treaty of Wallingford is in place. I won't wait for another seventeen years—not when I am so close to fulfilling the promise I made to my father. ",
+    "ko": "월링퍼드 조약은 이미 맺어졌어요. 아버지께 한 약속을 지키기 직전인데, 십칠 년을 더 기다리진 않을 거예요."
+  },
+  {
+    "key": "K16765",
+    "speaker": "B6 Richard",
+    "scene": "B604_D02_Assembly",
+    "en": "You're right, but it wasn't William Hamleigh who came here last night. It's the outlaws we need to worry about.",
+    "ko": "네 말이 맞아. 하지만 어젯밤 여기 온 건 윌리엄 햄리가 아니었어. 걱정해야 할 건 무법자들이야."
+  },
+  {
+    "key": "K16766",
+    "speaker": "B6 Catface",
+    "scene": "B604_D02_Assembly",
+    "en": "True. But last night it wasn't that Hamleigh boy who attacked us. It was a bunch of thieving bastards.",
+    "ko": "맞는 말이오. 하지만 어젯밤 우릴 습격한 건 그 햄리 애송이가 아니었지. 도둑놈 개자식들 한 무리였소."
+  },
+  {
+    "key": "K16767",
+    "speaker": "B6 Aliena",
+    "scene": "B604_D02_Assembly",
+    "en": "Well, what do we do about it?",
+    "ko": "그럼, 어떻게 해야 하죠?"
+  },
+  {
+    "key": "K16768",
+    "speaker": "B6 Jack",
+    "scene": "B604_D02_Assembly",
+    "en": "A few more months like this and we will be where they are right now.",
+    "ko": "이런 몇 달이 더 이어지면 우리도 지금 그 사람들 처지가 될 거예요."
+  },
+  {
+    "key": "K16769",
+    "speaker": "B6 Jack",
+    "scene": "B604_D02_Assembly",
+    "en": "We should support them, not fight them.",
+    "ko": "그 사람들이랑 싸울 게 아니라 도와야 해요."
+  },
+  {
+    "key": "K16770",
+    "speaker": "B6 Philip",
+    "scene": "B604_D02_Assembly",
+    "en": "You are right, of course, but how can we help?",
+    "ko": "물론 자네 말이 옳네. 하지만 어떻게 도울 수 있겠나?"
+  },
+  {
+    "key": "K16771",
+    "speaker": "B6 Aliena",
+    "scene": "B604_D02_Assembly",
+    "en": "We could provide weapons for them to fight Hamleigh.",
+    "ko": "햄리와 싸우도록 무기를 대 줄 수도 있어요."
+  },
+  {
+    "key": "K16772",
+    "speaker": "B6 Richard",
+    "scene": "B604_D02_Assembly",
+    "en": "To fight him? You mean to pillage and plunder? That'd be more likely.",
+    "ko": "그자랑 싸운다고? 약탈하고 노략질한다는 거겠지. 그쪽이 더 그럴듯해."
+  },
+  {
+    "key": "K16773",
+    "speaker": "B6 Catface",
+    "scene": "B604_D02_Assembly",
+    "en": "Give them weapons?",
+    "ko": "무기를 준다고?"
+  },
+  {
+    "key": "K16774",
+    "speaker": "B6 Catface",
+    "scene": "B604_D02_Assembly",
+    "en": "They're no knights. They have no loyalty. Could just as well go for our own jugular.",
+    "ko": "그놈들은 기사가 아니오. 충성심도 없지. 우리 목줄을 노릴 수도 있단 말이오."
+  },
+  {
+    "key": "K16775",
+    "speaker": "B6 Richard",
+    "scene": "B604_D02_Assembly",
+    "en": "You know, we could solve all our problems with one blow!",
+    "ko": "있잖아, 단번에 모든 문제를 해결할 수도 있어!"
+  },
+  {
+    "key": "K16776",
+    "speaker": "B6 Richard",
+    "scene": "B604_D02_Assembly",
+    "en": "We could either fight those outlaws...",
+    "ko": "그 무법자들이랑 싸우거나..."
+  },
+  {
+    "key": "K16777",
+    "speaker": "B6 Richard",
+    "scene": "B604_D02_Assembly",
+    "en": "Or we could make them fight for us.",
+    "ko": "아니면 우리 대신 싸우게 하는 거야."
+  },
+  {
+    "key": "K16778",
+    "speaker": "B6 Ellen",
+    "scene": "B604_D02_Assembly",
+    "en": "Fight for you?!",
+    "ko": "당신들 대신 싸우게 한다고요?!"
+  },
+  {
+    "key": "K16779",
+    "speaker": "B6 Richard",
+    "scene": "B604_D02_Assembly",
+    "en": "Right. We could make them attack William Hamleigh.",
+    "ko": "그래. 윌리엄 햄리를 공격하게 만드는 거야."
+  },
+  {
+    "key": "K16780",
+    "speaker": "B6 Richard",
+    "scene": "B604_D02_Assembly",
+    "en": "And while they're busy killing each other, we can plan a surprise attack.",
+    "ko": "그놈들이 서로 죽이느라 바쁠 때 우린 기습을 계획하면 돼."
+  },
+  {
+    "key": "K16781",
+    "speaker": "B6 Philip",
+    "scene": "B604_D02_Assembly",
+    "en": "I won't have any of that!",
+    "ko": "그런 일은 용납 못 하네!"
+  },
+  {
+    "key": "K16782",
+    "speaker": "B6 Catface",
+    "scene": "B604_D02_Assembly",
+    "en": "If we're smart, we could use them.",
+    "ko": "머리를 잘 쓰면 그놈들을 이용할 수 있소."
+  },
+  {
+    "key": "K16783",
+    "speaker": "B6 Ellen",
+    "scene": "B604_D02_Assembly",
+    "en": "Use them!?",
+    "ko": "이용한다고요!?"
+  },
+  {
+    "key": "K16784",
+    "speaker": "B6 Catface",
+    "scene": "B604_D02_Assembly",
+    "en": "It's been done before. ",
+    "ko": "전에도 다 써먹던 수요."
+  },
+  {
+    "key": "K16785",
+    "speaker": "B6 Catface",
+    "scene": "B604_D02_Assembly",
+    "en": "If we set up the outlaws to assault William Hamleigh, it'd solve both our problems, wouldn't it?",
+    "ko": "무법자들을 꼬드겨 윌리엄 햄리를 치게 하면 우리 문제 둘이 한꺼번에 풀리지 않겠소?"
+  },
+  {
+    "key": "K16786",
+    "speaker": "B6 Catface",
+    "scene": "B604_D02_Assembly",
+    "en": "And while they're distracted bashing their heads in, we attack.",
+    "ko": "그놈들이 서로 머리 깨부수느라 정신없을 때 우리가 치는 거요."
+  },
+  {
+    "key": "K16787",
+    "speaker": "B6 Philip",
+    "scene": "B604_D02_Assembly",
+    "en": "They too are victims. We must show compassion.",
+    "ko": "그들도 피해자일세. 자비를 베풀어야 하네."
+  },
+  {
+    "key": "K16788",
+    "speaker": "B6 Philip",
+    "scene": "B604_D02_Assembly",
+    "en": "If we defend Kingsbridge we must cause as little harm as possible. Or better, help as many as possible.",
+    "ko": "킹스브리지를 지키더라도 피해는 최대한 적게 해야 하네. 아니, 되도록 많은 사람을 도와야 하지."
+  },
+  {
+    "key": "K16789",
+    "speaker": "B6 Aliena",
+    "scene": "B604_D02_Assembly",
+    "en": "Things will only get worse if we don't find a way to deal with Hamleigh.",
+    "ko": "햄리를 상대할 방법을 못 찾으면 상황은 더 나빠지기만 할 거예요."
+  },
+  {
+    "key": "K16790",
+    "speaker": "B6 Martha",
+    "scene": "B604_D02_Assembly",
+    "en": "Maybe there is nothing we can do but defend ourselves.",
+    "ko": "어쩌면 우리 몸이나 지키는 수밖에 없을지도 몰라."
+  },
+  {
+    "key": "K16791",
+    "speaker": "B6 Richard",
+    "scene": "B604_D02_Assembly",
+    "en": "We're doing our best already. But walls alone won't do. Our guards are few and hungry.",
+    "ko": "우리도 이미 최선을 다하고 있어. 하지만 성벽만으론 안 돼. 경비병은 적고 다들 굶주렸어."
+  },
+  {
+    "key": "K16792",
+    "speaker": "B6 Catface",
+    "scene": "B604_D02_Assembly",
+    "en": "Right you are. But walls alone won't do. Not when that shite outside piles up higher by the day.",
+    "ko": "맞는 말이오. 하지만 성벽만으론 안 되지. 바깥 그 쓰레기들이 날마다 불어나는 판에는."
+  },
+  {
+    "key": "K16793",
+    "speaker": "B6 Ellen",
+    "scene": "B604_D02_Assembly",
+    "en": "What about his mother? I've heard that Hamleigh still listens to her—that she still has a say in Earlscastle.",
+    "ko": "그자 어머니는요? 햄리가 아직도 어머니 말은 듣는다던데요. 얼스캐슬에서 아직 입김이 있다고요."
+  },
+  {
+    "key": "K16794",
+    "speaker": "B6 Sally",
+    "scene": "B604_D02_Assembly",
+    "en": "Yes! Let's tell his mother!",
+    "ko": "맞아! 그 사람 엄마한테 이르자!"
+  },
+  {
+    "key": "K16795",
+    "speaker": "B6 Philip",
+    "scene": "B604_D02_Assembly",
+    "en": "If we spoke to Regan Hamleigh, we might not need a physical confrontation at all.",
+    "ko": "리건 햄리와 이야기한다면 몸으로 맞붙을 필요가 아예 없을지도 모르네."
+  },
+  {
+    "key": "K16796",
+    "speaker": "B6 Richard",
+    "scene": "B604_D02_Assembly",
+    "en": "That will never work. We have to assault them and take back our father's castle!",
+    "ko": "그건 절대 안 통해. 공격해서 아버지의 성을 되찾아야 해!"
+  },
+  {
+    "key": "K16797",
+    "speaker": "B6 Richard",
+    "scene": "B604_D02_Assembly",
+    "en": "Even if that means fighting alongside the outlaws.",
+    "ko": "무법자들과 나란히 싸워야 한다 해도."
+  },
+  {
+    "key": "K16798",
+    "speaker": "B6 Catface",
+    "scene": "B604_D02_Assembly",
+    "en": "Speak to that wench? I'd rather let my blade do the talking! I say it's time we took back your father's castle by force!",
+    "ko": "그 계집하고 얘기를 하자고? 차라리 내 칼이 말하게 하겠소! 이제 힘으로 아버님의 성을 되찾을 때요!"
+  },
+  {
+    "key": "K16799",
+    "speaker": "B6 Catface",
+    "scene": "B604_D02_Assembly",
+    "en": "Even if I'd have to lead an army of outlaws.",
+    "ko": "무법자 군대를 이끌어야 한다 해도 말이오."
+  },
+  {
+    "key": "K16800",
+    "speaker": "B6 Martha",
+    "scene": "B604_D02_Assembly",
+    "en": "I don't like either choice, to be honest...",
+    "ko": "솔직히 둘 다 마음에 안 들어..."
+  },
+  {
+    "key": "K16801",
+    "speaker": "B6 Philip",
+    "scene": "B604_D02_Assembly",
+    "en": "So... What do you think, Aliena?",
+    "ko": "그래서... 자네 생각은 어떤가, 알리에나?"
+  },
+  {
+    "key": "K16802",
+    "speaker": "B6 Aliena",
+    "scene": "B604_D02_Assembly",
+    "en": "I will talk to the outlaws.",
+    "ko": "내가 무법자들과 얘기해 볼게요."
+  },
+  {
+    "key": "K16803",
+    "speaker": "B6 Aliena",
+    "scene": "B604_D02_Assembly",
+    "en": "Maybe we can find someone who can speak on their behalf.",
+    "ko": "그들을 대신해 말해 줄 사람을 찾을 수 있을지도 몰라요."
+  },
+  {
+    "key": "K16804",
+    "speaker": "B6 Aliena",
+    "scene": "B604_D02_Assembly",
+    "en": "And if there is no one, then we will.",
+    "ko": "그런 사람이 없으면 우리가 하면 되고요."
+  },
+  {
+    "key": "K16805",
+    "speaker": "B6 Jack",
+    "scene": "B604_D02_Assembly",
+    "en": "I will ride with you.",
+    "ko": "나도 같이 갈게."
+  },
+  {
+    "key": "K16806",
+    "speaker": "B6 Ellen",
+    "scene": "B604_D02_Assembly",
+    "en": "You won't, cub. Not with that leg of yours.",
+    "ko": "안 돼, 아가. 그 다리로는."
+  },
+  {
+    "key": "K16807",
+    "speaker": "B6 Richard",
+    "scene": "B604_D02_Assembly",
+    "en": "Your mother is right. Besides, if we all turn all up, they might think we mean them harm.",
+    "ko": "어머니 말씀이 맞아. 게다가 우리가 다 몰려가면 해치러 온 줄 알 수도 있어."
+  },
+  {
+    "key": "K16808",
+    "speaker": "B6 Catface",
+    "scene": "B604_D02_Assembly",
+    "en": "Your mother is right, boy. And too many gingers showing up at their cave might make them suspicious.",
+    "ko": "어머니 말씀이 맞다, 녀석아. 게다가 빨간 머리들이 떼로 동굴에 나타나면 의심을 살 거다."
+  },
+  {
+    "key": "K16809",
+    "speaker": "B6 Aliena",
+    "scene": "B604_D02_Assembly",
+    "en": "I'll negotiate with Regan Hamleigh. I will go to Earlscastle. Alone.",
+    "ko": "내가 리건 햄리와 협상할게요. 얼스캐슬로 가겠어요. 혼자서."
+  },
+  {
+    "key": "K16810",
+    "speaker": "B6 Richard",
+    "scene": "B604_D02_Assembly",
+    "en": "Are you serious, Allie?",
+    "ko": "진심이야, 앨리?"
+  },
+  {
+    "key": "K16811",
+    "speaker": "B6 Catface",
+    "scene": "B604_D02_Assembly",
+    "en": "A daring idea... Spoken like a true leader.",
+    "ko": "대담한 생각이군요... 진정한 지도자다운 말씀입니다."
+  },
+  {
+    "key": "K16812",
+    "speaker": "B6 Philip",
+    "scene": "B604_D02_Assembly",
+    "en": "Regan Hamleigh seems to be in a tight corner herself... She might well be willing to cooperate.",
+    "ko": "리건 햄리도 궁지에 몰린 것 같네... 기꺼이 협력할지도 모르지."
+  },
+  {
+    "key": "K16813",
+    "speaker": "B6 Ellen",
+    "scene": "B604_D02_Assembly",
+    "en": "I do hope you're right...",
+    "ko": "정말 그 말씀이 맞으면 좋겠네요..."
+  }
+]

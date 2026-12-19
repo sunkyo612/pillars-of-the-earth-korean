@@ -1,0 +1,1829 @@
+[
+    {
+        "key":  "K14288",
+        "speaker":  "Rashid",
+        "scene":  "B502_D01_Presentation",
+        "en":  "Now watch the head.",
+        "ko":  "자, 머리를 잘 보게."
+    },
+    {
+        "key":  "K14289",
+        "speaker":  "Rashid",
+        "scene":  "B502_D01_Presentation",
+        "en":  "Just any moment now...",
+        "ko":  "이제 곧..."
+    },
+    {
+        "key":  "K14290",
+        "speaker":  "Rashid",
+        "scene":  "B502_D01_Presentation",
+        "en":  "There! Did you see?",
+        "ko":  "저기! 봤는가?"
+    },
+    {
+        "key":  "K14291",
+        "speaker":  "Adriel",
+        "scene":  "B502_D01_Presentation",
+        "en":  "It threw up.",
+        "ko":  "토했군."
+    },
+    {
+        "key":  "K14292",
+        "speaker":  "Basim",
+        "scene":  "B502_D01_Presentation",
+        "en":  "Raschid, this is disgusting.",
+        "ko":  "라시드, 역겹네."
+    },
+    {
+        "key":  "K14293",
+        "speaker":  "Rashid",
+        "scene":  "B502_D01_Presentation",
+        "en":  "Ha, far from it!",
+        "ko":  "하, 전혀 아닐세!"
+    },
+    {
+        "key":  "K14294",
+        "speaker":  "Rashid",
+        "scene":  "B502_D01_Presentation",
+        "en":  "Would you kindly explain how it works, Jack?",
+        "ko":  "잭, 어떻게 작동하는지 설명해 주겠나?"
+    },
+    {
+        "key":  "K14295",
+        "speaker":  "Rashid",
+        "scene":  "B502_D01_Presentation",
+        "en":  "It's so beautiful it will make you cry.",
+        "ko":  "너무 아름다워서 눈물이 날 지경일세."
+    },
+    {
+        "key":  "K14296",
+        "speaker":  "Rashid",
+        "scene":  "B502_D01_Presentation",
+        "en":  "Just listen...",
+        "ko":  "잘 들어 보게..."
+    },
+    {
+        "key":  "K14297",
+        "speaker":  "Basim",
+        "scene":  "B502_D01_Presentation",
+        "en":  "Well, how marvellous!",
+        "ko":  "이야, 참으로 경이롭군!"
+    },
+    {
+        "key":  "K14298",
+        "speaker":  "Adriel",
+        "scene":  "B502_D01_Presentation",
+        "en":  "How does it work?",
+        "ko":  "어떻게 작동하는 건가?"
+    },
+    {
+        "key":  "K14299",
+        "speaker":  "Rashid",
+        "scene":  "B502_D01_Presentation",
+        "en":  "Maybe it's a miracle.",
+        "ko":  "어쩌면 기적일지도 모르지."
+    },
+    {
+        "key":  "K14300",
+        "speaker":  "Rashid",
+        "scene":  "B502_D01_Presentation",
+        "en":  "Go on, Jack. Tell them.",
+        "ko":  "어서 말해 주게, 잭."
+    },
+    {
+        "key":  "K14301",
+        "speaker":  "Basim",
+        "scene":  "B502_D01_Presentation",
+        "en":  "And...now?",
+        "ko":  "그래서... 이제는?"
+    },
+    {
+        "key":  "K14302",
+        "speaker":  "Jack",
+        "scene":  "B502_D01_Presentation",
+        "en":  "Just be patient, but don't look away.",
+        "ko":  "조금만 기다리시되, 눈을 떼지 마세요."
+    },
+    {
+        "key":  "K14303",
+        "speaker":  "Jack",
+        "scene":  "B502_D01_Presentation",
+        "en":  "It takes some time for her to...",
+        "ko":  "성모상이 그러려면 시간이 좀 걸려서요..."
+    },
+    {
+        "key":  "K14304",
+        "speaker":  "Adriel",
+        "scene":  "B502_D01_Presentation",
+        "en":  "To do what?",
+        "ko":  "뭘 한다는 건가?"
+    },
+    {
+        "key":  "K14305",
+        "speaker":  "Basim",
+        "scene":  "B502_D01_Presentation",
+        "en":  "Is it...crying?",
+        "ko":  "지금... 우는 건가?"
+    },
+    {
+        "key":  "K14306",
+        "speaker":  "Rashid",
+        "scene":  "B502_D01_Presentation",
+        "en":  "Isn't that amazing?",
+        "ko":  "놀랍지 않은가?"
+    },
+    {
+        "key":  "K14307",
+        "speaker":  "Adriel",
+        "scene":  "B502_D01_Presentation",
+        "en":  "No, it's...irritating.",
+        "ko":  "아니, 좀... 불쾌하군."
+    },
+    {
+        "key":  "K14308",
+        "speaker":  "Adriel",
+        "scene":  "B502_D01_Presentation",
+        "en":  "Raschid, what is going on?",
+        "ko":  "라시드, 대체 무슨 수작인가?"
+    },
+    {
+        "key":  "K14309",
+        "speaker":  "Jack",
+        "scene":  "B502_D01_Presentation",
+        "en":  "You see that bowl floating on top of the water?",
+        "ko":  "물 위에 떠 있는 저 그릇이 보이시죠?"
+    },
+    {
+        "key":  "K14310",
+        "speaker":  "Jack",
+        "scene":  "B502_D01_Presentation",
+        "en":  "At the bottom of that bowl is a small hole. Through it the bowl is slowly filled with liquid.",
+        "ko":  "저 그릇 바닥에 작은 구멍이 있어요. 그 구멍으로 액체가 천천히 차오르죠."
+    },
+    {
+        "key":  "K14311",
+        "speaker":  "Jack",
+        "scene":  "B502_D01_Presentation",
+        "en":  "Once it's full it sinks, pulling a string which makes the ball drop onto a weight.",
+        "ko":  "가득 차면 가라앉으면서 줄을 당기고, 그러면 공이 추 위로 떨어져요."
+    },
+    {
+        "key":  "K14312",
+        "speaker":  "Jack",
+        "scene":  "B502_D01_Presentation",
+        "en":  "This in return pulls the bowl up again emptying it in the process.",
+        "ko":  "그러면 그 힘으로 그릇이 다시 올라오면서 물이 비워지는 거예요."
+    },
+    {
+        "key":  "K14313",
+        "speaker":  "Jack",
+        "scene":  "B502_D01_Presentation",
+        "en":  "It's pure magic.",
+        "ko":  "순수한 마법이에요."
+    },
+    {
+        "key":  "K14314",
+        "speaker":  "Basim",
+        "scene":  "B502_D01_Presentation",
+        "en":  "I've heard that these northerners believe in all kinds of things.",
+        "ko":  "저 북쪽 사람들은 온갖 걸 다 믿는다더군."
+    },
+    {
+        "key":  "K14315",
+        "speaker":  "Adriel",
+        "scene":  "B502_D01_Presentation",
+        "en":  "That God has a son made of flesh and blood for example.",
+        "ko":  "하느님께 살과 피로 된 아들이 있다는 것 같은 거 말이지."
+    },
+    {
+        "key":  "K14316",
+        "speaker":  "Rashid",
+        "scene":  "B502_D01_Presentation",
+        "en":  "Mocking one's prophets can go in both directions, Adriel.",
+        "ko":  "남의 예언자를 조롱하는 건 서로에게 돌아갈 수 있네, 아드리엘."
+    },
+    {
+        "key":  "K14317",
+        "speaker":  "Adriel",
+        "scene":  "B502_D01_Presentation",
+        "en":  "I am very certain that my God can take your weak little jokes, Raschid.",
+        "ko":  "내 하느님께서는 자네의 시시한 농담쯤은 넉넉히 넘기실 걸세, 라시드."
+    },
+    {
+        "key":  "K14318",
+        "speaker":  "Basim",
+        "scene":  "B502_D01_Presentation",
+        "en":  "So how does it work?",
+        "ko":  "그래서 어떻게 작동하는 건가?"
+    },
+    {
+        "key":  "K14319",
+        "speaker":  "Rashid",
+        "scene":  "B502_D01_Presentation",
+        "en":  "That small floating bowl has a hole at the bottom gradually filling it with water.",
+        "ko":  "물에 떠 있는 저 작은 그릇 바닥에 구멍이 있어서 물이 천천히 차오르지."
+    },
+    {
+        "key":  "K14320",
+        "speaker":  "Rashid",
+        "scene":  "B502_D01_Presentation",
+        "en":  "Once the bowl is full it pulls on a string making the ball drop from the mouth.",
+        "ko":  "그릇이 가득 차면 줄을 당겨서 입에서 공이 떨어지게 만든다네."
+    },
+    {
+        "key":  "K14321",
+        "speaker":  "Rashid",
+        "scene":  "B502_D01_Presentation",
+        "en":  "The ball then hits a weight pulling the bowl back up...",
+        "ko":  "그러면 공이 추를 쳐서 그릇을 다시 끌어올리고..."
+    },
+    {
+        "key":  "K14322",
+        "speaker":  "Rashid",
+        "scene":  "B502_D01_Presentation",
+        "en":  "...thus resetting the entire mechanism.",
+        "ko":  "...장치 전체가 처음 상태로 돌아가는 거야."
+    },
+    {
+        "key":  "K14323",
+        "speaker":  "Jack",
+        "scene":  "B502_D01_Presentation",
+        "en":  "If you timed it perfectly you could make it drop a ball at every hour.",
+        "ko":  "시간을 정확히 맞추면 매시간 공이 하나씩 떨어지게 만들 수도 있어요."
+    },
+    {
+        "key":  "K14324",
+        "speaker":  "Basim",
+        "scene":  "B502_D01_Presentation",
+        "en":  "Turning it into a clock! How clever!",
+        "ko":  "시계로 만드는 거로군! 참 영리해!"
+    },
+    {
+        "key":  "K14325",
+        "speaker":  "Adriel",
+        "scene":  "B502_D01_Presentation",
+        "en":  "For me it's still nothing more than a puking donkey. ",
+        "ko":  "내 눈에는 여전히 토하는 당나귀에 불과하네."
+    },
+    {
+        "key":  "K14326",
+        "speaker":  "Basim",
+        "scene":  "B502_D01_Presentation",
+        "en":  "Show us more, Raschid.",
+        "ko":  "더 보여 주게, 라시드."
+    },
+    {
+        "key":  "K14327",
+        "speaker":  "Jack",
+        "scene":  "B502_D01_Presentation",
+        "en":  "There's hidden a wheel inside the box.",
+        "ko":  "상자 안에 바퀴가 하나 숨겨져 있어요."
+    },
+    {
+        "key":  "K14328",
+        "speaker":  "Jack",
+        "scene":  "B502_D01_Presentation",
+        "en":  "It turns an axle that in return raises and drops a sequence of small cylinders inside.",
+        "ko":  "그 바퀴가 축을 돌리고, 축이 안쪽의 작은 원통들을 차례로 올렸다 내렸다 해요."
+    },
+    {
+        "key":  "K14329",
+        "speaker":  "Jack",
+        "scene":  "B502_D01_Presentation",
+        "en":  "These cylinders work like fingers playing a flute.",
+        "ko":  "이 원통들이 피리를 부는 손가락처럼 움직이는 거예요."
+    },
+    {
+        "key":  "K14330",
+        "speaker":  "Jack",
+        "scene":  "B502_D01_Presentation",
+        "en":  "It is possessed by an evil spirit.",
+        "ko":  "악령이 씌었어요."
+    },
+    {
+        "key":  "K14331",
+        "speaker":  "Adriel",
+        "scene":  "B502_D01_Presentation",
+        "en":  "Is this what you people tell each other in your church, Raschid?",
+        "ko":  "자네들 교회에서는 서로 그런 소리를 하나, 라시드?"
+    },
+    {
+        "key":  "K14332",
+        "speaker":  "Adriel",
+        "scene":  "B502_D01_Presentation",
+        "en":  "That modern machinery is created by the devil?",
+        "ko":  "최신 기계를 악마가 만들었다고?"
+    },
+    {
+        "key":  "K14333",
+        "speaker":  "Rashid",
+        "scene":  "B502_D01_Presentation",
+        "en":  "Of course not!",
+        "ko":  "당연히 아니지!"
+    },
+    {
+        "key":  "K14334",
+        "speaker":  "Rashid",
+        "scene":  "B502_D01_Presentation",
+        "en":  "Jack is just teasing you.",
+        "ko":  "잭이 자네를 놀리는 것뿐이야."
+    },
+    {
+        "key":  "K14335",
+        "speaker":  "Rashid",
+        "scene":  "B502_D01_Presentation",
+        "en":  "What happens is this:",
+        "ko":  "실제 원리는 이렇네."
+    },
+    {
+        "key":  "K14336",
+        "speaker":  "Rashid",
+        "scene":  "B502_D01_Presentation",
+        "en":  "There is a waterwheel hidden in the back—rotating an axis that in return moves a sequence of small cylinders.",
+        "ko":  "뒤쪽에 숨겨진 물레바퀴가 축을 돌리고, 그 축이 작은 원통들을 차례로 움직이지."
+    },
+    {
+        "key":  "K14337",
+        "speaker":  "Rashid",
+        "scene":  "B502_D01_Presentation",
+        "en":  "It lifts and drops these cylinders like fingers playing a flute.",
+        "ko":  "피리를 부는 손가락처럼 그 원통들을 올렸다 내렸다 하는 걸세."
+    },
+    {
+        "key":  "K14338",
+        "speaker":  "Adriel",
+        "scene":  "B502_D01_Presentation",
+        "en":  "But who is blowing into the flute?",
+        "ko":  "그럼 피리는 누가 부는 건가?"
+    },
+    {
+        "key":  "K14339",
+        "speaker":  "Jack",
+        "scene":  "B502_D01_Presentation",
+        "en":  "Steam.",
+        "ko":  "증기요."
+    },
+    {
+        "key":  "K14340",
+        "speaker":  "Adriel",
+        "scene":  "B502_D01_Presentation",
+        "en":  "Steam?",
+        "ko":  "증기라고?"
+    },
+    {
+        "key":  "K14341",
+        "speaker":  "Jack",
+        "scene":  "B502_D01_Presentation",
+        "en":  "Yes. When I opened the pipe it gradually pushed itself into the tube.",
+        "ko":  "네. 관을 열자 증기가 관 속으로 서서히 밀려 들어갔어요."
+    },
+    {
+        "key":  "K14342",
+        "speaker":  "Adriel",
+        "scene":  "B502_D01_Presentation",
+        "en":  "The power of steam. For once I must agree—this is brilliant.",
+        "ko":  "증기의 힘이라. 이번만큼은 인정해야겠군—참으로 기발해."
+    },
+    {
+        "key":  "K14343",
+        "speaker":  "Basim",
+        "scene":  "B502_D01_Presentation",
+        "en":  "Of course. It was created by a Muslim after all.",
+        "ko":  "당연하지. 무슬림이 만든 거니까."
+    },
+    {
+        "key":  "K14344",
+        "speaker":  "Adriel",
+        "scene":  "B502_D01_Presentation",
+        "en":  "Let's not get ahead of ourselves.",
+        "ko":  "너무 앞서가지는 말게."
+    },
+    {
+        "key":  "K14345",
+        "speaker":  "Adriel",
+        "scene":  "B502_D01_Presentation",
+        "en":  "What else have you got, Raschid?",
+        "ko":  "또 뭐가 있나, 라시드?"
+    },
+    {
+        "key":  "K14346",
+        "speaker":  "Jack",
+        "scene":  "B502_D01_Presentation",
+        "en":  "We have no idea how it works.",
+        "ko":  "어떻게 작동하는지 전혀 몰라요."
+    },
+    {
+        "key":  "K14347",
+        "speaker":  "Jack",
+        "scene":  "B502_D01_Presentation",
+        "en":  "It's a mystery.",
+        "ko":  "수수께끼예요."
+    },
+    {
+        "key":  "K14348",
+        "speaker":  "Rashid",
+        "scene":  "B502_D01_Presentation",
+        "en":  "No one knows how she really works.",
+        "ko":  "실제로 어떤 원리인지 아는 사람이 아무도 없네."
+    },
+    {
+        "key":  "K14349",
+        "speaker":  "Adriel",
+        "scene":  "B502_D01_Presentation",
+        "en":  "Raschid, please.",
+        "ko":  "라시드, 제발."
+    },
+    {
+        "key":  "K14350",
+        "speaker":  "Basim",
+        "scene":  "B502_D01_Presentation",
+        "en":  "We all know that there is no such thing as a man-made miracle.",
+        "ko":  "사람이 만든 기적 따위는 없다는 걸 우리 모두 알지 않나."
+    },
+    {
+        "key":  "K14351",
+        "speaker":  "Adriel",
+        "scene":  "B502_D01_Presentation",
+        "en":  "And this piece of wood is very clearly made by man.",
+        "ko":  "게다가 이 나무 조각은 누가 봐도 사람이 만든 물건이야."
+    },
+    {
+        "key":  "K14352",
+        "speaker":  "Rashid",
+        "scene":  "B502_D01_Presentation",
+        "en":  "I very much agree, my friends.",
+        "ko":  "전적으로 동의하네, 친구들."
+    },
+    {
+        "key":  "K14353",
+        "speaker":  "Rashid",
+        "scene":  "B502_D01_Presentation",
+        "en":  "But so far none of us has an explanation.",
+        "ko":  "하지만 지금까지 우리 중 누구도 설명하지 못했어."
+    },
+    {
+        "key":  "K14354",
+        "speaker":  "Jack",
+        "scene":  "B502_D01_Presentation",
+        "en":  "All we know for certain is that her glassy eyes shed tears when you move her from warmth into cold.",
+        "ko":  "확실히 아는 건 따뜻한 곳에서 차가운 곳으로 옮기면 유리 같은 눈에서 눈물이 흐른다는 것뿐이에요."
+    },
+    {
+        "key":  "K14355",
+        "speaker":  "Aysha 5100",
+        "scene":  "B502_D01_Presentation",
+        "en":  "Like a plant at sunrise?",
+        "ko":  "해 뜰 무렵의 식물처럼요?"
+    },
+    {
+        "key":  "K14356",
+        "speaker":  "Aysha 5100",
+        "scene":  "B502_D01_Presentation",
+        "en":  "Like dew. ",
+        "ko":  "이슬처럼요."
+    },
+    {
+        "key":  "K14357",
+        "speaker":  "Aysha 5100",
+        "scene":  "B502_D01_Presentation",
+        "en":  "The only difference is the surface. That's all.",
+        "ko":  "다른 건 표면뿐이에요. 그게 다예요."
+    },
+    {
+        "key":  "K14358",
+        "speaker":  "Aysha 5100",
+        "scene":  "B502_D01_Presentation",
+        "en":  "Anyone care for some tea?",
+        "ko":  "차 한잔 드실 분 계세요?"
+    },
+    {
+        "key":  "K14359",
+        "speaker":  "Rashid",
+        "scene":  "B502_D01_Presentation",
+        "en":  "Thank you, my daughter. We will have some as soon as Jack has finished our presentation.",
+        "ko":  "고맙구나, 딸아. 잭이 시연을 마치자마자 마시마."
+    },
+    {
+        "key":  "K14360",
+        "speaker":  "Aysha 5100",
+        "scene":  "B502_D01_Presentation",
+        "en":  "Mind if I watch?",
+        "ko":  "저도 구경해도 될까요?"
+    },
+    {
+        "key":  "K14361",
+        "speaker":  "Aysha 5100",
+        "scene":  "B502_D01_Presentation",
+        "en":  "One could join those two and build a singing donkey clock.",
+        "ko":  "저 둘을 합치면 노래하는 당나귀 시계를 만들 수도 있겠네요."
+    },
+    {
+        "key":  "K14362",
+        "speaker":  "Aysha 5100",
+        "scene":  "B502_D01_Presentation",
+        "en":  "One song after every hour.",
+        "ko":  "매시간 노래를 한 곡씩 부르는 거예요."
+    },
+    {
+        "key":  "K14363",
+        "speaker":  "Jack",
+        "scene":  "B502_D01_Presentation",
+        "en":  "Wouldn't that be annoying?",
+        "ko":  "그럼 귀찮지 않을까요?"
+    },
+    {
+        "key":  "K14364",
+        "speaker":  "Aysha 5100",
+        "scene":  "B502_D01_Presentation",
+        "en":  "Actually, I think it would be charming.",
+        "ko":  "전 오히려 매력적일 것 같은데요."
+    },
+    {
+        "key":  "K14365",
+        "speaker":  "Jack",
+        "scene":  "B502_D01_Presentation",
+        "en":  "That would be pretty clever.",
+        "ko":  "꽤 영리한 방법이네요."
+    },
+    {
+        "key":  "K14366",
+        "speaker":  "Aysha 5100",
+        "scene":  "B502_D01_Presentation",
+        "en":  "I know, right?",
+        "ko":  "그렇죠?"
+    },
+    {
+        "key":  "K14367",
+        "speaker":  "Aysha 5100",
+        "scene":  "B502_D01_Presentation",
+        "en":  "You could be the one to build it.",
+        "ko":  "잭이 직접 만들어 보세요."
+    },
+    {
+        "key":  "K14368",
+        "speaker":  "Jack",
+        "scene":  "B502_D01_Presentation",
+        "en":  "That would be unfair. It's your invention.",
+        "ko":  "그건 반칙이에요. 아이샤 씨의 발명품이잖아요."
+    },
+    {
+        "key":  "K14369",
+        "speaker":  "Aysha 5100",
+        "scene":  "B502_D01_Presentation",
+        "en":  "I would let you have it. Or we design it together?",
+        "ko":  "제가 양보할게요. 아니면 같이 설계해 볼까요?"
+    },
+    {
+        "key":  "K14370",
+        "speaker":  "Basim",
+        "scene":  "B502_D01_Presentation",
+        "en":  "You still haven't shown us that statuette, yet.",
+        "ko":  "아직 그 작은 조각상은 보여 주지 않았네."
+    },
+    {
+        "key":  "K14371",
+        "speaker":  "Rashid",
+        "scene":  "B502_D01_Presentation",
+        "en":  "Jack, if you may.",
+        "ko":  "잭, 부탁하네."
+    },
+    {
+        "key":  "K14372",
+        "speaker":  "Jack",
+        "scene":  "B502_D01_Presentation",
+        "en":  "She's right.",
+        "ko":  "그녀 말이 맞아요."
+    },
+    {
+        "key":  "K14373",
+        "speaker":  "Jack",
+        "scene":  "B502_D01_Presentation",
+        "en":  "I think you may be on to something.",
+        "ko":  "아이샤 씨가 핵심을 짚은 것 같아요."
+    },
+    {
+        "key":  "K14374",
+        "speaker":  "Aysha 5100",
+        "scene":  "B502_D01_Presentation",
+        "en":  "Am I?",
+        "ko":  "제가요?"
+    },
+    {
+        "key":  "K14375",
+        "speaker":  "Aysha 5100",
+        "scene":  "B502_D01_Presentation",
+        "en":  "Of course, I had no intention of disturbing your conversation.",
+        "ko":  "물론 대화를 방해할 생각은 없었어요."
+    },
+    {
+        "key":  "K14376",
+        "speaker":  "Aysha 5100",
+        "scene":  "B502_D01_Presentation",
+        "en":  "But if you can find out why there is dew gathering on a plant, you may understand why that woman is so weepy.",
+        "ko":  "하지만 식물에 왜 이슬이 맺히는지 알아내면, 저 여인이 왜 저렇게 눈물을 흘리는지도 이해할 수 있을 거예요."
+    },
+    {
+        "key":  "K14377",
+        "speaker":  "Aysha 5100",
+        "scene":  "B502_D01_Presentation",
+        "en":  "So, who wants a cup of tea?",
+        "ko":  "자, 차 드실 분?"
+    },
+    {
+        "key":  "K14378",
+        "speaker":  "Jack",
+        "scene":  "B502_D01_Presentation",
+        "en":  "I'll have some.",
+        "ko":  "전 마실게요."
+    },
+    {
+        "key":  "K14379",
+        "speaker":  "Basim",
+        "scene":  "B502_D01_Presentation",
+        "en":  "Your daughter is quite something, Raschid. A scholar in her own right.",
+        "ko":  "자네 딸이 대단하군, 라시드. 어엿한 학자야."
+    },
+    {
+        "key":  "K14380",
+        "speaker":  "Rashid",
+        "scene":  "B502_D01_Presentation",
+        "en":  "I know. I'd rather she wasn't.",
+        "ko":  "알고 있네. 그러지 않았으면 싶네만."
+    },
+    {
+        "key":  "K14381",
+        "speaker":  "Rashid",
+        "scene":  "B502_D01_Presentation",
+        "en":  "It would make marrying her off so much easier.",
+        "ko":  "그랬다면 시집보내기가 훨씬 수월했을 텐데."
+    },
+    {
+        "key":  "K14382",
+        "speaker":  "Jack",
+        "scene":  "B502_D01_Presentation",
+        "en":  "Maybe the dew originates from invisible water in the air.",
+        "ko":  "어쩌면 이슬은 공기 중에 보이지 않는 물에서 생기는 걸지도 몰라요."
+    },
+    {
+        "key":  "K14383",
+        "speaker":  "Jack",
+        "scene":  "B502_D01_Presentation",
+        "en":  "Water that stays hidden when it's hot.",
+        "ko":  "더울 때는 숨어 있는 물 말이에요."
+    },
+    {
+        "key":  "K14384",
+        "speaker":  "Adriel",
+        "scene":  "B502_D01_Presentation",
+        "en":  "Oh, I am certain that won't stay a problem for long.",
+        "ko":  "허, 그 문제는 머지않아 해결될 걸세."
+    },
+    {
+        "key":  "K14385",
+        "speaker":  "Item",
+        "scene":  "B502_i001_doc_banumusa",
+        "en":  "The Banū Mūsā–<br/><br/>The Banū Mūsā brothers were three scholars of Persian decent, who lived in Baghdad in the 9th century. They are known for the ”Book of Ingenious Devices,” a large illustrated collection of mechanical appliances and automata. Those automata were largely designed for entertainment, but featured innovative engineering. The brothers also wrote books on astronomy, astrology and geometry, the last of which had a great influence on both Islamic and European mathematicians.<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/><br/>",
+        "ko":  "바누 무사–<br/><br/>바누 무사 형제는 9세기 바그다드에 살았던 페르시아계 학자 삼 형제였다. 이들은 기계 장치와 자동 인형을 다수 수록한 삽화집 “기발한 장치의 서”로 유명하다. 이 자동 인형들은 주로 오락용으로 만들어졌지만 혁신적인 공학 기술을 담고 있었다. 형제는 천문학, 점성술, 기하학에 관한 책도 썼는데, 특히 기하학 저서는 이슬람과 유럽 수학자 모두에게 큰 영향을 미쳤다.<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/><br/>"
+    },
+    {
+        "key":  "K14386",
+        "speaker":  "Item",
+        "scene":  "B502_Items",
+        "en":  "Very primitive compared to the rest in here.",
+        "ko":  "여기 있는 다른 것들에 비하면 아주 원시적이야."
+    },
+    {
+        "key":  "K14387",
+        "speaker":  "Item",
+        "scene":  "B502_Items",
+        "en":  "It's filled with water.",
+        "ko":  "물이 가득 차 있어."
+    },
+    {
+        "key":  "K14388",
+        "speaker":  "Item",
+        "scene":  "B502_Items",
+        "en":  "It's empty.",
+        "ko":  "비어 있어."
+    },
+    {
+        "key":  "K14389",
+        "speaker":  "Item",
+        "scene":  "B502_Items",
+        "en":  "Raschid must never know I burned down a cathedral.",
+        "ko":  "내가 대성당을 불태웠다는 걸 라시드가 절대 알아서는 안 돼."
+    },
+    {
+        "key":  "K14390",
+        "speaker":  "Item",
+        "scene":  "B502_Items",
+        "en":  "I need to put it somewhere cold...",
+        "ko":  "차가운 곳에 두어야 해..."
+    },
+    {
+        "key":  "K14391",
+        "speaker":  "Item",
+        "scene":  "B502_Items",
+        "en":  "The Banū Mūsā",
+        "ko":  "바누 무사"
+    },
+    {
+        "key":  "K14392",
+        "speaker":  "",
+        "scene":  "B502_presentdevices",
+        "en":  "Present all three devices.",
+        "ko":  "세 가지 장치를 모두 시연하기."
+    },
+    {
+        "key":  "K14393",
+        "speaker":  "Thought",
+        "scene":  "B502_Thoughts",
+        "en":  "one of Raschid's new toys",
+        "ko":  "라시드의 새 장난감 중 하나야"
+    },
+    {
+        "key":  "K14394",
+        "speaker":  "Thought",
+        "scene":  "B502_Thoughts",
+        "en":  "it's from a country far east of here",
+        "ko":  "여기서 동쪽으로 아주 먼 나라에서 온 거야"
+    },
+    {
+        "key":  "K14395",
+        "speaker":  "Thought",
+        "scene":  "B502_Thoughts",
+        "en":  "it runs with water alone",
+        "ko":  "물만으로 움직여"
+    },
+    {
+        "key":  "K14396",
+        "speaker":  "Thought",
+        "scene":  "B502_Thoughts",
+        "en":  "another new device",
+        "ko":  "또 다른 새 장치야"
+    },
+    {
+        "key":  "K14397",
+        "speaker":  "Thought",
+        "scene":  "B502_Thoughts",
+        "en":  "this one works with steam",
+        "ko":  "이건 증기로 작동해"
+    },
+    {
+        "key":  "K14398",
+        "speaker":  "Thought",
+        "scene":  "B502_Thoughts",
+        "en":  "pure ingenuity",
+        "ko":  "순수한 창의력의 산물이야"
+    },
+    {
+        "key":  "K14399",
+        "speaker":  "Thought",
+        "scene":  "B502_Thoughts",
+        "en":  "plain wood with stone eyes",
+        "ko":  "돌로 된 눈을 박은 평범한 나무야"
+    },
+    {
+        "key":  "K14400",
+        "speaker":  "Thought",
+        "scene":  "B502_Thoughts",
+        "en":  "with no mechanism or machinery",
+        "ko":  "기계 장치나 부품도 전혀 없어"
+    },
+    {
+        "key":  "K14401",
+        "speaker":  "Thought",
+        "scene":  "B502_Thoughts",
+        "en":  "no one knows how she works...",
+        "ko":  "어떤 원리인지 아무도 몰라..."
+    },
+    {
+        "key":  "K14402",
+        "speaker":  "Thought",
+        "scene":  "B502_Thoughts",
+        "en":  "a shady spot",
+        "ko":  "그늘진 곳"
+    },
+    {
+        "key":  "K14403",
+        "speaker":  "Thought",
+        "scene":  "B502_Thoughts",
+        "en":  "to avoid the midday sun",
+        "ko":  "한낮의 햇볕을 피하고"
+    },
+    {
+        "key":  "K14404",
+        "speaker":  "Thought",
+        "scene":  "B502_Thoughts",
+        "en":  "and surround oneself with wonders",
+        "ko":  "경이로운 물건들에 둘러싸여 지내기 좋은 곳이야"
+    },
+    {
+        "key":  "K14405",
+        "speaker":  "Thought",
+        "scene":  "B502_Thoughts",
+        "en":  "it's fitted perfectly into the device",
+        "ko":  "장치에 딱 맞게 끼워져 있어"
+    },
+    {
+        "key":  "K14406",
+        "speaker":  "Thought",
+        "scene":  "B502_Thoughts",
+        "en":  "it usually holds the small container",
+        "ko":  "보통 작은 용기를 놓는 자리야"
+    },
+    {
+        "key":  "K14407",
+        "speaker":  "Thought",
+        "scene":  "B502_Thoughts",
+        "en":  "I'll put it back soon",
+        "ko":  "곧 제자리에 돌려놓아야지"
+    },
+    {
+        "key":  "K14408",
+        "speaker":  "Thought",
+        "scene":  "B502_Thoughts",
+        "en":  "but the device needs water",
+        "ko":  "하지만 장치에 물이 필요해"
+    },
+    {
+        "key":  "K14409",
+        "speaker":  "Thought",
+        "scene":  "B502_Thoughts",
+        "en":  "but can be easily removed",
+        "ko":  "하지만 쉽게 빼낼 수 있어"
+    },
+    {
+        "key":  "K14410",
+        "speaker":  "Thought",
+        "scene":  "B502_Thoughts",
+        "en":  "usually holds water",
+        "ko":  "보통 물을 담아 두는 곳이야"
+    },
+    {
+        "key":  "K14411",
+        "speaker":  "Thought",
+        "scene":  "B502_Thoughts",
+        "en":  "water to cool off in the afternoon",
+        "ko":  "오후에 더위를 식힐 물이야"
+    },
+    {
+        "key":  "K14412",
+        "speaker":  "Thought",
+        "scene":  "B502_Thoughts",
+        "en":  "too heavy to carry around",
+        "ko":  "들고 다니기엔 너무 무거워"
+    },
+    {
+        "key":  "K14413",
+        "speaker":  "Thought",
+        "scene":  "B502_Thoughts",
+        "en":  "a wick dipped in tallow and wrapped in wax",
+        "ko":  "수지에 담갔다가 밀랍으로 감싼 심지야"
+    },
+    {
+        "key":  "K14414",
+        "speaker":  "Thought",
+        "scene":  "B502_Thoughts",
+        "en":  "this too must have been a clever invention once",
+        "ko":  "이것도 한때는 기발한 발명품이었겠지"
+    },
+    {
+        "key":  "K14415",
+        "speaker":  "Thought",
+        "scene":  "B502_Thoughts",
+        "en":  "how easy it is to lose one's sense of awe",
+        "ko":  "경이로움을 잃어버리기는 참 쉽구나"
+    },
+    {
+        "key":  "K14416",
+        "speaker":  "Thought",
+        "scene":  "B502_Thoughts",
+        "en":  "rib-vaults...",
+        "ko":  "리브 궁륭..."
+    },
+    {
+        "key":  "K14417",
+        "speaker":  "Thought",
+        "scene":  "B502_Thoughts",
+        "en":  "...and pointed arches",
+        "ko":  "...그리고 첨두아치"
+    },
+    {
+        "key":  "K14418",
+        "speaker":  "Thought",
+        "scene":  "B502_Thoughts",
+        "en":  "these southern builders are geniuses",
+        "ko":  "이 남쪽 건축가들은 천재야"
+    },
+    {
+        "key":  "K14419",
+        "speaker":  "Stock Pilgrim Right",
+        "scene":  "B503_5060_Puenta_Camp",
+        "en":  "Ganz schön frech, die mit ihrem Kind.",
+        "ko":  "Ganz schön frech, die mit ihrem Kind."
+    },
+    {
+        "key":  "K14420",
+        "speaker":  "Stock Pilgrim Right",
+        "scene":  "B503_5060_Puenta_Camp",
+        "en":  "Richtig dreist.",
+        "ko":  "Richtig dreist."
+    },
+    {
+        "key":  "K14421",
+        "speaker":  "Stock Pilgrim Right",
+        "scene":  "B503_5060_Puenta_Camp",
+        "en":  "Kann ein Mann nicht einfach mal seine Ruhe haben?",
+        "ko":  "Kann ein Mann nicht einfach mal seine Ruhe haben?"
+    },
+    {
+        "key":  "K14422",
+        "speaker":  "Stock Pilgrim Right",
+        "scene":  "B503_5060_Puenta_Camp",
+        "en":  "Der Weg aus Babenberch war doch anstrengend genug.",
+        "ko":  "Der Weg aus Babenberch war doch anstrengend genug."
+    },
+    {
+        "key":  "K14423",
+        "speaker":  "Stock Pilgrim Right",
+        "scene":  "B503_5060_Puenta_Camp",
+        "en":  "Ein Kind hat hier auch gar nichts verloren.",
+        "ko":  "Ein Kind hat hier auch gar nichts verloren."
+    },
+    {
+        "key":  "K14424",
+        "speaker":  "Stock Pilgrim Right",
+        "scene":  "B503_5060_Puenta_Camp",
+        "en":  "Stimmt doch, oder?",
+        "ko":  "Stimmt doch, oder?"
+    },
+    {
+        "key":  "K14425",
+        "speaker":  "Stock Pilgrim Left",
+        "scene":  "B503_5060_Puenta_Camp",
+        "en":  "Psssht! Jetzt ist aber gut!",
+        "ko":  "Psssht! Jetzt ist aber gut!"
+    },
+    {
+        "key":  "K14426",
+        "speaker":  "Aliena",
+        "scene":  "B503_5060_Puenta_Camp",
+        "en":  "He likes the warmth.",
+        "ko":  "따뜻한 게 좋은가 보네."
+    },
+    {
+        "key":  "K14427",
+        "speaker":  "Aliena",
+        "scene":  "B503_5060_Puenta_Camp",
+        "en":  "I am not burning that.",
+        "ko":  "저건 태우지 않을 거야."
+    },
+    {
+        "key":  "K14428",
+        "speaker":  "Aliena",
+        "scene":  "B503_5060_Puenta_Camp",
+        "en":  "I cannot burn my thoughts and I wouldn't want to.",
+        "ko":  "내 생각은 태울 수도 없고, 태우고 싶지도 않아."
+    },
+    {
+        "key":  "K14429",
+        "speaker":  "Puenta Old Woman",
+        "scene":  "B503_5070_Puenta_River",
+        "en":  "Come back to me. Please, come back to me.",
+        "ko":  "돌아와 줘. 제발, 돌아와 줘."
+    },
+    {
+        "key":  "K14430",
+        "speaker":  "Puenta Old Woman",
+        "scene":  "B503_5070_Puenta_River",
+        "en":  "Where are you? Where did you go?",
+        "ko":  "어디 있니? 어디로 간 거야?"
+    },
+    {
+        "key":  "K14431",
+        "speaker":  "Aliena",
+        "scene":  "B503_5070_Puenta_River",
+        "en":  "Dear Lord, what are you doing?",
+        "ko":  "세상에, 뭐 하시는 거예요?"
+    },
+    {
+        "key":  "K14432",
+        "speaker":  "Aliena",
+        "scene":  "B503_5070_Puenta_River",
+        "en":  "You should get out of the water. It's freezing!",
+        "ko":  "물에서 나오셔야 해요. 얼어붙을 듯이 차갑다고요!"
+    },
+    {
+        "key":  "K14433",
+        "speaker":  "Puenta Old Woman",
+        "scene":  "B503_5070_Puenta_River",
+        "en":  "My ring. I lost my ring.",
+        "ko":  "내 반지예요. 반지를 잃어버렸어요."
+    },
+    {
+        "key":  "K14434",
+        "speaker":  "Puenta Old Woman",
+        "scene":  "B503_5070_Puenta_River",
+        "en":  "Dear Lord, please show mercy.",
+        "ko":  "주님, 제발 자비를 베푸소서."
+    },
+    {
+        "key":  "K14435",
+        "speaker":  "Aliena",
+        "scene":  "B503_5070_Puenta_River",
+        "en":  "The cold will kill you.",
+        "ko":  "이 추위에 얼어 죽고 말 거예요."
+    },
+    {
+        "key":  "K14436",
+        "speaker":  "Puenta Old Woman",
+        "scene":  "B503_5070_Puenta_River",
+        "en":  "I can't leave without my ring.",
+        "ko":  "반지 없이는 못 나가요."
+    },
+    {
+        "key":  "K14437",
+        "speaker":  "Aliena",
+        "scene":  "B503_5070_Puenta_River",
+        "en":  "She's not listening.",
+        "ko":  "내 말이 안 들리나 봐."
+    },
+    {
+        "key":  "K14438",
+        "speaker":  "Aliena",
+        "scene":  "B503_5070_Puenta_River",
+        "en":  "I found it.",
+        "ko":  "찾았어요."
+    },
+    {
+        "key":  "K14439",
+        "speaker":  "Puenta Old Woman",
+        "scene":  "B503_5070_Puenta_River",
+        "en":  "Yes! Oh, thank you! Thank you so much.",
+        "ko":  "아! 오, 고마워요! 정말 고마워요."
+    },
+    {
+        "key":  "K14440",
+        "speaker":  "Puenta Old Woman",
+        "scene":  "B503_5070_Puenta_River",
+        "en":  "You are a very kind woman! So very very kind!",
+        "ko":  "정말 착한 분이시군요! 정말이지 너무나 착해요!"
+    },
+    {
+        "key":  "K14441",
+        "speaker":  "Aliena",
+        "scene":  "B503_5070_Puenta_River",
+        "en":  "I am glad I could help.",
+        "ko":  "도움이 되어 다행이에요."
+    },
+    {
+        "key":  "K14442",
+        "speaker":  "Puenta Old Woman",
+        "scene":  "B503_5070_Puenta_River",
+        "en":  "Hm, yes, yes, thank you! Thank you so much!",
+        "ko":  "음, 네, 네, 고마워요! 정말 고마워요!"
+    },
+    {
+        "key":  "K14443",
+        "speaker":  "Aliena",
+        "scene":  "B503_5070_Puenta_River",
+        "en":  "I washed him already.",
+        "ko":  "아기는 이미 씻겼어."
+    },
+    {
+        "key":  "K14444",
+        "speaker":  "Aliena",
+        "scene":  "B503_5070_Puenta_River",
+        "en":  "Tomorrow.",
+        "ko":  "내일 하자."
+    },
+    {
+        "key":  "K14445",
+        "speaker":  "Aliena",
+        "scene":  "B503_5071_Establisher_Camino",
+        "en":  "The pilgrim trails across France converged at Ostabat, in the foothills of the Pyrenees. ",
+        "ko":  "프랑스 전역의 순례길은 피레네산맥 기슭의 오스타바트에서 하나로 모였다."
+    },
+    {
+        "key":  "K14446",
+        "speaker":  "Aliena",
+        "scene":  "B503_5071_Establisher_Camino",
+        "en":  "There the group of twenty or so pilgrims who had been travelling alongside me since I had left Tours swelled to about seventy.",
+        "ko":  "그곳에서 투르를 떠난 뒤 나와 함께 이동하던 스무 명 남짓한 순례자 무리는 일흔 명가량으로 불어났다."
+    },
+    {
+        "key":  "K14447",
+        "speaker":  "Aliena",
+        "scene":  "B503_5071_Establisher_Camino",
+        "en":  "Some were prosperous citizens, some probably on the run from justice, a few drunks, and several monks and clergymen. ",
+        "ko":  "그중에는 부유한 시민도 있었고, 법망을 피해 달아난 듯한 자들, 술꾼 몇 명, 그리고 여러 수도사와 성직자도 있었다."
+    },
+    {
+        "key":  "K14448",
+        "speaker":  "Aliena",
+        "scene":  "B503_5071_Establisher_Camino",
+        "en":  "Several languages were spoken, including Flemish, a German tongue, and a southern French language called Oc. ",
+        "ko":  "플랑드르어, 독일어 방언, 오크어라 불리는 남부 프랑스어 등 여러 언어가 쓰였다."
+    },
+    {
+        "key":  "K14449",
+        "speaker":  "Aliena",
+        "scene":  "B503_5071_Establisher_Camino",
+        "en":  "Nevertheless there was no lack of communication among them, and as we crossed the Pyrenees they sang, played games, told stories, and—in several cases—had love affairs.",
+        "ko":  "그럼에도 그들 사이에 소통의 어려움은 없었고, 피레네산맥을 넘는 동안 사람들은 노래하고 놀이를 하고 이야기를 나누었으며—몇몇은 연애를 하기도 했다."
+    },
+    {
+        "key":  "K14450",
+        "speaker":  "Aliena",
+        "scene":  "B503_5071_Establisher_Camino",
+        "en":  "While my baby and I kept mostly to ourselves...",
+        "ko":  "그동안 나와 아기는 대개 우리끼리 지냈다..."
+    },
+    {
+        "key":  "K14451",
+        "speaker":  "Aliena",
+        "scene":  "B503_5080_Compostella_Street",
+        "en":  "I was told he used to stay here.",
+        "ko":  "그 사람이 여기에 머물렀었다고 들었어요."
+    },
+    {
+        "key":  "K14452",
+        "speaker":  "Inkeep",
+        "scene":  "B503_5080_Compostella_Street",
+        "en":  "Dis que o rubio está aquí?",
+        "ko":  "Dis que o rubio está aquí?"
+    },
+    {
+        "key":  "K14453",
+        "speaker":  "Inkeep",
+        "scene":  "B503_5080_Compostella_Street",
+        "en":  "Ah, xa sei a quen andas a buscar!",
+        "ko":  "Ah, xa sei a quen andas a buscar!"
+    },
+    {
+        "key":  "K14454",
+        "speaker":  "Inkeep",
+        "scene":  "B503_5080_Compostella_Street",
+        "en":  "Xurxo?",
+        "ko":  "Xurxo?"
+    },
+    {
+        "key":  "K14455",
+        "speaker":  "Red Haired Spaniard",
+        "scene":  "B503_5080_Compostella_Street",
+        "en":  "Que foi?",
+        "ko":  "Que foi?"
+    },
+    {
+        "key":  "K14456",
+        "speaker":  "Inkeep",
+        "scene":  "B503_5080_Compostella_Street",
+        "en":  "O raparigo este éche fillo teu?",
+        "ko":  "O raparigo este éche fillo teu?"
+    },
+    {
+        "key":  "K14457",
+        "speaker":  "Red Haired Spaniard",
+        "scene":  "B503_5080_Compostella_Street",
+        "en":  "Pois... Non che sei... Case que non, eh?",
+        "ko":  "Pois... Non che sei... Case que non, eh?"
+    },
+    {
+        "key":  "K14458",
+        "speaker":  "Aliena",
+        "scene":  "B503_5080_Compostella_Street",
+        "en":  "No, he's not the man I am looking for.",
+        "ko":  "아니요, 내가 찾는 사람이 아니에요."
+    },
+    {
+        "key":  "K14459",
+        "speaker":  "Inkeep",
+        "scene":  "B503_5080_Compostella_Street",
+        "en":  "Semella que desta aínda zafas.",
+        "ko":  "Semella que desta aínda zafas."
+    },
+    {
+        "key":  "K14460",
+        "speaker":  "Red Haired Spaniard",
+        "scene":  "B503_5080_Compostella_Street",
+        "en":  "Uf!",
+        "ko":  "Uf!"
+    },
+    {
+        "key":  "K14461",
+        "speaker":  "Aliena",
+        "scene":  "B503_5080_Compostella_Street",
+        "en":  "He's a mason. He builds things like that.",
+        "ko":  "석공이에요. 저런 걸 만드는 사람이라고요."
+    },
+    {
+        "key":  "K14462",
+        "speaker":  "Inkeep",
+        "scene":  "B503_5080_Compostella_Street",
+        "en":  "Ah, éche masón? Albanel?",
+        "ko":  "Ah, éche masón? Albanel?"
+    },
+    {
+        "key":  "K14463",
+        "speaker":  "Aliena",
+        "scene":  "B503_5080_Compostella_Street",
+        "en":  "Si! Si, a masón! It's the same word in Galician.",
+        "ko":  "Si! Si, masón! 갈리시아어로도 같은 단어네요."
+    },
+    {
+        "key":  "K14464",
+        "speaker":  "Inkeep",
+        "scene":  "B503_5080_Compostella_Street",
+        "en":  "Por aquí pasan unha morea de masóns.",
+        "ko":  "Por aquí pasan unha morea de masóns."
+    },
+    {
+        "key":  "K14465",
+        "speaker":  "Aliena",
+        "scene":  "B503_5080_Compostella_Street",
+        "en":  "Well, he's a mason and he has red hair.",
+        "ko":  "음, 석공이고 빨간 머리예요."
+    },
+    {
+        "key":  "K14466",
+        "speaker":  "Aliena",
+        "scene":  "B503_5080_Compostella_Street",
+        "en":  "He is also very knowledgable, but how do I tell you that?",
+        "ko":  "게다가 아는 것도 아주 많은 사람인데, 그걸 어떻게 설명해야 할까요?"
+    },
+    {
+        "key":  "K14467",
+        "speaker":  "Aliena",
+        "scene":  "B503_5080_Compostella_Street",
+        "en":  "Can you help us translate?",
+        "ko":  "통역 좀 도와주실 수 있나요?"
+    },
+    {
+        "key":  "K14468",
+        "speaker":  "Stock Pilgrim Front",
+        "scene":  "B503_5080_Compostella_Street",
+        "en":  "O inglés non cho falo, desculpa.",
+        "ko":  "O inglés non cho falo, desculpa."
+    },
+    {
+        "key":  "K14469",
+        "speaker":  "Aliena",
+        "scene":  "B503_5080_Compostella_Street",
+        "en":  "He likes to craft things.",
+        "ko":  "물건 만드는 걸 좋아해요."
+    },
+    {
+        "key":  "K14470",
+        "speaker":  "Aliena",
+        "scene":  "B503_5080_Compostella_Street",
+        "en":  "Like jars or strange machinery.",
+        "ko":  "항아리나 신기한 기계 장치 같은 거요."
+    },
+    {
+        "key":  "K14471",
+        "speaker":  "Inkeep",
+        "scene":  "B503_5080_Compostella_Street",
+        "en":  "Que diantres andará a dicir a muller esa?",
+        "ko":  "Que diantres andará a dicir a muller esa?"
+    },
+    {
+        "key":  "K14472",
+        "speaker":  "Aliena",
+        "scene":  "B503_5090_Toledo_Ext",
+        "en":  "You are about to meet your father.",
+        "ko":  "이제 곧 네 아버지를 만나게 될 거야."
+    },
+    {
+        "key":  "K14473",
+        "speaker":  "Aliena",
+        "scene":  "B503_5090_Toledo_Ext",
+        "en":  "Please, be here.",
+        "ko":  "제발, 여기 있기를."
+    },
+    {
+        "key":  "K14474",
+        "speaker":  "Aliena",
+        "scene":  "B503_5090_Toledo_Ext",
+        "en":  "You would like that, wouldn't you?",
+        "ko":  "너도 좋겠지, 그렇지?"
+    },
+    {
+        "key":  "K14475",
+        "speaker":  "Aliena",
+        "scene":  "B503_5090_Toledo_Ext",
+        "en":  "What if I never find him?",
+        "ko":  "만약 영영 못 찾으면 어쩌지?"
+    },
+    {
+        "key":  "K14476",
+        "speaker":  "Aliena",
+        "scene":  "B503_5090_Toledo_Ext",
+        "en":  "Imagine living in a house like this.",
+        "ko":  "이런 집에서 산다고 상상해 봐."
+    },
+    {
+        "key":  "K14477",
+        "speaker":  "Aliena",
+        "scene":  "B503_5090_Toledo_Ext",
+        "en":  "What will he think of me now?",
+        "ko":  "지금 내 모습을 보면 잭이 어떻게 생각할까?"
+    },
+    {
+        "key":  "K14478",
+        "speaker":  "Aliena",
+        "scene":  "B503_5090_Toledo_Ext",
+        "en":  "I am certain your father yearns to build something like this.",
+        "ko":  "네 아버지도 이런 걸 짓고 싶어 할 게 분명해."
+    },
+    {
+        "key":  "K14479",
+        "speaker":  "Aliena",
+        "scene":  "B503_5090_Toledo_Ext",
+        "en":  "Wouldn't that be perfect for us? ",
+        "ko":  "우리한테 딱 맞지 않을까?"
+    },
+    {
+        "key":  "K14480",
+        "speaker":  "Aliena",
+        "scene":  "B503_5090_Toledo_Ext",
+        "en":  "A cool shade protecting our heads from the sun?",
+        "ko":  "햇볕을 가려 주는 시원한 그늘이라니."
+    },
+    {
+        "key":  "K14481",
+        "speaker":  "Aliena",
+        "scene":  "B503_5100_Toledo_Int",
+        "en":  "Who in their right mind would shoot a ceiling like this.",
+        "ko":  "제정신인 누가 이런 천장을 쏘겠어."
+    },
+    {
+        "key":  "K14482",
+        "speaker":  "Aliena",
+        "scene":  "B503_5100_Toledo_Int",
+        "en":  "Everything in here is shouting his name.",
+        "ko":  "이 안의 모든 게 잭의 이름을 외치고 있어."
+    },
+    {
+        "key":  "K14483",
+        "speaker":  "Aliena",
+        "scene":  "B503_5100_Toledo_Int",
+        "en":  "This thing is far more elaborate than the slingshot.",
+        "ko":  "이건 새총보다 훨씬 정교하네."
+    },
+    {
+        "key":  "K14484",
+        "speaker":  "Aliena",
+        "scene":  "B503_5100_Toledo_Int",
+        "en":  "It's his!",
+        "ko":  "잭의 거야!"
+    },
+    {
+        "key":  "K14485",
+        "speaker":  "",
+        "scene":  "B503_calmbaby",
+        "en":  "Calm the baby.",
+        "ko":  "아기 달래기."
+    },
+    {
+        "key":  "K14486",
+        "speaker":  "Clue/Note",
+        "scene":  "B503_Clues",
+        "en":  "I wonder what Jack looks like nowadays?",
+        "ko":  "요즘 잭은 어떤 모습일까?"
+    },
+    {
+        "key":  "K14487",
+        "speaker":  "Clue/Note",
+        "scene":  "B503_Clues",
+        "en":  "I am starting to forget details of his face...",
+        "ko":  "잭 얼굴의 세세한 부분이 점점 잊혀 가고 있어..."
+    },
+    {
+        "key":  "K14488",
+        "speaker":  "Aliena",
+        "scene":  "B503_Cutscenes",
+        "en":  "Hush now, hm?",
+        "ko":  "쉬이, 자, 응?"
+    },
+    {
+        "key":  "K14489",
+        "speaker":  "Aliena",
+        "scene":  "B503_Cutscenes",
+        "en":  "After months of hard travel the child and I finally reached Santiago de Compostela.",
+        "ko":  "몇 달간의 고된 여정 끝에 아기와 나는 마침내 산티아고 데 콤포스텔라에 도착했다."
+    },
+    {
+        "key":  "K14490",
+        "speaker":  "Aliena",
+        "scene":  "B503_Cutscenes",
+        "en":  "In the evening we attended mass in the great cathedral, then started to roam the town looking for my dear Jack.",
+        "ko":  "저녁에는 웅장한 대성당에서 미사에 참석했고, 그 뒤 사랑하는 잭을 찾아 마을을 헤매기 시작했다."
+    },
+    {
+        "key":  "K14491",
+        "speaker":  "Aliena",
+        "scene":  "B503_Cutscenes",
+        "en":  "It was almost dawn when finally a priest pointed me to an inn close by.",
+        "ko":  "날이 거의 밝아 올 무렵, 마침내 한 사제가 근처 여관을 알려 주었다."
+    },
+    {
+        "key":  "K14492",
+        "speaker":  "Aliena",
+        "scene":  "B503_Cutscenes",
+        "en":  "Buenos día!",
+        "ko":  "Buenos día!"
+    },
+    {
+        "key":  "K14493",
+        "speaker":  "Aliena",
+        "scene":  "B503_Cutscenes",
+        "en":  "Parlez-vous français? English?",
+        "ko":  "Parlez-vous français? 영어 하시나요?"
+    },
+    {
+        "key":  "K14494",
+        "speaker":  "5090CU Servant",
+        "scene":  "B503_Cutscenes",
+        "en":  "Of course. How may I help you?",
+        "ko":  "물론입니다. 무엇을 도와드릴까요?"
+    },
+    {
+        "key":  "K14495",
+        "speaker":  "Aliena",
+        "scene":  "B503_Cutscenes",
+        "en":  "I was told a man named Jack Jackson lives in this house.",
+        "ko":  "잭 잭슨이라는 분이 이 집에 산다고 들었어요."
+    },
+    {
+        "key":  "K14496",
+        "speaker":  "5090CU Servant",
+        "scene":  "B503_Cutscenes",
+        "en":  "Who told you this?",
+        "ko":  "누가 그리 말씀하셨습니까?"
+    },
+    {
+        "key":  "K14497",
+        "speaker":  "Aliena",
+        "scene":  "B503_Cutscenes",
+        "en":  "A group of scholars living at the edge of town.",
+        "ko":  "마을 변두리에 사는 학자들이요."
+    },
+    {
+        "key":  "K14498",
+        "speaker":  "Aliena",
+        "scene":  "B503_Cutscenes",
+        "en":  "They said he used to translate old scriptures about mathematics before he moved here.",
+        "ko":  "이곳으로 옮겨 오기 전에 수학에 관한 옛 문헌을 번역했다고 들었어요."
+    },
+    {
+        "key":  "K14499",
+        "speaker":  "5090CU Servant",
+        "scene":  "B503_Cutscenes",
+        "en":  "Please, wait here. I will talk with Master Raschid.",
+        "ko":  "잠시 여기서 기다려 주십시오. 라시드 주인님께 여쭤보겠습니다."
+    },
+    {
+        "key":  "K14500",
+        "speaker":  "Aliena",
+        "scene":  "B503_Cutscenes",
+        "en":  "I was told a man named Jack Builder lives in this house.",
+        "ko":  "잭 빌더라는 분이 이 집에 산다고 들었어요."
+    },
+    {
+        "key":  "K14501",
+        "speaker":  "Choice",
+        "scene":  "B503_D1",
+        "en":  "”Are you getting warmer?”",
+        "ko":  "“몸은 좀 녹으셨어요?”"
+    },
+    {
+        "key":  "K14502",
+        "speaker":  "Choice",
+        "scene":  "B503_D1",
+        "en":  "”Tell me about your ring.”",
+        "ko":  "“반지 얘기를 들려주세요.”"
+    },
+    {
+        "key":  "K14503",
+        "speaker":  "Choice",
+        "scene":  "B503_D1",
+        "en":  "”Why did you leave?”",
+        "ko":  "“왜 떠나셨어요?”"
+    },
+    {
+        "key":  "K14504",
+        "speaker":  "Choice",
+        "scene":  "B503_D1",
+        "en":  "”Tell me about your stepmother.”",
+        "ko":  "“새어머니 얘기를 들려주세요.”"
+    },
+    {
+        "key":  "K14505",
+        "speaker":  "Choice",
+        "scene":  "B503_D1",
+        "en":  "”Maybe you really weren't happy.”",
+        "ko":  "“어쩌면 정말 행복하지 않았던 걸지도 몰라요.”"
+    },
+    {
+        "key":  "K14506",
+        "speaker":  "Choice",
+        "scene":  "B503_D1",
+        "en":  "”Why didn't you go back?”",
+        "ko":  "“왜 돌아가지 않으셨어요?”"
+    },
+    {
+        "key":  "K14507",
+        "speaker":  "Choice",
+        "scene":  "B503_D1",
+        "en":  "”It was courageous of you to leave.”",
+        "ko":  "“떠나신 건 용기 있는 일이었어요.”"
+    },
+    {
+        "key":  "K14508",
+        "speaker":  "Choice",
+        "scene":  "B503_D1",
+        "en":  "”Actually, we have much in common.”",
+        "ko":  "“사실 우리 둘은 공통점이 많아요.”"
+    },
+    {
+        "key":  "K14509",
+        "speaker":  "Choice",
+        "scene":  "B503_D1",
+        "en":  "”You are too hard on yourself.”",
+        "ko":  "“스스로를 너무 몰아세우지 마세요.”"
+    },
+    {
+        "key":  "K14510",
+        "speaker":  "Aliena",
+        "scene":  "B503_D01_Blindwoman",
+        "en":  "Are you getting warmer?",
+        "ko":  "몸은 좀 녹으셨어요?"
+    },
+    {
+        "key":  "K14511",
+        "speaker":  "Puenta Old Woman",
+        "scene":  "B503_D01_Blindwoman",
+        "en":  "I am, thank you.",
+        "ko":  "네, 고마워요."
+    },
+    {
+        "key":  "K14512",
+        "speaker":  "Aliena",
+        "scene":  "B503_D01_Blindwoman",
+        "en":  "I can see this ring is very precious to you.",
+        "ko":  "이 반지가 아주 소중하신가 봐요."
+    },
+    {
+        "key":  "K14513",
+        "speaker":  "Puenta Old Woman",
+        "scene":  "B503_D01_Blindwoman",
+        "en":  "It was a gift from my stepmother.",
+        "ko":  "새어머니가 주신 선물이에요."
+    },
+    {
+        "key":  "K14514",
+        "speaker":  "Puenta Old Woman",
+        "scene":  "B503_D01_Blindwoman",
+        "en":  "She thought I would stay forever, but I didn't. ",
+        "ko":  "제가 영원히 곁에 있을 줄 아셨지만, 그러지 않았죠."
+    },
+    {
+        "key":  "K14515",
+        "speaker":  "Aliena",
+        "scene":  "B503_D01_Blindwoman",
+        "en":  "Why did you leave?",
+        "ko":  "왜 떠나셨어요?"
+    },
+    {
+        "key":  "K14516",
+        "speaker":  "Puenta Old Woman",
+        "scene":  "B503_D01_Blindwoman",
+        "en":  "Oh, I—I—",
+        "ko":  "오, 난—난—"
+    },
+    {
+        "key":  "K14517",
+        "speaker":  "Puenta Old Woman",
+        "scene":  "B503_D01_Blindwoman",
+        "en":  "I thought I didn't belong.",
+        "ko":  "내가 있을 곳이 아니라고 생각했어요."
+    },
+    {
+        "key":  "K14518",
+        "speaker":  "Puenta Old Woman",
+        "scene":  "B503_D01_Blindwoman",
+        "en":  "She always said I was her daughter, but I was sure she was lying.",
+        "ko":  "늘 나를 딸이라고 부르셨지만, 거짓말이라고 확신했죠."
+    },
+    {
+        "key":  "K14519",
+        "speaker":  "Puenta Old Woman",
+        "scene":  "B503_D01_Blindwoman",
+        "en":  "I was so selfish. And so stupid. Too stupid to see I really was happy. ",
+        "ko":  "내가 너무 이기적이었어요. 그리고 어리석었죠. 내가 정말 행복했다는 걸 모를 만큼 어리석었어요."
+    },
+    {
+        "key":  "K14520",
+        "speaker":  "Aliena",
+        "scene":  "B503_D01_Blindwoman",
+        "en":  "Tell me about your stepmother.",
+        "ko":  "새어머니 얘기를 들려주세요."
+    },
+    {
+        "key":  "K14521",
+        "speaker":  "Puenta Old Woman",
+        "scene":  "B503_D01_Blindwoman",
+        "en":  "She was such a kind woman. So very very kind.",
+        "ko":  "정말 착한 분이셨어요. 정말이지 너무나 착한 분이셨죠."
+    },
+    {
+        "key":  "K14522",
+        "speaker":  "Aliena",
+        "scene":  "B503_D01_Blindwoman",
+        "en":  "Maybe you really weren't happy.",
+        "ko":  "어쩌면 정말 행복하지 않았던 걸지도 몰라요."
+    },
+    {
+        "key":  "K14523",
+        "speaker":  "Puenta Old Woman",
+        "scene":  "B503_D01_Blindwoman",
+        "en":  "I—don't know.",
+        "ko":  "글쎄—모르겠어요."
+    },
+    {
+        "key":  "K14524",
+        "speaker":  "Puenta Old Woman",
+        "scene":  "B503_D01_Blindwoman",
+        "en":  "I was very young and thought I was unhappy, because I didn't live close to the sea.",
+        "ko":  "아주 어렸고, 바닷가에 살지 못해서 불행하다고 생각했어요."
+    },
+    {
+        "key":  "K14525",
+        "speaker":  "Puenta Old Woman",
+        "scene":  "B503_D01_Blindwoman",
+        "en":  "But in the end, the sea did not feel the same about me.",
+        "ko":  "하지만 결국 바다는 내 마음과 같지 않았죠."
+    },
+    {
+        "key":  "K14526",
+        "speaker":  "Puenta Old Woman",
+        "scene":  "B503_D01_Blindwoman",
+        "en":  "The cold there made me sick. It took away my sight.",
+        "ko":  "그곳의 추위 때문에 병이 들었어요. 시력도 잃었고요."
+    },
+    {
+        "key":  "K14527",
+        "speaker":  "Aliena",
+        "scene":  "B503_D01_Blindwoman",
+        "en":  "Why didn't you go back?",
+        "ko":  "왜 돌아가지 않으셨어요?"
+    },
+    {
+        "key":  "K14528",
+        "speaker":  "Puenta Old Woman",
+        "scene":  "B503_D01_Blindwoman",
+        "en":  "She had been so angry when I left.",
+        "ko":  "내가 떠날 때 너무 화가 나셨거든요."
+    },
+    {
+        "key":  "K14529",
+        "speaker":  "Puenta Old Woman",
+        "scene":  "B503_D01_Blindwoman",
+        "en":  "So angry and disappointed. She would have never let me return.",
+        "ko":  "너무 화나고 실망하셔서, 절대 나를 다시 받아 주지 않으셨을 거예요."
+    },
+    {
+        "key":  "K14530",
+        "speaker":  "Aliena",
+        "scene":  "B503_D01_Blindwoman",
+        "en":  "It was courageous of you to leave.",
+        "ko":  "떠나신 건 용기 있는 일이었어요."
+    },
+    {
+        "key":  "K14531",
+        "speaker":  "Aliena",
+        "scene":  "B503_D01_Blindwoman",
+        "en":  "You did what your heart told you to do.",
+        "ko":  "마음이 이끄는 대로 하신 거잖아요."
+    },
+    {
+        "key":  "K14532",
+        "speaker":  "Puenta Old Woman",
+        "scene":  "B503_D01_Blindwoman",
+        "en":  "I was stupid. So so stupid.",
+        "ko":  "내가 어리석었어요. 정말, 정말 어리석었죠."
+    },
+    {
+        "key":  "K14533",
+        "speaker":  "Aliena",
+        "scene":  "B503_D01_Blindwoman",
+        "en":  "That's why you went on the pilgrimage?",
+        "ko":  "그래서 순례길에 오르신 거군요?"
+    },
+    {
+        "key":  "K14534",
+        "speaker":  "Puenta Old Woman",
+        "scene":  "B503_D01_Blindwoman",
+        "en":  "Yes! So that St. James may see my devotion and I will be united with my mother in heaven.",
+        "ko":  "네! 성 야고보께서 내 정성을 보시고, 천국에서 어머니와 다시 만나게 해 주시기를 바라며요."
+    },
+    {
+        "key":  "K14535",
+        "speaker":  "Puenta Old Woman",
+        "scene":  "B503_D01_Blindwoman",
+        "en":  "I'm just not as kind as you, not kind at all.",
+        "ko":  "난 당신만큼 착하지 않아요, 전혀 착하지 않죠."
+    },
+    {
+        "key":  "K14536",
+        "speaker":  "Aliena",
+        "scene":  "B503_D01_Blindwoman",
+        "en":  "Actually, we two have quite a few things in common.",
+        "ko":  "사실 우리 둘은 꽤 공통점이 많아요."
+    },
+    {
+        "key":  "K14537",
+        "speaker":  "Aliena",
+        "scene":  "B503_D01_Blindwoman",
+        "en":  "You are too hard on yourself.",
+        "ko":  "스스로를 너무 몰아세우지 마세요."
+    },
+    {
+        "key":  "K14538",
+        "speaker":  "Aliena",
+        "scene":  "B503_D01_Blindwoman",
+        "en":  "I, too, am trying to make amends—with the one man I loved the most.",
+        "ko":  "저도 만회하려고 애쓰고 있어요—내가 가장 사랑했던 한 사람에게요."
+    },
+    {
+        "key":  "K14539",
+        "speaker":  "Puenta Old Woman",
+        "scene":  "B503_D01_Blindwoman",
+        "en":  "I was told he went straight to Santiago.",
+        "ko":  "그 사람은 곧장 산티아고로 갔다고 들었어요."
+    },
+    {
+        "key":  "K14540",
+        "speaker":  "Puenta Old Woman",
+        "scene":  "B503_D01_Blindwoman",
+        "en":  "You will know soon.",
+        "ko":  "곧 알게 되실 거예요."
+    },
+    {
+        "key":  "K14541",
+        "speaker":  "Aliena",
+        "scene":  "B503_D01_Blindwoman",
+        "en":  "Not soon enough. It's still four weeks till I get there.",
+        "ko":  "아직 너무 멀었어요. 거기까지 가려면 사 주나 남았거든요."
+    },
+    {
+        "key":  "K14542",
+        "speaker":  "Puenta Old Woman",
+        "scene":  "B503_D01_Blindwoman",
+        "en":  "He'll be there. I am sure of it.",
+        "ko":  "그 사람은 거기 있을 거예요. 확신해요."
+    },
+    {
+        "key":  "K14543",
+        "speaker":  "Aliena",
+        "scene":  "B503_D01_Blindwoman",
+        "en":  "I hope so.",
+        "ko":  "그랬으면 좋겠어요."
+    },
+    {
+        "key":  "K14544",
+        "speaker":  "Aliena",
+        "scene":  "B503_D01_Blindwoman",
+        "en":  "I just feel...",
+        "ko":  "그저 자꾸..."
+    },
+    {
+        "key":  "K14545",
+        "speaker":  "Aliena",
+        "scene":  "B503_D01_Blindwoman",
+        "en":  "I just feel that with every day that passes I am losing him a bit more.",
+        "ko":  "하루하루가 지날수록 그 사람을 조금씩 더 잃어 가는 기분이 들어요."
+    },
+    {
+        "key":  "K14546",
+        "speaker":  "Aliena",
+        "scene":  "B503_D01_Blindwoman",
+        "en":  "And that the only thing I can allow myself to still hope for is not love, but forgiveness.",
+        "ko":  "이제 내가 감히 바랄 수 있는 건 사랑이 아니라 용서뿐인 것 같아요."
+    },
+    {
+        "key":  "K14547",
+        "speaker":  "Aliena",
+        "scene":  "B503_D01_Blindwoman",
+        "en":  "Hush now.",
+        "ko":  "쉬이, 이제 괜찮아."
+    },
+    {
+        "key":  "K14548",
+        "speaker":  "Aliena",
+        "scene":  "B503_D01_Blindwoman",
+        "en":  "Not long now and our journey will be over, hm?",
+        "ko":  "이제 머지않아 우리 여정도 끝날 거야, 응?"
+    }
+]

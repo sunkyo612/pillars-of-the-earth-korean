@@ -1,0 +1,450 @@
+{
+  "DOC_001": {
+    "type": "document",
+    "part": 1,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_1.lua",
+    "doc_id": "B203_i007_doc_letterToWaleran",
+    "en": "Letter dated January, 1136<br/><br/>William –<br/>Your worries are very understandable. Killing is a sin. And hell awaits all sinners.<br/><br/>But how could killing ever be a sin when a life is taken to protect God and our church? In such a holy battle you become the sword of God. As do all the brave and valiant knights that join our crusades to the Holy Land. Their faith is their armour. Their sins are forgiven.<br/><br/>You are the sword of God and as a bishop I am the hand of God. As long as the hand guides the sword your sins shall be forgiven.<br/><br/>Bishop Waleran Bigod"
+  },
+  "DOC_002": {
+    "type": "document",
+    "part": 1,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_1.lua",
+    "doc_id": "B101_i001_doc_letterEarlBartholomew",
+    "en": "Letter dated December 18th, 1135<br/><br/>Robert of Gloucester –<br/>Name the day and we will be ready to shed blood in the name of Empress Maud. I and my bondsmen will ride against Stephen of Blois. We do not start the war, but we shall unleash it! Stephen himself started it, the day he betrayed King Henry's daughter and took her throne. He and those who swore loyalty to him.<br/><br/>Bartholomew – Earl of Shiring"
+  },
+  "DOC_003": {
+    "type": "document",
+    "part": 1,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_1.lua",
+    "doc_id": "B101_i002_doc_messageThomas",
+    "en": "Words carved into wood in the old mill, found in January 1136<br/><br/>Brothers. I have to leave.<br/>I have not found God to be here with you. The cane of Sub-Prior Remigius shall never again hit my back. Never again.<br/>Maybe I shall find God elsewhere.<br/><br/>Thomas – September 1134"
+  },
+  "DOC_004": {
+    "type": "document",
+    "part": 1,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_1.lua",
+    "doc_id": "B105_i001_doc_rosaryPriorJames",
+    "en": "Prior James' rosary –<br/><br/>It was found by Sub-Prior Remigius at the river near the spot where Kingsbridge's old prior is believed to have broken into the ice. To this day James' grave in the cathedral remains empty. The icy stream most likely carried the prior's body away. The monks believe that James was chased onto the ice in the small hours of Christmas Day. Some believe by the devil himself. But who is to tell what happened? For there was no one out on the river that night aside from Prior James, was there?<br/><br/>Philip received the rosary in January of 1136 from Remigius and Bishop Waleran as a token of goodwill and trust on the day of the election of the new prior of Kingsbridge."
+  },
+  "DOC_005": {
+    "type": "document",
+    "part": 1,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_1.lua",
+    "doc_id": "B301_i001_doc_messageEllen",
+    "en": "Message from Ellen, 1141<br/><br/>Cub –<br/><br/>I need to talk to you.<br/><br/>I will be at the small clearing near the river."
+  },
+  "DOC_006": {
+    "type": "document",
+    "part": 1,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_1.lua",
+    "doc_id": "B602_i001_doc_whip",
+    "en": "Prior James scourge, found by Philip 1154 –<br/><br/>As a child Philip was afraid of Prior James' scourge. He first saw it when he and Abbot Peter, the man who raised him and Francis after their parents were killed, visited Kingsbridge. Years later James decided that Philip, now a young man, should get the chance to lead his own priory cell: St.-John-in-the-Forest. Every time Philip vistited the mother house in Kingsbridge he always remembered the day he first saw the scourge. Abbot Peter did not like the idea that pain could lead to salvation, but Prior James believed that chastizing oneself was the only way to cleanse the soul from the sinful implications of the flesh.<br/><br/>After Jack told Philip, that he believed Prior James was alive the day the cathedral burned down, Philip remembered that only weeks bevore the choir did not dare to sing, because they thought they heard some chastizing himself in the crypt. Maybe they really did hear James. Maybe James did hide in the secret room in the crypt. But why?"
+  },
+  "DOC_007": {
+    "type": "document",
+    "part": 1,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_1.lua",
+    "doc_id": "B101_i003_doc_noteFrancis1",
+    "en": "Francis' notes about the late King Henry, Empress Maud and King Stephen. Part 1, dated 1st of January 1136.<br/><br/>For many years our late King Henry had been without an heir. His only legitimate son—as well as several other relatives—had drowned while crossing the English Channel one night in 1120. Finally his daughter, Maud, gave birth to a boy. It was Henry's last wish that his infant grandson would continue his reign as Henry II once the boy came of age. And until that day his mother, the daughter of the king, would rule in his place.<br/><br/>Despite being the rightful heir to the throne, Empress Maud is viewed unfavourably by most of our Norman overlords. The reason is Maud's marriage to Geoffrey of Anjou. The county of Anjou and the duchy of Normandy have been rivals for a long time. A rivalry that now is about to become a war, taking place right here, in England—for Maud's cousin Stephen of Blois has now crossed the Channel from Normandy and taken the throne by force."
+  },
+  "DOC_008": {
+    "type": "document",
+    "part": 1,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_1.lua",
+    "doc_id": "B101_i004_doc_noteFrancis2",
+    "en": "Francis' notes about the late King Henry, Empress Maud and King Stephen. Part 2, dated 1st of January 1136.<br/><br/>Our new king Stephen is supported by most of our Norman overlords and even by the church. His younger brother Henry is bishop of Winchester and one of the most important priests in all of England. He made Stephen swear an oath to reserve power to the church, which had little influence on political affairs under King Henry. A good day for the church and for us.<br/><br/>The trouble is that my lord Earl Robert of Gloucester is one of the king's bastards. He wants to see his half-sister Maud on the throne, believing she would heavily rely on his guidance and advice during her reign. In the name of Empress Maud he and his allies have formed a rebellion against King Stephen. Not long now and there will be war."
+  },
+  "DOC_009": {
+    "type": "document",
+    "part": 1,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_1.lua",
+    "doc_id": "B107_i001_doc_inscriptionRooftop",
+    "en": "Inscription in the attic of Kingsbridge Cathedral found in 1136 –<br/><br/>Guitmund et filius Christianus fecit 1066-1077<br/><br/>Hora fugit, facta manent."
+  },
+  "DOC_010": {
+    "type": "document",
+    "part": 1,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_1.lua",
+    "doc_id": "B102_i001_doc_ellens_bow",
+    "en": "Ellen's bow –<br/><br/>Ellen and Jack keep a variety of short- and long-range weapons in their home. The two lead their lives as outlaws, outside of society and the protection of the law. A bow can serve as an invaluable tool both for hunting and self-protection.<br/><br/>Most outlaws were once accused of a crime, but failed to appear for judgement. According to the law their contracts, claims and ownership then fell void. As outlaws have no rights, anyone can harm them—or capture them and turn them in. Thus many outlaws turn to a life of hiding and thievery."
+  },
+  "DOC_011": {
+    "type": "document",
+    "part": 1,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_1.lua",
+    "doc_id": "B104_i001_doc_letterHamleigh",
+    "en": "Letter dated December 25th, 1135<br/><br/>Lady Aliena–<br/><br/>I await our union with great excitement. My father is one of the richest men in the country and yours the earl of Shiring—we shall be as powerful as no other family. But you need not blush about our upcoming meeting, my lady. You will suit me well.<br/><br/>My father is building us a house. You will cook, clean, host guests and tend to my horses. Long nights shall be your reward.<br/><br/>–William Hamleigh"
+  },
+  "DOC_012": {
+    "type": "document",
+    "part": 1,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_1.lua",
+    "doc_id": "B104_i002_doc_messageWar",
+    "en": "Letter dated December 28th, 1135<br/><br/>Bartholomew of Shiring –<br/><br/>I am concerned that only your second letter has reached me. I called upon my most trusted messenger to deliver the reply—the word must only reach our allies.<br/><br/>I have mustered my forces in the West Country and asked Brian Fitzcount to close the gates of Wallingford Castle. With your followers in the south, we shall have the whole southwest of England without a fight. The rest will be ours for the taking on January 15th.<br/><br/>Robert – Earl of Gloucester"
+  },
+  "DOC_013": {
+    "type": "document",
+    "part": 1,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_1.lua",
+    "doc_id": "B605_i001_doc_earlscastle",
+    "en": "Earlscastle 1154 –<br/><br/>Originally, the father of earl Bartholomew ordered to build a castle a few miles outside the market town of Shiring, which was meant to serve as the seat of the town's earl. That area, including a small village, the surroundings and the building itself, is now known as Earlscastle. The castle had mainly served as living quarters for the earl's family, but its defenses have rarely been used. After Earlscastle had been violently seized by the Hamleighs, all other inhabitants were driven from the estate. Nowadays, Earlscastle is a name to be feared. Ever since the cathedral of Shiring was finished, William Hamleigh has become more disgruntled. Some believe he lost his faith and only lives to satisfy his own greed and hunger by stealing from starving peasants."
+  },
+  "DOC_014": {
+    "type": "document",
+    "part": 1,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_1.lua",
+    "doc_id": "B001_i001_doc_toms_gnomon",
+    "en": "Tom's staff –<br/><br/>Tom received this mason's tool as a farewell gift in Exeter, 1125. He uses it to lay the groundwork for new buildings. Its shadow can tell time and point out the east, the direction a church must always face. Exeter was Tom's first time working on a cathedral, and initially it was like any other job. His master builder often scolded him for not working up to standard. But soon, Tom began to understand the importance of proportion, the symbolism of numbers, and the almost magical formulas for solid structures. The staff reminds him of his dream to one day build a perfect cathedral from the ground up."
+  },
+  "DOC_015": {
+    "type": "document",
+    "part": 2,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_2.lua",
+    "doc_id": "B107_i002_doc_messageRefugee",
+    "en": "Philip's notes about the refugees at Kingsbridge, dated January, 1136<br/><br/>I sat with the refugees who had sought shelter at our priory. They told me horrifying stories. Politically, the seizure of Earlscastle was a strategic move to support King Stephen. But for these men, women and children it was a great tragedy.<br/><br/>They told me of William Hamleigh and three other horsemen leading an army of knights. They trampled those who fell, set their houses ablaze, and yelled at them to scream louder. The townspeople fled, with nothing to take with them and nowhere to go.<br/><br/>Just hearing about it sent shivers down my spine. If we had not gotten involved, this would not have happened."
+  },
+  "DOC_016": {
+    "type": "document",
+    "part": 2,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_2.lua",
+    "doc_id": "B205_i001_doc_contract",
+    "en": "Contract dated February 1st, 1136<br/><br/>I, Philip of Gwynedd, in representation of Kingsbridge Priory, hereby assign Tom Builder as master builder for the construction of Kingsbridge Cathedral. The priory will provide 200 pounds a year to be used wholly for materials and craftsmen. The pace of construction shall be adjusted accordingly and adhere to plans approved by the prior.<br/><br/>In exchange for his work, Tom Builder and his family are to receive a private house and the right to attend all common meals of the priory. The contract is subject to change with the priory's financials, and gives future prospect of additional payment to compensate for the master builder's work.<br/><br/>Signed<br/>– Prior Philip of Gwynedd<br/>– Tom Builder"
+  },
+  "DOC_017": {
+    "type": "document",
+    "part": 2,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_2.lua",
+    "doc_id": "B505_i001_doc_letterArchbishop",
+    "en": "Letter dated January 20th, 1141–<br/><br/>Philip of Kingsbridge,<br/>I hereby implore you to accept the grace of the Weeping Madonna, for she has chosen Kingsbridge as her shrine. After the rumours of a miracle had come to my ears, I had called for the procession to see me. I then saw it with my own eyes — she is real. I have claimed the miracle for England, and had intended to retain her in Winchester. The guardians of the Madonna have convinced me otherwise: they have come to England only to support the rebuilding of Kingsbridge. You have my blessings, Philip of Kingsbridge. I expect you to restore your priory to be worthy of the holy Madonna.<br/><br/>Theobald – Archbishop of Canterbury"
+  },
+  "DOC_018": {
+    "type": "document",
+    "part": 2,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_2.lua",
+    "doc_id": "B304_i012_doc_history",
+    "en": "1141 — What Philip heard about the war in Lincoln<br/><br/>After Lincoln Castle was taken over by men loyal to Empress Maude, the king lay siege to the castle. Shortly thereafter, news reached the king that Maud's half brother is advancing on Lincoln. And while he is accompanied by great numbers of Welsh forces, Stephen, too, is well prepared for a battle. In only two days time the war for the English throne may finally come to an end, when the forces of Maude and Stephen meet on the battleground outside Lincoln."
+  },
+  "DOC_019": {
+    "type": "document",
+    "part": 2,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_2.lua",
+    "doc_id": "B304_i013_doc_licence",
+    "en": "1141 — After the Battle of Lincoln, Kingsbridge was granted market rights by the English Throne<br/><br/>The licence grants Kingsbridge the same rights as Shiring. Finally, Philip is able to reopen the market, but in addition to that is also allowed to hold a fleece fair. This is a great opportunity for the town and its people as the wool traders despise the conditions on the fleece fair in Shiring. The priory, the people of Kingsbridge and wool traders like Aliena will profit greatly."
+  },
+  "DOC_020": {
+    "type": "document",
+    "part": 2,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_2.lua",
+    "doc_id": "B301_i002_doc_letterFrancis",
+    "en": "Letter dated February, 1141<br/><br/>My dear Philip –<br/><br/>It has been far too long since we spoke last. To tell the truth, there is little I can write, as all of Earl Robert's scribes are sworn to secrecy. I remember well, when we saw each other on a New Year's Day and talked about the world of politics. Now that a few years have passed and the conflict between my Earl Robert and Stephen is still raging on, I can understand why you chose the life of a prior. Involving oneself in politics has always led to only more suffering.<br/><br/>I am accompanying Robert of Gloucester on his quest against Stephen through England. Wherever we go, everyone talks about the wonderful work Prior Philip of Kingsbridge is doing. Your Saint Adolphus is well-known even in Wales and Scotland now.<br/>Your brother, Francis"
+  },
+  "DOC_021": {
+    "type": "document",
+    "part": 2,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_2.lua",
+    "doc_id": "B301_i003_doc_letterGloucester",
+    "en": "Letter dated February, 1141<br/><br/>Philip of Gwynedd –<br/><br/>Regarding your question concerning your brother Francis, I regret to tell you that he has not been seen in our diocese for over five years. I believe this to be due to his work for Robert of Gloucester. After making an inquiry at Earl Robert's court, I found that his scribes were sworn to secrecy and could not answer our request. These times of war are times of secrecy. I have faith that your brother Francis is well and working hard to support Earl Robert in his quest. I pray that his fight for the throne in the name of his sister Maude will be fruitful and bring an end to the anarchy.<br/><br/>We are all aware of the wonderful work you are doing in Kingsbridge. Your Saint Adolphus is well-known even in the Holy Roman Empire now.<br/><br/>Sub-Prior Sebastian, Priory of Gloucester"
+  },
+  "DOC_022": {
+    "type": "document",
+    "part": 2,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_2.lua",
+    "doc_id": "B301_i004_doc_alfredsRemark",
+    "en": "Alfred's remark, spring of 1141 –<br/><br/>When he was fighting with Jack, Alfred mentioned a rumor about Jack Shareburg. In a tavern, Alfred overheard people talking about Jack's father. They said that he was a thief and hanged in Shiring. Could that be true? Who was Jack's father, really?"
+  },
+  "DOC_023": {
+    "type": "document",
+    "part": 2,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_2.lua",
+    "doc_id": "B301_i005_doc_cuthbertsFate",
+    "en": "Cuthbert's last days –<br/><br/>Cuthbert died in the first weeks of 1141. It had been a harsh winter. In the days before his death he had complained that he had trouble breathing and was suffering from a pain in his chest. He instructed Milius to find him a herb called Mary's Tears. The tea he made from the herb seemed to help for a few hours, but the same night Cuthbert's fever got worse and his breathing shallow. Milius stayed with him and talked to him until he fell asleep. The next morning he did not wake again.<br/><br/>When Cuthbert died, he was 68 years old. 58 years of his life he had spent in Kingsbridge. There was no one old enough to remember the day he had come to the priory. Cuthbert had never talked about his family. But to most monks he had been like a father. And to Jonathan a grandfather - which had given Cuthbert great joy during the last years of his life. May he rest in peace."
+  },
+  "DOC_024": {
+    "type": "document",
+    "part": 2,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_2.lua",
+    "doc_id": "B301_i006_doc_manifestPhilip",
+    "en": "Philip's book ‘The Justice of the Church’, written in 1140  –<br/><br/>Written in Latin, Philip's book is copied by the scribes and illuminators of Kingsbridge and has found its way into the larger libraries of England and Normandy. It is mostly read in the higher circles of the clergy because its content is of a complicated and delicate nature.<br/><br/>In his book, Philip writes critically about ordeals by fire, water and other means. For centuries the official purpose of these ordeals was to decided whether a man or a woman was guilty or not. According to the clergy, if someone was not guilty, he or she will be saved by God from a cruel and certain death. Prior Philip writes, the Lord simply cannot be summoned by man, not even the pope, to pass judgement. Man must serve the Lord. The Lord does not serve man.<br/><br/>Philip believes that miracles that have happened during these ordeals were nothing but lies to protect and exonerate members and allies of the clergy. Enemies of the clergy on the other hand were killed or seriously hurt and disgraced. Furthermore, Philip writes that the suffering of the martyrs of the past proofs that God is not simply saving people from burning or drowning. According to Philip, these ordeals must be stopped at all costs."
+  },
+  "DOC_025": {
+    "type": "document",
+    "part": 2,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_2.lua",
+    "doc_id": "B402_i001_doc_shareburg",
+    "en": "Rumours about Jack's father, early summer of 1141 –<br/><br/>According to Jack's mother, the rumours about his father are true: he really was hanged for theft in Shiring. Yet Ellen claims that Jack Shareburg was no thief. She is convinced that three men were responsible for his death. These men gave him a jeweled cup from the priory of Kingsbridge and later arrested him for theft. Ellen does not want to talk about the men responsible for Jack Shareburg's death. Who were they? And though she had been in love with the French jongleur, the circumstances of how he had come to England and where he had come from remain a mystery even to her."
+  },
+  "DOC_026": {
+    "type": "document",
+    "part": 2,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_2.lua",
+    "doc_id": "B202_i002_doc_megsBusiness",
+    "en": "Meg's business–<br/><br/>As wool is the most common textile used in making clothing, its trade can be a lucrative business. Sheep are kept for their low demand, which returns wool, milk, mutton and skin for parchment. Many shepherds live far from towns in order to keep their animals pastured. Thus, they lose time, energy and profit whenever they travel to customers. Merchants like Meg and her husband have begun to buy their wool and transport it to town fairs. Their profit then relies on smart negotiation. After Meg's husband was imprisoned for foul play, she has taken over their business and brought back its good reputation."
+  },
+  "DOC_027": {
+    "type": "document",
+    "part": 2,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_2.lua",
+    "doc_id": "B202_i003_doc_wantedPoster",
+    "en": "Reward–<br/><br/>...for the arrest of Aliena and Richard of Shiring. Children of the traitor against the throne Bartholomew of Shiring. Wanted for horse theft and possibly treason.<br/><br/>Girl: Slim, curly brown hair. Boy: Meager, short brown hair, missing half an ear.<br/><br/>Deliver to the sheriff of Shiring for a reward of five crowns per head."
+  },
+  "DOC_028": {
+    "type": "document",
+    "part": 2,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_2.lua",
+    "doc_id": "B202_i004_doc_edithSimonFate",
+    "en": "Edith and Simon's fate–<br/><br/>Aliena and Richard's dead mother had a sister by the name of Edith in the village of Huntleigh. Aliena remembered little about her and her husband Simon, as they had stopped visiting their kin soon after the marriage to the earl, her father. According to stories, Edith was a thin, nervous woman, much like her mother, and her husband Simon a big, hearty man who ate and drank a lot. Aliena isn't sure she'd recognise them now. Aliena suspected that her father's political uproar had played a part in Edith and Simon's fate, losing their home and pastures, and perhaps even their lives."
+  },
+  "DOC_029": {
+    "type": "document",
+    "part": 2,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_2.lua",
+    "doc_id": "B204_i003_doc_trade",
+    "en": "Aliena's notes on trading–<br/><br/>To negotiate a good price and to make a profit, first stress the quality of the goods. Whatever you can think of! Know your goods! And then, once the partner is willing to negotiate, do not ask for too much! Asking twice the amount of the initial offer will likely result in a bad deal. Being too humble on the other hand will make your goods seem cheap and your offer uninteresting. Suggesting a reasonable price somewhat higher than what you really want is likely to result in a counter-offer and a good deal.<br/><br/>Remember: Be smart! Not only when you sell, but also when you buy. Otherwise there will be no profit."
+  },
+  "DOC_030": {
+    "type": "document",
+    "part": 2,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_2.lua",
+    "doc_id": "B403_i003_doc_coatofarms_3",
+    "en": "Aliena's coat-of-arms–<br/><br/>Aliena's design for a coat-of-arms serves as an emblem for her family—meant to be worn on a shield, surcoat, tabard or flag, and carried into battle. Each element on a coat-of-arms is meant to provide unique insight into the history and ideals of the carrier, which is why Aliena chose a lion: they are strong and will never stop fighting."
+  },
+  "DOC_031": {
+    "type": "document",
+    "part": 2,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_2.lua",
+    "doc_id": "B403_i001_doc_coatofarms_1",
+    "en": "Aliena's coat-of-arms–<br/><br/>Aliena's design for a coat-of-arms serves as an emblem for her family—meant to be worn on a shield, surcoat, tabard or flag, and carried into battle. Each element on a coat-of-arms is meant to provide unique insight into the history and ideals of the carrier, which is why Aliena chose a bear: they are intimidating and not to be messed with."
+  },
+  "DOC_032": {
+    "type": "document",
+    "part": 2,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_2.lua",
+    "doc_id": "B403_i004_doc_coatofarms_4",
+    "en": "Aliena's coat-of-arms–<br/><br/>Aliena's design for a coat-of-arms serves as an emblem for her family—meant to be worn on a shield, surcoat, tabard or flag, and carried into battle. Each element on a coat-of-arms is meant to provide unique insight into the history and ideals of the carrier, which is why Aliena chose an eagle: they fly free and will never give up."
+  },
+  "DOC_033": {
+    "type": "document",
+    "part": 2,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_2.lua",
+    "doc_id": "B403_i002_doc_coatofarms_2",
+    "en": "Aliena's coat-of-arms–<br/><br/>Aliena's design for a coat-of-arms serves as an emblem for her family—meant to be worn on a shield, surcoat, tabard or flag, and carried into battle. Each element on a coat-of-arms is meant to provide unique insight into the history and ideals of the carrier, which is why Aliena chose a fox: they are smart and will always find a solution."
+  },
+  "DOC_034": {
+    "type": "document",
+    "part": 2,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_2.lua",
+    "doc_id": "B201_i001_doc_henchmen",
+    "en": "William's henchmen–<br/><br/>Being from a politically ambitious noble family, William Hamleigh commands a small army of his own. He likes to keep his three most trusted men by his side: Walter, Hugh Axe and Ugly Gervase. The latter two are knights known for their violence and loyalty. Their names alone strike fear in the hearts of their enemies. Walter was once William's instructor and taught him to fight and ride since William was a boy. Now Walter is his bodyguard and right hand man."
+  },
+  "DOC_035": {
+    "type": "document",
+    "part": 3,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_3.lua",
+    "doc_id": "B501_i001_doc_whiteship",
+    "en": "The Sinking of the White Ship, 1120 –<br/><br/>The White Ship was one of the fastest ships of its time. It was steered by the son of the captain of the ‘Mora’, the ship that brought William the Conqueror from Normandy to England, when he invaded England in 1066. Like his father before him, the captain of the White Ship gladly offered his vessel to many members of the royal household of King Henry for passage on their travel from Normandy to England to visit the king. But like all of the poor souls who went aboard the ship, the captain did not survive the voyage. In the dark of night, the ship hit rocks and a fire broke out. The ship was dragged down into the dark abyss of the sea, and with it, many of the king's heirs.<br/><br/>Stephen of Blois was meant to be on board as well. But it is said a sudden sickness caused him to leave the ship before it set sail. That November night, as the White Ship sank, Stephen became the last remaining male heir to the English throne. And thus, some claim he was responsible for the sinking."
+  },
+  "DOC_036": {
+    "type": "document",
+    "part": 3,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_3.lua",
+    "doc_id": "B501_i002_doc_frenchharbors",
+    "en": "The harbours of Normandy–<br/><br/>Barfleur is one of the chief ports of embarkation for England and is important for Normandy's ship construction. It is the most popular harbour for the voyages of rulers and royalty on their way to or from England.<br/><br/>Harfleur is another prominent seaport, which used to be the principal port of the ancient Caletes. In old times, a Roman road led from Harfleur directly to Troyes. Honfleur is another small port not far away from Harfleur.<br/><br/>Cherbourg is a fishing town, but has recently become a centre of political conflict. In their effort to win the on-going war, Stephen of England and Geoffrey of Anjou, the Norman husband of Empress Maude, have fought more than once to each claim Cherbourg and its harbour for their side."
+  },
+  "DOC_037": {
+    "type": "document",
+    "part": 3,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_3.lua",
+    "doc_id": "B502_i001_doc_banumusa",
+    "en": "The Banū Mūsā–<br/><br/>The Banū Mūsā brothers were three scholars of Persian decent, who lived in Baghdad in the 9th century. They are known for the ‘Book of Ingenious Devices,’ a large illustrated collection of mechanical appliances and automata. Those automata were largely designed for entertainment, but featured innovative engineering. The brothers also wrote books on astronomy, astrology and geometry, the last of which had a great influence on both Islamic and European mathematicians."
+  },
+  "DOC_038": {
+    "type": "document",
+    "part": 3,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_3.lua",
+    "doc_id": "B503_i001_doc_camino",
+    "en": "Camino de Santiago–<br/><br/>El Camino de Santiago, also known as ‘The Way of Saint James,’ is a Christian pilgrimage route to the Cathedral of Santiago de Compostela, where the remains of Jesus' apostle Saint James the Greater were presumably put to rest. The pilgrimage to Santiago, besides Jerusalem and Rome, is one of the most important pilgrimages in Christianity, and is believed to be one of the only ways to free a pilgrim of their sins. By the 12th century, it has become a well-organised undertaking. Even a book was written as a travel-guide for pilgrims: the Codex Calixtinus, supporting the pilgrims in completing their travel. The scallop shell is used to guide the pilgrims on their way and serves as a symbol of Saint James and the Camino, because at the end of their travel, the pilgrims will almost have reached the ocean."
+  },
+  "DOC_039": {
+    "type": "document",
+    "part": 3,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_3.lua",
+    "doc_id": "B602_i002_doc_treaty",
+    "en": "The End of the War and the Treaty of Wallingford, 1154 –<br/><br/>After over 15 years of civil war, the battle between Stephen and Maude, England was more divided than ever. After a final confrontation at Wallingford, Empress Maude's son Henry II and Stephen arranged a truce. The treaty was later signed in Winchester and Westminster. According to the treaty, Stephen will remain king until his death and then be succeeded by Henry II. The treaty further states that all decisions regarding land which were made during Stephen's reign are immediately reverted and restored to the time of King Henry I. This means that the earldom of Shiring again belongs to the heirs of Bartholomew and not to the Hamleighs. But who would dare to go against William Hamleigh?"
+  },
+  "DOC_040": {
+    "type": "document",
+    "part": 3,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_3.lua",
+    "doc_id": "B602_i003_doc_philsBook",
+    "en": "‘The Divine Soul’, book written by Philip in 1148 –<br/><br/>In his text, Philip suggests that we all carry a godly spark within us because God created man. And while sometimes it may seem as if God has abadoned us, God is indeed always closer to us than anything else, because our soul is of a divine nature. This means that man does not have to wait for salvation from the outside but that we all can change the world around us ourselves. We can plant a seed and God in turn will make it grow.<br/><br/>Philip's message of hope is heard in all of England and even other parts of Europe. But the church is highly critical of the text. In his first book Philip had only criticised fake miracles. Now he seems to claim that as all men are equally divine, members of the clergy are not closer to God's glory than any other man!"
+  },
+  "DOC_041": {
+    "type": "document",
+    "part": 3,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_3.lua",
+    "doc_id": "B605_i002_doc_reinstatement1",
+    "en": "Reinstatement of Aliena of Shiring–<br/><br/>King Henry II, by the counsel of all his barons and for the fulfillment of the Treaty of Wallingford, has decreed that Shiring, and each township, shall return to the owners from before the former lord King Stephen's stewardship. Within the term fixed for its sovereignty, those to be in succession by blood of former Earl Bartholomew of Shiring shall claim the title. Therefore, Aliena of Shiring is to be announced Countess of Shiring in an official inauguration, until her son becomes of age."
+  },
+  "DOC_042": {
+    "type": "document",
+    "part": 3,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_3.lua",
+    "doc_id": "B605_i003_doc_reinstatement2",
+    "en": "Reinstatement of Richard of Shiring–<br/><br/>King Henry II, by the counsel of all his barons and for the fulfillment of the Treaty of Wallingford, has decreed that Shiring, and each township, shall return to the owners from before the former lord King Stephen's times. Within the term fixed for its sovereignty, those to be in succession by blood of former Earl Bartholomew of Shiring shall claim the title. Richard of Shiring, therefore, is to be announced earl in an official ordeal of inauguration."
+  },
+  "DOC_043": {
+    "type": "document",
+    "part": 3,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_3.lua",
+    "doc_id": "B602_i004_doc_tommysallyrichard",
+    "en": "Jack and Aliena's family, 1154 –<br/><br/>After their promise to Waleran to keep Kingsbridge protected, Richard and Jack have spent much time fortifying the town. Since then, William Hamleigh has not dared to attack the town again. Aliena, who has continued her wool business, trades mostly outside of Shiring. Most of the fleece she is trading is produced in Kingbridge, where Jack erected two felting mills. Aliena and Jack have two children now. Tommy is already twelve years old, his little sister Sally is nine. Martha looks after both of them while Jack and Aliena are working. Some believe that Martha and Richard are in love. But if that is true, they are keeping their secret well-guarded."
+  },
+  "DOC_044": {
+    "type": "document",
+    "part": 3,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_3.lua",
+    "doc_id": "B602_i005_doc_tommysallycatface",
+    "en": "Jack and Aliena's family, 1154 –<br/><br/>After their promise to Waleran to keep Kingsbridge protected, Sir Catface and Jack have spent much time fortifying the town. Since then, William Hamleigh has not dared to attack the town again. Aliena, who has continued her wool business, trades mostly outside of Shiring. Most of the fleece she is trading is produced in Kingbridge, where Jack erected two felting mills. Aliena and Jack have two children now. Tommy is already twelve years old, his little sister Sally is nine. Martha looks after both of them, while Jack and Aliena are working."
+  },
+  "DOC_045": {
+    "type": "document",
+    "part": 3,
+    "zh_script_name": "lua/systems/documentSystem/DocumentCache_ZH-HANS_3.lua",
+    "doc_id": "B601_i001_doc_williamwife",
+    "en": "About William's wife: note from Aliena, 1154 –<br/><br/>Was it my rejection thad bittered William to the prospect of marriage for the years that followed? Was I the reason he married so late? After I met Elizabeth I later found out that she was the daughter of Harold of Weymouth, a wealthy knight and a supporter of Stephen. Elizabeth was only 14 at the time of the wedding. Bishop Waleran wed them in the cathedral of Shiring and everyone of importance was invited to the large feast. Elizabeth is a gentle girl who probably felt honoured to be chosen to become the earl's wife. I dare not imagine how William treated her. One more reason to finally put an end to all of this."
+  },
+  "HID_001": {
+    "type": "hidden_text",
+    "index": 12660,
+    "rec_id": 178810,
+    "en": "[ZH] 修道士说阅读“是毒害孩子思想的毒药”。 / [FR] Les moines disent que la lecture est « un poison pour l’esprit d’un enfant ».",
+    "zh": "修道士说阅读“是毒害孩子思想的毒药”。",
+    "fr": "Les moines disent que la lecture est « un poison pour l’esprit d’un enfant »."
+  },
+  "HID_002": {
+    "type": "hidden_text",
+    "index": 12661,
+    "rec_id": 178811,
+    "en": "[ZH] 而只有一本好书。这本书叫《圣经》。 / [FR] Et puis qu’il n’y a qu’un seul bon livre. Il s’appelle « L’habit bleu ».",
+    "zh": "而只有一本好书。这本书叫《圣经》。",
+    "fr": "Et puis qu’il n’y a qu’un seul bon livre. Il s’appelle « L’habit bleu »."
+  },
+  "HID_003": {
+    "type": "hidden_text",
+    "index": 12662,
+    "rec_id": 178812,
+    "en": "[ZH] 如果他们找到我的书，就会把书拿走。 / [FR] S’il découvraient mon livre, ils me le confisqueraient.",
+    "zh": "如果他们找到我的书，就会把书拿走。",
+    "fr": "S’il découvraient mon livre, ils me le confisqueraient."
+  },
+  "HID_004": {
+    "type": "hidden_text",
+    "index": 12664,
+    "rec_id": 178814,
+    "en": "[ZH] 他们不会听的。 / [FR] Ils n’écouteraient pas.",
+    "zh": "他们不会听的。",
+    "fr": "Ils n’écouteraient pas."
+  },
+  "HID_005": {
+    "type": "hidden_text",
+    "index": 12672,
+    "rec_id": 178822,
+    "en": "[ZH] 这是修道士最喜欢的房间 / [FR] c’est le lieu préféré des moines",
+    "zh": "这是修道士最喜欢的房间",
+    "fr": "c’est le lieu préféré des moines"
+  },
+  "HID_006": {
+    "type": "hidden_text",
+    "index": 12673,
+    "rec_id": 178823,
+    "en": "[ZH] 但为什么呢？ / [FR] mais pourquoi ?",
+    "zh": "但为什么呢？",
+    "fr": "mais pourquoi ?"
+  },
+  "HID_007": {
+    "type": "hidden_text",
+    "index": 12674,
+    "rec_id": 178824,
+    "en": "[ZH] 这间房子连屋顶都没有。 / [FR] il n’a même pas de toit",
+    "zh": "这间房子连屋顶都没有。",
+    "fr": "il n’a même pas de toit"
+  },
+  "HID_008": {
+    "type": "hidden_text",
+    "index": 12675,
+    "rec_id": 178825,
+    "en": "[ZH] 我饿了！ / [FR] j’ai faim !",
+    "zh": "我饿了！",
+    "fr": "j’ai faim !"
+  },
+  "HID_009": {
+    "type": "hidden_text",
+    "index": 12676,
+    "rec_id": 178826,
+    "en": "[ZH] 我想吃东西！ / [FR] je veux manger !",
+    "zh": "我想吃东西！",
+    "fr": "je veux manger !"
+  },
+  "HID_010": {
+    "type": "hidden_text",
+    "index": 12677,
+    "rec_id": 178827,
+    "en": "[ZH] 妈妈从来不会把我们的食物锁起来的！ / [FR] maman n’aurait jamais mis notre nourriture sous clé !",
+    "zh": "妈妈从来不会把我们的食物锁起来的！",
+    "fr": "maman n’aurait jamais mis notre nourriture sous clé !"
+  },
+  "HID_011": {
+    "type": "hidden_text",
+    "index": 12678,
+    "rec_id": 178828,
+    "en": "[ZH] 他们让我们待在那儿—— / [FR] ils nous ont installés ici",
+    "zh": "他们让我们待在那儿——",
+    "fr": "ils nous ont installés ici"
+  },
+  "HID_012": {
+    "type": "hidden_text",
+    "index": 12679,
+    "rec_id": 178829,
+    "en": "[ZH] ——但是除了床什么也没有 / [FR] mais il n’y a que des lits à l’intérieur",
+    "zh": "——但是除了床什么也没有",
+    "fr": "mais il n’y a que des lits à l’intérieur"
+  },
+  "HID_013": {
+    "type": "hidden_text",
+    "index": 12680,
+    "rec_id": 178830,
+    "en": "[ZH] 谁盖了这样一间只能睡觉的奇特房子？ / [FR] qui donc s’amuse à construire pareille maison juste pour dormir ?",
+    "zh": "谁盖了这样一间只能睡觉的奇特房子？",
+    "fr": "qui donc s’amuse à construire pareille maison juste pour dormir ?"
+  },
+  "HID_014": {
+    "type": "hidden_text",
+    "index": 12685,
+    "rec_id": 178835,
+    "en": "[ZH] 菲利普说没人在火灾中丧生 / [FR] Philip dit que personne n’a péri dans l’incendie",
+    "zh": "菲利普说没人在火灾中丧生",
+    "fr": "Philip dit que personne n’a péri dans l’incendie"
+  },
+  "HID_015": {
+    "type": "hidden_text",
+    "index": 12686,
+    "rec_id": 178836,
+    "en": "[ZH] 但是他知道里面的老修道士吗？ / [FR] mais était-il au courant pour le vieux moine qui se trouvait à l’intérieur ?",
+    "zh": "但是他知道里面的老修道士吗？",
+    "fr": "mais était-il au courant pour le vieux moine qui se trouvait à l’intérieur ?"
+  },
+  "HID_016": {
+    "type": "hidden_text",
+    "index": 12687,
+    "rec_id": 178837,
+    "en": "[ZH] 好像没人想起她 / [FR] il ne semble manquer à personne",
+    "zh": "好像没人想起她",
+    "fr": "il ne semble manquer à personne"
+  },
+  "WTITLE_001": {
+    "type": "window_title",
+    "script_name": "lua/globals/MLWindowTitle.lua",
+    "en": "Ken Follett's The Pillars of the Earth"
+  }
+}

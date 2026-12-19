@@ -1,0 +1,905 @@
+[
+  {
+    "key": "K17733",
+    "speaker": "Decision",
+    "scene": "B606_Decisions",
+    "en": "Bishop Waleran was brought to justice.",
+    "ko": "월러런 주교가 심판을 받았다."
+  },
+  {
+    "key": "K17734",
+    "speaker": "Decision",
+    "scene": "B606_Decisions",
+    "en": "You managed to clear the name of Jack's father.",
+    "ko": "잭 아버지의 누명을 벗겼다."
+  },
+  {
+    "key": "K17735",
+    "speaker": "Decision",
+    "scene": "B606_Decisions",
+    "en": "Finally Jonathan learned who his parents were.",
+    "ko": "조너선이 마침내 자기 부모가 누구인지 알게 되었다."
+  },
+  {
+    "key": "K17736",
+    "speaker": "Decision",
+    "scene": "B606_Decisions",
+    "en": "Philip was ordered to be burned alive.",
+    "ko": "필립에게 화형이 선고되었다."
+  },
+  {
+    "key": "K17737",
+    "speaker": "",
+    "scene": "B606_findremigius",
+    "en": "Find Remigius!",
+    "ko": "레미기우스를 찾는다!"
+  },
+  {
+    "key": "K17738",
+    "speaker": "Item",
+    "scene": "B606_Items",
+    "en": "Bishop Waleran",
+    "ko": "월러런 주교"
+  },
+  {
+    "key": "K17739",
+    "speaker": "Item",
+    "scene": "B606_Items",
+    "en": "”The Divine Soul.” Philip wrote it. Now they accuse him of heresy.",
+    "ko": "“『신성한 영혼』.” 필립 수도원장님이 쓰신 책. 이제 그것 때문에 이단으로 몰리셨어."
+  },
+  {
+    "key": "K17740",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "wants to see Philip burn",
+    "ko": "필립 수도원장님이 불타는 꼴을 보고 싶어 해"
+  },
+  {
+    "key": "K17741",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "is behind the death of so many",
+    "ko": "그 많은 죽음 뒤에 이 사람이 있어"
+  },
+  {
+    "key": "K17742",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "made sure to leave almost no traces",
+    "ko": "흔적을 거의 남기지 않게 손을 썼지"
+  },
+  {
+    "key": "K17743",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "was a jongleur",
+    "ko": "유랑 예인이었대"
+  },
+  {
+    "key": "K17744",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "his parents thought he died on the White Ship",
+    "ko": "그 사람 부모는 그가 화이트십호에서 죽은 줄 알았대"
+  },
+  {
+    "key": "K17745",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "was then hanged in Shiring as a thief",
+    "ko": "그 뒤 샤이어링에서 도둑으로 몰려 교수형을 당했어"
+  },
+  {
+    "key": "K17746",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "took Earlscastle and arrested Bartholomew",
+    "ko": "얼스캐슬을 차지하고 바살러뮤를 체포했지"
+  },
+  {
+    "key": "K17747",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "was poisoned",
+    "ko": "독살당했어"
+  },
+  {
+    "key": "K17748",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "father of William Hamleigh",
+    "ko": "윌리엄 햄리의 아버지"
+  },
+  {
+    "key": "K17749",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "was prior of Kingsbridge before Philip",
+    "ko": "필립 수도원장님 전에 킹스브리지 수도원장이었어"
+  },
+  {
+    "key": "K17750",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "he died in the fire",
+    "ko": "화재 때 죽었지"
+  },
+  {
+    "key": "K17751",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "thought Jack was his father haunting him",
+    "ko": "잭을 보고 그 아버지의 유령이 찾아온 줄 알았대"
+  },
+  {
+    "key": "K17752",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "sank in autumn of 1120 ",
+    "ko": "1120년 가을에 가라앉았어"
+  },
+  {
+    "key": "K17753",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "they say no one survived",
+    "ko": "살아남은 사람이 없다고들 하지"
+  },
+  {
+    "key": "K17754",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "but Jack's father survived",
+    "ko": "그런데 잭의 아버지는 살아남았어"
+  },
+  {
+    "key": "K17755",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "Bishop Henry's brother",
+    "ko": "헨리 주교의 형"
+  },
+  {
+    "key": "K17756",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "took the throne because King Henry had no male heir",
+    "ko": "헨리 왕에게 아들이 없어서 왕좌에 올랐지"
+  },
+  {
+    "key": "K17757",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "has now made peace with Maude's son",
+    "ko": "이제는 모드의 아들과 화친했어"
+  },
+  {
+    "key": "K17758",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "a golden cup",
+    "ko": "금으로 된 잔"
+  },
+  {
+    "key": "K17759",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "gem encrusted",
+    "ko": "보석이 박혀 있어"
+  },
+  {
+    "key": "K17760",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "they say it was melted down and sold",
+    "ko": "녹여서 팔아 버렸다고들 했는데"
+  },
+  {
+    "key": "K17761",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "reason for the crack on the eastern wall",
+    "ko": "동쪽 벽에 금이 간 이유"
+  },
+  {
+    "key": "K17762",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "chalice was hidden there",
+    "ko": "성배가 거기 숨겨져 있었어"
+  },
+  {
+    "key": "K17763",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "found it only a few days ago",
+    "ko": "겨우 며칠 전에야 찾았지"
+  },
+  {
+    "key": "K17764",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "they are already building the pyre",
+    "ko": "벌써 화형대를 쌓고 있어"
+  },
+  {
+    "key": "K17765",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "need to hurry",
+    "ko": "서둘러야 해"
+  },
+  {
+    "key": "K17766",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "no one here",
+    "ko": "여긴 아무도 없어"
+  },
+  {
+    "key": "K17767",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "have all gone to the cathedral",
+    "ko": "다들 대성당으로 갔나 봐"
+  },
+  {
+    "key": "K17768",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "trial a spectacle for the drunkards",
+    "ko": "술꾼들한테 재판은 구경거리일 뿐이구나"
+  },
+  {
+    "key": "K17769",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "Waleran's palace",
+    "ko": "월러런의 주교궁"
+  },
+  {
+    "key": "K17770",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "Philip told me how he first met Waleran",
+    "ko": "필립 수도원장님이 월러런을 처음 만난 이야기를 해 주셨지"
+  },
+  {
+    "key": "K17771",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "the winter I was born",
+    "ko": "내가 태어난 그 겨울이었어"
+  },
+  {
+    "key": "K17772",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "old-fashioned cathedral",
+    "ko": "구식 대성당이야"
+  },
+  {
+    "key": "K17773",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "so many people came to the trial",
+    "ko": "재판 보러 사람이 이렇게나 많이 왔어"
+  },
+  {
+    "key": "K17774",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "for most of them it's just a show",
+    "ko": "대부분한테는 그냥 구경거리겠지"
+  },
+  {
+    "key": "K17775",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "one of the wheels broke",
+    "ko": "바퀴 하나가 부러졌어"
+  },
+  {
+    "key": "K17776",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "and the hay is on fire",
+    "ko": "건초에 불이 붙었네"
+  },
+  {
+    "key": "K17777",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "no comparison to our cathedral",
+    "ko": "우리 대성당하고는 비교도 안 돼"
+  },
+  {
+    "key": "K17778",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "still the largest building within the town walls",
+    "ko": "그래도 성벽 안에서는 아직 제일 큰 건물이야"
+  },
+  {
+    "key": "K17779",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "did Remigius walk in there?",
+    "ko": "레미기우스가 저기로 들어갔나?"
+  },
+  {
+    "key": "K17780",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "door seems to be open",
+    "ko": "문이 열려 있는 것 같아"
+  },
+  {
+    "key": "K17781",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "everyone went to the cathedral",
+    "ko": "다들 대성당으로 갔어"
+  },
+  {
+    "key": "K17782",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "I don't know him",
+    "ko": "모르는 사람이야"
+  },
+  {
+    "key": "K17783",
+    "speaker": "Thought",
+    "scene": "B606_Thoughts",
+    "en": "he is looking at me",
+    "ko": "날 쳐다보고 있어"
+  },
+  {
+    "key": "K17784",
+    "speaker": "Jack",
+    "scene": "B607_2038_Kingsbridge_Cathedral",
+    "en": "Philip is back!",
+    "ko": "필립 수도원장님이 돌아오셨어!"
+  },
+  {
+    "key": "K17785",
+    "speaker": "Philip",
+    "scene": "B607_2038_Kingsbridge_Cathedral",
+    "en": "I thought I had lost God. That he did not watch over us.",
+    "ko": "하느님을 잃은 줄 알았다. 그분이 우리를 지켜보지 않으신다고."
+  },
+  {
+    "key": "K17786",
+    "speaker": "Philip",
+    "scene": "B607_2038_Kingsbridge_Cathedral",
+    "en": "But now I see him every day.",
+    "ko": "하지만 이제 나는 날마다 그분을 본다."
+  },
+  {
+    "key": "K17787",
+    "speaker": "Philip",
+    "scene": "B607_2038_Kingsbridge_Cathedral",
+    "en": "He is in the good we do. In how we show our love.",
+    "ko": "그분은 우리가 행하는 선 안에 계신다. 우리가 사랑을 보여 주는 모습 안에."
+  },
+  {
+    "key": "K17788",
+    "speaker": "Philip",
+    "scene": "B607_2038_Kingsbridge_Cathedral",
+    "en": "Jack's hands had become rough, his hair grey.",
+    "ko": "잭의 손은 거칠어졌고, 머리는 희끗해졌다."
+  },
+  {
+    "key": "K17789",
+    "speaker": "Philip",
+    "scene": "B607_2038_Kingsbridge_Cathedral",
+    "en": "But his eyes still burned bright like hot coals.",
+    "ko": "하지만 그의 눈은 여전히 뜨거운 숯처럼 밝게 타올랐다."
+  },
+  {
+    "key": "K17790",
+    "speaker": "Aliena",
+    "scene": "B607_2038_Kingsbridge_Cathedral",
+    "en": "It is good to see you.",
+    "ko": "다시 뵈니 반가워요."
+  },
+  {
+    "key": "K17791",
+    "speaker": "Aliena",
+    "scene": "B607_2038_Kingsbridge_Cathedral",
+    "en": "Jonathan told us you had a visitor.",
+    "ko": "손님이 찾아오셨다고 조너선이 그러더군요."
+  },
+  {
+    "key": "K17792",
+    "speaker": "Philip",
+    "scene": "B607_2038_Kingsbridge_Cathedral",
+    "en": "Aliena's gaze could be stern as her father's had been.",
+    "ko": "알리에나의 눈빛은 그녀의 아버지처럼 엄할 때가 있었다."
+  },
+  {
+    "key": "K17793",
+    "speaker": "Philip",
+    "scene": "B607_2038_Kingsbridge_Cathedral",
+    "en": "But her heart and wit made her a leader people did not follow out of fear.",
+    "ko": "하지만 그녀의 따뜻한 마음과 지혜 덕분에, 사람들은 두려움 때문에 그녀를 따르지 않았다."
+  },
+  {
+    "key": "K17794",
+    "speaker": "Philip",
+    "scene": "B607_2038_Kingsbridge_Cathedral",
+    "en": "But out of respect and loyalty.",
+    "ko": "존경과 충성 때문에 따랐다."
+  },
+  {
+    "key": "K17795",
+    "speaker": "Philip",
+    "scene": "B607_2038_Kingsbridge_Cathedral",
+    "en": "Just an old friend.",
+    "ko": "그냥 옛 친구예요."
+  },
+  {
+    "key": "K17796",
+    "speaker": "Jonathan B7",
+    "scene": "B607_2038_Kingsbridge_Cathedral",
+    "en": "What do you think of this window?",
+    "ko": "이 창문, 어떻게 생각하세요?"
+  },
+  {
+    "key": "K17797",
+    "speaker": "Philip",
+    "scene": "B607_2038_Kingsbridge_Cathedral",
+    "en": "Jonathan came to look more and more like his father Tom.",
+    "ko": "조너선은 갈수록 아버지 톰을 닮아 갔다."
+  },
+  {
+    "key": "K17798",
+    "speaker": "Philip",
+    "scene": "B607_2038_Kingsbridge_Cathedral",
+    "en": "As prior of Kingsbridge he is also a builder of sorts.",
+    "ko": "킹스브리지의 수도원장으로서, 그 역시 일종의 건축가다."
+  },
+  {
+    "key": "K17799",
+    "speaker": "Sally B7",
+    "scene": "B607_2038_Kingsbridge_Cathedral",
+    "en": "I used mostly warm colours. What good are the large windows if it feels cold.",
+    "ko": "주로 따뜻한 색을 썼어요. 창이 크면 뭐 해요, 차갑게 느껴지면."
+  },
+  {
+    "key": "K17800",
+    "speaker": "Philip",
+    "scene": "B607_2038_Kingsbridge_Cathedral",
+    "en": "Sally is as stubborn and as gifted as her parents.",
+    "ko": "샐리는 부모를 닮아 고집 세고 재능이 뛰어나다."
+  },
+  {
+    "key": "K17801",
+    "speaker": "Philip",
+    "scene": "B607_2038_Kingsbridge_Cathedral",
+    "en": "It is her stained glass windows the light is falling through.",
+    "ko": "지금 빛이 쏟아져 들어오는 저 스테인드글라스 창도 그녀의 작품이다."
+  },
+  {
+    "key": "K17802",
+    "speaker": "Philip",
+    "scene": "B607_2038_Kingsbridge_Cathedral",
+    "en": "She has children of her own now.",
+    "ko": "그녀도 이제 아이들의 어머니다."
+  },
+  {
+    "key": "K17803",
+    "speaker": "Tommy B7",
+    "scene": "B607_2038_Kingsbridge_Cathedral",
+    "en": "And I'd like to show you the plans for the new cloister.",
+    "ko": "그리고 새 회랑 설계도도 보여 드리고 싶어요."
+  },
+  {
+    "key": "K17804",
+    "speaker": "Philip",
+    "scene": "B607_2038_Kingsbridge_Cathedral",
+    "en": "Tommy will be the next master builder and is as silent as his grandfather was.",
+    "ko": "토미는 다음 건축 장인이 될 것이고, 할아버지가 그랬듯 말수가 적다."
+  },
+  {
+    "key": "K17805",
+    "speaker": "Philip",
+    "scene": "B607_2038_Kingsbridge_Cathedral",
+    "en": "Once I heard him admonish his father to be more serious at work.",
+    "ko": "한번은 토미가 일할 때 좀 진지해지라고 아버지를 나무라는 걸 들었다."
+  },
+  {
+    "key": "K17806",
+    "speaker": "Philip",
+    "scene": "B607_2038_Kingsbridge_Cathedral",
+    "en": "Jack only smiled. He knew Tommy was right.",
+    "ko": "잭은 그저 웃었다. 토미 말이 옳다는 걸 알았으니까."
+  },
+  {
+    "key": "K17807",
+    "speaker": "Philip",
+    "scene": "B607_2038_Kingsbridge_Cathedral",
+    "en": "Martha stayed in Kingsbridge as well. ",
+    "ko": "마사도 킹스브리지에 남았다."
+  },
+  {
+    "key": "K17808",
+    "speaker": "Philip",
+    "scene": "B607_2038_Kingsbridge_Cathedral",
+    "en": "She always did have more compassion than most people I have ever met.",
+    "ko": "그녀는 내가 만난 누구보다도 늘 연민이 깊었다."
+  },
+  {
+    "key": "K17809",
+    "speaker": "Philip",
+    "scene": "B607_2038_Kingsbridge_Cathedral",
+    "en": "She was always there. For every one of us.",
+    "ko": "그녀는 늘 곁에 있었다. 우리 모두를 위해."
+  },
+  {
+    "key": "K17810",
+    "speaker": "B607Grandchild",
+    "scene": "B607_2038_Kingsbridge_Cathedral",
+    "en": "(whispers) Is the cathedral done now?",
+    "ko": "(속삭이며) 대성당 이제 다 지은 거예요?"
+  },
+  {
+    "key": "K17811",
+    "speaker": "Martha",
+    "scene": "B607_2038_Kingsbridge_Cathedral",
+    "en": "Why don't you ask him yourself?",
+    "ko": "할아버지한테 직접 여쭤보렴."
+  },
+  {
+    "key": "K17812",
+    "speaker": "B607Grandchild",
+    "scene": "B607_2038_Kingsbridge_Cathedral",
+    "en": "Is the church done now?",
+    "ko": "성당 이제 다 지은 거예요?"
+  },
+  {
+    "key": "K17813",
+    "speaker": "Jack",
+    "scene": "B607_2038_Kingsbridge_Cathedral",
+    "en": "It will never be done.",
+    "ko": "절대 다 지어지지 않을 거란다."
+  },
+  {
+    "key": "K17814",
+    "speaker": "Jack",
+    "scene": "B607_2038_Kingsbridge_Cathedral",
+    "en": "Not in my lifetime. And not in yours.",
+    "ko": "내가 살아 있는 동안엔 안 돼. 네가 살아 있는 동안에도."
+  },
+  {
+    "key": "K17815",
+    "speaker": "Philip",
+    "scene": "B607_2038_Kingsbridge_Cathedral",
+    "en": "Remember us for what we did.",
+    "ko": "우리가 한 일로 우리를 기억해 다오."
+  },
+  {
+    "key": "K17816",
+    "speaker": "Philip",
+    "scene": "B607_2038_Kingsbridge_Cathedral",
+    "en": "For who we were.",
+    "ko": "우리가 누구였는지로."
+  },
+  {
+    "key": "K17817",
+    "speaker": "Philip",
+    "scene": "B607_2038_Kingsbridge_Cathedral",
+    "en": "And maybe for what we tried to be.",
+    "ko": "그리고 어쩌면, 우리가 되고자 했던 모습으로."
+  },
+  {
+    "key": "K17818",
+    "speaker": "Philip",
+    "scene": "B607_2038_Kingsbridge_Cathedral",
+    "en": "And when you turn your eyes to our cathedral.",
+    "ko": "그리고 우리 대성당을 바라볼 때."
+  },
+  {
+    "key": "K17819",
+    "speaker": "Philip",
+    "scene": "B607_2038_Kingsbridge_Cathedral",
+    "en": "Maybe...",
+    "ko": "어쩌면..."
+  },
+  {
+    "key": "K17820",
+    "speaker": "Philip",
+    "scene": "B607_2038_Kingsbridge_Cathedral",
+    "en": "You will see yourself.",
+    "ko": "그대 자신을 보게 되리라."
+  },
+  {
+    "key": "K17821",
+    "speaker": "Philip",
+    "scene": "B607_2112_Kingsbridge_Market",
+    "en": "Waleran needed to find Him himself.",
+    "ko": "월러런은 그분을 스스로 찾아야 했다."
+  },
+  {
+    "key": "K17822",
+    "speaker": "Philip",
+    "scene": "B607_2112_Kingsbridge_Market",
+    "en": "So I did not tell him.",
+    "ko": "그래서 나는 말해 주지 않았다."
+  },
+  {
+    "key": "K17823",
+    "speaker": "Philip",
+    "scene": "B607_2112_Kingsbridge_Market",
+    "en": "I told him.",
+    "ko": "나는 그에게 말해 주었다."
+  },
+  {
+    "key": "K17824",
+    "speaker": "Philip",
+    "scene": "B607_2112_Kingsbridge_Market",
+    "en": "He only smiled at me.",
+    "ko": "그는 그저 내게 미소 지었다."
+  },
+  {
+    "key": "K17825",
+    "speaker": "Philip",
+    "scene": "B607_2112_Kingsbridge_Market",
+    "en": "I never saw him again as long as I lived.",
+    "ko": "그 뒤로 내가 살아 있는 동안 그를 다시는 보지 못했다."
+  },
+  {
+    "key": "K17826",
+    "speaker": "Philip B7",
+    "scene": "B607_2129_Kingsbridge_Cathedral",
+    "en": "It is so good to see you, Jonathan.",
+    "ko": "정말 반갑네, 조너선."
+  },
+  {
+    "key": "K17827",
+    "speaker": "Jonathan B7",
+    "scene": "B607_2129_Kingsbridge_Cathedral",
+    "en": "Tell me, how are things at St-John-in-the-Forest?",
+    "ko": "말씀해 주세요, 숲속의 성 요한 수도원은 어때요?"
+  },
+  {
+    "key": "K17828",
+    "speaker": "Philip B7",
+    "scene": "B607_2129_Kingsbridge_Cathedral",
+    "en": "Francis is well.",
+    "ko": "프랜시스는 잘 지내네."
+  },
+  {
+    "key": "K17829",
+    "speaker": "Jonathan B7",
+    "scene": "B607_2129_Kingsbridge_Cathedral",
+    "en": "That is wonderful.",
+    "ko": "다행이네요."
+  },
+  {
+    "key": "K17830",
+    "speaker": "Philip B7",
+    "scene": "B607_2129_Kingsbridge_Cathedral",
+    "en": "Yes. He enjoys the life there.",
+    "ko": "그래. 거기 생활을 즐기고 있지."
+  },
+  {
+    "key": "K17831",
+    "speaker": "Philip B7",
+    "scene": "B607_2129_Kingsbridge_Cathedral",
+    "en": "You look worried, Jonathan.",
+    "ko": "걱정이 있어 보이는군, 조너선."
+  },
+  {
+    "key": "K17832",
+    "speaker": "Jonathan B7",
+    "scene": "B607_2129_Kingsbridge_Cathedral",
+    "en": "You have a visitor.",
+    "ko": "손님이 오셨어요."
+  },
+  {
+    "key": "K17833",
+    "speaker": "Jonathan B7",
+    "scene": "B607_2129_Kingsbridge_Cathedral",
+    "en": "He just arrived.",
+    "ko": "방금 도착하셨어요."
+  },
+  {
+    "key": "K17834",
+    "speaker": "Philip B7",
+    "scene": "B607_2129_Kingsbridge_Cathedral",
+    "en": "Is that not a good thing, Jonathan?",
+    "ko": "그게 좋은 일 아닌가, 조너선?"
+  },
+  {
+    "key": "K17835",
+    "speaker": "Jonathan B7",
+    "scene": "B607_2129_Kingsbridge_Cathedral",
+    "en": "That is just it.",
+    "ko": "그게 문제예요."
+  },
+  {
+    "key": "K17836",
+    "speaker": "Jonathan B7",
+    "scene": "B607_2129_Kingsbridge_Cathedral",
+    "en": "I was not sure if you wanted to see him.",
+    "ko": "그분을 만나고 싶어 하실지 잘 모르겠어서요."
+  },
+  {
+    "key": "K17837",
+    "speaker": "Choice",
+    "scene": "B607_D1",
+    "en": "(Answer)",
+    "ko": "(대답한다)"
+  },
+  {
+    "key": "K17838",
+    "speaker": "Choice",
+    "scene": "B607_D1",
+    "en": "(Do not answer)",
+    "ko": "(대답하지 않는다)"
+  },
+  {
+    "key": "K17839",
+    "speaker": "Philip B7",
+    "scene": "B607_D01_Waleran",
+    "en": "It has been a long time.",
+    "ko": "오랜만이오."
+  },
+  {
+    "key": "K17840",
+    "speaker": "Waleran",
+    "scene": "B607_D01_Waleran",
+    "en": "It has.",
+    "ko": "그렇소."
+  },
+  {
+    "key": "K17841",
+    "speaker": "Waleran",
+    "scene": "B607_D01_Waleran",
+    "en": "I had to know.",
+    "ko": "알아야만 했소."
+  },
+  {
+    "key": "K17842",
+    "speaker": "Philip B7",
+    "scene": "B607_D01_Waleran",
+    "en": "Know what?",
+    "ko": "무엇을 말이오?"
+  },
+  {
+    "key": "K17843",
+    "speaker": "Waleran",
+    "scene": "B607_D01_Waleran",
+    "en": "The truth is I never saw God. Or the devil.",
+    "ko": "사실 나는 하느님을 본 적이 없소. 악마도."
+  },
+  {
+    "key": "K17844",
+    "speaker": "Waleran",
+    "scene": "B607_D01_Waleran",
+    "en": "Have you?",
+    "ko": "당신은 보았소?"
+  },
+  {
+    "key": "K17845",
+    "speaker": "Philip B7",
+    "scene": "B607_D01_Waleran",
+    "en": "Hm? Yes?",
+    "ko": "음? 예?"
+  },
+  {
+    "key": "K17846",
+    "speaker": "Waleran",
+    "scene": "B607_D01_Waleran",
+    "en": "Did you see God?",
+    "ko": "하느님을 보았소?"
+  },
+  {
+    "key": "K17847",
+    "speaker": "Waleran B7",
+    "scene": "B607_D01_Waleran",
+    "en": "Did he save you that night?",
+    "ko": "그날 밤 그분이 당신을 구하셨소?"
+  },
+  {
+    "key": "K17848",
+    "speaker": "Decision",
+    "scene": "B607_Decisions",
+    "en": "You answered Waleran's question about God.",
+    "ko": "하느님에 관한 월러런의 질문에 대답했다."
+  },
+  {
+    "key": "K17849",
+    "speaker": "Decision",
+    "scene": "B607_Decisions",
+    "en": "You have finished playing “The Pillars of the Earth”!",
+    "ko": "“대지의 기둥”을 끝까지 플레이했다!"
+  },
+  {
+    "key": "K17850",
+    "speaker": "Decision",
+    "scene": "B607_Decisions",
+    "en": "You did not answer Waleran's question about God.",
+    "ko": "하느님에 관한 월러런의 질문에 대답하지 않았다."
+  },
+  {
+    "key": "K17851",
+    "speaker": "Thought",
+    "scene": "B607_Thoughts",
+    "en": "finally",
+    "ko": "드디어"
+  },
+  {
+    "key": "K17852",
+    "speaker": "Thought",
+    "scene": "B607_Thoughts",
+    "en": "my feet hurt",
+    "ko": "발이 아프네"
+  },
+  {
+    "key": "K17853",
+    "speaker": "Thought",
+    "scene": "B607_Thoughts",
+    "en": "almost there",
+    "ko": "거의 다 왔어"
+  },
+  {
+    "key": "K17854",
+    "speaker": "",
+    "scene": "description_33_B601_cry",
+    "en": "Aliena cared for Elizabeth.",
+    "ko": "알리에나가 엘리자베스를 돌봤다."
+  },
+  {
+    "key": "K17855",
+    "speaker": "",
+    "scene": "description_34_B601_measures",
+    "en": "Aliena gave Elizabeth her dagger.",
+    "ko": "알리에나가 엘리자베스에게 자기 단검을 주었다."
+  },
+  {
+    "key": "K17856",
+    "speaker": "",
+    "scene": "description_35_B603_brotherMarcus",
+    "en": "Brother Marcus ends up being an outlaw—all because Philip told Remigius about his theft?",
+    "ko": "마커스 수사가 결국 무법자가 되다니—필립이 레미기우스에게 그의 도둑질을 알렸기 때문에?"
+  },
+  {
+    "key": "K17857",
+    "speaker": "",
+    "scene": "description_36_B604_voxPopuli",
+    "en": "Aliena managed to win outlaws' support in the siege against William Hamleigh.",
+    "ko": "윌리엄 햄리와의 포위전에서 알리에나가 무법자들의 지지를 얻어 냈다."
+  },
+  {
+    "key": "K17858",
+    "speaker": "",
+    "scene": "description_38_B605_countress",
+    "en": "Aliena will rule the earldom.",
+    "ko": "알리에나가 백작령을 다스리게 되었다."
+  },
+  {
+    "key": "K17859",
+    "speaker": "",
+    "scene": "description_39_B605_oath",
+    "en": "Aliena finally reclaimed the earldom for her family.",
+    "ko": "알리에나가 마침내 가문의 백작령을 되찾았다."
+  },
+  {
+    "key": "K17860",
+    "speaker": "",
+    "scene": "description_40_B606_allComesTogether",
+    "en": "The conspiracy surrounding the death of Jack's father has finally been uncovered.",
+    "ko": "잭 아버지의 죽음을 둘러싼 음모가 마침내 밝혀졌다."
+  },
+  {
+    "key": "K17861",
+    "speaker": "",
+    "scene": "description_41_B607_episodeThreeEnd",
+    "en": "You've completed Book Three!",
+    "ko": "제3권을 마쳤다!"
+  }
+]

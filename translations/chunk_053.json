@@ -1,0 +1,1857 @@
+[
+  {
+    "key": "K10986",
+    "speaker": "Aliena",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "Let's think about why the prices are so high this year.",
+    "ko": "올해 값이 왜 이렇게 높은지 따져 보죠."
+  },
+  {
+    "key": "K10987",
+    "speaker": "Customer",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "So you can put more money into your pockets!",
+    "ko": "당신들 주머니를 더 채우려고 그런 거겠지!"
+  },
+  {
+    "key": "K10988",
+    "speaker": "Meg",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "Actually, the earl has raised all fees.",
+    "ko": "사실은 백작이 수수료를 전부 올렸어요."
+  },
+  {
+    "key": "K10989",
+    "speaker": "Meg",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "It costs more to pass the gate, to set up shop, to get a licence AND to trade.",
+    "ko": "성문을 지나는 데도, 가게를 차리는 데도, 허가를 받는 데도, 거래하는 데도 돈이 더 들어요."
+  },
+  {
+    "key": "K10990",
+    "speaker": "Customer",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "I suppose.",
+    "ko": "그렇긴 하겠지."
+  },
+  {
+    "key": "K10991",
+    "speaker": "Customer",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "But the price is not as was agreed.",
+    "ko": "하지만 값이 약속한 거랑 다르잖소."
+  },
+  {
+    "key": "K10992",
+    "speaker": "Aliena",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "If we were to give the wool away at your suggested price...",
+    "ko": "그쪽이 말한 값에 양모를 넘기면..."
+  },
+  {
+    "key": "K10993",
+    "speaker": "Aliena",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "We wouldn't be doing any business next year.",
+    "ko": "내년엔 장사를 못 하게 될 거예요."
+  },
+  {
+    "key": "K10994",
+    "speaker": "Customer",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "Is that supposed to be a threat?",
+    "ko": "지금 협박하는 거요?"
+  },
+  {
+    "key": "K10995",
+    "speaker": "Aliena",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "No. It would ruin us, is what I mean.",
+    "ko": "아뇨. 우리가 망한다는 뜻이에요."
+  },
+  {
+    "key": "K10996",
+    "speaker": "Meg",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "Besides, the other merchants aren't cheaper.",
+    "ko": "게다가 다른 상인들도 더 싸지 않아요."
+  },
+  {
+    "key": "K10997",
+    "speaker": "Customer",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "Then you're all in league together.",
+    "ko": "그럼 다들 한통속이로군."
+  },
+  {
+    "key": "K10998",
+    "speaker": "Aliena",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "When were the prices raised?",
+    "ko": "값은 언제 올랐어요?"
+  },
+  {
+    "key": "K10999",
+    "speaker": "Meg",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "Just a week ago, after the earl announced that the taxes would be raised.",
+    "ko": "딱 일주일 전이야. 백작이 세금을 올리겠다고 발표한 다음에."
+  },
+  {
+    "key": "K11000",
+    "speaker": "Meg",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "But long before this man and I settled on our deal. My price has not changed.",
+    "ko": "하지만 이 사람이랑 거래를 정한 건 그보다 훨씬 전이야. 내 값은 그대로고."
+  },
+  {
+    "key": "K11001",
+    "speaker": "Customer",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "I did not agree to such an outrageous sum. This is outrageous!",
+    "ko": "그런 터무니없는 액수엔 동의한 적 없소. 이건 말도 안 돼!"
+  },
+  {
+    "key": "K11002",
+    "speaker": "Aliena",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "Did you use a tally to record the price?",
+    "ko": "값을 부신 막대에 새겨서 기록했나요?"
+  },
+  {
+    "key": "K11003",
+    "speaker": "Customer",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "Are you with the sheriff? Just who are you, woman?!",
+    "ko": "주 장관 끄나풀이오? 대체 당신 누구요, 이 여자야?!"
+  },
+  {
+    "key": "K11004",
+    "speaker": "Aliena",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "I am the owner of this business.",
+    "ko": "제가 이 장사 주인이에요."
+  },
+  {
+    "key": "K11005",
+    "speaker": "Meg",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "Here is our half, Aliena.",
+    "ko": "여기 우리 쪽 반쪽이야, 알리에나."
+  },
+  {
+    "key": "K11006",
+    "speaker": "Aliena",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "Now, would you kindly hand me your part of the tally?",
+    "ko": "자, 그쪽 부신 막대 반쪽도 좀 주시겠어요?"
+  },
+  {
+    "key": "K11007",
+    "speaker": "Aliena",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "The inscription and the shape look the same...",
+    "ko": "글씨랑 모양은 똑같아 보이는데..."
+  },
+  {
+    "key": "K11008",
+    "speaker": "Aliena",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "But the notches don't match.",
+    "ko": "눈금이 안 맞네요."
+  },
+  {
+    "key": "K11009",
+    "speaker": "Aliena",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "Good man, these can't refer to the same sale.",
+    "ko": "이보세요, 이건 같은 거래를 적은 것일 리가 없어요."
+  },
+  {
+    "key": "K11010",
+    "speaker": "Customer",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "But they do!",
+    "ko": "같은 거래 맞소!"
+  },
+  {
+    "key": "K11011",
+    "speaker": "Meg",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "Are you saying someone tampered with this piece?",
+    "ko": "누가 이 막대에 손을 댔다는 말이에요?"
+  },
+  {
+    "key": "K11012",
+    "speaker": "Customer",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "Well, no! But, I mean... You probably changed yours! Added notches and all that!",
+    "ko": "아, 아니! 그게 아니라... 당신들이 자기 걸 바꿨겠지! 눈금을 더 새기거나 해서!"
+  },
+  {
+    "key": "K11013",
+    "speaker": "Aliena",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "There are more notches on our part.",
+    "ko": "우리 쪽 눈금이 더 많아요."
+  },
+  {
+    "key": "K11014",
+    "speaker": "Meg",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "Two pieces, two different prices.",
+    "ko": "막대 두 개에 값도 두 개라."
+  },
+  {
+    "key": "K11015",
+    "speaker": "Aliena",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "Granted, adding notches to our part would've been much easier...",
+    "ko": "하긴, 우리 쪽에 눈금을 더 새기는 게 훨씬 쉬웠겠죠..."
+  },
+  {
+    "key": "K11016",
+    "speaker": "Customer",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "A-ha! You're admitting it!",
+    "ko": "아하! 인정하는군!"
+  },
+  {
+    "key": "K11017",
+    "speaker": "Aliena",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "Mh, but the area with missing notches...",
+    "ko": "음, 그런데 눈금이 빠진 부분이..."
+  },
+  {
+    "key": "K11018",
+    "speaker": "Aliena",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "...is thinner than the rest.",
+    "ko": "...다른 데보다 얇아요."
+  },
+  {
+    "key": "K11019",
+    "speaker": "Meg",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "You're right. It looks like something was carved off.",
+    "ko": "그러네. 뭘 깎아 낸 것 같아."
+  },
+  {
+    "key": "K11020",
+    "speaker": "Customer",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "What? Are you saying I'm a fraud?",
+    "ko": "뭐요? 내가 사기꾼이란 거요?"
+  },
+  {
+    "key": "K11021",
+    "speaker": "Aliena",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "There are fewer notches on your part.",
+    "ko": "그쪽 막대에 눈금이 더 적네요."
+  },
+  {
+    "key": "K11022",
+    "speaker": "Customer",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "Yes, as I said. We agreed on a cheaper price —this one.",
+    "ko": "그래, 내가 말했잖소. 더 싼 값으로 합의했다고 —바로 이 값으로."
+  },
+  {
+    "key": "K11023",
+    "speaker": "Aliena",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "I think renegotiations are in order.",
+    "ko": "다시 흥정해야겠네요."
+  },
+  {
+    "key": "K11024",
+    "speaker": "Aliena",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "This split tally is invalid.",
+    "ko": "이 부신 막대는 무효예요."
+  },
+  {
+    "key": "K11025",
+    "speaker": "Meg",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "Do you see what I'm seeing?",
+    "ko": "내가 보는 거 너도 보이니?"
+  },
+  {
+    "key": "K11026",
+    "speaker": "Meg",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "Adorable. It's probably his first scam.",
+    "ko": "귀엽네. 아마 처음 해 보는 사기일 거야."
+  },
+  {
+    "key": "K11027",
+    "speaker": "Customer",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "Are you gonna say something?",
+    "ko": "뭐라고 말 좀 해 보시지?"
+  },
+  {
+    "key": "K11028",
+    "speaker": "Customer",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "I can take my business elsewhere!",
+    "ko": "딴 데 가서 살 수도 있소!"
+  },
+  {
+    "key": "K11029",
+    "speaker": "Aliena",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "Times are hard for all of us.",
+    "ko": "다들 힘든 시절이에요."
+  },
+  {
+    "key": "K11030",
+    "speaker": "Aliena",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "I won't report you to the sheriff.",
+    "ko": "주 장관에게 신고하진 않을게요."
+  },
+  {
+    "key": "K11031",
+    "speaker": "Customer",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "This wool will not make enough cloth for all of my master's servant's clothes.",
+    "ko": "이 양모로는 우리 주인님 하인들 옷 지을 천도 다 못 만들어."
+  },
+  {
+    "key": "K11032",
+    "speaker": "Customer",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "Let alone all the shirts he wants for himself!",
+    "ko": "주인님이 입으실 셔츠는 말할 것도 없고!"
+  },
+  {
+    "key": "K11033",
+    "speaker": "Aliena",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "Whoever pays servants and wants to wear many shirts should be able to pay the price for quality wool like this.",
+    "ko": "하인을 부리고 셔츠를 여러 벌 입고 싶은 분이라면, 이만한 좋은 양모 값은 치를 수 있어야죠."
+  },
+  {
+    "key": "K11034",
+    "speaker": "Customer",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "Quality?! Yes...but it is not high quality! Now that you mention it I see it! I cannot pay that much money for bad wool like this.",
+    "ko": "좋은?! 그래... 하지만 최고급은 아니지! 듣고 보니 이제 보이는군! 이런 질 나쁜 양모에 그만한 돈은 못 내."
+  },
+  {
+    "key": "K11035",
+    "speaker": "Meg",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "Now he's doubting the quality!",
+    "ko": "이젠 품질을 트집 잡네!"
+  },
+  {
+    "key": "K11036",
+    "speaker": "Aliena",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "Fine. Then let me prove the quality of my wool.",
+    "ko": "좋아요. 그럼 제 양모 품질을 증명해 보이죠."
+  },
+  {
+    "key": "K11037",
+    "speaker": "Customer",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "(scoffs) Just you try!",
+    "ko": "(코웃음) 어디 해 보시지!"
+  },
+  {
+    "key": "K11038",
+    "speaker": "Aliena",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "There are Flemish merchants just a few streets away.",
+    "ko": "몇 골목만 가면 플랑드르 상인들이 있어요."
+  },
+  {
+    "key": "K11039",
+    "speaker": "Aliena",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "They were very interested in my wool.",
+    "ko": "제 양모에 아주 관심이 많았죠."
+  },
+  {
+    "key": "K11040",
+    "speaker": "Aliena",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "And they would be delighted to confirm its quality to you.",
+    "ko": "기꺼이 품질을 확인해 줄 거예요."
+  },
+  {
+    "key": "K11041",
+    "speaker": "Customer",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "Anyone can let their friends lie for them.",
+    "ko": "친구한테 거짓말시키는 거야 누구나 하지."
+  },
+  {
+    "key": "K11042",
+    "speaker": "Aliena",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "I'll find an expert and prove it.",
+    "ko": "전문가를 찾아서 증명할게요."
+  },
+  {
+    "key": "K11043",
+    "speaker": "Customer",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "I'm waiting!",
+    "ko": "기다리고 있소!"
+  },
+  {
+    "key": "K11044",
+    "speaker": "Aliena",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "I can judge the quality of my wool.",
+    "ko": "제 양모 품질은 제가 판단할 수 있어요."
+  },
+  {
+    "key": "K11045",
+    "speaker": "Aliena",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "This has been my trade for years.",
+    "ko": "몇 년째 이 일을 해 왔으니까요."
+  },
+  {
+    "key": "K11046",
+    "speaker": "Meg",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "I can confirm that.",
+    "ko": "내가 보증해요."
+  },
+  {
+    "key": "K11047",
+    "speaker": "Aliena",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "Then we'll leave it to the people.",
+    "ko": "그럼 사람들에게 맡기죠."
+  },
+  {
+    "key": "K11048",
+    "speaker": "Aliena",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "We'll sell the wool at the afternoon auctions.",
+    "ko": "오후 경매에서 양모를 팔겠어요."
+  },
+  {
+    "key": "K11049",
+    "speaker": "Aliena",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "That way, it fetches a fair price for certain.",
+    "ko": "그러면 틀림없이 제값을 받을 테니까요."
+  },
+  {
+    "key": "K11050",
+    "speaker": "Customer",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "No, wait! Maybe we can negotiate. My master would not want me to leave here with empty hands.",
+    "ko": "아니, 잠깐! 흥정할 수 있을지도 모르잖소. 빈손으로 돌아가면 주인님이 싫어하실 거요."
+  },
+  {
+    "key": "K11051",
+    "speaker": "Aliena",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "It is sad, but it seems we can't find an agreement.",
+    "ko": "안타깝지만 합의는 안 되겠네요."
+  },
+  {
+    "key": "K11052",
+    "speaker": "Aliena",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "Keep your money, good man. We'll sell to somebody else.",
+    "ko": "돈은 넣어 두세요, 이보세요. 다른 사람한테 팔게요."
+  },
+  {
+    "key": "K11053",
+    "speaker": "Choice",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "I was made an offer by the Flemish merchants.",
+    "ko": "플랑드르 상인들한테서 제안을 받았어요."
+  },
+  {
+    "key": "K11054",
+    "speaker": "Choice",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "But I declined. I'm a merchant with principles, and we promised the wool to you.",
+    "ko": "하지만 거절했죠. 저는 원칙 있는 상인이고, 양모는 그쪽에 주기로 약속했으니까요."
+  },
+  {
+    "key": "K11055",
+    "speaker": "Choice",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "They'll be delighted to hear the good news.",
+    "ko": "그 사람들도 이 좋은 소식을 들으면 기뻐하겠네요."
+  },
+  {
+    "key": "K11056",
+    "speaker": "Aliena",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "We have merchants from Flanders visiting.",
+    "ko": "플랑드르에서 온 상인들이 와 있어요."
+  },
+  {
+    "key": "K11057",
+    "speaker": "Aliena",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "I'm sure they'll be very interested in our wool.",
+    "ko": "분명 우리 양모에 관심이 많을 거예요."
+  },
+  {
+    "key": "K11058",
+    "speaker": "Customer",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "Empty words!",
+    "ko": "빈말이군!"
+  },
+  {
+    "key": "K11059",
+    "speaker": "Customer",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "They'll have already spent their money by now.",
+    "ko": "그 사람들은 벌써 돈을 다 썼을 거요."
+  },
+  {
+    "key": "K11060",
+    "speaker": "Customer",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "I'll pay the price on my end of the tally stick...and this is my last offer.",
+    "ko": "내 쪽 부신 막대에 적힌 값으로 사겠소... 이게 마지막 제안이오."
+  },
+  {
+    "key": "K11061",
+    "speaker": "Choice",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "Let's find a compromise.",
+    "ko": "절충안을 찾아보죠."
+  },
+  {
+    "key": "K11062",
+    "speaker": "Choice",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "You buy the wool at the price we believe we agreed upon.",
+    "ko": "우리가 합의했다고 믿는 값에 양모를 사세요."
+  },
+  {
+    "key": "K11063",
+    "speaker": "Choice",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "I will guarantee you first rights to my wool next year.",
+    "ko": "그 대신 내년에 제 양모를 먼저 살 권리를 보장해 드릴게요."
+  },
+  {
+    "key": "K11064",
+    "speaker": "Choice",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "The prices go up when more than one bidder is involved.",
+    "ko": "사겠다는 사람이 여럿이면 값은 오르기 마련이에요."
+  },
+  {
+    "key": "K11065",
+    "speaker": "Choice",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "I know! My master would not be pleased if I returned without wool one day... He's got an awful temper.",
+    "ko": "알아! 언젠가 양모 없이 돌아가면 주인님이 가만있지 않으실 거요... 성미가 아주 고약하시거든."
+  },
+  {
+    "key": "K11066",
+    "speaker": "Choice",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "Fair enough. We have a deal.",
+    "ko": "좋소. 거래합시다."
+  },
+  {
+    "key": "K11067",
+    "speaker": "Choice",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "I'll buy your wool. At your price.",
+    "ko": "양모를 사겠소. 그쪽 값으로."
+  },
+  {
+    "key": "K11068",
+    "speaker": "Aliena",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "A pleasure doing business with you.",
+    "ko": "거래하게 돼서 기뻐요."
+  },
+  {
+    "key": "K11069",
+    "speaker": "Choice",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "Competing with foreigners and nobility is no trifle.",
+    "ko": "외지인이나 귀족과 경쟁하는 건 만만한 일이 아니에요."
+  },
+  {
+    "key": "K11070",
+    "speaker": "Choice",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "They're relentless and have deep pockets.",
+    "ko": "인정사정없고 돈도 많죠."
+  },
+  {
+    "key": "K11071",
+    "speaker": "Choice",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "Aliena.",
+    "ko": "알리에나."
+  },
+  {
+    "key": "K11072",
+    "speaker": "Choice",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "But if you prefer to take your chances...",
+    "ko": "하지만 운에 맡겨 보고 싶으시다면야..."
+  },
+  {
+    "key": "K11073",
+    "speaker": "Choice",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "No, wait!",
+    "ko": "아니, 잠깐!"
+  },
+  {
+    "key": "K11074",
+    "speaker": "Choice",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "I'm taking the wool, all right?",
+    "ko": "양모 사겠소, 됐지?"
+  },
+  {
+    "key": "K11075",
+    "speaker": "Choice",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "I don't want to ruin you.",
+    "ko": "그쪽을 망하게 하고 싶진 않아요."
+  },
+  {
+    "key": "K11076",
+    "speaker": "Choice",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "My master can afford it—he just doesn't want to. And he has a temper...",
+    "ko": "우리 주인님은 낼 수 있어—그냥 내기 싫어하시는 거지. 게다가 성미가..."
+  },
+  {
+    "key": "K11077",
+    "speaker": "Choice",
+    "scene": "B302_D01_Meg_Customer",
+    "en": "Goddammit. You show no mercy, do you?",
+    "ko": "젠장. 인정사정없구먼, 응?"
+  },
+  {
+    "key": "K11078",
+    "speaker": "Choice",
+    "scene": "B302_D2",
+    "en": "”How much do you need?”",
+    "ko": "“얼마나 필요해?”"
+  },
+  {
+    "key": "K11079",
+    "speaker": "Choice",
+    "scene": "B302_D2",
+    "en": "”You should be more responsible with our money.”",
+    "ko": "“우리 돈을 좀 더 책임감 있게 써.”"
+  },
+  {
+    "key": "K11080",
+    "speaker": "Choice",
+    "scene": "B302_D2",
+    "en": "(Give him less money than Philip)",
+    "ko": "(필립보다 적게 주기)"
+  },
+  {
+    "key": "K11081",
+    "speaker": "Choice",
+    "scene": "B302_D2",
+    "en": "(Give him as much money as Philip)",
+    "ko": "(필립과 같은 만큼 주기)"
+  },
+  {
+    "key": "K11082",
+    "speaker": "Choice",
+    "scene": "B302_D2",
+    "en": "(Give him more money than Philip)",
+    "ko": "(필립보다 많이 주기)"
+  },
+  {
+    "key": "K11083",
+    "speaker": "Choice",
+    "scene": "B302_D2",
+    "en": "(Just give him the money)",
+    "ko": "(그냥 돈 주기)"
+  },
+  {
+    "key": "K11084",
+    "speaker": "Choice",
+    "scene": "B302_D2",
+    "en": "(Try to reconcile them first)",
+    "ko": "(먼저 둘을 화해시키기)"
+  },
+  {
+    "key": "K11085",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "Today we ride to Lincoln! Drinks are on me!",
+    "ko": "오늘 우리는 링컨으로 간다! 술은 내가 산다!"
+  },
+  {
+    "key": "K11086",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "Taverner!",
+    "ko": "주인장!"
+  },
+  {
+    "key": "K11087",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "Another round for everyone!",
+    "ko": "모두에게 한 잔씩 더!"
+  },
+  {
+    "key": "K11088",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "You're the best, Richard.",
+    "ko": "최고예요, 리처드."
+  },
+  {
+    "key": "K11089",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "It's ”Sir” Richard.",
+    "ko": "“경”을 붙여야지. 리처드 경."
+  },
+  {
+    "key": "K11090",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "Nonsense. We're all brothers, right?",
+    "ko": "무슨 소리. 우린 다 형제잖아요, 안 그래요?"
+  },
+  {
+    "key": "K11091",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "It is “Sir“ Richard.",
+    "ko": "“경”을 붙이라니까. 리처드 경."
+  },
+  {
+    "key": "K11092",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "And here I thought you needed my money for new armour.",
+    "ko": "난 또 새 갑옷 살 돈이 필요한 줄 알았지."
+  },
+  {
+    "key": "K11093",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "Oh, I do.",
+    "ko": "아, 필요해."
+  },
+  {
+    "key": "K11094",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "A knight is only as good as his equipment.",
+    "ko": "기사는 장비만큼만 강한 법이야."
+  },
+  {
+    "key": "K11095",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "Have you seen Alonso's sword?",
+    "ko": "알론소 검 봤어?"
+  },
+  {
+    "key": "K11096",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "With men-at-arms so well equipped, how could I fight alongside King Stephen less well equipped?",
+    "ko": "병사들도 저렇게 잘 갖췄는데, 스티븐 왕 곁에서 싸울 내가 그보다 못해서야 되겠어?"
+  },
+  {
+    "key": "K11097",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "And inferior armour might cost him his life.",
+    "ko": "게다가 갑옷이 시원찮으면 목숨을 잃으실 수도 있습니다."
+  },
+  {
+    "key": "K11098",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "Only the best for the best!",
+    "ko": "최고에게는 최고만!"
+  },
+  {
+    "key": "K11099",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "And how much do you need?",
+    "ko": "그래서 얼마나 필요한데?"
+  },
+  {
+    "key": "K11100",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "Enough for proper armaments! And then some to quench my friends' thirst.",
+    "ko": "제대로 무장할 만큼! 그리고 친구들 목 좀 축일 만큼 더!"
+  },
+  {
+    "key": "K11101",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "No. How much is necessary?",
+    "ko": "아니. 꼭 필요한 건 얼마야?"
+  },
+  {
+    "key": "K11102",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "Do you want me to go into battle stark naked and on bare feet?",
+    "ko": "내가 홀딱 벗고 맨발로 싸우러 나가면 좋겠어?"
+  },
+  {
+    "key": "K11103",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "Oh, don't be absurd.",
+    "ko": "아, 말도 안 되는 소리 하지 마."
+  },
+  {
+    "key": "K11104",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "You should be more responsible with our money.",
+    "ko": "우리 돈을 좀 더 책임감 있게 써."
+  },
+  {
+    "key": "K11105",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "I spend it on my reputation—what's more responsible than that?",
+    "ko": "내 명성에 쓰는 거야—이보다 책임감 있는 게 어디 있어?"
+  },
+  {
+    "key": "K11106",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "You are paying for other people's wine.",
+    "ko": "남의 술값을 내고 있잖아."
+  },
+  {
+    "key": "K11107",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "Some of whom you don't even know.",
+    "ko": "모르는 사람도 있으면서."
+  },
+  {
+    "key": "K11108",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "Knighthood is about more than fighting, Allie.",
+    "ko": "기사도는 싸움만이 아니야, 앨리."
+  },
+  {
+    "key": "K11109",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "It's a way of life. We fight together, we drink together, we die together!",
+    "ko": "삶의 방식이라고. 함께 싸우고, 함께 마시고, 함께 죽는 거야!"
+  },
+  {
+    "key": "K11110",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "Right you are. To hell and back we go. To hell and back.",
+    "ko": "옳으신 말씀입니다. 지옥까지 갔다가 돌아오는 거죠. 지옥까지 갔다가."
+  },
+  {
+    "key": "K11111",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "Alonso, you make that sound like a bad thing!",
+    "ko": "알론소, 그렇게 말하니까 나쁜 일 같잖아!"
+  },
+  {
+    "key": "K11112",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "But you could spend our money a little more wisely.",
+    "ko": "그래도 우리 돈을 좀 더 현명하게 쓸 순 있잖아."
+  },
+  {
+    "key": "K11113",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "Do you want William Hamleigh to become earl of Shiring, or me?",
+    "ko": "윌리엄 햄리가 샤이어링 백작이 되면 좋겠어, 아니면 내가 되면 좋겠어?"
+  },
+  {
+    "key": "K11114",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "What kind of question is that?",
+    "ko": "그게 무슨 질문이야?"
+  },
+  {
+    "key": "K11115",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "If we're lucky, then he will never return from the Holy Land.",
+    "ko": "운이 좋으면 그자는 성지에서 영영 안 돌아올 거야."
+  },
+  {
+    "key": "K11116",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "He already did.",
+    "ko": "벌써 돌아왔어."
+  },
+  {
+    "key": "K11117",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "We ran into Robert of Gloucester's men.",
+    "ko": "글로스터의 로버트 쪽 군사들과 맞닥뜨렸거든."
+  },
+  {
+    "key": "K11118",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "At first I wasn't sure it was him.",
+    "ko": "처음엔 그자인지 확신이 없었어."
+  },
+  {
+    "key": "K11119",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "He wore the cloak of a crusader.",
+    "ko": "십자군 망토를 두르고 있었으니까."
+  },
+  {
+    "key": "K11120",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "Why didn't you tell me?",
+    "ko": "왜 말 안 했어?"
+  },
+  {
+    "key": "K11121",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "I didn't want to upset you.",
+    "ko": "너 속상할까 봐."
+  },
+  {
+    "key": "K11122",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "You what?",
+    "ko": "뭐라고?"
+  },
+  {
+    "key": "K11123",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "This is not about you or me, Allie!",
+    "ko": "이건 너나 나의 문제가 아니야, 앨리!"
+  },
+  {
+    "key": "K11124",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "Allowing the father of that monster to remain earl would not only betray our father...",
+    "ko": "그 괴물의 아버지를 백작 자리에 그냥 두는 건 아버지를 배신하는 것만이 아니라..."
+  },
+  {
+    "key": "K11125",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "It'd mean betraying everyone.",
+    "ko": "모두를 배신하는 거야."
+  },
+  {
+    "key": "K11126",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "William is a butcher—a filthy bastard without honour!",
+    "ko": "윌리엄은 도살자야—명예도 없는 더러운 개자식이라고!"
+  },
+  {
+    "key": "K11127",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "Mind your tongue! You speak of the son of the earl of Shiring.",
+    "ko": "말조심하십시오! 샤이어링 백작의 아들 이야기입니다."
+  },
+  {
+    "key": "K11128",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "I am the son of the earl!",
+    "ko": "내가 백작의 아들이야!"
+  },
+  {
+    "key": "K11129",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "Sir Richard, your father went against our king, and lost his title and his lands.",
+    "ko": "리처드 경, 경의 아버님은 우리 왕께 맞섰다가 작위와 영지를 잃으셨습니다."
+  },
+  {
+    "key": "K11130",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "You're not the heir to the title. Not as things are now.",
+    "ko": "경은 작위의 후계자가 아닙니다. 지금 형편으로는요."
+  },
+  {
+    "key": "K11131",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "Easy...",
+    "ko": "진정들 해요..."
+  },
+  {
+    "key": "K11132",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "You treacherous bastard!",
+    "ko": "이 배신자 새끼!"
+  },
+  {
+    "key": "K11133",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "Calm down. Do you want to slaughter each other and help the enemy!?",
+    "ko": "진정해요. 서로 죽여서 적을 도와줄 셈이에요!?"
+  },
+  {
+    "key": "K11134",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "Accusing me of treason...your most loyal man-at-arms.",
+    "ko": "저를 반역자로 몰다니... 가장 충성스러운 부하를."
+  },
+  {
+    "key": "K11135",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "Me or William, choose a goddamned side, Alonso of Toledo! Come on, choose!",
+    "ko": "나냐 윌리엄이냐, 빌어먹을 편을 골라, 톨레도의 알론소! 어서, 고르라고!"
+  },
+  {
+    "key": "K11136",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "You must be losing your touch if that's all you got.",
+    "ko": "겨우 이거라니, 감이 떨어졌나 보네."
+  },
+  {
+    "key": "K11137",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "You're not the only one who needs my support.",
+    "ko": "내 도움이 필요한 게 너만은 아니야."
+  },
+  {
+    "key": "K11138",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "But what's more important than the oath we gave to Father?",
+    "ko": "하지만 아버지께 한 맹세보다 중요한 게 뭐가 있어?"
+  },
+  {
+    "key": "K11139",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "Kingsbridge. The people who took us in.",
+    "ko": "킹스브리지. 우리를 받아 준 사람들."
+  },
+  {
+    "key": "K11140",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "Well if I die in battle, you'll know why.",
+    "ko": "그럼 내가 싸우다 죽으면 왜인지 알겠네."
+  },
+  {
+    "key": "K11141",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "Yes, because of your pride and stubbornness.",
+    "ko": "그래, 네 자존심과 고집 때문이겠지."
+  },
+  {
+    "key": "K11142",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "I mean...thank you, Allie.",
+    "ko": "아니, 그러니까... 고마워, 앨리."
+  },
+  {
+    "key": "K11143",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "This will cover decent equipment.",
+    "ko": "이거면 쓸 만한 장비는 마련할 수 있겠어."
+  },
+  {
+    "key": "K11144",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "Nothing exceptional, but it will do.",
+    "ko": "특별하진 않아도 그럭저럭 될 거야."
+  },
+  {
+    "key": "K11145",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "Just promise to be careful.",
+    "ko": "조심하겠다고만 약속해."
+  },
+  {
+    "key": "K11146",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "I've learned a few tricks. I'll be fine.",
+    "ko": "요령을 좀 익혔어. 괜찮을 거야."
+  },
+  {
+    "key": "K11147",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "Oh, this will pay for the best armaments!",
+    "ko": "오, 이거면 최고의 무장을 갖출 수 있겠어!"
+  },
+  {
+    "key": "K11148",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "Thank you, Allie. You're a marvel.",
+    "ko": "고마워, 앨리. 넌 정말 대단해."
+  },
+  {
+    "key": "K11149",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "With an advantage like this, victory's ours.",
+    "ko": "이만큼 유리하면 승리는 우리 거야."
+  },
+  {
+    "key": "K11150",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "Must you really fight? What is all this good for?",
+    "ko": "꼭 싸워야 해? 이게 다 무슨 소용이야?"
+  },
+  {
+    "key": "K11151",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "For Father, Allie. I will save Shiring from Percy Hamleigh.",
+    "ko": "아버지를 위해서야, 앨리. 퍼시 햄리에게서 샤이어링을 구할 거야."
+  },
+  {
+    "key": "K11152",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "But who's going to save you?",
+    "ko": "그럼 넌 누가 구해 주는데?"
+  },
+  {
+    "key": "K11153",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "With men like these, I'm afraid I'm already beyond saving!",
+    "ko": "이런 녀석들이랑 어울리니, 난 이미 구제불능인 것 같아!"
+  },
+  {
+    "key": "K11154",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "For victory!!",
+    "ko": "승리를 위하여!!"
+  },
+  {
+    "key": "K11155",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "I see. I wish you the best of luck.",
+    "ko": "그렇구나. 행운을 빌게."
+  },
+  {
+    "key": "K11156",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "I'll be at the marketplace, giving Philip his part of the money.",
+    "ko": "나는 시장에 가서 필립에게 몫을 줄게."
+  },
+  {
+    "key": "K11157",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "I'll be at the marketplace with Philip.",
+    "ko": "나는 시장에서 필립이랑 있을게."
+  },
+  {
+    "key": "K11158",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "And make more money I hope!",
+    "ko": "그리고 돈도 더 벌고 말이야!"
+  },
+  {
+    "key": "K11159",
+    "speaker": "Aliena",
+    "scene": "B302_D02_Richard",
+    "en": "The rest is for Philip.",
+    "ko": "나머지는 필립 몫이야."
+  },
+  {
+    "key": "K11160",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "I've collected our earnings, Richard.",
+    "ko": "우리 수익을 받아 왔어, 리처드."
+  },
+  {
+    "key": "K11161",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "Good! At least there is one person I can rely on! My sister!",
+    "ko": "잘했어! 적어도 믿을 사람이 하나는 있네! 내 동생!"
+  },
+  {
+    "key": "K11162",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "I can't believe this...",
+    "ko": "기가 막혀..."
+  },
+  {
+    "key": "K11163",
+    "speaker": "Aliena",
+    "scene": "B302_D02_Richard",
+    "en": "I don't have time to settle your fights for you.",
+    "ko": "당신들 싸움을 말려 줄 시간 없어요."
+  },
+  {
+    "key": "K11164",
+    "speaker": "Aliena",
+    "scene": "B302_D02_Richard",
+    "en": "You're two adult men. Act like it.",
+    "ko": "다 큰 어른 둘이잖아요. 어른답게 굴어요."
+  },
+  {
+    "key": "K11165",
+    "speaker": "Richard knight",
+    "scene": "B302_D02_Richard",
+    "en": "I didn't ask for your help, now did I?",
+    "ko": "내가 도와 달라고 한 적 없잖아, 안 그래?"
+  },
+  {
+    "key": "K11166",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "I'm sorry but I can't let you go into war arguing like this.",
+    "ko": "미안하지만 이렇게 싸우는 채로 전쟁에 보낼 순 없어."
+  },
+  {
+    "key": "K11167",
+    "speaker": "Choice",
+    "scene": "B302_D02_Richard",
+    "en": "I asked for your money, not for your advice.",
+    "ko": "돈을 달라고 했지, 충고해 달라고 했어?"
+  },
+  {
+    "key": "K11168",
+    "speaker": "Choice",
+    "scene": "B302_D3",
+    "en": "”Could you be more responsible with my money?”",
+    "ko": "“제 돈을 좀 더 책임감 있게 써 줄래요?”"
+  },
+  {
+    "key": "K11169",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "Could you be more responsible with my money?",
+    "ko": "제 돈을 좀 더 책임감 있게 써 줄래요?"
+  },
+  {
+    "key": "K11170",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "Today we ride for Lincoln! The drinks are on me.",
+    "ko": "오늘 우리는 링컨으로 간다! 술은 내가 산다."
+  },
+  {
+    "key": "K11171",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "Another round for the whole place!",
+    "ko": "여기 계신 모두에게 한 잔씩 더!"
+  },
+  {
+    "key": "K11172",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "You're the best, Gilbert.",
+    "ko": "최고예요, 길버트."
+  },
+  {
+    "key": "K11173",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "It's ”Sir” Catface.",
+    "ko": "“경”을 붙여야지. 캣페이스 경."
+  },
+  {
+    "key": "K11174",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "Indeed we are!",
+    "ko": "그렇고말고!"
+  },
+  {
+    "key": "K11175",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "Wonderful! Brothers in arms we are!",
+    "ko": "좋아! 우리는 전우다!"
+  },
+  {
+    "key": "K11176",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "Oh, I do!",
+    "ko": "아, 필요합니다!"
+  },
+  {
+    "key": "K11177",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "What's a knight without a mighty sword?",
+    "ko": "강력한 검 없는 기사가 무슨 기사겠습니까?"
+  },
+  {
+    "key": "K11178",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "I saw Alonso's when he was bathing in a river!",
+    "ko": "알론소가 강에서 목욕할 때 그 녀석 걸 봤는데 말입니다!"
+  },
+  {
+    "key": "K11179",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "¡Dios mío!",
+    "ko": "¡Dios mío!"
+  },
+  {
+    "key": "K11180",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "All jokes aside—with men-at-arms so well equipped, how could I face King Stephen with anything less?",
+    "ko": "농담은 그만하고—병사들도 저렇게 잘 갖췄는데, 제가 어찌 그보다 못한 차림으로 스티븐 왕을 뵙겠습니까?"
+  },
+  {
+    "key": "K11181",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "I need enough for armour, weapons, provisions and other odd expenses...",
+    "ko": "갑옷, 무기, 식량, 그 밖의 잡비까지 넉넉히 필요합니다..."
+  },
+  {
+    "key": "K11182",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "None of it's necessary! We will fight naked to shock our enemy into submission!",
+    "ko": "다 필요 없습니다! 벌거벗고 싸워서 적이 기겁해 항복하게 만들 겁니다!"
+  },
+  {
+    "key": "K11183",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "Every coin is spent to fulfill your father's wish. What's more responsible than that?",
+    "ko": "한 푼 한 푼이 아가씨 아버님의 소원을 이루는 데 쓰입니다. 이보다 책임감 있는 게 어디 있겠습니까?"
+  },
+  {
+    "key": "K11184",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "Do you want William Hamleigh to become earl of Shiring, or your son?",
+    "ko": "윌리엄 햄리가 샤이어링 백작이 되길 바라십니까, 아니면 아가씨의 아드님이 되길 바라십니까?"
+  },
+  {
+    "key": "K11185",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "It had been a short battle and Robert of Gloucester's men had lost.",
+    "ko": "짧은 전투였고, 글로스터의 로버트 쪽 군사들이 졌습니다."
+  },
+  {
+    "key": "K11186",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "At first I wasn't sure who that knight was.",
+    "ko": "처음엔 그 기사가 누군지 확신이 없었습니다."
+  },
+  {
+    "key": "K11187",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "He wore the cross. He must be a crusader, I thought.",
+    "ko": "십자가를 달고 있었으니까요. 십자군 기사인가 보다 했지요."
+  },
+  {
+    "key": "K11188",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "We owe it to everyone to put this monster down.",
+    "ko": "모두를 위해서라도 그 괴물을 처치해야 합니다."
+  },
+  {
+    "key": "K11189",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "Not only to your father.",
+    "ko": "아가씨 아버님만을 위해서가 아니라요."
+  },
+  {
+    "key": "K11190",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "William Hamleigh is a madman.",
+    "ko": "윌리엄 햄리는 미치광이입니다."
+  },
+  {
+    "key": "K11191",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "I pledged my loyalty to Bartholomew and his family. And there it shall remain.",
+    "ko": "나는 바살러뮤 백작님과 그 가문에 충성을 맹세했어. 그 맹세는 변치 않아."
+  },
+  {
+    "key": "K11192",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "Percy Hamleigh has no right calling himself earl! The son of Lady Aliena will be the heir to Shiring!",
+    "ko": "퍼시 햄리는 백작을 자칭할 자격이 없어! 알리에나 아가씨의 아드님이 샤이어링의 후계자가 될 거야!"
+  },
+  {
+    "key": "K11193",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "Bartholomew went against our king, and lost his title and his lands.",
+    "ko": "바살러뮤는 우리 왕께 맞섰다가 작위와 영지를 잃었습니다."
+  },
+  {
+    "key": "K11194",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "It's not wise to pledge your sword to a dead traitor.",
+    "ko": "죽은 반역자에게 칼을 바치는 건 현명하지 못합니다."
+  },
+  {
+    "key": "K11195",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "You backstabbing turncoat!",
+    "ko": "이 뒤통수치는 배신자 놈!"
+  },
+  {
+    "key": "K11196",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "It's me or the Hamleighs—pick a goddamn side!",
+    "ko": "나냐 햄리 집안이냐—빌어먹을 편을 골라!"
+  },
+  {
+    "key": "K11197",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "Where is the rest?",
+    "ko": "나머지는 어디 있습니까?"
+  },
+  {
+    "key": "K11198",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "Kingsbridge needs it as well. The people who took me in.",
+    "ko": "킹스브리지에도 필요해요. 저를 받아 준 사람들이요."
+  },
+  {
+    "key": "K11199",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "You're making me cut corners!",
+    "ko": "이러면 아껴 써야 하잖습니까!"
+  },
+  {
+    "key": "K11200",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "Yes I am.",
+    "ko": "네, 그래요."
+  },
+  {
+    "key": "K11201",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "I mean...thank you, Lady Aliena.",
+    "ko": "아니, 그러니까... 고맙습니다, 알리에나 아가씨."
+  },
+  {
+    "key": "K11202",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "It'll do.",
+    "ko": "이 정도면 되겠군요."
+  },
+  {
+    "key": "K11203",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "A sight for sore eyes indeed.",
+    "ko": "정말 반가운 광경이군요."
+  },
+  {
+    "key": "K11204",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "Thank you, Lady Aliena.",
+    "ko": "고맙습니다, 알리에나 아가씨."
+  },
+  {
+    "key": "K11205",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "Now our enemies won't stand a chance!",
+    "ko": "이제 적들은 승산이 없을 겁니다!"
+  },
+  {
+    "key": "K11206",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "What is all this good for! Why are you putting yourself in danger?",
+    "ko": "이게 다 무슨 소용이에요! 왜 위험을 무릅쓰는 거예요?"
+  },
+  {
+    "key": "K11207",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "For you. It was your father's wish that you take back the earldom from Percy Hamleigh.",
+    "ko": "아가씨를 위해서입니다. 퍼시 햄리에게서 백작령을 되찾는 게 아가씨 아버님의 소원이었으니까요."
+  },
+  {
+    "key": "K11208",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "And make more money, I reckon!",
+    "ko": "그리고 돈도 더 버시겠지요!"
+  },
+  {
+    "key": "K11209",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "I've collected our earnings, Sir Catface.",
+    "ko": "수익을 받아 왔어요, 캣페이스 경."
+  },
+  {
+    "key": "K11210",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "Ah, finally someone I can rely on!",
+    "ko": "아, 드디어 믿을 만한 분이 오셨군!"
+  },
+  {
+    "key": "K11211",
+    "speaker": "Choice",
+    "scene": "B302_D03_Catface",
+    "en": "We're gonna go either way.",
+    "ko": "어차피 우린 갈 겁니다."
+  },
+  {
+    "key": "K11212",
+    "speaker": "Catface",
+    "scene": "B302_D03_Catface",
+    "en": "It's just a little roughhousing. Don't worry about it.",
+    "ko": "그냥 좀 티격태격하는 겁니다. 걱정 마십시오."
+  },
+  {
+    "key": "K11213",
+    "speaker": "Choice",
+    "scene": "B302_D4",
+    "en": "(Give him less money than Richard)",
+    "ko": "(리처드보다 적게 주기)"
+  },
+  {
+    "key": "K11214",
+    "speaker": "Choice",
+    "scene": "B302_D4",
+    "en": "(Give him as much money as Richard)",
+    "ko": "(리처드와 같은 만큼 주기)"
+  },
+  {
+    "key": "K11215",
+    "speaker": "Choice",
+    "scene": "B302_D4",
+    "en": "(Give him more money than Richard)",
+    "ko": "(리처드보다 많이 주기)"
+  },
+  {
+    "key": "K11216",
+    "speaker": "Choice",
+    "scene": "B302_D4",
+    "en": "”No.”",
+    "ko": "“아니.”"
+  },
+  {
+    "key": "K11217",
+    "speaker": "Choice",
+    "scene": "B302_D4",
+    "en": "(Give him less money than Catface)",
+    "ko": "(캣페이스보다 적게 주기)"
+  },
+  {
+    "key": "K11218",
+    "speaker": "Choice",
+    "scene": "B302_D4",
+    "en": "(Give him as much money as Catface)",
+    "ko": "(캣페이스와 같은 만큼 주기)"
+  },
+  {
+    "key": "K11219",
+    "speaker": "Choice",
+    "scene": "B302_D4",
+    "en": "(Give him more money than Catface)",
+    "ko": "(캣페이스보다 많이 주기)"
+  },
+  {
+    "key": "K11220",
+    "speaker": "Philip",
+    "scene": "B302_D04_Philip",
+    "en": "Oh, thank you. But I had hoped for more, I have to admit.",
+    "ko": "아, 고마워요. 솔직히 더 많기를 바라긴 했지만요."
+  },
+  {
+    "key": "K11221",
+    "speaker": "Aliena",
+    "scene": "B302_D04_Philip",
+    "en": "It's Richard. He needs more money for the battle.",
+    "ko": "리처드 때문이에요. 전투에 쓸 돈이 더 필요하대요."
+  },
+  {
+    "key": "K11222",
+    "speaker": "Aliena",
+    "scene": "B302_D04_Philip",
+    "en": "It's Sir Catface. He needs more money for the battle.",
+    "ko": "캣페이스 경 때문이에요. 전투에 쓸 돈이 더 필요하대요."
+  },
+  {
+    "key": "K11223",
+    "speaker": "Philip",
+    "scene": "B302_D04_Philip",
+    "en": "You're choosing war over renewal?",
+    "ko": "재건보다 전쟁을 택하는 건가요?"
+  },
+  {
+    "key": "K11224",
+    "speaker": "Aliena",
+    "scene": "B302_D04_Philip",
+    "en": "To avoid further tragedy in the future, Philip.",
+    "ko": "앞으로 더 큰 비극을 막기 위해서예요, 필립."
+  },
+  {
+    "key": "K11225",
+    "speaker": "Philip",
+    "scene": "B302_D04_Philip",
+    "en": "I see. I had similar hopes once.",
+    "ko": "그렇군요. 저도 한때 비슷한 희망을 품었지요."
+  },
+  {
+    "key": "K11226",
+    "speaker": "Philip",
+    "scene": "B302_D04_Philip",
+    "en": "It should be enough to keep our workers around until I have solved our problems with Percy Hamleigh...",
+    "ko": "퍼시 햄리와의 문제를 해결할 때까지 일꾼들을 붙잡아 둘 정도는 되겠군요..."
+  },
+  {
+    "key": "K11227",
+    "speaker": "Philip",
+    "scene": "B302_D04_Philip",
+    "en": "But Tom said that without stone and timber, we will have to stop construction in a month.",
+    "ko": "하지만 톰 말로는 돌과 목재가 없으면 한 달 안에 공사를 멈춰야 한답니다."
+  },
+  {
+    "key": "K11228",
+    "speaker": "Aliena",
+    "scene": "B302_D04_Philip",
+    "en": "You must speak to the earl.",
+    "ko": "백작과 이야기해 보셔야 해요."
+  },
+  {
+    "key": "K11229",
+    "speaker": "Philip",
+    "scene": "B302_D04_Philip",
+    "en": "I'm astonished that you can still find trade in times like these.",
+    "ko": "이런 시절에도 장사를 해내다니 놀랍군요."
+  },
+  {
+    "key": "K11230",
+    "speaker": "Philip",
+    "scene": "B302_D04_Philip",
+    "en": "I can only repay you with my gratitude for now. And our priory's wool, of course.",
+    "ko": "지금은 감사하는 마음밖에 드릴 게 없네요. 물론 우리 수도원 양모도 있고요."
+  },
+  {
+    "key": "K11231",
+    "speaker": "Aliena",
+    "scene": "B302_D04_Philip",
+    "en": "I still have to give Richard his money.",
+    "ko": "아직 리처드에게 돈을 줘야 해요."
+  },
+  {
+    "key": "K11232",
+    "speaker": "Aliena",
+    "scene": "B302_D04_Philip",
+    "en": "I still have to give Sir Catface his money.",
+    "ko": "아직 캣페이스 경에게 돈을 줘야 해요."
+  },
+  {
+    "key": "K11233",
+    "speaker": "Aliena",
+    "scene": "B302_D04_Philip",
+    "en": "But then I will come wait with you.",
+    "ko": "그다음에 와서 같이 기다릴게요."
+  },
+  {
+    "key": "K11234",
+    "speaker": "Philip",
+    "scene": "B302_D04_Philip",
+    "en": "From the looks of it, I'll be standing here for quite a while.",
+    "ko": "보아하니 여기 꽤 오래 서 있게 생겼군요."
+  },
+  {
+    "key": "K11235",
+    "speaker": "Philip",
+    "scene": "B302_D04_Philip",
+    "en": "Have you finished your business?",
+    "ko": "볼일은 다 봤어요?"
+  },
+  {
+    "key": "K11236",
+    "speaker": "Philip",
+    "scene": "B302_D04_Philip",
+    "en": "Are you done?",
+    "ko": "다 끝났어요?"
+  },
+  {
+    "key": "K11237",
+    "speaker": "Aliena",
+    "scene": "B302_D04_Philip",
+    "en": "Not yet. I'll have another look around.",
+    "ko": "아직요. 좀 더 둘러볼게요."
+  },
+  {
+    "key": "K11238",
+    "speaker": "Philip",
+    "scene": "B302_D04_Philip",
+    "en": "You are welcome to join me here waiting if you want to.",
+    "ko": "원하면 여기서 같이 기다려도 좋아요."
+  },
+  {
+    "key": "K11239",
+    "speaker": "Philip",
+    "scene": "B302_D04_Philip",
+    "en": "Glad to hear it.",
+    "ko": "다행이군요."
+  },
+  {
+    "key": "K11240",
+    "speaker": "Aliena",
+    "scene": "B302_D04_Philip",
+    "en": "Philip... I now understand why our market at Kingsbridge has had more visitors lately.",
+    "ko": "필립... 요즘 킹스브리지 장터에 왜 사람이 늘었는지 이제 알겠어요."
+  },
+  {
+    "key": "K11241",
+    "speaker": "Aliena",
+    "scene": "B302_D04_Philip",
+    "en": "Shiring isn't what it used to be. Steep taxes and strict laws have taken their toll on the town.",
+    "ko": "샤이어링은 예전 같지 않아요. 무거운 세금과 엄한 법 때문에 도시가 지쳐 버렸어요."
+  },
+  {
+    "key": "K11242",
+    "speaker": "Aliena",
+    "scene": "B302_D04_Philip",
+    "en": "These merchants would give anything to do their business at another fleece fair, but there is none nearby.",
+    "ko": "여기 상인들은 다른 양모 시장에서 장사할 수만 있다면 뭐든 내놓을 거예요. 그런데 근처엔 그런 데가 없죠."
+  },
+  {
+    "key": "K11243",
+    "speaker": "Aliena",
+    "scene": "B302_D04_Philip",
+    "en": "They need a place with fair taxes—one that can put those taxes to good use.",
+    "ko": "세금이 공정하고—그 세금을 제대로 쓸 줄 아는 곳이 필요해요."
+  },
+  {
+    "key": "K11244",
+    "speaker": "Philip",
+    "scene": "B302_D04_Philip",
+    "en": "Are you thinking of a fleece fair in Kingsbridge?",
+    "ko": "킹스브리지에 양모 시장을 열 생각인가요?"
+  },
+  {
+    "key": "K11245",
+    "speaker": "SheriffGuard",
+    "scene": "B302_D04_Philip",
+    "en": "Call in the monk! And the woman he's with!",
+    "ko": "그 수도사 들여보내! 같이 있는 여자도!"
+  },
+  {
+    "key": "K11246",
+    "speaker": "Sheriff Eustace",
+    "scene": "B302_D04_Philip",
+    "en": "You! Impatient monk!",
+    "ko": "거기! 성질 급한 수도사!"
+  },
+  {
+    "key": "K11247",
+    "speaker": "Sheriff Eustace",
+    "scene": "B302_D04_Philip",
+    "en": "It's your turn. The girl, too.",
+    "ko": "네 차례다. 계집애도 같이."
+  },
+  {
+    "key": "K11248",
+    "speaker": "Aliena",
+    "scene": "B302_D04_Philip",
+    "en": "Me? Did you want me to come with you?",
+    "ko": "저요? 저도 같이 가라는 거예요?"
+  },
+  {
+    "key": "K11249",
+    "speaker": "Philip",
+    "scene": "B302_D04_Philip",
+    "en": "We're not first in line, are we?",
+    "ko": "우리가 맨 앞 순서는 아니잖습니까?"
+  },
+  {
+    "key": "K11250",
+    "speaker": "Sheriff Eustace",
+    "scene": "B302_D04_Philip",
+    "en": "Well lucky you then! Get moving!",
+    "ko": "그럼 운 좋은 줄 알아! 어서 움직여!"
+  }
+]

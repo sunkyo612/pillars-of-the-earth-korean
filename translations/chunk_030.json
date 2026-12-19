@@ -1,0 +1,1297 @@
+[
+  {
+    "key": "K06474",
+    "speaker": "Aliena",
+    "scene": "B202_D13_Shepherd",
+    "en": "Good day again.",
+    "ko": "또 뵙네요."
+  },
+  {
+    "key": "K06475",
+    "speaker": "Shepherd",
+    "scene": "B202_D13_Shepherd",
+    "en": "Good day.",
+    "ko": "안녕."
+  },
+  {
+    "key": "K06476",
+    "speaker": "Shepherd",
+    "scene": "B202_D13_Shepherd",
+    "en": "Huntleigh is just down that road. You can't miss it.",
+    "ko": "헌틀리는 저 길 따라가면 바로야. 못 찾을 리 없어."
+  },
+  {
+    "key": "K06477",
+    "speaker": "Aliena",
+    "scene": "B202_D13_Shepherd",
+    "en": "I know. We just found out that the people we've been looking for aren't there anymore.",
+    "ko": "알아요. 그런데 저희가 찾던 분들이 이제 거기 안 계시더라고요."
+  },
+  {
+    "key": "K06478",
+    "speaker": "Shepherd",
+    "scene": "B202_D13_Shepherd",
+    "en": "Oh, that's a shame.",
+    "ko": "저런, 안됐구나."
+  },
+  {
+    "key": "K06479",
+    "speaker": "Aliena",
+    "scene": "B202_D13_Shepherd",
+    "en": "Excuse me again.",
+    "ko": "또 실례할게요."
+  },
+  {
+    "key": "K06480",
+    "speaker": "Aliena",
+    "scene": "B202_D13_Shepherd",
+    "en": "Excuse me?",
+    "ko": "저기요?"
+  },
+  {
+    "key": "K06481",
+    "speaker": "Shepherd",
+    "scene": "B202_D13_Shepherd",
+    "en": "Sorry, but I'm not selling.",
+    "ko": "미안하지만 안 팔아."
+  },
+  {
+    "key": "K06482",
+    "speaker": "Shepherd",
+    "scene": "B202_D13_Shepherd",
+    "en": "Not for a price you would be able to pay.",
+    "ko": "네가 낼 수 있는 값으로는 안 돼."
+  },
+  {
+    "key": "K06483",
+    "speaker": "Aliena",
+    "scene": "B202_D13_Shepherd",
+    "en": "Do you know what happened to the owners of that burned down house down the road?",
+    "ko": "길 아래 불탄 집 주인들이 어떻게 됐는지 아세요?"
+  },
+  {
+    "key": "K06484",
+    "speaker": "Shepherd",
+    "scene": "B202_D13_Shepherd",
+    "en": "It's not Simon you're looking for, is it?",
+    "ko": "설마 사이먼을 찾는 건 아니겠지?"
+  },
+  {
+    "key": "K06485",
+    "speaker": "Aliena",
+    "scene": "B202_D13_Shepherd",
+    "en": "Why, yes.",
+    "ko": "네, 맞아요."
+  },
+  {
+    "key": "K06486",
+    "speaker": "Shepherd",
+    "scene": "B202_D13_Shepherd",
+    "en": "A while ago some knights came to his house. Nasty bunch.",
+    "ko": "얼마 전에 기사들이 그 집에 왔었어. 고약한 놈들이었지."
+  },
+  {
+    "key": "K06487",
+    "speaker": "Shepherd",
+    "scene": "B202_D13_Shepherd",
+    "en": "Burned it down, said he was part of some scheme against the king—like his brother, the earl.",
+    "ko": "집을 불태우고는 사이먼이 왕을 거스르는 음모에 가담했다더군—형인 백작처럼."
+  },
+  {
+    "key": "K06488",
+    "speaker": "Aliena",
+    "scene": "B202_D13_Shepherd",
+    "en": "What happened to Simon and his wife?",
+    "ko": "사이먼과 부인은 어떻게 됐어요?"
+  },
+  {
+    "key": "K06489",
+    "speaker": "Shepherd",
+    "scene": "B202_D13_Shepherd",
+    "en": "Don't know. Haven't seen any of them since.",
+    "ko": "몰라. 그 뒤로 아무도 못 봤어."
+  },
+  {
+    "key": "K06490",
+    "speaker": "Aliena",
+    "scene": "B202_D13_Shepherd",
+    "en": "I understand. Thank you.",
+    "ko": "그렇군요. 감사합니다."
+  },
+  {
+    "key": "K06491",
+    "speaker": "Shepherd",
+    "scene": "B202_D13_Shepherd",
+    "en": "Getting all the work done. My wife is ill, so I have to do it alone.",
+    "ko": "일을 다 해치우는 중이야. 아내가 아파서 혼자 해야 하거든."
+  },
+  {
+    "key": "K06492",
+    "speaker": "Shepherd",
+    "scene": "B202_D13_Shepherd",
+    "en": "Needs to be done by nightfall. Otherwise I won't get them to Winchester tomorrow.",
+    "ko": "해 지기 전에 끝내야 해. 안 그러면 내일 윈체스터에 못 가져가."
+  },
+  {
+    "key": "K06493",
+    "speaker": "Aliena",
+    "scene": "B202_D13_Shepherd",
+    "en": "We were supposed to live here with our uncle and aunt.",
+    "ko": "저희는 여기서 삼촌, 숙모와 함께 살 생각이었어요."
+  },
+  {
+    "key": "K06494",
+    "speaker": "Aliena",
+    "scene": "B202_D13_Shepherd",
+    "en": "But since they are gone, we need to find another way to get by.",
+    "ko": "그런데 두 분이 안 계시니 먹고살 다른 방법을 찾아야 해요."
+  },
+  {
+    "key": "K06495",
+    "speaker": "Shepherd",
+    "scene": "B202_D13_Shepherd",
+    "en": "My prayers are with you.",
+    "ko": "너희를 위해 기도하마."
+  },
+  {
+    "key": "K06496",
+    "speaker": "Aliena",
+    "scene": "B202_D13_Shepherd",
+    "en": "We could help you shear your sheep.",
+    "ko": "양털 깎는 걸 도와드릴 수 있어요."
+  },
+  {
+    "key": "K06497",
+    "speaker": "Shepherd",
+    "scene": "B202_D13_Shepherd",
+    "en": "Nah, never let a stranger handle your flock.",
+    "ko": "아니, 낯선 사람한테 양 떼를 맡기는 게 아니야."
+  },
+  {
+    "key": "K06498",
+    "speaker": "Shepherd",
+    "scene": "B202_D13_Shepherd",
+    "en": "Besides, I have nothing to pay you with. We are penniless.",
+    "ko": "게다가 줄 돈도 없어. 우린 빈털터리야."
+  },
+  {
+    "key": "K06499",
+    "speaker": "Aliena",
+    "scene": "B202_D13_Shepherd",
+    "en": "We could take the wool to Winchester for you.",
+    "ko": "저희가 양모를 윈체스터까지 가져다 드릴 수 있어요."
+  },
+  {
+    "key": "K06500",
+    "speaker": "Aliena",
+    "scene": "B202_D13_Shepherd",
+    "en": "You could stay at home and look after your wife, while we sell your stock.",
+    "ko": "저희가 물건을 파는 동안 아저씨는 집에서 부인을 돌보시면 돼요."
+  },
+  {
+    "key": "K06501",
+    "speaker": "Shepherd",
+    "scene": "B202_D13_Shepherd",
+    "en": "Well, that would be kind of you.",
+    "ko": "음, 그래 주면 고맙지."
+  },
+  {
+    "key": "K06502",
+    "speaker": "Shepherd",
+    "scene": "B202_D13_Shepherd",
+    "en": "But I couldn't trust you to negotiate the right price and bring the money back safely.",
+    "ko": "하지만 너희가 제값을 받아 돈을 무사히 가져올지 믿을 수가 없구나."
+  },
+  {
+    "key": "K06503",
+    "speaker": "Aliena",
+    "scene": "B202_D13_Shepherd",
+    "en": "What if I bought the wool from you?",
+    "ko": "제가 양모를 사면 어때요?"
+  },
+  {
+    "key": "K06504",
+    "speaker": "Aliena",
+    "scene": "B202_D13_Shepherd",
+    "en": "You'd get your money right now and wouldn't have to go to market anymore.",
+    "ko": "아저씨는 지금 바로 돈을 받고, 시장에 갈 필요도 없어지잖아요."
+  },
+  {
+    "key": "K06505",
+    "speaker": "Aliena",
+    "scene": "B202_D13_Shepherd",
+    "en": "And whatever more we can negotiate will be the pay for our travels.",
+    "ko": "저희가 더 받아 내는 만큼은 여비로 삼을게요."
+  },
+  {
+    "key": "K06506",
+    "speaker": "Shepherd",
+    "scene": "B202_D13_Shepherd",
+    "en": "Well, that's an interesting thought...",
+    "ko": "흠, 그거 괜찮은 생각인데..."
+  },
+  {
+    "key": "K06507",
+    "speaker": "Shepherd",
+    "scene": "B202_D13_Shepherd",
+    "en": "But for that to work, you would need to buy my entire stock. And I doubt you have coin for that.",
+    "ko": "하지만 그러려면 내 물건을 전부 사야 해. 그만한 돈이 있을 것 같진 않은데."
+  },
+  {
+    "key": "K06508",
+    "speaker": "Shepherd",
+    "scene": "B202_D13_Shepherd",
+    "en": "Now let me get back to work. The sun will set soon.",
+    "ko": "이제 일하러 가야겠다. 곧 해가 질 거야."
+  },
+  {
+    "key": "K06509",
+    "speaker": "Aliena",
+    "scene": "B202_D13_Shepherd",
+    "en": "All right. You can have the money.",
+    "ko": "좋아요. 돈 드릴게요."
+  },
+  {
+    "key": "K06510",
+    "speaker": "Shepherd",
+    "scene": "B202_D13_Shepherd",
+    "en": "Throw it over.",
+    "ko": "던져 줘."
+  },
+  {
+    "key": "K06511",
+    "speaker": "Aliena",
+    "scene": "B202_D13_Shepherd",
+    "en": "How about I pay you one pound and sixty pence.",
+    "ko": "1파운드 60페니 드리면 어때요?"
+  },
+  {
+    "key": "K06512",
+    "speaker": "Shepherd",
+    "scene": "B202_D13_Shepherd",
+    "en": "Certainly my wool is worth more than that.",
+    "ko": "내 양모는 분명 그보다는 값어치가 있어."
+  },
+  {
+    "key": "K06513",
+    "speaker": "Aliena",
+    "scene": "B202_D13_Shepherd",
+    "en": "I can give you one pound and sixty pence.",
+    "ko": "1파운드 60페니 드릴 수 있어요."
+  },
+  {
+    "key": "K06514",
+    "speaker": "Shepherd",
+    "scene": "B202_D13_Shepherd",
+    "en": "Hm...",
+    "ko": "흠..."
+  },
+  {
+    "key": "K06515",
+    "speaker": "Shepherd",
+    "scene": "B202_D13_Shepherd",
+    "en": "Well, all right. Throw me the coin.",
+    "ko": "뭐, 좋아. 돈 던져 줘."
+  },
+  {
+    "key": "K06516",
+    "speaker": "Aliena",
+    "scene": "B202_D13_Shepherd",
+    "en": "I can offer you one pound.",
+    "ko": "1파운드 드릴게요."
+  },
+  {
+    "key": "K06517",
+    "speaker": "Shepherd",
+    "scene": "B202_D13_Shepherd",
+    "en": "That is almost an insult to me and my fine sheep.",
+    "ko": "그건 나랑 내 훌륭한 양들한테 모욕이나 다름없어."
+  },
+  {
+    "key": "K06518",
+    "speaker": "Shepherd",
+    "scene": "B202_D13_Shepherd",
+    "en": "That's less than what merchants in Winchester would offer.",
+    "ko": "윈체스터 상인들이 쳐주는 값보다도 적잖아."
+  },
+  {
+    "key": "K06519",
+    "speaker": "Aliena",
+    "scene": "B202_D13_Shepherd",
+    "en": "You cannot expect me to pay as much as a merchant would.",
+    "ko": "상인만큼 내라고 하시면 안 되죠."
+  },
+  {
+    "key": "K06520",
+    "speaker": "Aliena",
+    "scene": "B202_D13_Shepherd",
+    "en": "Look, I am not only offering you money here, but also the chance to stay here with your wife.",
+    "ko": "보세요, 전 돈만 드리는 게 아니라 부인 곁에 계실 기회까지 드리는 거예요."
+  },
+  {
+    "key": "K06521",
+    "speaker": "Aliena",
+    "scene": "B202_D13_Shepherd",
+    "en": "You wouldn't have to worry about your wool anymore, because that would be my problem then.",
+    "ko": "양모 걱정은 더 안 하셔도 돼요. 그땐 제 문제가 되니까요."
+  },
+  {
+    "key": "K06522",
+    "speaker": "Aliena",
+    "scene": "B202_D13_Shepherd",
+    "en": "But it'll only work, if I can sell everything for more than I paid you here.",
+    "ko": "하지만 여기서 드린 값보다 비싸게 다 팔 수 있어야 이게 돼요."
+  },
+  {
+    "key": "K06523",
+    "speaker": "Shepherd",
+    "scene": "B202_D13_Shepherd",
+    "en": "You're smart.",
+    "ko": "똑똑하구나."
+  },
+  {
+    "key": "K06524",
+    "speaker": "Shepherd",
+    "scene": "B202_D13_Shepherd",
+    "en": "Well, all right. It's one pound per sack.",
+    "ko": "뭐, 좋아. 한 자루에 1파운드다."
+  },
+  {
+    "key": "K06525",
+    "speaker": "Aliena",
+    "scene": "B202_D13_Shepherd",
+    "en": "I want to see the wool first.",
+    "ko": "양모부터 먼저 볼게요."
+  },
+  {
+    "key": "K06526",
+    "speaker": "Shepherd",
+    "scene": "B202_D13_Shepherd",
+    "en": "All right. Have a look.",
+    "ko": "좋아. 봐."
+  },
+  {
+    "key": "K06527",
+    "speaker": "Shepherd",
+    "scene": "B202_D13_Shepherd",
+    "en": "I will finish shearing old Mabel here, then bring out the rest I've got.",
+    "ko": "여기 늙은 메이블 털을 마저 깎고 나머지를 가져오마."
+  },
+  {
+    "key": "K06528",
+    "speaker": "Shepherd",
+    "scene": "B202_D13_Shepherd",
+    "en": "Maybe you also want to talk to the other shepherds around here. They might want to sell, too.",
+    "ko": "이 근처 다른 양치기들하고도 얘기해 봐. 그 사람들도 팔고 싶어 할지 몰라."
+  },
+  {
+    "key": "K06529",
+    "speaker": "Aliena",
+    "scene": "B202_D13_Shepherd",
+    "en": "All right. Thank you.",
+    "ko": "알겠어요. 감사합니다."
+  },
+  {
+    "key": "K06530",
+    "speaker": "Shepherd",
+    "scene": "B202_D13_Shepherd",
+    "en": "By the way, there is a man looking for you.",
+    "ko": "그건 그렇고, 어떤 남자가 너희를 찾던데."
+  },
+  {
+    "key": "K06531",
+    "speaker": "Shepherd",
+    "scene": "B202_D13_Shepherd",
+    "en": "He came by just shortly after you. I told him you went to Huntleigh.",
+    "ko": "너희가 간 직후에 왔었어. 헌틀리로 갔다고 말해 줬지."
+  },
+  {
+    "key": "K06532",
+    "speaker": "Aliena",
+    "scene": "B202_D13_Shepherd",
+    "en": "What man?",
+    "ko": "어떤 남자요?"
+  },
+  {
+    "key": "K06533",
+    "speaker": "Shepherd",
+    "scene": "B202_D13_Shepherd",
+    "en": "Don't know. Brown scruffy hair, beard. Black horse.",
+    "ko": "몰라. 갈색 머리는 덥수룩하고, 수염이 있었어. 검은 말을 탔고."
+  },
+  {
+    "key": "K06534",
+    "speaker": "Shepherd",
+    "scene": "B202_D13_Shepherd",
+    "en": "Could be he rode right past you. That old hut is not easy to find.",
+    "ko": "너희 바로 옆을 지나쳤을 수도 있어. 그 낡은 오두막은 찾기 쉽지 않거든."
+  },
+  {
+    "key": "K06535",
+    "speaker": "Shepherd",
+    "scene": "B202_D13_Shepherd",
+    "en": "Shall I give him a message, if he turns up again?",
+    "ko": "그 사람이 또 오면 전할 말 있니?"
+  },
+  {
+    "key": "K06536",
+    "speaker": "Aliena",
+    "scene": "B202_D13_Shepherd",
+    "en": "Tell him we left Huntleigh for good.",
+    "ko": "저희는 헌틀리를 아주 떠났다고 해 주세요."
+  },
+  {
+    "key": "K06537",
+    "speaker": "Shepherd",
+    "scene": "B202_D13_Shepherd",
+    "en": "Now, let me get those sacks for you...",
+    "ko": "자, 자루를 가져다주마..."
+  },
+  {
+    "key": "K06538",
+    "speaker": "Aliena",
+    "scene": "B202_D13_Shepherd",
+    "en": "I wonder what Richard will think of this.",
+    "ko": "리처드는 이걸 어떻게 생각할까."
+  },
+  {
+    "key": "K06539",
+    "speaker": "bubble husband",
+    "scene": "B202_D13_Winchester_Night_House",
+    "en": "There is a warm corner in the back. ",
+    "ko": "안쪽에 따뜻한 구석 자리가 있다."
+  },
+  {
+    "key": "K06540",
+    "speaker": "bubble husband",
+    "scene": "B202_D13_Winchester_Night_House",
+    "en": "You can have a blanket, but there will be nothing to eat.",
+    "ko": "담요는 줄 수 있지만 먹을 건 없어."
+  },
+  {
+    "key": "K06541",
+    "speaker": "Aliena",
+    "scene": "B202_D13_Winchester_Night_House",
+    "en": "Thank you! Thank you so much!",
+    "ko": "감사합니다! 정말 감사합니다!"
+  },
+  {
+    "key": "K06542",
+    "speaker": "Richard 401",
+    "scene": "B202_D13_Winchester_Night_House",
+    "en": "You're a kind man.",
+    "ko": "친절한 분이시네요."
+  },
+  {
+    "key": "K06543",
+    "speaker": "Aliena",
+    "scene": "B202_D13_Winchester_Night_House",
+    "en": "Is your wife all right with this?",
+    "ko": "부인께서도 괜찮으시대요?"
+  },
+  {
+    "key": "K06544",
+    "speaker": "bubble husband",
+    "scene": "B202_D13_Winchester_Night_House",
+    "en": "It doesn't matter.",
+    "ko": "상관없어."
+  },
+  {
+    "key": "K06545",
+    "speaker": "bubble husband",
+    "scene": "B202_D13_Winchester_Night_House",
+    "en": "The Lord struck her with a troubled mind. She will accept my decision.",
+    "ko": "주님께서 아내의 정신을 어지럽히셨거든. 내 결정을 따를 거다."
+  },
+  {
+    "key": "K06546",
+    "speaker": "Aliena",
+    "scene": "B202_D13_Winchester_Night_House",
+    "en": "I am sorry, but we have to decline.",
+    "ko": "죄송하지만 사양할게요."
+  },
+  {
+    "key": "K06547",
+    "speaker": "Aliena",
+    "scene": "B202_D13_Winchester_Night_House",
+    "en": "We don't want to trouble your wife.",
+    "ko": "부인께 폐를 끼치고 싶지 않아요."
+  },
+  {
+    "key": "K06548",
+    "speaker": "bubble husband",
+    "scene": "B202_D13_Winchester_Night_House",
+    "en": "Have a good night then.",
+    "ko": "그럼 잘 자거라."
+  },
+  {
+    "key": "K06549",
+    "speaker": "Richard 401",
+    "scene": "B202_D13_Winchester_Night_House",
+    "en": "Why did you do that? That woman had nothing to fear from us!",
+    "ko": "왜 그랬어? 그 여자가 우릴 무서워할 이유는 없었잖아!"
+  },
+  {
+    "key": "K06550",
+    "speaker": "Aliena",
+    "scene": "B202_D13_Winchester_Night_House",
+    "en": "It's also her house. If she doesn't want us, we'll have to keep looking.",
+    "ko": "그 여자 집이기도 하잖아. 그 사람이 원치 않으면 계속 찾아봐야지."
+  },
+  {
+    "key": "K06551",
+    "speaker": "Richard 401",
+    "scene": "B202_D13_Winchester_Night_House",
+    "en": "I guess one kind soul isn't enough after all, huh?",
+    "ko": "결국 친절한 사람 하나로는 부족한가 보네, 응?"
+  },
+  {
+    "key": "K06552",
+    "speaker": "Choice",
+    "scene": "B202_D14",
+    "en": "”Yes, we are pilgrims.”",
+    "ko": "“네, 저희는 순례자예요.”"
+  },
+  {
+    "key": "K06553",
+    "speaker": "Choice",
+    "scene": "B202_D14",
+    "en": "”No, we just need a place to stay.”",
+    "ko": "“아뇨, 그냥 묵을 곳이 필요해요.”"
+  },
+  {
+    "key": "K06554",
+    "speaker": "bubble monk a",
+    "scene": "B202_D14_Winchester_Night_Cathe",
+    "en": "Hush! It's almost Peace Hour. We are just about to start compline.",
+    "ko": "쉿! 곧 평화의 시간이다. 이제 막 끝기도를 시작하려던 참이야."
+  },
+  {
+    "key": "K06555",
+    "speaker": "bubble monk a",
+    "scene": "B202_D14_Winchester_Night_Cathe",
+    "en": "Oh my, you look exhausted.",
+    "ko": "저런, 많이 지쳐 보이는구나."
+  },
+  {
+    "key": "K06556",
+    "speaker": "bubble monk a",
+    "scene": "B202_D14_Winchester_Night_Cathe",
+    "en": "Are you two on a pilgrimage? You look like you have quite a journey behind you.",
+    "ko": "너희 둘, 순례 중이냐? 먼 길을 온 것 같구나."
+  },
+  {
+    "key": "K06557",
+    "speaker": "Aliena",
+    "scene": "B202_D14_Winchester_Night_Cathe",
+    "en": "Yes, we are. May we come in?",
+    "ko": "네, 맞아요. 들어가도 될까요?"
+  },
+  {
+    "key": "K06558",
+    "speaker": "bubble monk a",
+    "scene": "B202_D14_Winchester_Night_Cathe",
+    "en": "How could I ever deny God's most faithful?",
+    "ko": "하느님의 가장 신실한 자녀들을 어찌 내치겠느냐?"
+  },
+  {
+    "key": "K06559",
+    "speaker": "bubble monk a",
+    "scene": "B202_D14_Winchester_Night_Cathe",
+    "en": "Let me get you some pottage, while you tell me all about yourselves.",
+    "ko": "죽을 좀 가져다주마. 그동안 너희 이야기를 들려다오."
+  },
+  {
+    "key": "K06560",
+    "speaker": "Richard 401",
+    "scene": "B202_D14_Winchester_Night_Cathe",
+    "en": "Allie! You just lied to a monk.",
+    "ko": "앨리! 방금 수도사님한테 거짓말했잖아."
+  },
+  {
+    "key": "K06561",
+    "speaker": "Aliena",
+    "scene": "B202_D14_Winchester_Night_Cathe",
+    "en": "Well, are you hungry or not? ",
+    "ko": "그래서, 배고파 안 고파?"
+  },
+  {
+    "key": "K06562",
+    "speaker": "Aliena",
+    "scene": "B202_D14_Winchester_Night_Cathe",
+    "en": "No, we just need a place to stay for the night.",
+    "ko": "아뇨, 그냥 하룻밤 묵을 곳이 필요해요."
+  },
+  {
+    "key": "K06563",
+    "speaker": "bubble monk a",
+    "scene": "B202_D14_Winchester_Night_Cathe",
+    "en": "Pity.",
+    "ko": "안타깝구나."
+  },
+  {
+    "key": "K06564",
+    "speaker": "bubble monk a",
+    "scene": "B202_D14_Winchester_Night_Cathe",
+    "en": "Ah well, God's palm is open for everyone, I suppose. Come inside!",
+    "ko": "뭐, 하느님의 손은 누구에게나 열려 있겠지. 들어오너라!"
+  },
+  {
+    "key": "K06565",
+    "speaker": "Choice",
+    "scene": "B202_D15",
+    "en": "”Please count again.”",
+    "ko": "“다시 세어 봐.”"
+  },
+  {
+    "key": "K06566",
+    "speaker": "Choice",
+    "scene": "B202_D15",
+    "en": "”Let's tell them then.”",
+    "ko": "“그럼 가서 말하자.”"
+  },
+  {
+    "key": "K06567",
+    "speaker": "Choice",
+    "scene": "B202_D16",
+    "en": "(Ask about Simon and Edith)",
+    "ko": "(사이먼과 이디스에 대해 묻는다)"
+  },
+  {
+    "key": "K06568",
+    "speaker": "Choice",
+    "scene": "B202_D16",
+    "en": "”What are you doing?”",
+    "ko": "“뭐 하세요?”"
+  },
+  {
+    "key": "K06569",
+    "speaker": "Choice",
+    "scene": "B202_D16",
+    "en": "”We could help you shear your sheep.”",
+    "ko": "“양털 깎는 걸 도와드릴 수 있어요.”"
+  },
+  {
+    "key": "K06570",
+    "speaker": "Choice",
+    "scene": "B202_D16",
+    "en": "”Let us carry your wool to Winchester.”",
+    "ko": "“양모를 윈체스터까지 가져다 드릴게요.”"
+  },
+  {
+    "key": "K06571",
+    "speaker": "Choice",
+    "scene": "B202_D16",
+    "en": "(Offer to buy his wool here and now)",
+    "ko": "(지금 이 자리에서 양모를 사겠다고 한다)"
+  },
+  {
+    "key": "K06572",
+    "speaker": "Choice",
+    "scene": "B202_D16",
+    "en": "(Agree to pay one and a half pounds)",
+    "ko": "(1파운드 반을 주기로 한다)"
+  },
+  {
+    "key": "K06573",
+    "speaker": "Choice",
+    "scene": "B202_D16",
+    "en": "(Offer one pound and a quarter pound)",
+    "ko": "(1파운드 60페니를 제시한다)"
+  },
+  {
+    "key": "K06574",
+    "speaker": "Choice",
+    "scene": "B202_D16",
+    "en": "(Offer one pound)",
+    "ko": "(1파운드를 제시한다)"
+  },
+  {
+    "key": "K06575",
+    "speaker": "Choice",
+    "scene": "B202_D16",
+    "en": "(Insist on paying only one pound)",
+    "ko": "(1파운드만 내겠다고 버틴다)"
+  },
+  {
+    "key": "K06576",
+    "speaker": "Choice",
+    "scene": "B202_D16",
+    "en": "(Check the quality first)",
+    "ko": "(먼저 품질을 확인한다)"
+  },
+  {
+    "key": "K06577",
+    "speaker": "Choice",
+    "scene": "B202_D17",
+    "en": "”We did nothing wrong.”",
+    "ko": "“우린 잘못한 거 없어.”"
+  },
+  {
+    "key": "K06578",
+    "speaker": "Choice",
+    "scene": "B202_D17",
+    "en": "”We will get through this.”",
+    "ko": "“우린 이겨 낼 거야.”"
+  },
+  {
+    "key": "K06579",
+    "speaker": "Choice",
+    "scene": "B202_D17",
+    "en": "”Moping will get us nowhere.”",
+    "ko": "“울적해해 봤자 소용없어.”"
+  },
+  {
+    "key": "K06580",
+    "speaker": "Choice",
+    "scene": "B202_D17",
+    "en": "”We've still got Father's money.”",
+    "ko": "“아버지 돈이 아직 남았잖아.”"
+  },
+  {
+    "key": "K06581",
+    "speaker": "Choice",
+    "scene": "B202_D17",
+    "en": "”We could become wool merchants.”",
+    "ko": "“우리가 양모 상인이 되면 돼.”"
+  },
+  {
+    "key": "K06582",
+    "speaker": "Choice",
+    "scene": "B202_D21",
+    "en": "”We are looking for a place to sleep.”",
+    "ko": "“잘 곳을 찾고 있어요.”"
+  },
+  {
+    "key": "K06583",
+    "speaker": "Choice",
+    "scene": "B202_D21",
+    "en": "”He's the son of an earl, not a fisherman!”",
+    "ko": "“이 애는 백작의 아들이지, 어부가 아니에요!”"
+  },
+  {
+    "key": "K06584",
+    "speaker": "Choice",
+    "scene": "B202_D22",
+    "en": "”We're siblings!”",
+    "ko": "“저흰 남매예요!”"
+  },
+  {
+    "key": "K06585",
+    "speaker": "Choice",
+    "scene": "B202_D22",
+    "en": "”We are looking for a place to rest.”",
+    "ko": "“쉴 곳을 찾고 있어요.”"
+  },
+  {
+    "key": "K06586",
+    "speaker": "Choice",
+    "scene": "B202_D99",
+    "en": "”A dog.”",
+    "ko": "“개.”"
+  },
+  {
+    "key": "K06587",
+    "speaker": "Choice",
+    "scene": "B202_D99",
+    "en": "”A cat.”",
+    "ko": "“고양이.”"
+  },
+  {
+    "key": "K06588",
+    "speaker": "Choice",
+    "scene": "B202_D99",
+    "en": "”A rabbit.”",
+    "ko": "“토끼.”"
+  },
+  {
+    "key": "K06589",
+    "speaker": "Choice",
+    "scene": "B202_D99",
+    "en": "”A bear.”",
+    "ko": "“곰.”"
+  },
+  {
+    "key": "K06590",
+    "speaker": "Choice",
+    "scene": "B202_D99",
+    "en": "”A king.”",
+    "ko": "“왕.”"
+  },
+  {
+    "key": "K06591",
+    "speaker": "Choice",
+    "scene": "B202_D99",
+    "en": "”A prince.”",
+    "ko": "“왕자.”"
+  },
+  {
+    "key": "K06592",
+    "speaker": "Choice",
+    "scene": "B202_D99",
+    "en": "”A carpenter.”",
+    "ko": "“목수.”"
+  },
+  {
+    "key": "K06593",
+    "speaker": "Choice",
+    "scene": "B202_D99",
+    "en": "”A beggar.”",
+    "ko": "“거지.”"
+  },
+  {
+    "key": "K06594",
+    "speaker": "bubble winchestermonk1",
+    "scene": "B202_D99_BONUS",
+    "en": "A riddle.",
+    "ko": "수수께끼다."
+  },
+  {
+    "key": "K06595",
+    "speaker": "bubble winchestermonk1",
+    "scene": "B202_D99_BONUS",
+    "en": "A riddle. For you.",
+    "ko": "수수께끼. 너희를 위한."
+  },
+  {
+    "key": "K06596",
+    "speaker": "Aliena",
+    "scene": "B202_D99_BONUS",
+    "en": "If you must...",
+    "ko": "꼭 해야 한다면야..."
+  },
+  {
+    "key": "K06597",
+    "speaker": "bubble winchestermonk1",
+    "scene": "B202_D99_BONUS",
+    "en": "Nothing is impossible!",
+    "ko": "불가능한 건 없다!"
+  },
+  {
+    "key": "K06598",
+    "speaker": "bubble winchestermonk1",
+    "scene": "B202_D99_BONUS",
+    "en": "A dog, a cat, a rabbit or a bear?",
+    "ko": "개, 고양이, 토끼, 곰 중 무엇이냐?"
+  },
+  {
+    "key": "K06599",
+    "speaker": "Aliena",
+    "scene": "B202_D99_BONUS",
+    "en": "A dog.",
+    "ko": "개요."
+  },
+  {
+    "key": "K06600",
+    "speaker": "bubble winchestermonk1",
+    "scene": "B202_D99_BONUS",
+    "en": "Wrong. Sorry. Do have a nice day.",
+    "ko": "틀렸다. 미안하구나. 좋은 하루 보내거라."
+  },
+  {
+    "key": "K06601",
+    "speaker": "Aliena",
+    "scene": "B202_D99_BONUS",
+    "en": "A cat.",
+    "ko": "고양이요."
+  },
+  {
+    "key": "K06602",
+    "speaker": "bubble winchestermonk1",
+    "scene": "B202_D99_BONUS",
+    "en": "Not a cat, no. You must leave now.",
+    "ko": "고양이는 아니다. 이제 가 보거라."
+  },
+  {
+    "key": "K06603",
+    "speaker": "Aliena",
+    "scene": "B202_D99_BONUS",
+    "en": "A rabbit.",
+    "ko": "토끼요."
+  },
+  {
+    "key": "K06604",
+    "speaker": "bubble winchestermonk1",
+    "scene": "B202_D99_BONUS",
+    "en": "That is right!",
+    "ko": "맞았다!"
+  },
+  {
+    "key": "K06605",
+    "speaker": "bubble winchestermonk1",
+    "scene": "B202_D99_BONUS",
+    "en": "Another riddle.",
+    "ko": "수수께끼 하나 더."
+  },
+  {
+    "key": "K06606",
+    "speaker": "Richard 401",
+    "scene": "B202_D99_BONUS",
+    "en": "All right!",
+    "ko": "좋아요!"
+  },
+  {
+    "key": "K06607",
+    "speaker": "bubble winchestermonk1",
+    "scene": "B202_D99_BONUS",
+    "en": "Who waits in the Council of the Elements?",
+    "ko": "원소들의 회의에서 기다리는 자는 누구냐?"
+  },
+  {
+    "key": "K06608",
+    "speaker": "bubble winchestermonk1",
+    "scene": "B202_D99_BONUS",
+    "en": "A king, a prince, a carpenter or a beggar?",
+    "ko": "왕, 왕자, 목수, 거지 중 누구냐?"
+  },
+  {
+    "key": "K06609",
+    "speaker": "Richard 401",
+    "scene": "B202_D99_BONUS",
+    "en": "What does that mean?",
+    "ko": "그게 무슨 뜻이에요?"
+  },
+  {
+    "key": "K06610",
+    "speaker": "Aliena",
+    "scene": "B202_D99_BONUS",
+    "en": "A bear.",
+    "ko": "곰이요."
+  },
+  {
+    "key": "K06611",
+    "speaker": "bubble winchestermonk1",
+    "scene": "B202_D99_BONUS",
+    "en": "No. Not a bear.",
+    "ko": "아니. 곰이 아니다."
+  },
+  {
+    "key": "K06612",
+    "speaker": "bubble winchestermonk1",
+    "scene": "B202_D99_BONUS",
+    "en": "You should leave.",
+    "ko": "이만 가 보거라."
+  },
+  {
+    "key": "K06613",
+    "speaker": "Richard 401",
+    "scene": "B202_D99_BONUS",
+    "en": "But...",
+    "ko": "하지만..."
+  },
+  {
+    "key": "K06614",
+    "speaker": "Aliena",
+    "scene": "B202_D99_BONUS",
+    "en": "A king.",
+    "ko": "왕이요."
+  },
+  {
+    "key": "K06615",
+    "speaker": "bubble winchestermonk1",
+    "scene": "B202_D99_BONUS",
+    "en": "No. That is the wrong answer. Goodbye.",
+    "ko": "아니. 틀린 답이다. 잘 가거라."
+  },
+  {
+    "key": "K06616",
+    "speaker": "Aliena",
+    "scene": "B202_D99_BONUS",
+    "en": "A prince.",
+    "ko": "왕자요."
+  },
+  {
+    "key": "K06617",
+    "speaker": "bubble winchestermonk1",
+    "scene": "B202_D99_BONUS",
+    "en": "Yes a prince! Exactly.",
+    "ko": "그래, 왕자! 바로 그거다."
+  },
+  {
+    "key": "K06618",
+    "speaker": "bubble winchestermonk1",
+    "scene": "B202_D99_BONUS",
+    "en": "Say, are you interested to see how our gifted illuminators work?",
+    "ko": "그래, 우리 재능 있는 채식사들이 일하는 모습을 보고 싶으냐?"
+  },
+  {
+    "key": "K06619",
+    "speaker": "Richard 401",
+    "scene": "B202_D99_BONUS",
+    "en": "No, not really.",
+    "ko": "아뇨, 별로요."
+  },
+  {
+    "key": "K06620",
+    "speaker": "Richard 401",
+    "scene": "B202_D99_BONUS",
+    "en": "Oh, illuminators, you say? Of course.",
+    "ko": "오, 채식사라고요? 물론이죠."
+  },
+  {
+    "key": "K06621",
+    "speaker": "Aliena",
+    "scene": "B202_D99_BONUS",
+    "en": "Thank you. That's very kind.",
+    "ko": "감사합니다. 정말 친절하시네요."
+  },
+  {
+    "key": "K06622",
+    "speaker": "bubble winchestermonk1",
+    "scene": "B202_D99_BONUS",
+    "en": "This way, please!",
+    "ko": "이쪽으로 오너라!"
+  },
+  {
+    "key": "K06623",
+    "speaker": "Aliena",
+    "scene": "B202_D99_BONUS",
+    "en": "A carpenter.",
+    "ko": "목수요."
+  },
+  {
+    "key": "K06624",
+    "speaker": "bubble winchestermonk1",
+    "scene": "B202_D99_BONUS",
+    "en": "That is wrong. Please leave.",
+    "ko": "틀렸다. 가 보거라."
+  },
+  {
+    "key": "K06625",
+    "speaker": "Aliena",
+    "scene": "B202_D99_BONUS",
+    "en": "A beggar.",
+    "ko": "거지요."
+  },
+  {
+    "key": "K06626",
+    "speaker": "bubble winchestermonk1",
+    "scene": "B202_D99_BONUS",
+    "en": "That is not right, no.",
+    "ko": "아니, 그건 틀렸다."
+  },
+  {
+    "key": "K06627",
+    "speaker": "bubble winchestermonk1",
+    "scene": "B202_D99_BONUS",
+    "en": "Please...just go.",
+    "ko": "제발...그냥 가거라."
+  },
+  {
+    "key": "K06628",
+    "speaker": "Decision",
+    "scene": "B202_Decisions",
+    "en": "**DUMMY",
+    "ko": "**DUMMY"
+  },
+  {
+    "key": "K06629",
+    "speaker": "",
+    "scene": "B202_findbartmoney",
+    "en": "Find Bartholomew's money.",
+    "ko": "바살러뮤의 돈 찾기"
+  },
+  {
+    "key": "K06630",
+    "speaker": "",
+    "scene": "B202_findhope",
+    "en": "Find hope.",
+    "ko": "희망 찾기"
+  },
+  {
+    "key": "K06631",
+    "speaker": "",
+    "scene": "B202_findshelter",
+    "en": "Find shelter.",
+    "ko": "잘 곳 찾기"
+  },
+  {
+    "key": "K06632",
+    "speaker": "",
+    "scene": "B202_getmoney",
+    "en": "Get money for the jailer.",
+    "ko": "간수에게 줄 돈 구하기"
+  },
+  {
+    "key": "K06633",
+    "speaker": "",
+    "scene": "B202_gotounclesimon",
+    "en": "Go to Uncle Simon.",
+    "ko": "사이먼 삼촌에게 가기"
+  },
+  {
+    "key": "K06634",
+    "speaker": "Item",
+    "scene": "B202_i002_doc_megsBusiness",
+    "en": "Meg's business–<br/><br/>As wool is the most common textile used in making clothing, its trade can be a lucrative business. Sheep are kept for their low demand, which returns wool, milk, mutton and skin for parchment. Many shepherds live far from towns in order to keep their animals pastured. Thus, they lose time, energy and profit whenever they travel to customers. Merchants like Meg and her husband have begun to buy their wool and transport it to town fairs. Their profit then relies on smart negotiation. After Meg's husband was imprisoned for foul play, she has taken over their business and brought back its good reputation.",
+    "ko": "메그의 장사–<br/><br/>양모는 옷을 만드는 데 가장 흔히 쓰이는 옷감이라 장사가 잘되면 큰돈이 된다. 양은 키우는 데 손이 덜 가면서도 양모, 젖, 고기, 양피지용 가죽을 내준다. 양치기들은 대개 양을 풀어 먹이려고 마을에서 멀리 떨어져 사는데, 그 탓에 손님을 찾아 나설 때마다 시간과 기운과 이윤을 잃는다. 그래서 메그 부부 같은 상인들이 양모를 사들여 도시의 장터로 실어 나르기 시작했다. 이들의 이윤은 흥정 솜씨에 달려 있다. 메그의 남편이 부정한 거래로 감옥에 갇힌 뒤, 메그는 장사를 넘겨받아 가게의 좋은 평판을 되찾았다."
+  },
+  {
+    "key": "K06635",
+    "speaker": "Item",
+    "scene": "B202_i003_doc_wantedPoster",
+    "en": "Reward–<br/><br/><br/>...for the arrest of Aliena and Richard of Shiring. Children of the traitor against the throne Bartholomew of Shiring. Wanted for horse theft and possibly treason.<br/><br/>Girl: Slim, curly brown hair. Boy: Meager, short brown hair, missing half an ear.<br/><br/>Deliver to the sheriff of Shiring for a reward of five crowns per head.<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/>",
+    "ko": "현상금–<br/><br/><br/>...샤이어링의 알리에나와 리처드를 체포하는 자에게 지급한다. 왕좌를 거스른 반역자 샤이어링의 바살러뮤의 자식들. 말 도둑질 및 반역 혐의로 수배 중.<br/><br/>여자: 마른 체격, 갈색 곱슬머리. 남자: 깡마른 체격, 짧은 갈색 머리, 한쪽 귀가 반쯤 없음.<br/><br/>샤이어링 주 장관에게 넘기면 한 명당 5크라운을 지급한다.<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/>"
+  },
+  {
+    "key": "K06636",
+    "speaker": "Item",
+    "scene": "B202_i004_doc_edithSimonFate",
+    "en": "Edith and Simon's fate–<br/><br/>Aliena and Richard's dead mother had a sister by the name of Edith in the village of Huntleigh. Aliena remembered little about her and her husband Simon, as they had stopped visiting their kin soon after the marriage to the earl, her father. According to stories, Edith was a thin, nervous woman, much like her mother, and her husband Simon a big, hearty man who ate and drank a lot. Aliena isn't sure she'd recognise them now. Aliena suspected that her father's political uproar had played a part in Edith and Simon's fate, losing their home and pastures, and perhaps even their lives.",
+    "ko": "이디스와 사이먼의 운명–<br/><br/>알리에나와 리처드의 돌아가신 어머니에게는 헌틀리 마을에 사는 이디스라는 언니가 있었다. 알리에나는 이디스와 그 남편 사이먼을 거의 기억하지 못했다. 어머니가 백작인 아버지와 결혼한 뒤 곧 친척들끼리 왕래가 끊겼기 때문이다. 이야기에 따르면 이디스는 어머니를 꼭 닮아 마르고 신경질적인 여자였고, 남편 사이먼은 많이 먹고 마시는 덩치 크고 호탕한 남자였다. 알리에나는 지금 그들을 알아볼 수 있을지 자신이 없다. 알리에나는 아버지의 정치적 반란이 이디스와 사이먼의 운명에 영향을 미쳐, 그들이 집과 목초지를, 어쩌면 목숨까지 잃었을지도 모른다고 생각했다."
+  },
+  {
+    "key": "K06637",
+    "speaker": "Item",
+    "scene": "B202_Items",
+    "en": "The water smells musty.",
+    "ko": "물에서 퀴퀴한 냄새가 나."
+  },
+  {
+    "key": "K06638",
+    "speaker": "Item",
+    "scene": "B202_Items",
+    "en": "It's Father's money belt. The pouch is missing.",
+    "ko": "아버지의 돈 허리띠야. 주머니가 없어졌어."
+  },
+  {
+    "key": "K06639",
+    "speaker": "Item",
+    "scene": "B202_Items",
+    "en": "Father's money. That priest spent a good part of it.",
+    "ko": "아버지의 돈. 그 사제가 꽤 많이 써 버렸어."
+  },
+  {
+    "key": "K06640",
+    "speaker": "Item",
+    "scene": "B202_Items",
+    "en": "The water smells foul.",
+    "ko": "물에서 고약한 냄새가 나."
+  },
+  {
+    "key": "K06641",
+    "speaker": "Item",
+    "scene": "B202_Items",
+    "en": "One penny and two halves. That's two in total.",
+    "ko": "1페니 한 닢과 반 페니 두 닢. 합쳐서 2페니야."
+  },
+  {
+    "key": "K06642",
+    "speaker": "Item",
+    "scene": "B202_Items",
+    "en": "One penny. That's all we got.",
+    "ko": "1페니. 이게 우리가 가진 전부야."
+  },
+  {
+    "key": "K06643",
+    "speaker": "Item",
+    "scene": "B202_Items",
+    "en": "Meg's business",
+    "ko": "메그의 장사"
+  },
+  {
+    "key": "K06644",
+    "speaker": "Item",
+    "scene": "B202_Items",
+    "en": "Wanted poster",
+    "ko": "수배 전단"
+  },
+  {
+    "key": "K06645",
+    "speaker": "Item",
+    "scene": "B202_Items",
+    "en": "Edith and Simon's fate",
+    "ko": "이디스와 사이먼의 운명"
+  },
+  {
+    "key": "K06646",
+    "speaker": "",
+    "scene": "B202_locaterichard",
+    "en": "Locate Richard.",
+    "ko": "리처드 찾기"
+  },
+  {
+    "key": "K06647",
+    "speaker": "Choice",
+    "scene": "B202_maptravel",
+    "en": "I noticed Richard staring at me, as I curled up my lip and politely turned down the ugly offer. <br/>  <br/> Then, with my feet still bleeding, I returned to the road, aiming for a short-cut through the forest, to make up for wasted time.",
+    "ko": "리처드가 나를 빤히 쳐다보는 게 느껴졌다. 나는 입술을 비죽이며 그 터무니없는 제안을 정중히 거절했다. <br/>  <br/> 그리고 아직 피가 흐르는 발로 다시 길에 올라, 허비한 시간을 만회하려고 숲을 가로지르는 지름길로 향했다."
+  },
+  {
+    "key": "K06648",
+    "speaker": "Choice",
+    "scene": "B202_maptravel",
+    "en": "The cobbler surveyed us once more. He took in Richard's sword, while listening to the impatient, but uncommon, way I talked. <br/>  <br/> In the end, he held up the boots he had been working on, unfinished, rough and frayed—then suggested a figure that was lower but still overpriced.",
+    "ko": "구두장이는 다시 한번 우리를 훑어보았다. 리처드의 칼을 눈여겨보며, 조급하지만 평민답지 않은 내 말투에 귀를 기울였다. <br/>  <br/> 결국 그는 만들고 있던 장화를 들어 보였다. 덜 만들어져 거칠고 해진 것이었다—그러고는 조금 낮췄지만 여전히 비싼 값을 불렀다."
+  },
+  {
+    "key": "K06649",
+    "speaker": "Choice",
+    "scene": "B202_maptravel",
+    "en": "When I removed my clogs, the cobbler caught sight of my tortured feet. He motioned me to hold on, then returned from his hut with a long shred of dirty cloth. <br/>  <br/> I wrapped the cloth around my wounds, then put on the boots while the cobbler pocketed his coin and silently went back to work.",
+    "ko": "내가 나막신을 벗자 구두장이는 엉망이 된 내 발을 보았다. 그는 잠깐 기다리라고 손짓하더니, 오두막에서 길고 더러운 천 조각을 가지고 나왔다. <br/>  <br/> 나는 그 천으로 상처를 감싸고 장화를 신었다. 구두장이는 동전을 챙기고는 말없이 일로 돌아갔다."
+  },
+  {
+    "key": "K06650",
+    "speaker": "Choice",
+    "scene": "B202_maptravel",
+    "en": "The boots were really nothing more than a pair of small sacks. When the fabric didn't hold on its own, the cobbler offered two wiry strings to tie them to my ankles. <br/>  <br/> Ultimately, the rough fabric still hurt, but less than before.",
+    "ko": "장화라고 해 봤자 작은 자루 한 켤레에 지나지 않았다. 천이 저절로 고정되지 않자, 구두장이가 발목에 묶으라며 뻣뻣한 끈 두 가닥을 내주었다. <br/>  <br/> 결국 거친 천은 여전히 발을 아프게 했지만, 전보다는 덜했다."
+  },
+  {
+    "key": "K06651",
+    "speaker": "Choice",
+    "scene": "B202_maptravel",
+    "en": "In the afternoon, the sky darkened and the temperature dropped drastically. <br/>  <br/> We considered setting up camp to allow us an opportunity to warm our worn-down feet. However, we were already running low on food—and would soon need to reach our destination.",
+    "ko": "오후가 되자 하늘이 어두워지고 기온이 뚝 떨어졌다. <br/>  <br/> 우리는 야영을 하며 지친 발을 녹일까 생각했다. 하지만 먹을 것이 이미 떨어져 가고 있었다—곧 목적지에 닿아야 했다."
+  },
+  {
+    "key": "K06652",
+    "speaker": "Object",
+    "scene": "B202_maptravel",
+    "en": "On the road to Gloucester, my feet started to bleed. <br/> <br/>I remembered a cobbler who lived nearby in the town of Haystead, who could sell us some boots. But taking the detour would cost us both money and time.",
+    "ko": "글로스터로 가는 길에 발에서 피가 나기 시작했다. <br/> <br/>근처 헤이스테드 마을에 장화를 파는 구두장이가 산다는 게 떠올랐다. 하지만 돌아가면 돈도 시간도 들 터였다."
+  },
+  {
+    "key": "K06653",
+    "speaker": "Choice",
+    "scene": "B202_maptravel",
+    "en": "The cobbler was a quiet man with little love for children. <br/> <br/>When I asked for a pair of his cheapest boots, he stared at me, trying to measure my query's worth—then he lifted his finger and pointed at a pair that would cost us more than half of what we had.",
+    "ko": "구두장이는 아이들을 별로 좋아하지 않는 과묵한 사람이었다. <br/> <br/>가장 싼 장화를 달라고 하자, 그는 내 부탁이 얼마짜리인지 가늠하듯 나를 빤히 보더니—손가락을 들어 우리가 가진 돈의 절반이 넘는 장화 한 켤레를 가리켰다."
+  },
+  {
+    "key": "K06654",
+    "speaker": "Object",
+    "scene": "B202_maptravel",
+    "en": "Richard had been silent for a while, when I offered him our last piece of bread. “Uncle Simon will make you a knight,“ I said. “But wouldn't I have to fight for King Stephen then?“ he answered, taking a bite out of the dry crust. I watched him for a while, then turned away, wondering how difficult our lives had become, and how infinitely more complicated.",
+    "ko": "한동안 말이 없던 리처드에게 마지막 빵 조각을 건넸다. “사이먼 삼촌이 널 기사로 만들어 줄 거야.” 내가 말했다. “그럼 스티븐 왕을 위해 싸워야 하는 거 아니야?” 리처드는 마른 빵 껍질을 한 입 베어 물며 대답했다. 나는 한동안 그를 바라보다가 고개를 돌렸다. 우리 삶이 얼마나 힘들어졌는지, 그리고 한없이 더 복잡해졌는지 생각하면서."
+  },
+  {
+    "key": "K06655",
+    "speaker": "Object",
+    "scene": "B202_maptravel",
+    "en": "In the hills, there were a lot of poor smallholdings. We asked a shepherd for directions to Huntleigh.<br/>  <br/> “It's just down the road,“ he answered. <br/>  <br/> I thanked him and gave Richard a hopeful push.",
+    "ko": "언덕에는 가난한 작은 농가가 많았다. 우리는 양치기에게 헌틀리로 가는 길을 물었다.<br/>  <br/> “이 길 따라가면 바로야.” 그가 대답했다. <br/>  <br/> 나는 고맙다고 하고는 희망을 담아 리처드를 툭 밀었다."
+  },
+  {
+    "key": "K06656",
+    "speaker": "",
+    "scene": "B202_saverichard",
+    "en": "Save Richard.",
+    "ko": "리처드 구하기"
+  },
+  {
+    "key": "K06657",
+    "speaker": "",
+    "scene": "B202_seebartholomew",
+    "en": "Go see Bartholomew.",
+    "ko": "바살러뮤 만나러 가기"
+  },
+  {
+    "key": "K06658",
+    "speaker": "",
+    "scene": "B202_speaktobartholomew",
+    "en": "Speak to Bartholomew.",
+    "ko": "바살러뮤와 이야기하기"
+  }
+]

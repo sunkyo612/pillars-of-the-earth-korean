@@ -1,0 +1,1283 @@
+[
+  {
+    "key": "K11500",
+    "speaker": "Decision",
+    "scene": "B303_Decisions",
+    "en": "Aliena was a support and an inspiration to a young delivery girl.",
+    "ko": "알리에나는 어린 배달부 소녀에게 힘과 영감이 되어 주었다."
+  },
+  {
+    "key": "K11501",
+    "speaker": "Decision",
+    "scene": "B303_Decisions",
+    "en": "Aliena solved the sales conflict with a compromise.",
+    "ko": "알리에나는 판매 분쟁을 타협으로 해결했다."
+  },
+  {
+    "key": "K11502",
+    "speaker": "Decision",
+    "scene": "B303_Decisions",
+    "en": "Aliena solved the sales conflict to her own advantage.",
+    "ko": "알리에나는 판매 분쟁을 자기에게 유리하게 해결했다."
+  },
+  {
+    "key": "K11503",
+    "speaker": "Decision",
+    "scene": "B303_Decisions",
+    "en": "Aliena had a bad day as a merchant.",
+    "ko": "알리에나는 상인으로서 운이 나쁜 하루를 보냈다."
+  },
+  {
+    "key": "K11504",
+    "speaker": "Decision",
+    "scene": "B303_Decisions",
+    "en": "Aliena showed good skill as a merchant.",
+    "ko": "알리에나는 상인으로서 좋은 솜씨를 보였다."
+  },
+  {
+    "key": "K11505",
+    "speaker": "Decision",
+    "scene": "B303_Decisions",
+    "en": "Aliena showed extraordinary skill as a merchant.",
+    "ko": "알리에나는 상인으로서 뛰어난 솜씨를 보였다."
+  },
+  {
+    "key": "K11506",
+    "speaker": "Decision",
+    "scene": "B303_Decisions",
+    "en": "Aliena gave Richard more money than Philip.",
+    "ko": "알리에나는 필립보다 리처드에게 돈을 더 많이 주었다."
+  },
+  {
+    "key": "K11507",
+    "speaker": "Decision",
+    "scene": "B303_Decisions",
+    "en": "Aliena split her money evenly between Richard and Philip.",
+    "ko": "알리에나는 리처드와 필립에게 돈을 똑같이 나누어 주었다."
+  },
+  {
+    "key": "K11508",
+    "speaker": "Decision",
+    "scene": "B303_Decisions",
+    "en": "Aliena gave Philip more money than Richard.",
+    "ko": "알리에나는 리처드보다 필립에게 돈을 더 많이 주었다."
+  },
+  {
+    "key": "K11509",
+    "speaker": "Decision",
+    "scene": "B303_Decisions",
+    "en": "Aliena gave Sir Catface more money than Philip.",
+    "ko": "알리에나는 필립보다 캣페이스 경에게 돈을 더 많이 주었다."
+  },
+  {
+    "key": "K11510",
+    "speaker": "Decision",
+    "scene": "B303_Decisions",
+    "en": "Aliena split her money evenly between Sir Catface and Philip.",
+    "ko": "알리에나는 캣페이스 경과 필립에게 돈을 똑같이 나누어 주었다."
+  },
+  {
+    "key": "K11511",
+    "speaker": "Decision",
+    "scene": "B303_Decisions",
+    "en": "Aliena gave Philip more money than Sir Catface.",
+    "ko": "알리에나는 캣페이스 경보다 필립에게 돈을 더 많이 주었다."
+  },
+  {
+    "key": "K11512",
+    "speaker": "Decision",
+    "scene": "B303_Decisions",
+    "en": "Aliena and Richard were a functioning team.",
+    "ko": "알리에나와 리처드는 그럭저럭 손발이 맞았다."
+  },
+  {
+    "key": "K11513",
+    "speaker": "Decision",
+    "scene": "B303_Decisions",
+    "en": "Aliena and Richard made a fantastic team.",
+    "ko": "알리에나와 리처드는 환상의 짝이었다."
+  },
+  {
+    "key": "K11514",
+    "speaker": "Decision",
+    "scene": "B303_Decisions",
+    "en": "Aliena and Sir Catface weren't a very good team.",
+    "ko": "알리에나와 캣페이스 경은 손발이 잘 맞지 않았다."
+  },
+  {
+    "key": "K11515",
+    "speaker": "Decision",
+    "scene": "B303_Decisions",
+    "en": "Aliena and Sir Catface were a functioning team.",
+    "ko": "알리에나와 캣페이스 경은 그럭저럭 손발이 맞았다."
+  },
+  {
+    "key": "K11516",
+    "speaker": "Decision",
+    "scene": "B303_Decisions",
+    "en": "Aliena and Sir Catface made a fantastic team.",
+    "ko": "알리에나와 캣페이스 경은 환상의 짝이었다."
+  },
+  {
+    "key": "K11517",
+    "speaker": "Decision",
+    "scene": "B303_Decisions",
+    "en": "Aliena and Richard weren't a very good team.",
+    "ko": "알리에나와 리처드는 손발이 잘 맞지 않았다."
+  },
+  {
+    "key": "K11518",
+    "speaker": "Decision",
+    "scene": "B303_Decisions",
+    "en": "Aliena returned the board game to its rightful owners, the monks.",
+    "ko": "알리에나는 판 놀이를 원래 주인인 수도사들에게 돌려주었다."
+  },
+  {
+    "key": "K11519",
+    "speaker": "Decision",
+    "scene": "B303_Decisions",
+    "en": "Aliena did not return the board game to its rightful owners, the monks.",
+    "ko": "알리에나는 판 놀이를 원래 주인인 수도사들에게 돌려주지 않았다."
+  },
+  {
+    "key": "K11520",
+    "speaker": "Decision",
+    "scene": "B303_Decisions",
+    "en": "Aliena helped Philip to pay his workers early.",
+    "ko": "알리에나는 필립이 일꾼들에게 품삯을 일찍 치르도록 도왔다."
+  },
+  {
+    "key": "K11521",
+    "speaker": "Decision",
+    "scene": "B303_Decisions",
+    "en": "Waleran and William, the new earl, declared Philip's market illegal.",
+    "ko": "월러런과 새 백작 윌리엄이 필립의 시장을 불법이라고 선언했다."
+  },
+  {
+    "key": "K11522",
+    "speaker": "Decision",
+    "scene": "B303_Decisions",
+    "en": "You told the truth in the past. Now Waleran has made Francis disappear. ",
+    "ko": "과거에 진실을 말했다. 그 탓에 이제 월러런이 프랜시스를 사라지게 했다."
+  },
+  {
+    "key": "K11523",
+    "speaker": "Decision",
+    "scene": "B303_Decisions",
+    "en": "Aliena did nothing to solve the dispute between Richard and Alonso!",
+    "ko": "알리에나는 리처드와 알론소의 다툼을 말리려고 아무것도 하지 않았다!"
+  },
+  {
+    "key": "K11524",
+    "speaker": "Decision",
+    "scene": "B303_Decisions",
+    "en": "Aliena did nothing to solve the dispute between Sir Catface and Alonso!",
+    "ko": "알리에나는 캣페이스 경과 알론소의 다툼을 말리려고 아무것도 하지 않았다!"
+  },
+  {
+    "key": "K11525",
+    "speaker": "Remigius",
+    "scene": "B304_2025_Kingsbridge_Cathedral",
+    "en": "No, this is Philip's fault.",
+    "ko": "아니요, 이건 필립의 잘못이에요."
+  },
+  {
+    "key": "K11526",
+    "speaker": "Remigius",
+    "scene": "B304_2025_Kingsbridge_Cathedral",
+    "en": "If all this falls apart because he set up an illegal market, he alone will be responsible.",
+    "ko": "그가 불법 시장을 열어서 이 모든 게 무너진다면, 그 책임은 오롯이 그에게 있어요."
+  },
+  {
+    "key": "K11527",
+    "speaker": "Milius",
+    "scene": "B304_2025_Kingsbridge_Cathedral",
+    "en": "I have faith in him.",
+    "ko": "저는 그분을 믿어요."
+  },
+  {
+    "key": "K11528",
+    "speaker": "Milius",
+    "scene": "B304_2025_Kingsbridge_Cathedral",
+    "en": "And so should you.",
+    "ko": "형제님도 그러셔야 하고요."
+  },
+  {
+    "key": "K11529",
+    "speaker": "Milius",
+    "scene": "B304_2025_Kingsbridge_Cathedral",
+    "en": "Who else could save Kingsbridge if not him?",
+    "ko": "그분이 아니면 누가 킹스브리지를 구하겠어요?"
+  },
+  {
+    "key": "K11530",
+    "speaker": "Aliena",
+    "scene": "B304_2191_Kingsbridge_top",
+    "en": "Are you sure we are alone?",
+    "ko": "정말 우리 둘뿐인 거지?"
+  },
+  {
+    "key": "K11531",
+    "speaker": "Jack",
+    "scene": "B304_2191_Kingsbridge_top",
+    "en": "Right now, there is only you and me.",
+    "ko": "지금은 너랑 나, 둘뿐이야."
+  },
+  {
+    "key": "K11532",
+    "speaker": "Richard knight",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "Hurry up, my friend!",
+    "ko": "서둘러요, 친구!"
+  },
+  {
+    "key": "K11533",
+    "speaker": "Richard knight",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "Or do you not want to see our king after all?",
+    "ko": "아니면 결국 왕을 뵙고 싶지 않은 거예요?"
+  },
+  {
+    "key": "K11534",
+    "speaker": "NPC",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "(exhausted breathing)",
+    "ko": "(지친 숨소리)"
+  },
+  {
+    "key": "K11535",
+    "speaker": "Philip",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "I fear I must—",
+    "ko": "아무래도 저는—"
+  },
+  {
+    "key": "K11536",
+    "speaker": "Richard knight",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "Then let's not waste more time!",
+    "ko": "그럼 더 지체하지 맙시다!"
+  },
+  {
+    "key": "K11537",
+    "speaker": "Catface",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "Almost there, prior!",
+    "ko": "거의 다 왔수다, 수도원장 양반!"
+  },
+  {
+    "key": "K11538",
+    "speaker": "Catface",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "Or have you changed yer mind about seeing the king?",
+    "ko": "아니면 왕을 뵙겠다던 마음이 바뀌었수?"
+  },
+  {
+    "key": "K11539",
+    "speaker": "Philip",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "No—I have not.",
+    "ko": "아니요—바뀌지 않았습니다."
+  },
+  {
+    "key": "K11540",
+    "speaker": "Catface",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "On we go then!",
+    "ko": "그럼 계속 갑시다!"
+  },
+  {
+    "key": "K11541",
+    "speaker": "Item",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "“Be not corrupt in your speech, but say that which is edifying, that it may minister grace unto the hearers.“",
+    "ko": "“너희 입에서 더러운 말은 하나도 내지 말고, 덕을 세우는 데 필요한 선한 말만 하여 듣는 이들에게 은혜가 되게 하라.“"
+  },
+  {
+    "key": "K11542",
+    "speaker": "Item",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "Pardon me, prior, but that's shite.",
+    "ko": "실례지만 수도원장 양반, 그건 개소리요."
+  },
+  {
+    "key": "K11543",
+    "speaker": "Item",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "I keep my speech as sharp as my sword, if you don't mind.",
+    "ko": "괜찮다면 나는 내 칼만큼 날카롭게 말하겠수다."
+  },
+  {
+    "key": "K11544",
+    "speaker": "Philip",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "Can you not help me to talk to our king?",
+    "ko": "왕과 이야기할 수 있게 도와주실 수 없겠습니까?"
+  },
+  {
+    "key": "K11545",
+    "speaker": "Catface",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "Oh, you wouldn't want my help with that.",
+    "ko": "아, 그 일엔 내 도움을 바라지 않는 게 좋을 거요."
+  },
+  {
+    "key": "K11546",
+    "speaker": "Catface",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "I'll do what I'm good at and cut off Earl Robert's head.",
+    "ko": "난 내가 잘하는 일, 로버트 백작의 목을 베는 일이나 하겠수다."
+  },
+  {
+    "key": "K11547",
+    "speaker": "Catface",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "That's my way to show Stephen what I'm worth!",
+    "ko": "그게 스티븐에게 내 값어치를 보여 주는 내 방식이오!"
+  },
+  {
+    "key": "K11548",
+    "speaker": "Philip",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "He's right. He's not the best choice to talk to the king.",
+    "ko": "그의 말이 맞아. 왕과 이야기하는 데 그는 적임자가 아니야."
+  },
+  {
+    "key": "K11549",
+    "speaker": "Catface",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "Where do we find King Stephen and his men?",
+    "ko": "스티븐 왕과 그 부하들은 어디 있나?"
+  },
+  {
+    "key": "K11550",
+    "speaker": "Lincoln Guard",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "Sir Catface!",
+    "ko": "캣페이스 경!"
+  },
+  {
+    "key": "K11551",
+    "speaker": "Catface",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "We fought together in Trowbridge, did we not?",
+    "ko": "우리 트로브리지에서 함께 싸웠지, 안 그런가?"
+  },
+  {
+    "key": "K11552",
+    "speaker": "Lincoln Guard",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "Trowbridge, aye.",
+    "ko": "트로브리지요, 그렇습니다."
+  },
+  {
+    "key": "K11553",
+    "speaker": "Catface",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "And now we'll kick Robert's arse here in Lincoln.",
+    "ko": "이번엔 여기 링컨에서 로버트 놈의 엉덩이를 걷어차 주자고."
+  },
+  {
+    "key": "K11554",
+    "speaker": "Lincoln Guard",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "We will, if he dares to show!",
+    "ko": "그럴 겁니다, 놈이 감히 나타나기만 한다면요!"
+  },
+  {
+    "key": "K11555",
+    "speaker": "Lincoln Guard",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "The king is in the cathedral. Go right in!",
+    "ko": "왕께서는 대성당에 계십니다. 바로 들어가십시오!"
+  },
+  {
+    "key": "K11556",
+    "speaker": "Philip",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "Where are all the knights and soldiers?",
+    "ko": "기사와 병사들은 다 어디 있습니까?"
+  },
+  {
+    "key": "K11557",
+    "speaker": "Catface",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "Let's go.",
+    "ko": "갑시다."
+  },
+  {
+    "key": "K11558",
+    "speaker": "Catface",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "Better let me go ahead!",
+    "ko": "내가 먼저 가는 게 낫겠수!"
+  },
+  {
+    "key": "K11559",
+    "speaker": "Philip",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "Why? This is a house of God.",
+    "ko": "왜요? 여긴 하느님의 집입니다."
+  },
+  {
+    "key": "K11560",
+    "speaker": "Richard knight",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "Wait!",
+    "ko": "잠깐!"
+  },
+  {
+    "key": "K11561",
+    "speaker": "Philip",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "How can you just stand here in the face of your enemy?",
+    "ko": "적을 앞에 두고 어떻게 그렇게 그냥 서 계실 수 있습니까?"
+  },
+  {
+    "key": "K11562",
+    "speaker": "Lincoln Guard",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "If they wanted to shoot me they would have done it a month ago.",
+    "ko": "저를 쏠 생각이었으면 한 달 전에 쐈겠지요."
+  },
+  {
+    "key": "K11563",
+    "speaker": "Philip",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "Where are you Lord, in all of this?",
+    "ko": "주님, 이 모든 일 가운데 어디 계십니까?"
+  },
+  {
+    "key": "K11564",
+    "speaker": "Philip",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "How is this your will?",
+    "ko": "이것이 어찌 당신의 뜻입니까?"
+  },
+  {
+    "key": "K11565",
+    "speaker": "Clue/Note",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "I doubt the guard will be able to help.",
+    "ko": "경비병이 도움이 될 것 같진 않아."
+  },
+  {
+    "key": "K11566",
+    "speaker": "Catface",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "Not yet. First things first!",
+    "ko": "아직이오. 먼저 할 일부터!"
+  },
+  {
+    "key": "K11567",
+    "speaker": "Richard knight",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "This way!",
+    "ko": "이쪽이에요!"
+  },
+  {
+    "key": "K11568",
+    "speaker": "Lincoln Guard",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "Today there's twice as many archers up there.",
+    "ko": "오늘은 저 위에 궁수가 두 배나 많네요."
+  },
+  {
+    "key": "K11569",
+    "speaker": "Philip",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "Is that not a bad thing?",
+    "ko": "그게 나쁜 일 아닙니까?"
+  },
+  {
+    "key": "K11570",
+    "speaker": "Lincoln Guard",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "I have been standing here for weeks now.",
+    "ko": "저는 몇 주째 여기 서 있었어요."
+  },
+  {
+    "key": "K11571",
+    "speaker": "Lincoln Guard",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "Ranulf's men are probably just bored.",
+    "ko": "래널프의 부하들은 그냥 심심한 걸 거예요."
+  },
+  {
+    "key": "K11572",
+    "speaker": "Lincoln Guard",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "They don't mean harm.",
+    "ko": "해칠 생각은 없어요."
+  },
+  {
+    "key": "K11573",
+    "speaker": "Philip",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "How can you be sure?",
+    "ko": "어떻게 확신하십니까?"
+  },
+  {
+    "key": "K11574",
+    "speaker": "Lincoln Guard",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "Listen.",
+    "ko": "들어 보세요."
+  },
+  {
+    "key": "K11575",
+    "speaker": "Lincoln Guard",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "(whistles)",
+    "ko": "(휘파람)"
+  },
+  {
+    "key": "K11576",
+    "speaker": "Lincoln Guard",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "That's my friend over there.",
+    "ko": "저기 있는 게 제 친구예요."
+  },
+  {
+    "key": "K11577",
+    "speaker": "Lincoln Guard",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "I've never seen him.",
+    "ko": "얼굴은 한 번도 못 봤지만요."
+  },
+  {
+    "key": "K11578",
+    "speaker": "Lincoln Guard",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "But we do this every day.",
+    "ko": "그래도 매일 이렇게 해요."
+  },
+  {
+    "key": "K11579",
+    "speaker": "Lincoln Guard",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "That's how I'm sure.",
+    "ko": "그래서 확신하는 거예요."
+  },
+  {
+    "key": "K11580",
+    "speaker": "Philip",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "Our king's advisors believe it would be dangerous for him to stand out here in front of the archers.",
+    "ko": "왕의 조언자들은 왕께서 이곳에 나와 궁수들 앞에 서는 게 위험하다고 봅니다."
+  },
+  {
+    "key": "K11581",
+    "speaker": "Lincoln Guard",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "They're right.",
+    "ko": "그 사람들 말이 맞아요."
+  },
+  {
+    "key": "K11582",
+    "speaker": "Philip",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "They are?",
+    "ko": "그렇습니까?"
+  },
+  {
+    "key": "K11583",
+    "speaker": "Lincoln Guard",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "They won't waste their arrows on monks and peasants.",
+    "ko": "놈들은 수도사나 농민한테 화살을 낭비하진 않을 거예요."
+  },
+  {
+    "key": "K11584",
+    "speaker": "Lincoln Guard",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "But the king would definitely be a tempting target.",
+    "ko": "하지만 왕이라면 분명 군침 도는 과녁이겠지요."
+  },
+  {
+    "key": "K11585",
+    "speaker": "Lincoln Guard",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "Would end the war in the blink of an eye.",
+    "ko": "눈 깜짝할 새에 전쟁이 끝날 테니까요."
+  },
+  {
+    "key": "K11586",
+    "speaker": "Lincoln Guard",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "I wouldn't hesitate to shoot the Bastard of Gloucester either.",
+    "ko": "저라도 글로스터의 사생아를 쏘는 데 망설이지 않을 거예요."
+  },
+  {
+    "key": "K11587",
+    "speaker": "Clue/Note",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "He said the archers wouldn't waste their arrows on peasants.",
+    "ko": "궁수들은 농민한테 화살을 낭비하지 않는다고 했지."
+  },
+  {
+    "key": "K11588",
+    "speaker": "Clue/Note",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "Maybe the king's clothes are the problem.",
+    "ko": "어쩌면 왕의 옷차림이 문제일지도 몰라."
+  },
+  {
+    "key": "K11589",
+    "speaker": "Philip",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "You are carrying a shield.",
+    "ko": "방패를 들고 계시는군요."
+  },
+  {
+    "key": "K11590",
+    "speaker": "Philip",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "The king could protect himself in a similar fashion, could he not?",
+    "ko": "왕께서도 비슷한 방법으로 몸을 지키실 수 있지 않겠습니까?"
+  },
+  {
+    "key": "K11591",
+    "speaker": "Lincoln Guard",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "Of course he could!",
+    "ko": "당연히 그러실 수 있지요!"
+  },
+  {
+    "key": "K11592",
+    "speaker": "Lincoln Guard",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "Our king has proven himself in battle many times!",
+    "ko": "우리 왕께서는 전장에서 몇 번이고 실력을 증명하셨으니까요!"
+  },
+  {
+    "key": "K11593",
+    "speaker": "Philip",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "Maybe a shield would be enough to protect Stephen.",
+    "ko": "방패만 있으면 스티븐을 지킬 수 있을지도 몰라."
+  },
+  {
+    "key": "K11594",
+    "speaker": "Philip",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "“Thus saith the Lord, The heaven is my throne, and the earth is my footstool: where is the house that ye build unto me? and where is the place of my rest?“",
+    "ko": "“주님께서 말씀하신다. 하늘은 나의 왕좌요 땅은 나의 발판이다. 너희가 나를 위해 지을 집이 어디 있으며 내가 쉴 곳이 어디 있느냐?“"
+  },
+  {
+    "key": "K11595",
+    "speaker": "Philip",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "That won't keep him safe.",
+    "ko": "이걸로는 그를 지킬 수 없어."
+  },
+  {
+    "key": "K11596",
+    "speaker": "Philip",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "Stephen would be just as good a target on the top of the cathedral.",
+    "ko": "대성당 꼭대기에 올라가도 스티븐은 똑같이 좋은 과녁이 될 거야."
+  },
+  {
+    "key": "K11597",
+    "speaker": "Philip",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "“And if ye go to war in your land against the enemy that oppresseth you, then ye shall blow an alarm with the trumpets - and ye shall be remembered before the Lord your God, and ye shall be saved from your enemies.“",
+    "ko": "“너희 땅에서 너희를 억압하는 적과 싸우러 나갈 때는 나팔을 크게 불어라. 그러면 주 너희 하느님 앞에서 기억되어 적에게서 구원받을 것이다.“"
+  },
+  {
+    "key": "K11598",
+    "speaker": "Philip",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "But who oppresses whom, my Lord?",
+    "ko": "하지만 주님, 누가 누구를 억압하는 겁니까?"
+  },
+  {
+    "key": "K11599",
+    "speaker": "Philip",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "Better not get too close.",
+    "ko": "너무 가까이 가지 않는 게 좋겠어."
+  },
+  {
+    "key": "K11600",
+    "speaker": "Philip",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "The men on top of the wall all carry bow and arrow.",
+    "ko": "성벽 위의 사내들은 모두 활과 화살을 들고 있어."
+  },
+  {
+    "key": "K11601",
+    "speaker": "Philip",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "They are watching the cathedral closely as if they were waiting for something.",
+    "ko": "무언가를 기다리듯 대성당을 유심히 지켜보고 있어."
+  },
+  {
+    "key": "K11602",
+    "speaker": "Philip",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "But for what?",
+    "ko": "그런데 무엇을?"
+  },
+  {
+    "key": "K11603",
+    "speaker": "Philip",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "Maybe it will help the king if I tell him what I saw.",
+    "ko": "내가 본 것을 말씀드리면 왕께 도움이 될지도 몰라."
+  },
+  {
+    "key": "K11604",
+    "speaker": "Philip",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "It won't help if I tell him what I see. He wants to look at it for himself.",
+    "ko": "내가 본 걸 말씀드려 봐야 소용없어. 왕은 직접 보고 싶어 하시니까."
+  },
+  {
+    "key": "K11605",
+    "speaker": "Philip",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "“Then the Lord rained upon Sodom and upon Gomorrah brimstone and fire from the Lord out of heaven.“",
+    "ko": "“그때 주님께서 하늘에서 유황과 불을 소돔과 고모라 위에 비처럼 쏟으셨다.“"
+  },
+  {
+    "key": "K11606",
+    "speaker": "Philip",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "Were they all sinners, Lord? Each and every one of them?",
+    "ko": "그들이 모두 죄인이었습니까, 주님? 한 사람도 빠짐없이?"
+  },
+  {
+    "key": "K11607",
+    "speaker": "Philip",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "The people of Lincoln support Stephen.",
+    "ko": "링컨 사람들은 스티븐을 지지해."
+  },
+  {
+    "key": "K11608",
+    "speaker": "Philip",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "But I doubt they could help him now.",
+    "ko": "하지만 지금 그들이 그를 도울 수 있을지는 의문이야."
+  },
+  {
+    "key": "K11609",
+    "speaker": "Item",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "“Wherefore, my beloved brethren, let every man be swift to hear, slow to speak, slow to wrath.“",
+    "ko": "“그러므로 사랑하는 형제들이여, 누구든지 듣기는 빨리 하고 말하기는 더디 하며 성내기도 더디 하라.“"
+  },
+  {
+    "key": "K11610",
+    "speaker": "Item",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "“For the wrath of man worketh not the righteousness of God.“",
+    "ko": "“사람의 분노는 하느님의 의를 이루지 못하기 때문이다.“"
+  },
+  {
+    "key": "K11611",
+    "speaker": "Item",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "The slow man loses more than his righteousness in battle, Philip!",
+    "ko": "전장에서 굼뜬 자는 의로움보다 더 많은 걸 잃지, 필립!"
+  },
+  {
+    "key": "K11612",
+    "speaker": "Richard / Richard knight",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "I am here to prove my loyalty on the battlefield in two days!",
+    "ko": "이틀 뒤 전장에서 내 충성을 증명하러 온 거예요!"
+  },
+  {
+    "key": "K11613",
+    "speaker": "Richard / Richard knight",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "Afterwards, he'll surely want to talk to me!",
+    "ko": "그 뒤엔 분명 왕께서 나와 이야기하고 싶어 하실 거고요!"
+  },
+  {
+    "key": "K11614",
+    "speaker": "Philip",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "That's too late. I have to see him now.",
+    "ko": "그건 너무 늦어요. 지금 뵈어야 합니다."
+  },
+  {
+    "key": "K11615",
+    "speaker": "Philip",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "He won't help.",
+    "ko": "그는 도와주지 않을 거야."
+  },
+  {
+    "key": "K11616",
+    "speaker": "Richard knight",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "Where do we find King Stephen?",
+    "ko": "스티븐 왕은 어디 계시지?"
+  },
+  {
+    "key": "K11617",
+    "speaker": "Lincoln Guard",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "Who's asking?",
+    "ko": "누구신데요?"
+  },
+  {
+    "key": "K11618",
+    "speaker": "Richard knight",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "Richard of Kingsbridge!",
+    "ko": "킹스브리지의 리처드다!"
+  },
+  {
+    "key": "K11619",
+    "speaker": "Richard knight",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "Good things, I hope!",
+    "ko": "좋은 소문이길 바라지!"
+  },
+  {
+    "key": "K11620",
+    "speaker": "Lincoln Guard",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "You can go inside the cathedral.",
+    "ko": "대성당 안으로 들어가셔도 됩니다."
+  },
+  {
+    "key": "K11621",
+    "speaker": "Richard knight",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "Come on, Philip.",
+    "ko": "가요, 필립."
+  },
+  {
+    "key": "K11622",
+    "speaker": "Richard knight",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "I should go first.",
+    "ko": "내가 먼저 가는 게 좋겠어요."
+  },
+  {
+    "key": "K11623",
+    "speaker": "Philip",
+    "scene": "B304_6010_Lincoln_Castle_Square",
+    "en": "But this is a house of God.",
+    "ko": "하지만 여긴 하느님의 집이에요."
+  },
+  {
+    "key": "K11624",
+    "speaker": "Alonso",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "Sir Catface! The claw of the king!",
+    "ko": "캣페이스 경! 왕의 발톱이시여!"
+  },
+  {
+    "key": "K11625",
+    "speaker": "Catface",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "Thought we wouldn't catch up with you, did ye!",
+    "ko": "우리가 못 따라올 줄 알았지!"
+  },
+  {
+    "key": "K11626",
+    "speaker": "Catface",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "Has Alonso still not shown up?!",
+    "ko": "알론소는 아직도 안 왔나?!"
+  },
+  {
+    "key": "K11627",
+    "speaker": "Symond",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "He has not! Maybe you should have taken your little quarrel more seriously. Perhaps he joined one of the other groups.",
+    "ko": "안 왔어요! 그 사소한 말다툼을 좀 더 진지하게 여기셨어야죠. 아마 다른 부대에 합류했나 봐요."
+  },
+  {
+    "key": "K11628",
+    "speaker": "Catface",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "What a bastard.",
+    "ko": "망할 자식."
+  },
+  {
+    "key": "K11629",
+    "speaker": "Symond",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "If only Lady Aliena had tried to keep you two from quarreling. I had hoped she would be more of a leader.",
+    "ko": "알리에나 아가씨가 두 분이 다투지 않게 말리기라도 했더라면. 좀 더 지도력을 보여 주실 줄 알았는데요."
+  },
+  {
+    "key": "K11630",
+    "speaker": "Catface",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "Stop it! We are going to battle soon! It's time to think about bloodshed! For the king!",
+    "ko": "그만해! 곧 전투야! 이제 피 흘릴 생각을 할 때라고! 왕을 위하여!"
+  },
+  {
+    "key": "K11631",
+    "speaker": "Symond",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "For the king!",
+    "ko": "왕을 위하여!"
+  },
+  {
+    "key": "K11632",
+    "speaker": "Symond",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "Sir Catface! I was worried I would have to face our enemies alone!",
+    "ko": "캣페이스 경! 혼자서 적과 맞서야 하나 걱정했어요!"
+  },
+  {
+    "key": "K11633",
+    "speaker": "Symond",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "Sir Richard! You made it!",
+    "ko": "리처드 경! 오셨군요!"
+  },
+  {
+    "key": "K11634",
+    "speaker": "Richard",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "Had a monk to look after.",
+    "ko": "돌봐야 할 수도사가 있었거든."
+  },
+  {
+    "key": "K11635",
+    "speaker": "Alonso",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "You visit our enemies, Father.",
+    "ko": "적을 찾아가시는군요, 신부님."
+  },
+  {
+    "key": "K11636",
+    "speaker": "Alonso",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "They should be praying, for we'll cut their heads off!",
+    "ko": "놈들이야말로 기도를 해야 할 겁니다, 우리가 목을 벨 테니까요!"
+  },
+  {
+    "key": "K11637",
+    "speaker": "Richard",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "Yeah!",
+    "ko": "그렇지!"
+  },
+  {
+    "key": "K11638",
+    "speaker": "Richard",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "Where is Alonso?! Is he still not here?!",
+    "ko": "알론소는 어디 있어?! 아직도 안 왔어?!"
+  },
+  {
+    "key": "K11639",
+    "speaker": "Symond",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "No. He joined one of the other groups. Because you wouldn't stop arguing.",
+    "ko": "네. 다른 부대에 합류했어요. 두 분이 계속 싸워 대서요."
+  },
+  {
+    "key": "K11640",
+    "speaker": "Richard",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "Maybe it's for the best then!",
+    "ko": "그렇다면 차라리 잘됐네!"
+  },
+  {
+    "key": "K11641",
+    "speaker": "Symond",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "I doubt it. I only wish your sister had tried to keep you two from quarreling. I had hoped she would be a better diplomat.",
+    "ko": "글쎄요. 누이분이 두 분이 다투지 않게 말리기라도 했더라면 좋았을 텐데요. 좀 더 수완 좋은 중재자일 줄 알았거든요."
+  },
+  {
+    "key": "K11642",
+    "speaker": "Richard",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "She? Don't make me laugh.",
+    "ko": "걔가? 웃기지 마."
+  },
+  {
+    "key": "K11643",
+    "speaker": "Richard",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "And now stop whining! We will go to battle soon! For the king!",
+    "ko": "이제 그만 징징대! 곧 전투야! 왕을 위하여!"
+  },
+  {
+    "key": "K11644",
+    "speaker": "Catface",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "Kill him first.",
+    "ko": "그놈부터 죽여."
+  },
+  {
+    "key": "K11645",
+    "speaker": "Symond",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "Be quick. Very quick.",
+    "ko": "빨리요. 아주 빨리."
+  },
+  {
+    "key": "K11646",
+    "speaker": "Alonso",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "And better not to face him at all. Slice his throat from behind.",
+    "ko": "아예 맞서지 않는 게 낫지요. 뒤에서 목을 베십시오."
+  },
+  {
+    "key": "K11647",
+    "speaker": "",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "That's not the answer I'm looking for.",
+    "ko": "내가 바라는 답은 그게 아니야."
+  },
+  {
+    "key": "K11648",
+    "speaker": "Philip",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "Violence cannot be the answer.",
+    "ko": "폭력이 답일 수는 없어."
+  },
+  {
+    "key": "K11649",
+    "speaker": "Item",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "The bishop does not need my help.",
+    "ko": "주교님께는 내 도움이 필요 없어."
+  },
+  {
+    "key": "K11650",
+    "speaker": "Philip",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "They are already praying for Stephen.",
+    "ko": "이미 스티븐을 위해 기도하고 있어."
+  },
+  {
+    "key": "K11651",
+    "speaker": "Philip",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "But I doubt that's the solution he's looking for.",
+    "ko": "하지만 그게 왕이 바라는 해결책은 아닐 거야."
+  },
+  {
+    "key": "K11652",
+    "speaker": "Philip",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "Stephen wouldn't rely on just prayers.",
+    "ko": "스티븐은 기도에만 기대지 않을 테니."
+  },
+  {
+    "key": "K11653",
+    "speaker": "Item",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "“Mercy and truth preserve the king and his throne is upholden by mercy.“",
+    "ko": "“인자와 진리가 왕을 지키고, 그의 왕좌는 인자로 굳게 선다.“"
+  },
+  {
+    "key": "K11654",
+    "speaker": "Item",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "Is it, now?",
+    "ko": "과연 그럴까?"
+  },
+  {
+    "key": "K11655",
+    "speaker": "Philip",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "He won't hear me.",
+    "ko": "그는 내 말을 듣지 않을 거야."
+  },
+  {
+    "key": "K11656",
+    "speaker": "Philip",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "Not until he has found a way to safely take a look at the archers on top of the castle.",
+    "ko": "성 꼭대기의 궁수들을 안전하게 살펴볼 방법을 찾기 전까지는."
+  },
+  {
+    "key": "K11657",
+    "speaker": "Philip",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "He was on a crusade and took lives in the name of the Lord.",
+    "ko": "그는 십자군에 나가 주님의 이름으로 목숨을 빼앗았지."
+  },
+  {
+    "key": "K11658",
+    "speaker": "Philip",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "Why does the Lord not reject the sacrifices of men like him?",
+    "ko": "주님께서는 어찌하여 저런 자들의 제물을 물리치지 않으십니까?"
+  },
+  {
+    "key": "K11659",
+    "speaker": "Philip",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "I will spare myself the malice and infamy.",
+    "ko": "악의와 수치는 피하고 싶어."
+  },
+  {
+    "key": "K11660",
+    "speaker": "Item",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "Christ drove the money lenders out of the temple.",
+    "ko": "그리스도께서는 성전에서 환전상들을 쫓아내셨지."
+  },
+  {
+    "key": "K11661",
+    "speaker": "Item",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "But here the king's horses defecate on hallowed ground.",
+    "ko": "그런데 여기서는 왕의 말들이 거룩한 땅에 똥을 싸고 있어."
+  },
+  {
+    "key": "K11662",
+    "speaker": "Item",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "This is not right.",
+    "ko": "이건 옳지 않아."
+  },
+  {
+    "key": "K11663",
+    "speaker": "Clue/Note",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "If Stephen were to ride on a horse, he would probably make an even better target.",
+    "ko": "스티븐이 말을 타면 아마 더 좋은 과녁이 되겠지."
+  },
+  {
+    "key": "K11664",
+    "speaker": "Item",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "If the Lord is with them, why then do they need to protect themselves?",
+    "ko": "주님이 그들과 함께하신다면, 왜 스스로를 지켜야 하지?"
+  },
+  {
+    "key": "K11665",
+    "speaker": "Item",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "(nervous breathing)",
+    "ko": "(긴장한 숨소리)"
+  },
+  {
+    "key": "K11666",
+    "speaker": "Philip",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "A shield could surely stop an arrow.",
+    "ko": "방패라면 분명 화살을 막을 수 있어."
+  },
+  {
+    "key": "K11667",
+    "speaker": "Philip",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "Let's see if Stephen likes that idea as much as I do.",
+    "ko": "스티븐도 나만큼 이 생각을 마음에 들어 할지 보자."
+  },
+  {
+    "key": "K11668",
+    "speaker": "Philip",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "No, the king said they are useless.",
+    "ko": "아니, 왕께서 그건 쓸모없다고 하셨어."
+  },
+  {
+    "key": "K11669",
+    "speaker": "Philip",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "What would be the safest way to face an archer?",
+    "ko": "궁수와 맞설 때 가장 안전한 방법이 뭘까요?"
+  },
+  {
+    "key": "K11670",
+    "speaker": "Richard",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "Are you thinking of joining us in battle?",
+    "ko": "우리와 함께 싸울 생각이에요?"
+  },
+  {
+    "key": "K11671",
+    "speaker": "Symond",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "He's finally become one of us!",
+    "ko": "드디어 우리 편이 되셨군요!"
+  },
+  {
+    "key": "K11672",
+    "speaker": "Philip",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "No, they have mocked me enough.",
+    "ko": "아니, 저들에게 조롱은 충분히 당했어."
+  },
+  {
+    "key": "K11673",
+    "speaker": "Item",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "“Jesus said to him: Put your sword back into its place. For all who take the sword will perish by the sword.“",
+    "ko": "“예수께서 그에게 말씀하셨다. 칼을 제자리에 꽂아라. 칼을 잡는 자는 모두 칼로 망한다.“"
+  },
+  {
+    "key": "K11674",
+    "speaker": "Item",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "This man neither has a sword nor a choice.",
+    "ko": "이 사람에게는 칼도, 선택권도 없어."
+  },
+  {
+    "key": "K11675",
+    "speaker": "Item",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "Must he die then, because he is forced to kill?",
+    "ko": "죽이도록 강요받는다는 이유로 그도 죽어야 하는가?"
+  },
+  {
+    "key": "K11676",
+    "speaker": "6020CU Victim",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "Father, I'm afraid.",
+    "ko": "신부님, 무서워요."
+  },
+  {
+    "key": "K11677",
+    "speaker": "6020CU Philip",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "Come now, what are you afraid of?",
+    "ko": "자, 무엇이 두려운가?"
+  },
+  {
+    "key": "K11678",
+    "speaker": "6020CU Victim",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "I own a mill.",
+    "ko": "저는 방앗간을 하나 갖고 있어요."
+  },
+  {
+    "key": "K11679",
+    "speaker": "6020CU Victim",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "I built it myself.",
+    "ko": "제 손으로 지었지요."
+  },
+  {
+    "key": "K11680",
+    "speaker": "6020CU Victim",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "The only thing I was ever good at.",
+    "ko": "제가 잘하는 건 그것뿐이었어요."
+  },
+  {
+    "key": "K11681",
+    "speaker": "6020CU Victim",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "I will die if I have to fight.",
+    "ko": "싸워야 한다면 저는 죽을 거예요."
+  },
+  {
+    "key": "K11682",
+    "speaker": "Clue/Note",
+    "scene": "B304_6020_Lincoln_Cathedral",
+    "en": "I doubt he would know the answer.",
+    "ko": "그는 답을 모를 것 같아."
+  }
+]

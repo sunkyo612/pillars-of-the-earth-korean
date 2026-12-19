@@ -1,0 +1,1143 @@
+[
+  {
+    "key": "K00517",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Master Builder",
+    "ko": "건축 장인"
+  },
+  {
+    "key": "K00518",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Apprentice",
+    "ko": "견습생"
+  },
+  {
+    "key": "K00519",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Agnes",
+    "ko": "애그니스"
+  },
+  {
+    "key": "K00520",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Alfred",
+    "ko": "앨프리드"
+  },
+  {
+    "key": "K00521",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Innkeep",
+    "ko": "여관 주인"
+  },
+  {
+    "key": "K00522",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Guest",
+    "ko": "손님"
+  },
+  {
+    "key": "K00523",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Everyone",
+    "ko": "모두"
+  },
+  {
+    "key": "K00524",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Cuthbert",
+    "ko": "커스버트"
+  },
+  {
+    "key": "K00525",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Cantor",
+    "ko": "선창 수사"
+  },
+  {
+    "key": "K00526",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Knight",
+    "ko": "기사"
+  },
+  {
+    "key": "K00527",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Mason",
+    "ko": "석공"
+  },
+  {
+    "key": "K00528",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Guard",
+    "ko": "경비병"
+  },
+  {
+    "key": "K00529",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Peasant Woman",
+    "ko": "농민 여자"
+  },
+  {
+    "key": "K00530",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Peasant",
+    "ko": "농민"
+  },
+  {
+    "key": "K00531",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Noble",
+    "ko": "귀족"
+  },
+  {
+    "key": "K00532",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Jailer",
+    "ko": "간수"
+  },
+  {
+    "key": "K00533",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Old woman",
+    "ko": "늙은 여자"
+  },
+  {
+    "key": "K00534",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Choir Member",
+    "ko": "성가대원"
+  },
+  {
+    "key": "K00535",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Ugly Gervase",
+    "ko": "못생긴 저비스"
+  },
+  {
+    "key": "K00536",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Scared-looking soldier",
+    "ko": "겁먹은 듯한 병사"
+  },
+  {
+    "key": "K00537",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Vendor",
+    "ko": "노점상"
+  },
+  {
+    "key": "K00538",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Hugh Axe",
+    "ko": "휴 액스"
+  },
+  {
+    "key": "K00539",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Horse",
+    "ko": "말"
+  },
+  {
+    "key": "K00540",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Philip's pony",
+    "ko": "필립의 조랑말"
+  },
+  {
+    "key": "K00541",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Old Monk",
+    "ko": "늙은 수도사"
+  },
+  {
+    "key": "K00542",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Jonathan",
+    "ko": "조너선"
+  },
+  {
+    "key": "K00543",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Innkeeper",
+    "ko": "여관 주인"
+  },
+  {
+    "key": "K00544",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Sheriff-Guard",
+    "ko": "주 장관 경비병"
+  },
+  {
+    "key": "K00545",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Shiring – The Day of the Trial",
+    "ko": "샤이어링 – 재판의 날"
+  },
+  {
+    "key": "K00546",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Shiring Cathedral",
+    "ko": "샤이어링 대성당"
+  },
+  {
+    "key": "K00547",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Labourer",
+    "ko": "인부"
+  },
+  {
+    "key": "K00548",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Blind Woman",
+    "ko": "눈먼 여자"
+  },
+  {
+    "key": "K00549",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Puente la Reina – Camp",
+    "ko": "푸엔테 라 레이나 – 야영지"
+  },
+  {
+    "key": "K00550",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "East Side of the Arga",
+    "ko": "아르가강 동쪽 강변"
+  },
+  {
+    "key": "K00551",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Santiago de Compostela",
+    "ko": "산티아고 데 콤포스텔라"
+  },
+  {
+    "key": "K00552",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "After one month of travelling on the Way of St James —",
+    "ko": "산티아고 순례길을 한 달간 걸은 뒤 —"
+  },
+  {
+    "key": "K00553",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Pilgrims",
+    "ko": "순례자들"
+  },
+  {
+    "key": "K00554",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Little girl",
+    "ko": "어린 소녀"
+  },
+  {
+    "key": "K00555",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Cart owner",
+    "ko": "수레 주인"
+  },
+  {
+    "key": "K00556",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Resting Pilgrim",
+    "ko": "쉬고 있는 순례자"
+  },
+  {
+    "key": "K00557",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Ask for help",
+    "ko": "도움 요청하기"
+  },
+  {
+    "key": "K00558",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Small Clearing",
+    "ko": "작은 공터"
+  },
+  {
+    "key": "K00559",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Bishop's Palace",
+    "ko": "주교궁"
+  },
+  {
+    "key": "K00560",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Pony",
+    "ko": "조랑말"
+  },
+  {
+    "key": "K00561",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Refugees",
+    "ko": "피란민들"
+  },
+  {
+    "key": "K00562",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Aysha",
+    "ko": "아이샤"
+  },
+  {
+    "key": "K00563",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "A rich merchant's estate",
+    "ko": "부유한 상인의 저택"
+  },
+  {
+    "key": "K00564",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "About one month after leaving Compostela —",
+    "ko": "콤포스텔라를 떠난 지 약 한 달 뒤 —"
+  },
+  {
+    "key": "K00565",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "The Builder",
+    "ko": "건축가"
+  },
+  {
+    "key": "K00566",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Pilgrim",
+    "ko": "순례자"
+  },
+  {
+    "key": "K00567",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Yard (West End)",
+    "ko": "마당 (서쪽 끝)"
+  },
+  {
+    "key": "K00568",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Underground cave?",
+    "ko": "지하 동굴?"
+  },
+  {
+    "key": "K00569",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Children",
+    "ko": "아이들"
+  },
+  {
+    "key": "K00570",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Young Monk",
+    "ko": "젊은 수도사"
+  },
+  {
+    "key": "K00571",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Mischievous Novice",
+    "ko": "짓궂은 수련 수사"
+  },
+  {
+    "key": "K00572",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "On the Camino de Compostela",
+    "ko": "콤포스텔라 순례길에서"
+  },
+  {
+    "key": "K00573",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Three months later —",
+    "ko": "3개월 후 —"
+  },
+  {
+    "key": "K00574",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Toledo",
+    "ko": "톨레도"
+  },
+  {
+    "key": "K00575",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "The Earl?",
+    "ko": "백작?"
+  },
+  {
+    "key": "K00576",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Young Knight",
+    "ko": "젊은 기사"
+  },
+  {
+    "key": "K00577",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Servant",
+    "ko": "하인"
+  },
+  {
+    "key": "K00578",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Chute Forest",
+    "ko": "슈트 숲"
+  },
+  {
+    "key": "K00579",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Sound",
+    "ko": "소리"
+  },
+  {
+    "key": "K00580",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Crone",
+    "ko": "노파"
+  },
+  {
+    "key": "K00581",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Maid",
+    "ko": "하녀"
+  },
+  {
+    "key": "K00582",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Old wife",
+    "ko": "늙은 아낙"
+  },
+  {
+    "key": "K00583",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Clearing",
+    "ko": "공터"
+  },
+  {
+    "key": "K00584",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Boy",
+    "ko": "소년"
+  },
+  {
+    "key": "K00585",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Girl",
+    "ko": "소녀"
+  },
+  {
+    "key": "K00586",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Meanwhile, in Earlscastle –",
+    "ko": "한편, 얼스캐슬에서는 –"
+  },
+  {
+    "key": "K00587",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Chapter Nineteen",
+    "ko": "제19장"
+  },
+  {
+    "key": "K00588",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "The Return to Earlscastle",
+    "ko": "얼스캐슬로의 귀환"
+  },
+  {
+    "key": "K00589",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "The Earl",
+    "ko": "백작"
+  },
+  {
+    "key": "K00590",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Spectator",
+    "ko": "구경꾼"
+  },
+  {
+    "key": "K00591",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Priest",
+    "ko": "사제"
+  },
+  {
+    "key": "K00592",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Old Woman",
+    "ko": "늙은 여자"
+  },
+  {
+    "key": "K00593",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Broom Man",
+    "ko": "빗자루 든 남자"
+  },
+  {
+    "key": "K00594",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "The Man in the Flames",
+    "ko": "불길 속의 남자"
+  },
+  {
+    "key": "K00595",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Juggler",
+    "ko": "곡예사"
+  },
+  {
+    "key": "K00596",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Nervous jongleur",
+    "ko": "불안한 유랑 예인"
+  },
+  {
+    "key": "K00597",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Refugee",
+    "ko": "피란민"
+  },
+  {
+    "key": "K00598",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Xurxo",
+    "ko": "슈르쇼"
+  },
+  {
+    "key": "K00599",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Crow",
+    "ko": "까마귀"
+  },
+  {
+    "key": "K00600",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Goose",
+    "ko": "거위"
+  },
+  {
+    "key": "K00601",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Lark",
+    "ko": "종달새"
+  },
+  {
+    "key": "K00602",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Young Mason",
+    "ko": "젊은 석공"
+  },
+  {
+    "key": "K00603",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Aliena & Jack",
+    "ko": "알리에나와 잭"
+  },
+  {
+    "key": "K00604",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Foreign monk",
+    "ko": "외국인 수도사"
+  },
+  {
+    "key": "K00605",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Hidden group",
+    "ko": "숨어 있는 무리"
+  },
+  {
+    "key": "K00606",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Drunkard 1",
+    "ko": "주정뱅이 1"
+  },
+  {
+    "key": "K00607",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Drunkard 2",
+    "ko": "주정뱅이 2"
+  },
+  {
+    "key": "K00608",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Boy with bucket",
+    "ko": "양동이 든 소년"
+  },
+  {
+    "key": "K00609",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Man with crossed arms",
+    "ko": "팔짱 낀 남자"
+  },
+  {
+    "key": "K00610",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "The Hamleighs",
+    "ko": "햄리 가문"
+  },
+  {
+    "key": "K00611",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "The Rise of Kingsbridge",
+    "ko": "킹스브리지의 부흥"
+  },
+  {
+    "key": "K00612",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "The Prior of Kingsbridge",
+    "ko": "킹스브리지의 수도원장"
+  },
+  {
+    "key": "K00613",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "The Conspiracy",
+    "ko": "음모"
+  },
+  {
+    "key": "K00614",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "**Massels secret devmode",
+    "ko": "**Massels secret devmode"
+  },
+  {
+    "key": "K00615",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Cathedral",
+    "ko": "대성당"
+  },
+  {
+    "key": "K00616",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Shiring, England",
+    "ko": "잉글랜드 샤이어링"
+  },
+  {
+    "key": "K00617",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "1135",
+    "ko": "1135년"
+  },
+  {
+    "key": "K00618",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Adriel",
+    "ko": "아드리엘"
+  },
+  {
+    "key": "K00619",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Basim",
+    "ko": "바심"
+  },
+  {
+    "key": "K00620",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Raschid",
+    "ko": "라시드"
+  },
+  {
+    "key": "K00621",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Meanwhile –",
+    "ko": "한편 –"
+  },
+  {
+    "key": "K00622",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Young woman",
+    "ko": "젊은 여자"
+  },
+  {
+    "key": "K00623",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "???",
+    "ko": "???"
+  },
+  {
+    "key": "K00624",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Pastures",
+    "ko": "목초지"
+  },
+  {
+    "key": "K00625",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Cart Front",
+    "ko": "수레 앞쪽"
+  },
+  {
+    "key": "K00626",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Book III – The Eye of the Storm",
+    "ko": "제3권 – 폭풍의 눈"
+  },
+  {
+    "key": "K00627",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Chapter Fifteen",
+    "ko": "제15장"
+  },
+  {
+    "key": "K00628",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "The Journey",
+    "ko": "여정"
+  },
+  {
+    "key": "K00629",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "1142",
+    "ko": "1142년"
+  },
+  {
+    "key": "K00630",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Back of the Cart",
+    "ko": "수레 뒤쪽"
+  },
+  {
+    "key": "K00631",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Book II – Sowing the Wind",
+    "ko": "제2권 – 바람을 심다"
+  },
+  {
+    "key": "K00632",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Chapter Eight",
+    "ko": "제8장"
+  },
+  {
+    "key": "K00633",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "My dog",
+    "ko": "내 개"
+  },
+  {
+    "key": "K00634",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "The Great Beast",
+    "ko": "거대한 야수"
+  },
+  {
+    "key": "K00635",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Old Crypt",
+    "ko": "오래된 지하 묘소"
+  },
+  {
+    "key": "K00636",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Fuller",
+    "ko": "축융공"
+  },
+  {
+    "key": "K00637",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Prophet",
+    "ko": "예언자"
+  },
+  {
+    "key": "K00638",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Beggar",
+    "ko": "거지"
+  },
+  {
+    "key": "K00639",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Write something to annoy Alfred",
+    "ko": "앨프리드를 약 올릴 글 쓰기"
+  },
+  {
+    "key": "K00640",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Resting worker",
+    "ko": "쉬고 있는 일꾼"
+  },
+  {
+    "key": "K00641",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Angry worker",
+    "ko": "화난 일꾼"
+  },
+  {
+    "key": "K00642",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Chapter Thirteen",
+    "ko": "제13장"
+  },
+  {
+    "key": "K00643",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "The Fleece Fair",
+    "ko": "양모 시장"
+  },
+  {
+    "key": "K00644",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Chapter Fourteen",
+    "ko": "제14장"
+  },
+  {
+    "key": "K00645",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Departure",
+    "ko": "떠남"
+  },
+  {
+    "key": "K00646",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Chapter Nine",
+    "ko": "제9장"
+  },
+  {
+    "key": "K00647",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "The Oath",
+    "ko": "맹세"
+  },
+  {
+    "key": "K00648",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Cherbourg Harbour",
+    "ko": "셰르부르 항구"
+  },
+  {
+    "key": "K00649",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Rugged outlaw",
+    "ko": "투박한 무법자"
+  },
+  {
+    "key": "K00650",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Saint Denis",
+    "ko": "생드니"
+  },
+  {
+    "key": "K00651",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Sack pile",
+    "ko": "자루 더미"
+  },
+  {
+    "key": "K00652",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Brew maiden",
+    "ko": "주점 하녀"
+  },
+  {
+    "key": "K00653",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Shepherd",
+    "ko": "양치기"
+  },
+  {
+    "key": "K00654",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Storeroom",
+    "ko": "창고"
+  },
+  {
+    "key": "K00655",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Later in Kingsbridge",
+    "ko": "그 후 킹스브리지에서"
+  },
+  {
+    "key": "K00656",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "New Novice",
+    "ko": "새 수련 수사"
+  },
+  {
+    "key": "K00657",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Striking worker",
+    "ko": "파업 중인 일꾼"
+  },
+  {
+    "key": "K00658",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Merchant",
+    "ko": "상인"
+  },
+  {
+    "key": "K00659",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Odo",
+    "ko": "오도"
+  },
+  {
+    "key": "K00660",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Knights",
+    "ko": "기사들"
+  },
+  {
+    "key": "K00661",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "The next morning",
+    "ko": "다음 날 아침"
+  },
+  {
+    "key": "K00662",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Three days later",
+    "ko": "3일 후"
+  },
+  {
+    "key": "K00663",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "The next day",
+    "ko": "다음 날"
+  },
+  {
+    "key": "K00664",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "August",
+    "ko": "8월"
+  },
+  {
+    "key": "K00665",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "September",
+    "ko": "9월"
+  },
+  {
+    "key": "K00666",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "October",
+    "ko": "10월"
+  },
+  {
+    "key": "K00667",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "March",
+    "ko": "3월"
+  },
+  {
+    "key": "K00668",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Back in Kingsbridge",
+    "ko": "다시 킹스브리지에서"
+  },
+  {
+    "key": "K00669",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Two days later",
+    "ko": "2일 후"
+  },
+  {
+    "key": "K00670",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Twelve days later",
+    "ko": "12일 후"
+  },
+  {
+    "key": "K00671",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Other Drunkard",
+    "ko": "다른 주정뱅이"
+  },
+  {
+    "key": "K00672",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Grumpy man",
+    "ko": "심술궂은 남자"
+  },
+  {
+    "key": "K00673",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Go to jail",
+    "ko": "감옥으로 가기"
+  },
+  {
+    "key": "K00674",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Henry",
+    "ko": "헨리"
+  },
+  {
+    "key": "K00675",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "William's horse",
+    "ko": "윌리엄의 말"
+  },
+  {
+    "key": "K00676",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Little boy",
+    "ko": "어린 소년"
+  },
+  {
+    "key": "K00677",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Chapter Sixteen",
+    "ko": "제16장"
+  },
+  {
+    "key": "K00678",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "Home",
+    "ko": "고향"
+  },
+  {
+    "key": "K00679",
+    "speaker": "UI",
+    "scene": "UI_SystemLoca",
+    "en": "After two months on the road —",
+    "ko": "두 달간의 여정 뒤 —"
+  }
+]

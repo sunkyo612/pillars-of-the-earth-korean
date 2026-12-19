@@ -1,0 +1,1003 @@
+[
+  {
+    "key": "K08399",
+    "speaker": "Object",
+    "scene": "3020_earlscastle_yard1",
+    "en": "Cross the yard",
+    "ko": "마당을 가로지르기"
+  },
+  {
+    "key": "K08400",
+    "speaker": "",
+    "scene": "3020_earlscastle_yard1",
+    "en": "Walk up the wall",
+    "ko": "성벽 위로 올라가기"
+  },
+  {
+    "key": "K08401",
+    "speaker": "Object",
+    "scene": "3020_earlscastle_yard1",
+    "en": "Gate house",
+    "ko": "성문 망루"
+  },
+  {
+    "key": "K08402",
+    "speaker": "Object",
+    "scene": "3020_earlscastle_yard1",
+    "en": "View",
+    "ko": "경치"
+  },
+  {
+    "key": "K08403",
+    "speaker": "",
+    "scene": "3020_earlscastle_yard1",
+    "en": "Walk the wall",
+    "ko": "성벽을 따라 걷기"
+  },
+  {
+    "key": "K08404",
+    "speaker": "Object",
+    "scene": "3020_earlscastle_yard1",
+    "en": "Battlements",
+    "ko": "흉벽"
+  },
+  {
+    "key": "K08405",
+    "speaker": "Object",
+    "scene": "3020_earlscastle_yard1",
+    "en": "Workers",
+    "ko": "일꾼들"
+  },
+  {
+    "key": "K08406",
+    "speaker": "Hugh",
+    "scene": "3022_Hugh",
+    "en": "never seen anything like this",
+    "ko": "이런 건 처음 보는데"
+  },
+  {
+    "key": "K08407",
+    "speaker": "Hugh",
+    "scene": "3022_Hugh",
+    "en": "Jack would really love it here",
+    "ko": "잭이 여길 정말 좋아하겠어"
+  },
+  {
+    "key": "K08408",
+    "speaker": "Object",
+    "scene": "3023_earlscastle_yard1",
+    "en": "Sacks and barrels",
+    "ko": "자루와 통"
+  },
+  {
+    "key": "K08409",
+    "speaker": "Object",
+    "scene": "3023_earlscastle_yard1",
+    "en": "Waiting queue",
+    "ko": "기다리는 줄"
+  },
+  {
+    "key": "K08410",
+    "speaker": "(Text only)",
+    "scene": "3030_earlscastle_yard2",
+    "en": "To the keep",
+    "ko": "성탑으로"
+  },
+  {
+    "key": "K08411",
+    "speaker": "Object",
+    "scene": "3032_earlscastle_yard2",
+    "en": "Trough",
+    "ko": "여물통"
+  },
+  {
+    "key": "K08412",
+    "speaker": "Object",
+    "scene": "3033_earlscastle_yard2",
+    "en": "The keep",
+    "ko": "성탑"
+  },
+  {
+    "key": "K08413",
+    "speaker": "Object",
+    "scene": "3033_earlscastle_yard2",
+    "en": "Pigs",
+    "ko": "돼지들"
+  },
+  {
+    "key": "K08414",
+    "speaker": "",
+    "scene": "3033_earlscastle_yard2",
+    "en": "Go back",
+    "ko": "돌아가기"
+  },
+  {
+    "key": "K08415",
+    "speaker": "Object",
+    "scene": "3040_earlscastle_keep1",
+    "en": "Chicken leg",
+    "ko": "닭다리"
+  },
+  {
+    "key": "K08416",
+    "speaker": "",
+    "scene": "3040_earlscastle_keep1",
+    "en": "To the yard",
+    "ko": "마당으로"
+  },
+  {
+    "key": "K08417",
+    "speaker": "",
+    "scene": "3040_earlscastle_keep1",
+    "en": "Upstairs",
+    "ko": "위층으로"
+  },
+  {
+    "key": "K08418",
+    "speaker": "",
+    "scene": "3042_earlscastle_keep1",
+    "en": "Walk back up",
+    "ko": "다시 올라가기"
+  },
+  {
+    "key": "K08419",
+    "speaker": "Object",
+    "scene": "3042_earlscastle_keep1",
+    "en": "Bowls",
+    "ko": "그릇들"
+  },
+  {
+    "key": "K08420",
+    "speaker": "Object",
+    "scene": "3051_earlscastle_keep2",
+    "en": "Chest",
+    "ko": "궤짝"
+  },
+  {
+    "key": "K08421",
+    "speaker": "Object",
+    "scene": "3051_earlscastle_keep2",
+    "en": "Ladder",
+    "ko": "사다리"
+  },
+  {
+    "key": "K08422",
+    "speaker": "Object",
+    "scene": "3061_earlscastle_well",
+    "en": "Well",
+    "ko": "우물"
+  },
+  {
+    "key": "K08423",
+    "speaker": "Object",
+    "scene": "3063_earlscastle_well",
+    "en": "Apples",
+    "ko": "사과"
+  },
+  {
+    "key": "K08424",
+    "speaker": "Location",
+    "scene": "B300_TravelHeaders",
+    "en": "The Road to Shiring",
+    "ko": "샤이어링 가는 길"
+  },
+  {
+    "key": "K08425",
+    "speaker": "Location",
+    "scene": "B300_TravelHeaders",
+    "en": "Outside Town",
+    "ko": "마을 밖"
+  },
+  {
+    "key": "K08426",
+    "speaker": "Location",
+    "scene": "B300_TravelHeaders",
+    "en": "Outside the Palace",
+    "ko": "주교궁 밖"
+  },
+  {
+    "key": "K08427",
+    "speaker": "Location",
+    "scene": "B300_TravelHeaders",
+    "en": "The Bishop's Palace",
+    "ko": "주교궁"
+  },
+  {
+    "key": "K08428",
+    "speaker": "Location",
+    "scene": "B300_TravelHeaders",
+    "en": "The Town of Shiring",
+    "ko": "샤이어링 마을"
+  },
+  {
+    "key": "K08429",
+    "speaker": "Jonathan",
+    "scene": "B301_0000_MovingHotspot",
+    "en": "(hums to himself)",
+    "ko": "(혼자 콧노래를 부른다)"
+  },
+  {
+    "key": "K08430",
+    "speaker": "Clue/Note",
+    "scene": "B301_0000_MovingHotspot",
+    "en": "Who do you like better: me or Alfred?",
+    "ko": "나랑 앨프리드 중에 누가 더 좋아?"
+  },
+  {
+    "key": "K08431",
+    "speaker": "Clue/Note",
+    "scene": "B301_0000_MovingHotspot",
+    "en": "He's much too young for that.",
+    "ko": "그러기엔 너무 어려."
+  },
+  {
+    "key": "K08432",
+    "speaker": "Item",
+    "scene": "B301_0000_MovingHotspot",
+    "en": "No, I'll keep them. He can get his own ants.",
+    "ko": "아니, 내가 가질래. 개미는 자기가 잡으면 되지."
+  },
+  {
+    "key": "K08433",
+    "speaker": "Item",
+    "scene": "B301_0000_MovingHotspot",
+    "en": "He's not THAT good at reading yet.",
+    "ko": "아직 그렇게까지 잘 읽지는 못해."
+  },
+  {
+    "key": "K08434",
+    "speaker": "Clue/Note",
+    "scene": "B301_0000_MovingHotspot",
+    "en": "Watching out for the little one is work, too!",
+    "ko": "꼬맹이 돌보는 것도 일이라고!"
+  },
+  {
+    "key": "K08435",
+    "speaker": "Clue/Note",
+    "scene": "B301_0000_MovingHotspot",
+    "en": "No, he's too young to care about the ailments of our hard-working women.",
+    "ko": "아니, 저 나이에 고생하는 아주머니들 병에 관심이 있을 리 없지."
+  },
+  {
+    "key": "K08436",
+    "speaker": "Item",
+    "scene": "B301_0000_MovingHotspot",
+    "en": "No, he's too young for slingshot training.",
+    "ko": "아니, 새총 연습을 하기엔 너무 어려."
+  },
+  {
+    "key": "K08437",
+    "speaker": "Item",
+    "scene": "B301_0000_MovingHotspot",
+    "en": "But maybe in a few months.",
+    "ko": "몇 달 뒤라면 몰라도."
+  },
+  {
+    "key": "K08438",
+    "speaker": "Jack",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "I shouldn't have said that about Jonathan.",
+    "ko": "조너선한테 그런 말을 하는 게 아니었는데."
+  },
+  {
+    "key": "K08439",
+    "speaker": "Jack",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Damn it.",
+    "ko": "젠장."
+  },
+  {
+    "key": "K08440",
+    "speaker": "Jack",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "I don't see the monk by the mill! I bet he went to the bridge!",
+    "ko": "방앗간 옆에 수도사가 안 보여! 분명 다리 쪽으로 갔을 거야!"
+  },
+  {
+    "key": "K08441",
+    "speaker": "Jack",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "He was not in the priory. He must be out here!",
+    "ko": "수도원에는 없었어. 이 바깥 어딘가에 있을 거야!"
+  },
+  {
+    "key": "K08442",
+    "speaker": "Jack",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "I can't go back! I saw the monk here!",
+    "ko": "돌아갈 순 없어! 수도사를 여기서 봤다고!"
+  },
+  {
+    "key": "K08443",
+    "speaker": "Jack",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "He's not by the mill!",
+    "ko": "방앗간 옆에는 없어!"
+  },
+  {
+    "key": "K08444",
+    "speaker": "Jack",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "I saw him up here!",
+    "ko": "이 위에서 봤어!"
+  },
+  {
+    "key": "K08445",
+    "speaker": "Clue/Note",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "I doubt the river knows the answer.",
+    "ko": "강이 답을 알 리가 없지."
+  },
+  {
+    "key": "K08446",
+    "speaker": "Clue/Note",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "I remember how we first met here, on the bridge.",
+    "ko": "우리가 여기, 이 다리에서 처음 만났던 게 생각나."
+  },
+  {
+    "key": "K08447",
+    "speaker": "Clue/Note",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "I liked her back then, too. But I would never have told her that.",
+    "ko": "그때도 그녀가 좋았어. 하지만 절대 말하지는 못했겠지."
+  },
+  {
+    "key": "K08448",
+    "speaker": "Item",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "That would be cruel.",
+    "ko": "그건 너무 잔인해."
+  },
+  {
+    "key": "K08449",
+    "speaker": "Item",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Better not! I should be careful!",
+    "ko": "안 하는 게 좋겠어! 조심해야지!"
+  },
+  {
+    "key": "K08450",
+    "speaker": "Clue/Note",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "I could stand here and stare into the river for hours.",
+    "ko": "여기 서서 몇 시간이고 강을 바라볼 수도 있겠어."
+  },
+  {
+    "key": "K08451",
+    "speaker": "Clue/Note",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "But no. I've got to work.",
+    "ko": "하지만 안 돼. 일해야지."
+  },
+  {
+    "key": "K08452",
+    "speaker": "Clue/Note",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "He's not in there!",
+    "ko": "거기엔 없어!"
+  },
+  {
+    "key": "K08453",
+    "speaker": "Item",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "I don't see any fish down there.",
+    "ko": "저 아래엔 물고기가 안 보이네."
+  },
+  {
+    "key": "K08454",
+    "speaker": "Jack",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "No! I think I saw him this side of the river!",
+    "ko": "아니! 강 이쪽에서 본 것 같아!"
+  },
+  {
+    "key": "K08455",
+    "speaker": "Jack",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "I don't see him that way!",
+    "ko": "그쪽으로는 안 보여!"
+  },
+  {
+    "key": "K08456",
+    "speaker": "Clue/Note",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "I hope he's not in there.",
+    "ko": "저 안에 있는 건 아니면 좋겠는데."
+  },
+  {
+    "key": "K08457",
+    "speaker": "Jack",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "He didn't go in there. He went south!",
+    "ko": "저 안으로는 안 갔어. 남쪽으로 갔다고!"
+  },
+  {
+    "key": "K08458",
+    "speaker": "Jack",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Should I just knock?",
+    "ko": "그냥 문을 두드려 볼까?"
+  },
+  {
+    "key": "K08459",
+    "speaker": "Jack",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Allie will be pretty impressed, if I find that book.",
+    "ko": "그 책을 찾으면 앨리가 꽤 감탄하겠지."
+  },
+  {
+    "key": "K08460",
+    "speaker": "Jack",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Here we go.",
+    "ko": "자, 간다."
+  },
+  {
+    "key": "K08461",
+    "speaker": "Jack",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "There's no one home.",
+    "ko": "아무도 없네."
+  },
+  {
+    "key": "K08462",
+    "speaker": "Jack",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Aliena is not there. I wonder where she is.",
+    "ko": "알리에나는 저기 없어. 어디 있는 걸까."
+  },
+  {
+    "key": "K08463",
+    "speaker": "Jack",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Not yet. I want to find out about the “Amores“ first!",
+    "ko": "아직 아니야. 먼저 『사랑의 노래』에 대해 알아내야 해!"
+  },
+  {
+    "key": "K08464",
+    "speaker": "Jack",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Come on Jonathan. Let's tell Allie what I found out!",
+    "ko": "가자, 조너선. 내가 알아낸 걸 앨리한테 말해 주자!"
+  },
+  {
+    "key": "K08465",
+    "speaker": "Jack",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "No. I should go to Philip and tell him the good news.",
+    "ko": "아니. 필립 수도원장님께 가서 좋은 소식을 전해야지."
+  },
+  {
+    "key": "K08466",
+    "speaker": "Jack",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Have you seen Alfred?",
+    "ko": "앨프리드 못 봤어요?"
+  },
+  {
+    "key": "K08467",
+    "speaker": "Woman a",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "The master builder?",
+    "ko": "건축 장인 말이야?"
+  },
+  {
+    "key": "K08468",
+    "speaker": "Jack",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Yes...",
+    "ko": "네..."
+  },
+  {
+    "key": "K08469",
+    "speaker": "Woman a",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "No, but if we see him we'll tell him that you were looking for him!",
+    "ko": "못 봤는데, 보면 네가 찾더라고 전해 줄게!"
+  },
+  {
+    "key": "K08470",
+    "speaker": "Jack",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Oh no, please. Don't do that.",
+    "ko": "아뇨, 제발요. 그러지 마세요."
+  },
+  {
+    "key": "K08471",
+    "speaker": "Jack",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Excuse me, but have you seen Aliena?",
+    "ko": "실례지만, 알리에나 못 봤어요?"
+  },
+  {
+    "key": "K08472",
+    "speaker": "Woman a",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Our young lady? Are you after her?",
+    "ko": "우리 아가씨? 그 아가씨 뒤를 쫓는 거야?"
+  },
+  {
+    "key": "K08473",
+    "speaker": "Jack",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Never mind.",
+    "ko": "아니에요, 됐어요."
+  },
+  {
+    "key": "K08474",
+    "speaker": "Woman a",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Now now. Don't you blush!",
+    "ko": "어머, 어머. 얼굴 붉히지 마!"
+  },
+  {
+    "key": "K08475",
+    "speaker": "Woman a",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "She's at the mill!",
+    "ko": "방앗간에 있어!"
+  },
+  {
+    "key": "K08476",
+    "speaker": "Jack",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "They say Aliena is at the mill.",
+    "ko": "알리에나가 방앗간에 있대."
+  },
+  {
+    "key": "K08477",
+    "speaker": "Clue/Note",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "They would only cackle at me.",
+    "ko": "나를 보고 깔깔대기만 할 거야."
+  },
+  {
+    "key": "K08478",
+    "speaker": "Item",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "That would only make their work worse.",
+    "ko": "일만 더 힘들어질 거야."
+  },
+  {
+    "key": "K08479",
+    "speaker": "Jack",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Try this.",
+    "ko": "이걸 써 보세요."
+  },
+  {
+    "key": "K08480",
+    "speaker": "Woman a",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Whenever did you find the time to make a balm, handsome Jack?",
+    "ko": "대체 언제 연고 만들 시간이 있었어, 잘생긴 잭?"
+  },
+  {
+    "key": "K08481",
+    "speaker": "Woman a",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Don't you have work to do??",
+    "ko": "너 할 일 없어??"
+  },
+  {
+    "key": "K08482",
+    "speaker": "Jack",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Who would I be if I could just pass by ladies in need.",
+    "ko": "곤경에 처한 숙녀분들을 그냥 지나치면 제가 뭐가 되겠어요."
+  },
+  {
+    "key": "K08483",
+    "speaker": "Woman a",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Does that mean you'll join us and do some fulling?",
+    "ko": "그럼 우리랑 같이 축융 일 좀 하겠다는 거야?"
+  },
+  {
+    "key": "K08484",
+    "speaker": "Jack",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "I have my own work to do. So that won't work I'm afraid.",
+    "ko": "저도 할 일이 있어서요. 그건 안 되겠네요."
+  },
+  {
+    "key": "K08485",
+    "speaker": "Woman a body",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Oh, of course. Suddenly you've got work to do.",
+    "ko": "아, 그렇지. 갑자기 할 일이 생기셨구먼."
+  },
+  {
+    "key": "K08486",
+    "speaker": "Woman a body",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "But I dare say! That balm works!",
+    "ko": "그래도 이건 인정해야겠어! 그 연고 잘 듣네!"
+  },
+  {
+    "key": "K08487",
+    "speaker": "Woman a body",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "My hands feel much better!",
+    "ko": "손이 훨씬 나아졌어!"
+  },
+  {
+    "key": "K08488",
+    "speaker": "Jack",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "You're welcome, ladies.",
+    "ko": "천만에요, 숙녀분들."
+  },
+  {
+    "key": "K08489",
+    "speaker": "Item",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "I don't have time to read to them.",
+    "ko": "저분들한테 책 읽어 줄 시간은 없어."
+  },
+  {
+    "key": "K08490",
+    "speaker": "Clue/Note",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Maybe I should really get back to work. But there is still so much to do out here.",
+    "ko": "정말 일하러 돌아가야 할지도 몰라. 그래도 밖에서 할 일이 아직 많은데."
+  },
+  {
+    "key": "K08491",
+    "speaker": "Clue/Note",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Maybe I can find a way to help them...",
+    "ko": "저분들을 도울 방법이 있을지도 몰라..."
+  },
+  {
+    "key": "K08492",
+    "speaker": "Jack",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "My mother gave me a herb.",
+    "ko": "어머니가 약초를 주셨어요."
+  },
+  {
+    "key": "K08493",
+    "speaker": "Jack",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "If you make a balm from it you can use that balm to sooth the pain in your hands.",
+    "ko": "이걸로 연고를 만들어 바르면 손 아픈 게 가라앉을 거예요."
+  },
+  {
+    "key": "K08494",
+    "speaker": "Woman a",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Is that so? Then go ahead and make yourself useful! Make a balm!",
+    "ko": "그래? 그럼 어디 쓸모 좀 있어 봐! 연고를 만들어 와!"
+  },
+  {
+    "key": "K08495",
+    "speaker": "Clue/Note",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Did you see a monk in black?",
+    "ko": "검은 옷 입은 수도사 못 봤어요?"
+  },
+  {
+    "key": "K08496",
+    "speaker": "Clue/Note",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "He was running past us like the devil himself was after him!",
+    "ko": "악마한테 쫓기기라도 하는 것처럼 우리 옆을 뛰어 지나갔어!"
+  },
+  {
+    "key": "K08497",
+    "speaker": "Clue/Note",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Up to the bridge he ran!",
+    "ko": "다리 쪽으로 달려갔다고!"
+  },
+  {
+    "key": "K08498",
+    "speaker": "Jack",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Good day, my ladies!",
+    "ko": "안녕하세요, 숙녀분들!"
+  },
+  {
+    "key": "K08499",
+    "speaker": "Woman a",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Hah! If it isn't handsome Jack.",
+    "ko": "하! 이게 누구야, 잘생긴 잭 아니야."
+  },
+  {
+    "key": "K08500",
+    "speaker": "Woman a",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Have you come by to help? Eh?",
+    "ko": "도와주러 왔어? 응?"
+  },
+  {
+    "key": "K08501",
+    "speaker": "Jack",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Not really...",
+    "ko": "그런 건 아니고요..."
+  },
+  {
+    "key": "K08502",
+    "speaker": "Woman a",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Didn't think so!",
+    "ko": "그럴 줄 알았어!"
+  },
+  {
+    "key": "K08503",
+    "speaker": "Woman a",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "After a day your hands start bleeding. Piss and salt in the water will do that.",
+    "ko": "하루만 지나면 손에서 피가 나. 물에 오줌이랑 소금을 타니까 그렇지."
+  },
+  {
+    "key": "K08504",
+    "speaker": "Jack",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Piss?",
+    "ko": "오줌이요?"
+  },
+  {
+    "key": "K08505",
+    "speaker": "Woman a",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Only way to get the grease and dirt from the wool.",
+    "ko": "양모에서 기름때를 빼려면 그 방법밖에 없어."
+  },
+  {
+    "key": "K08506",
+    "speaker": "Woman a",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "We can use the coin, but there's only so much pain you can take.",
+    "ko": "돈은 쓸모가 있지만, 아픈 것도 참는 데 한계가 있어."
+  },
+  {
+    "key": "K08507",
+    "speaker": "Woman a",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Sooner or later, Aliena will have to look someplace else for fullers.",
+    "ko": "조만간 알리에나는 다른 데서 축융공을 구해야 할 거야."
+  },
+  {
+    "key": "K08508",
+    "speaker": "Jack",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "I will find a way to help you with your hands.",
+    "ko": "손을 낫게 해 드릴 방법을 찾아볼게요."
+  },
+  {
+    "key": "K08509",
+    "speaker": "Woman a",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Well. It's a start.",
+    "ko": "흠. 시작은 좋네."
+  },
+  {
+    "key": "K08510",
+    "speaker": "Woman a",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "But maybe you should get back to work as well.",
+    "ko": "그래도 너도 일하러 돌아가는 게 좋겠다."
+  },
+  {
+    "key": "K08511",
+    "speaker": "Jack",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "I'm just taking a break, all right?",
+    "ko": "잠깐 쉬는 것뿐이에요, 됐죠?"
+  },
+  {
+    "key": "K08512",
+    "speaker": "Jack",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "They have problems with their hands and feet.",
+    "ko": "손이랑 발이 아프대."
+  },
+  {
+    "key": "K08513",
+    "speaker": "Jack",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Maybe I can find a way to help them.",
+    "ko": "도울 방법을 찾을 수 있을지도 몰라."
+  },
+  {
+    "key": "K08514",
+    "speaker": "Item",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "That is the last thing they need.",
+    "ko": "그게 제일 필요 없는 거지."
+  },
+  {
+    "key": "K08515",
+    "speaker": "Clue/Note",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "No, he wasn't here. We would have seen him!",
+    "ko": "아니, 여긴 안 왔어. 왔으면 우리가 봤을 거야!"
+  },
+  {
+    "key": "K08516",
+    "speaker": "Clue/Note",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Have you seen Aliena?",
+    "ko": "알리에나 못 봤어요?"
+  },
+  {
+    "key": "K08517",
+    "speaker": "Clue/Note",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Yes, I saw her near the mill!",
+    "ko": "응, 방앗간 근처에서 봤어!"
+  },
+  {
+    "key": "K08518",
+    "speaker": "Clue/Note",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Better not. One is too old for that book. And the other is too young.",
+    "ko": "안 하는 게 좋겠어. 한 사람은 그 책을 보기엔 너무 늙었고, 다른 한 사람은 너무 어려."
+  },
+  {
+    "key": "K08519",
+    "speaker": "Item",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Why would I do that?",
+    "ko": "내가 왜 그래야 해?"
+  },
+  {
+    "key": "K08520",
+    "speaker": "Item",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "I'll keep it.",
+    "ko": "내가 가질래."
+  },
+  {
+    "key": "K08521",
+    "speaker": "Clue/Note",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Too much sitting and waiting for me.",
+    "ko": "앉아서 기다리기만 하는 건 나한테 안 맞아."
+  },
+  {
+    "key": "K08522",
+    "speaker": "Clue/Note",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "I wouldn't want to do their work.",
+    "ko": "저 사람들 일은 하고 싶지 않아."
+  },
+  {
+    "key": "K08523",
+    "speaker": "Clue/Note",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Do you know a remedy for rough and dry hands?",
+    "ko": "거칠고 튼 손에 듣는 약 알아요?"
+  },
+  {
+    "key": "K08524",
+    "speaker": "Clue/Note",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Your mother would know for sure!",
+    "ko": "네 어머니라면 확실히 알 거야!"
+  },
+  {
+    "key": "K08525",
+    "speaker": "Clue/Note",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "She is tending to her herbs right down that path to your left.",
+    "ko": "왼쪽 저 길로 내려가면 약초를 돌보고 계셔."
+  },
+  {
+    "key": "K08526",
+    "speaker": "Clue/Note",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Your mother would have known.",
+    "ko": "네 어머니라면 알았을 텐데."
+  },
+  {
+    "key": "K08527",
+    "speaker": "Clue/Note",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Ever since she was expelled from Kingsbridge my back is hurting even more.",
+    "ko": "그분이 킹스브리지에서 쫓겨난 뒤로 허리가 더 아파."
+  },
+  {
+    "key": "K08528",
+    "speaker": "Clue/Note",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "She would have known a remedy against that as well. A tragedy that she had to leave.",
+    "ko": "그것도 고칠 방법을 아셨을 텐데. 떠나셔야 했다니 참 안타까운 일이야."
+  },
+  {
+    "key": "K08529",
+    "speaker": "Jack",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Did you see a monk walk by? Black robe?",
+    "ko": "수도사가 지나가는 거 봤어요? 검은 옷 입은?"
+  },
+  {
+    "key": "K08530",
+    "speaker": "Monk Brother Paul",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Yes, I did.",
+    "ko": "응, 봤어."
+  },
+  {
+    "key": "K08531",
+    "speaker": "Pauls",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "I saw him too. He was in a hurry. I don't think I knew him, though.",
+    "ko": "나도 봤어. 급하더라고. 아는 얼굴은 아니었던 것 같은데."
+  },
+  {
+    "key": "K08532",
+    "speaker": "Monk Brother Paul",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "People come to the market from all sorts of places.",
+    "ko": "시장엔 온갖 데서 사람들이 오니까."
+  },
+  {
+    "key": "K08533",
+    "speaker": "Pauls",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Your left. The little path.",
+    "ko": "네 왼쪽. 작은 길."
+  },
+  {
+    "key": "K08534",
+    "speaker": "Jack",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "They said he disappeared between the trees.",
+    "ko": "나무들 사이로 사라졌대."
+  },
+  {
+    "key": "K08535",
+    "speaker": "Jack",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "First he's after me, and now he goes after my carvings?",
+    "ko": "처음엔 날 쫓더니, 이젠 내 조각까지 노린다고?"
+  },
+  {
+    "key": "K08536",
+    "speaker": "Monk Brother Paul",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "And that is little Jack.",
+    "ko": "그리고 저 아이가 꼬마 잭이네."
+  },
+  {
+    "key": "K08537",
+    "speaker": "Monk Brother Paul",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "You see, he never paid the bridge toll when he came here.",
+    "ko": "보게, 저 아이는 이곳에 올 때 다리 통행료를 내지 않았네."
+  },
+  {
+    "key": "K08538",
+    "speaker": "Monk Brother Paul",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "Sometimes you must show clemency and let those in need pass into our town without asking for coin.",
+    "ko": "때로는 자비를 베풀어, 어려운 이들이 돈을 내지 않고도 우리 마을에 들어오게 해야 하네."
+  },
+  {
+    "key": "K08539",
+    "speaker": "Pauls",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "I'll remember your words, Brother Paul.",
+    "ko": "말씀 명심하겠습니다, 폴 수사님."
+  },
+  {
+    "key": "K08540",
+    "speaker": "Jack",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "He's teaching the novice about the bridge and the toll.",
+    "ko": "폴 수사님이 수련 수사에게 다리와 통행료 얘기를 해 주고 계시네."
+  },
+  {
+    "key": "K08541",
+    "speaker": "Jack",
+    "scene": "B301_2015_Kingsbridge_Main",
+    "en": "I better not disturb them.",
+    "ko": "방해하지 않는 게 좋겠어."
+  }
+]

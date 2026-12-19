@@ -1,0 +1,520 @@
+[
+  {
+    "key": "K15540",
+    "speaker": "Aliena",
+    "scene": "B506_Cutscenes",
+    "en": "The king's family drowned.",
+    "ko": "왕의 가족이 물에 빠져 죽었어요."
+  },
+  {
+    "key": "K15541",
+    "speaker": "Jack",
+    "scene": "B506_Cutscenes",
+    "en": "My father was there.",
+    "ko": "아버지가 그 배에 타고 계셨어요."
+  },
+  {
+    "key": "K15542",
+    "speaker": "Jack",
+    "scene": "B506_Cutscenes",
+    "en": "He was the only one who survived.",
+    "ko": "살아남은 사람은 아버지 한 분뿐이었고요."
+  },
+  {
+    "key": "K15543",
+    "speaker": "Ellen",
+    "scene": "B506_Cutscenes",
+    "en": "You got so big, Tommy!",
+    "ko": "많이 컸구나, 토미!"
+  },
+  {
+    "key": "K15544",
+    "speaker": "Ellen",
+    "scene": "B506_Cutscenes",
+    "en": "And you are just as shy as your father was.",
+    "ko": "네 아빠 어릴 때처럼 수줍음도 많고."
+  },
+  {
+    "key": "K15545",
+    "speaker": "Aliena",
+    "scene": "B506_Cutscenes",
+    "en": "Don't let him fool you. Usually he's always up to something.",
+    "ko": "속지 마세요. 평소엔 늘 무슨 장난을 꾸민다니까요."
+  },
+  {
+    "key": "K15546",
+    "speaker": "waleran",
+    "scene": "B506_Cutscenes",
+    "en": "We welcome our new prior Remigius.",
+    "ko": "우리의 새 수도원장 레미기우스를 환영합니다."
+  },
+  {
+    "key": "K15547",
+    "speaker": "waleran",
+    "scene": "B506_Cutscenes",
+    "en": "He helped to recover the bones of the saint of Kingsbridge, Adolphus, from the hands of thieves!",
+    "ko": "그는 킹스브리지의 성인 아돌푸스의 유골을 도둑들의 손에서 되찾는 데 힘을 보탰습니다!"
+  },
+  {
+    "key": "K15548",
+    "speaker": "waleran",
+    "scene": "B506_Cutscenes",
+    "en": "Adolphus already rests safely in this great cathedral of Shiring!",
+    "ko": "아돌푸스는 이미 이 위대한 샤이어링 대성당에 안전히 잠들어 있습니다!"
+  },
+  {
+    "key": "K15549",
+    "speaker": "waleran",
+    "scene": "B506_Cutscenes",
+    "en": "Our master builder Alfred promised me that it will only be a matter of a few years until the cathedral will be finished.",
+    "ko": "우리의 건축 장인 앨프리드는 불과 몇 년이면 대성당이 완공될 거라고 제게 약속했습니다."
+  },
+  {
+    "key": "K15550",
+    "speaker": "waleran",
+    "scene": "B506_Cutscenes",
+    "en": "And the earl of Shiring has promised to support us.",
+    "ko": "또한 샤이어링 백작께서 우리를 후원하겠다고 약속하셨습니다."
+  },
+  {
+    "key": "K15551",
+    "speaker": "waleran",
+    "scene": "B506_Cutscenes",
+    "en": "But he has not done so for himself.",
+    "ko": "하지만 자신을 위해서 그러신 것이 아닙니다."
+  },
+  {
+    "key": "K15552",
+    "speaker": "waleran",
+    "scene": "B506_Cutscenes",
+    "en": "No, the earl is not a selfish man.",
+    "ko": "그렇습니다, 백작은 이기적인 분이 아닙니다."
+  },
+  {
+    "key": "K15553",
+    "speaker": "waleran",
+    "scene": "B506_Cutscenes",
+    "en": "His mother, Lady Hamleigh, is sick.",
+    "ko": "그분의 어머니 햄리 부인께서 병환 중이십니다."
+  },
+  {
+    "key": "K15554",
+    "speaker": "waleran",
+    "scene": "B506_Cutscenes",
+    "en": "More and more I feel the whole of England is suffering from a sickness.",
+    "ko": "저는 갈수록 잉글랜드 전체가 병을 앓고 있다고 느낍니다."
+  },
+  {
+    "key": "K15555",
+    "speaker": "waleran",
+    "scene": "B506_Cutscenes",
+    "en": "The sickness of war, poverty and most of all heathen beliefs.",
+    "ko": "전쟁과 가난, 그리고 무엇보다 이교 신앙이라는 병 말입니다."
+  },
+  {
+    "key": "K15556",
+    "speaker": "waleran",
+    "scene": "B506_Cutscenes",
+    "en": "I have spoken to God.",
+    "ko": "저는 하느님과 이야기했습니다."
+  },
+  {
+    "key": "K15557",
+    "speaker": "waleran",
+    "scene": "B506_Cutscenes",
+    "en": "I asked him, begged him to walk amongst us, to heal us!",
+    "ko": "우리 가운데 거하시며 우리를 치유해 주십사 청하고 또 애원했습니다!"
+  },
+  {
+    "key": "K15558",
+    "speaker": "waleran",
+    "scene": "B506_Cutscenes",
+    "en": "But God told me that only when this great cathedral is finished will he have a temple to reside in.",
+    "ko": "그러나 하느님께서는 이 위대한 대성당이 완공되어야만 머무실 성전이 생긴다고 말씀하셨습니다."
+  },
+  {
+    "key": "K15559",
+    "speaker": "waleran",
+    "scene": "B506_Cutscenes",
+    "en": "No matter the cost this shall be a towering castle to protect us from evil and false beliefs!",
+    "ko": "대가가 얼마든 이곳은 악과 거짓 믿음으로부터 우리를 지켜 줄 우뚝 솟은 성채가 될 것입니다!"
+  },
+  {
+    "key": "K15560",
+    "speaker": "waleran",
+    "scene": "B506_Cutscenes",
+    "en": "With this cathedral we will bring an end to the dark times!",
+    "ko": "이 대성당과 함께 우리는 암흑의 시대를 끝낼 것입니다!"
+  },
+  {
+    "key": "K15561",
+    "speaker": "Jack",
+    "scene": "B506_Cutscenes",
+    "en": "Waleran Bigod!",
+    "ko": "월러런 비고드!"
+  },
+  {
+    "key": "K15562",
+    "speaker": "alfred",
+    "scene": "B506_Cutscenes",
+    "en": "Jack?!",
+    "ko": "잭?!"
+  },
+  {
+    "key": "K15563",
+    "speaker": "remigius",
+    "scene": "B506_Cutscenes",
+    "en": "How dare you talk to the bishop like that?",
+    "ko": "감히 주교님께 그런 식으로 말하다니!"
+  },
+  {
+    "key": "K15564",
+    "speaker": "Jack",
+    "scene": "B506_Cutscenes",
+    "en": "He died right here!",
+    "ko": "그분은 바로 여기서 죽었어!"
+  },
+  {
+    "key": "K15565",
+    "speaker": "waleran",
+    "scene": "B506_Cutscenes",
+    "en": "Who are you??",
+    "ko": "넌 누구냐??"
+  },
+  {
+    "key": "K15566",
+    "speaker": "william",
+    "scene": "B506_Cutscenes",
+    "en": "I know that man. He's that bastard from Kingsbridge.",
+    "ko": "저놈 알아. 킹스브리지에서 온 그 개자식이야."
+  },
+  {
+    "key": "K15567",
+    "speaker": "Aliena",
+    "scene": "B506_Cutscenes",
+    "en": "That man is my husband.",
+    "ko": "저 사람은 제 남편입니다."
+  },
+  {
+    "key": "K15568",
+    "speaker": "Philip",
+    "scene": "B506_Cutscenes",
+    "en": "All workers are invited to come and work for us!",
+    "ko": "일꾼이라면 누구든 와서 우리와 함께 일해도 좋습니다!"
+  },
+  {
+    "key": "K15569",
+    "speaker": "waleran",
+    "scene": "B506_Cutscenes",
+    "en": "Preposterous!",
+    "ko": "터무니없군!"
+  },
+  {
+    "key": "K15570",
+    "speaker": "Ellen",
+    "scene": "B506_Cutscenes",
+    "en": "Tom would have been proud of you.",
+    "ko": "톰이 살아 있었으면 널 자랑스러워했을 거야."
+  },
+  {
+    "key": "K15571",
+    "speaker": "Ellen",
+    "scene": "B506_Cutscenes",
+    "en": "We are so proud of you.",
+    "ko": "우린 네가 정말 자랑스러워."
+  },
+  {
+    "key": "K15572",
+    "speaker": "Ellen",
+    "scene": "B506_Cutscenes",
+    "en": "Of both of you.",
+    "ko": "너희 둘 다."
+  },
+  {
+    "key": "K15573",
+    "speaker": "NPC",
+    "scene": "B506_Cutscenes",
+    "en": "Is she still here?",
+    "ko": "그분 아직 여기 계세요?"
+  },
+  {
+    "key": "K15574",
+    "speaker": "Jack",
+    "scene": "B506_Cutscenes",
+    "en": "Tom's wife.",
+    "ko": "톰의 아내요."
+  },
+  {
+    "key": "K15575",
+    "speaker": "Jack",
+    "scene": "B506_Cutscenes",
+    "en": "Your wife. Agnes.",
+    "ko": "아버지 부인이요. 애그니스."
+  },
+  {
+    "key": "K15576",
+    "speaker": "Ellen",
+    "scene": "B506_Cutscenes",
+    "en": "Martha and I moved her to Kingsbridge.",
+    "ko": "마사랑 내가 킹스브리지로 옮겼어."
+  },
+  {
+    "key": "K15577",
+    "speaker": "Ellen",
+    "scene": "B506_Cutscenes",
+    "en": "She is with Tom now.",
+    "ko": "이제 톰 곁에 있단다."
+  },
+  {
+    "key": "K15578",
+    "speaker": "Ellen",
+    "scene": "B506_Cutscenes",
+    "en": "He always wanted that.",
+    "ko": "톰이 늘 바라던 일이었지."
+  },
+  {
+    "key": "K15579",
+    "speaker": "Tom",
+    "scene": "B506_Cutscenes",
+    "en": "Ellen and Martha moved her to Kingsbridge. She got a proper burial this time.",
+    "ko": "엘런이랑 마사가 킹스브리지로 옮겼어. 이번엔 제대로 묻어 주었지."
+  },
+  {
+    "key": "K15580",
+    "speaker": "Aliena",
+    "scene": "B506_Cutscenes",
+    "en": "Will you come back with us, too?",
+    "ko": "두 분도 우리랑 같이 돌아가실래요?"
+  },
+  {
+    "key": "K15581",
+    "speaker": "Tom",
+    "scene": "B506_Cutscenes",
+    "en": "Would you want that?",
+    "ko": "그러길 바라니?"
+  },
+  {
+    "key": "K15582",
+    "speaker": "Jack",
+    "scene": "B506_Cutscenes",
+    "en": "Yes. I need your help with the cathedral. Philip and I have big plans.",
+    "ko": "네. 대성당 일에 도움이 필요해요. 필립과 제가 큰 계획을 세웠거든요."
+  },
+  {
+    "key": "K15583",
+    "speaker": "Ellen",
+    "scene": "B506_Cutscenes",
+    "en": "We'll come.",
+    "ko": "갈게."
+  },
+  {
+    "key": "K15584",
+    "speaker": "Aliena",
+    "scene": "B506_Cutscenes",
+    "en": "Ellen. We found Jack's family.",
+    "ko": "엘런. 잭의 가족을 찾았어요."
+  },
+  {
+    "key": "K15585",
+    "speaker": "Aliena",
+    "scene": "B506_Cutscenes",
+    "en": "In Cherbourg.",
+    "ko": "셰르부르에서요."
+  },
+  {
+    "key": "K15586",
+    "speaker": "Jack",
+    "scene": "B506_Cutscenes",
+    "en": "The place he came from wasn't Shareburg—it was Cherbourg.",
+    "ko": "아버지가 온 곳은 셰어버그가 아니라 셰르부르였어요."
+  },
+  {
+    "key": "K15587",
+    "speaker": "Ellen",
+    "scene": "B506_Cutscenes",
+    "en": "What were they like?",
+    "ko": "어떤 사람들이었니?"
+  },
+  {
+    "key": "K15588",
+    "speaker": "Jack",
+    "scene": "B506_Cutscenes",
+    "en": "They were good people.",
+    "ko": "좋은 분들이었어요."
+  },
+  {
+    "key": "K15589",
+    "speaker": "Aliena",
+    "scene": "B506_Cutscenes",
+    "en": "His grandmother said Jack looked just like him. Like his father.",
+    "ko": "할머니께서 잭이 그분을 꼭 닮았대요. 아버지를요."
+  },
+  {
+    "key": "K15590",
+    "speaker": "Ellen",
+    "scene": "B506_Cutscenes",
+    "en": "He does.",
+    "ko": "닮았지."
+  },
+  {
+    "key": "K15591",
+    "speaker": "Ellen",
+    "scene": "B506_Cutscenes",
+    "en": "But they never came for him or asked about him!",
+    "ko": "그런데 그 사람들은 한 번도 그이를 찾으러 오지도, 소식을 묻지도 않았잖아!"
+  },
+  {
+    "key": "K15592",
+    "speaker": "Jack",
+    "scene": "B506_Cutscenes",
+    "en": "They thought he was dead. His ship sunk. He had always wanted to go to England.",
+    "ko": "돌아가신 줄 알았대요. 배가 가라앉았으니까요. 아버지는 늘 잉글랜드에 가고 싶어 하셨대요."
+  },
+  {
+    "key": "K15593",
+    "speaker": "Aliena",
+    "scene": "B506_Cutscenes",
+    "en": "Have you ever heard of the White Ship?",
+    "ko": "화이트십호 얘기 들어 보셨어요?"
+  },
+  {
+    "key": "K15594",
+    "speaker": "Ellen",
+    "scene": "B506_Cutscenes",
+    "en": "Not for long.",
+    "ko": "오래는 아니었어."
+  },
+  {
+    "key": "K15595",
+    "speaker": "Ellen",
+    "scene": "B506_Cutscenes",
+    "en": "You told me that he was accused of stealing a chalice.",
+    "ko": "성배를 훔쳤다는 누명을 썼다고 하셨죠."
+  },
+  {
+    "key": "K15596",
+    "speaker": "Ellen",
+    "scene": "B506_Cutscenes",
+    "en": "Yes. But I know he was innocent.",
+    "ko": "그래. 하지만 난 그이가 죄가 없다는 걸 알아."
+  },
+  {
+    "key": "K15597",
+    "speaker": "Ellen",
+    "scene": "B506_Cutscenes",
+    "en": "But in the end they caught up with us.",
+    "ko": "하지만 결국 그자들이 우리를 따라잡았지."
+  },
+  {
+    "key": "K15598",
+    "speaker": "Aliena",
+    "scene": "B506_Cutscenes",
+    "en": "What happened then?",
+    "ko": "그다음엔 어떻게 됐어요?"
+  },
+  {
+    "key": "K15599",
+    "speaker": "Decision",
+    "scene": "B506_Decisions",
+    "en": "You helped Jonathan plant a new tree.",
+    "ko": "조너선을 도와 새 나무를 심었다."
+  },
+  {
+    "key": "K15600",
+    "speaker": "Decision",
+    "scene": "B506_Decisions",
+    "en": "You've held your first sermon in a long time.",
+    "ko": "오랜만에 설교를 했다."
+  },
+  {
+    "key": "K15601",
+    "speaker": "Decision",
+    "scene": "B506_Decisions",
+    "en": "You approved the deception of the Madonna, for it gives people hope.",
+    "ko": "성모상의 속임수가 사람들에게 희망을 주기에 용인했다."
+  },
+  {
+    "key": "K15602",
+    "speaker": "Decision",
+    "scene": "B506_Decisions",
+    "en": "Aliena and Jack have returned to Kingsbridge!",
+    "ko": "알리에나와 잭이 킹스브리지로 돌아왔다!"
+  },
+  {
+    "key": "K15603",
+    "speaker": "Decision",
+    "scene": "B506_Decisions",
+    "en": "You disapproved the deception of the Madonna, but came to see that it gives people hope.",
+    "ko": "성모상의 속임수를 못마땅해했지만, 그것이 사람들에게 희망을 준다는 걸 깨달았다."
+  },
+  {
+    "key": "K15604",
+    "speaker": "",
+    "scene": "description_32_B505_guideMeTruth",
+    "en": "Philip discovered all hints that the travelling shrine is a fake.",
+    "ko": "필립이 순회 성물함이 가짜라는 단서를 모두 찾아냈다."
+  },
+  {
+    "key": "K15605",
+    "speaker": "",
+    "scene": "description_32_B505_guideMeTruth",
+    "en": "Aliena found Jack's slingshot in Toledo.",
+    "ko": "알리에나가 톨레도에서 잭의 새총을 찾았다."
+  },
+  {
+    "key": "K15606",
+    "speaker": "Philip",
+    "scene": "Tabellenblatt2",
+    "en": "That's not fit for a shrine...",
+    "ko": "성물함으로 쓰기엔 영 아닌데..."
+  },
+  {
+    "key": "K15607",
+    "speaker": "Philip",
+    "scene": "Tabellenblatt2",
+    "en": "And I think there's someone snoring in there.",
+    "ko": "게다가 안에서 누가 코를 고는 것 같군."
+  },
+  {
+    "key": "K15608",
+    "speaker": "Jack / Philip",
+    "scene": "Tabellenblatt2",
+    "en": "Strange.",
+    "ko": "이상한데."
+  },
+  {
+    "key": "K15609",
+    "speaker": "Philip",
+    "scene": "Tabellenblatt2",
+    "en": "Nothing sacred about this.",
+    "ko": "신성한 구석이라곤 하나도 없군."
+  },
+  {
+    "key": "K15610",
+    "speaker": "",
+    "scene": "teaserdescription_32_B505_guideMeTruth",
+    "en": "Find all telling clues.",
+    "ko": "결정적인 단서를 모두 찾는다."
+  },
+  {
+    "key": "K15611",
+    "speaker": "",
+    "scene": "teaserdescription_32_B505_guideMeTruth",
+    "en": "Find Jack's tracks.",
+    "ko": "잭의 흔적을 찾는다."
+  },
+  {
+    "key": "K15612",
+    "speaker": "",
+    "scene": "title_32_B505_guideMeTruth",
+    "en": "Nothing but make-believe",
+    "ko": "순 눈속임"
+  },
+  {
+    "key": "K15613",
+    "speaker": "",
+    "scene": "title_32_B505_guideMeTruth",
+    "en": "Jack was here!",
+    "ko": "잭 다녀감!"
+  }
+]

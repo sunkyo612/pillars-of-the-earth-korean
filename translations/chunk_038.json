@@ -1,0 +1,793 @@
+[
+  {
+    "key": "K08286",
+    "speaker": "Decision",
+    "scene": "B205_Decisions",
+    "en": "You gave an optimistic estimation of the cost of construction.",
+    "ko": "건축 비용을 낙관적으로 예상했다."
+  },
+  {
+    "key": "K08287",
+    "speaker": "Decision",
+    "scene": "B205_Decisions",
+    "en": "You gave a pessimistic estimation of the cost of construction.",
+    "ko": "건축 비용을 비관적으로 예상했다."
+  },
+  {
+    "key": "K08288",
+    "speaker": "Decision",
+    "scene": "B205_Decisions",
+    "en": "You chose an image of Judgement Day for the new cathedral's tympanum.",
+    "ko": "새 대성당의 팀파눔에 최후의 심판 그림을 고르게 했다."
+  },
+  {
+    "key": "K08289",
+    "speaker": "Decision",
+    "scene": "B205_Decisions",
+    "en": "You chose an image of Paradise for the new cathedral's tympanum.",
+    "ko": "새 대성당의 팀파눔에 천국 그림을 고르게 했다."
+  },
+  {
+    "key": "K08290",
+    "speaker": "Decision",
+    "scene": "B205_Decisions",
+    "en": "You haven't heard anything about Francis for a while.",
+    "ko": "한동안 프랜시스의 소식을 듣지 못했다."
+  },
+  {
+    "key": "K08291",
+    "speaker": "Decision",
+    "scene": "B205_Decisions",
+    "en": "Nobody found out about Francis' involvement in the conspiracy.",
+    "ko": "프랜시스가 음모에 가담한 사실은 아무도 알아내지 못했다."
+  },
+  {
+    "key": "K08292",
+    "speaker": "Decision",
+    "scene": "B205_Decisions",
+    "en": "Tom's family will stay in Kingsbridge.",
+    "ko": "톰의 가족은 킹스브리지에 머물게 된다."
+  },
+  {
+    "key": "K08293",
+    "speaker": "Decision",
+    "scene": "B205_Decisions",
+    "en": "Jack told Remigius his real name! He will expel Ellen from Kingsbridge!",
+    "ko": "잭이 레미기우스에게 본명을 말해 버렸다! 그가 엘런을 킹스브리지에서 쫓아낼 것이다!"
+  },
+  {
+    "key": "K08294",
+    "speaker": "Decision",
+    "scene": "B205_Decisions",
+    "en": "Lady Aliena! Why does she want to talk to Philip?",
+    "ko": "알리에나 아가씨! 그녀가 왜 필립과 이야기하려는 걸까?"
+  },
+  {
+    "key": "K08295",
+    "speaker": "Decision",
+    "scene": "B205_Decisions",
+    "en": "Bishop Waleran began scheming against Kingsbridge.",
+    "ko": "월러런 주교가 킹스브리지를 상대로 음모를 꾸미기 시작했다."
+  },
+  {
+    "key": "K08296",
+    "speaker": "Decision",
+    "scene": "B205_Decisions",
+    "en": "You finished Book One!",
+    "ko": "제1권을 마쳤다!"
+  },
+  {
+    "key": "K08297",
+    "speaker": "",
+    "scene": "B205_herbs",
+    "en": "Give herbs to Brother Paul.",
+    "ko": "폴 수사에게 약초를 건넨다."
+  },
+  {
+    "key": "K08298",
+    "speaker": "Item",
+    "scene": "B205_i001_doc_contract",
+    "en": "Contract dated February 1st, 1136<br/><br/>I, Philip of Gwynedd, in representation of Kingsbridge Priory, hereby assign Tom Builder as master builder for the construction of Kingsbridge Cathedral. The priory will provide 200 pounds a year to be used wholly for materials and craftsmen. The pace of construction shall be adjusted accordingly and adhere to plans approved by the prior.<br/><br/>In exchange for his work, Tom Builder and his family are to receive a private house and the right to attend all common meals of the priory. The contract is subject to change with the priory's financials, and gives future prospect of additional payment to compensate for the master builder's work.<br/><br/>Signed<br/>– Prior Philip of Gwynedd<br/>– Tom Builder<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> ",
+    "ko": "1136년 2월 1일 자 계약서<br/><br/>본인 귀네드의 필립은 킹스브리지 수도원을 대표하여 톰 빌더를 킹스브리지 대성당 건축의 건축 장인으로 임명한다. 수도원은 매년 200파운드를 지급하며, 이는 전액 자재와 장인 품삯에만 쓰인다. 공사 속도는 이에 맞추어 조정하며, 수도원장이 승인한 설계를 따른다.<br/><br/>그 대가로 톰 빌더와 그의 가족은 개인 주택과 수도원의 모든 공동 식사에 참석할 권리를 받는다. 이 계약은 수도원의 재정 상황에 따라 변경될 수 있으며, 장차 건축 장인의 노고에 대한 추가 보수를 지급할 여지를 둔다.<br/><br/>서명<br/>– 귀네드의 필립 수도원장<br/>– 톰 빌더<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> "
+  },
+  {
+    "key": "K08299",
+    "speaker": "Item",
+    "scene": "B205_Items",
+    "en": "Mother gave me these sage leaves.",
+    "ko": "엄마가 준 세이지 잎이야."
+  },
+  {
+    "key": "K08300",
+    "speaker": "Item",
+    "scene": "B205_Items",
+    "en": "Only for emergencies.",
+    "ko": "급할 때만 써야 해."
+  },
+  {
+    "key": "K08301",
+    "speaker": "Item",
+    "scene": "B205_Items",
+    "en": "Contract of Employment",
+    "ko": "고용 계약서"
+  },
+  {
+    "key": "K08302",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "the side view of one of the aisles' walls",
+    "ko": "측랑 벽 하나를 옆에서 본 모습"
+  },
+  {
+    "key": "K08303",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "it helps to understand proportion",
+    "ko": "비율을 이해하는 데 도움이 되지"
+  },
+  {
+    "key": "K08304",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "maybe I should begin here",
+    "ko": "여기서부터 시작하는 게 좋겠어"
+  },
+  {
+    "key": "K08305",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "a frontal view of the church",
+    "ko": "성당을 정면에서 본 모습"
+  },
+  {
+    "key": "K08306",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "it's less abstract than the floor plan",
+    "ko": "평면도보다는 덜 추상적이지"
+  },
+  {
+    "key": "K08307",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "could be a good place to start",
+    "ko": "시작하기 좋은 곳일지도"
+  },
+  {
+    "key": "K08308",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "the outline for the foundation",
+    "ko": "기초의 윤곽"
+  },
+  {
+    "key": "K08309",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "this is where construction begins",
+    "ko": "공사는 여기서 시작되지"
+  },
+  {
+    "key": "K08310",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "but for a layman, it may be hard to comprehend",
+    "ko": "하지만 일반인은 이해하기 어려울 수도 있어"
+  },
+  {
+    "key": "K08311",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "the clerestory windows light the nave from above",
+    "ko": "고창층 창문들이 위에서 신랑을 밝혀 주지"
+  },
+  {
+    "key": "K08312",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "in size they make up two thirds of the upper half",
+    "ko": "크기로 치면 위쪽 절반의 3분의 2를 차지해"
+  },
+  {
+    "key": "K08313",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "that's smaller than the arcade—and twice the size of the gallery",
+    "ko": "아케이드보다는 작고—이층 회랑의 두 배 크기야"
+  },
+  {
+    "key": "K08314",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "three windows above each arch of the arcade",
+    "ko": "아케이드의 아치 하나마다 위에 창문이 세 개씩"
+  },
+  {
+    "key": "K08315",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "no light will come through here",
+    "ko": "여기로는 빛이 들어오지 않아"
+  },
+  {
+    "key": "K08316",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "behind them is the lean-to roof of the aisle",
+    "ko": "그 뒤에는 측랑의 외쪽 지붕이 있으니까"
+  },
+  {
+    "key": "K08317",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "the bottom half is hardly a wall at all",
+    "ko": "아래쪽 절반은 벽이라고 하기도 어려워"
+  },
+  {
+    "key": "K08318",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "it's a row of columns joined by arches",
+    "ko": "아치로 이어진 기둥들이 줄지어 서 있을 뿐이니까"
+  },
+  {
+    "key": "K08319",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "light shines past the arcade and into the nave",
+    "ko": "빛이 아케이드를 지나 신랑 안으로 들어오지"
+  },
+  {
+    "key": "K08320",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "it's time to show him other things",
+    "ko": "이제 다른 걸 보여 드릴 때야"
+  },
+  {
+    "key": "K08321",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "it would be wise to stick to this drawing for now",
+    "ko": "당분간은 이 도면만 보여 드리는 게 좋겠어"
+  },
+  {
+    "key": "K08322",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "else I might confuse him",
+    "ko": "안 그러면 헷갈려하실 테니"
+  },
+  {
+    "key": "K08323",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "I drew it almost impossibly high",
+    "ko": "거의 불가능할 만큼 높게 그렸지"
+  },
+  {
+    "key": "K08324",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "I had to",
+    "ko": "어쩔 수 없었어"
+  },
+  {
+    "key": "K08325",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "the prior needs to be impressed",
+    "ko": "수도원장님께 깊은 인상을 남겨야 하니까"
+  },
+  {
+    "key": "K08326",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "it's either three halves or double the height of the nave",
+    "ko": "신랑 높이의 1.5배나 2배 중 하나야"
+  },
+  {
+    "key": "K08327",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "a higher tower is more impressive—",
+    "ko": "탑이 높을수록 더 인상적이지만—"
+  },
+  {
+    "key": "K08328",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "—but also more costly",
+    "ko": "—돈도 더 들지"
+  },
+  {
+    "key": "K08329",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "two round-topped archways",
+    "ko": "윗부분이 둥근 아치형 통로 두 개"
+  },
+  {
+    "key": "K08330",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "half the height of the nave",
+    "ko": "신랑 높이의 절반"
+  },
+  {
+    "key": "K08331",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "their stone vaults provide support for the nave",
+    "ko": "그 돌 궁륭이 신랑을 받쳐 주지"
+  },
+  {
+    "key": "K08332",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "to a layman they must look like wasteful knick-knacks—",
+    "ko": "일반인 눈에는 쓸데없는 장식처럼 보이겠지만—"
+  },
+  {
+    "key": "K08333",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "—when they are really holding the walls together",
+    "ko": "—사실은 벽을 붙들고 있는 거야"
+  },
+  {
+    "key": "K08334",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "without buttresses and aisles the nave would just crumble down",
+    "ko": "부벽과 측랑이 없으면 신랑은 그냥 무너져 버릴 거야"
+  },
+  {
+    "key": "K08335",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "no need to mention the foundation",
+    "ko": "기초 얘기는 할 필요 없어"
+  },
+  {
+    "key": "K08336",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "it's very deep and a lot of work",
+    "ko": "아주 깊고 일도 많지만"
+  },
+  {
+    "key": "K08337",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "but I'd rather focus on the more impressive details",
+    "ko": "더 눈에 띄는 부분에 집중하는 게 낫겠어"
+  },
+  {
+    "key": "K08338",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "I won't tell him about the ceiling yet",
+    "ko": "천장 얘기는 아직 하지 말자"
+  },
+  {
+    "key": "K08339",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "he could never afford a curved stone vault",
+    "ko": "둥근 돌 궁륭은 도저히 감당 못 하실 테니"
+  },
+  {
+    "key": "K08340",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "so a simple timber ceiling will have to do",
+    "ko": "그냥 소박한 나무 천장으로 만족해야겠지"
+  },
+  {
+    "key": "K08341",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "the nave points west",
+    "ko": "신랑은 서쪽을 향하고"
+  },
+  {
+    "key": "K08342",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "and has six bays",
+    "ko": "베이는 여섯 개야"
+  },
+  {
+    "key": "K08343",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "that should be easy enough to understand",
+    "ko": "이 정도면 쉽게 이해하시겠지"
+  },
+  {
+    "key": "K08344",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "the chancel faces the sunrise in the east",
+    "ko": "내진은 해가 뜨는 동쪽을 향해"
+  },
+  {
+    "key": "K08345",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "I want it to be four bays long",
+    "ko": "길이는 베이 네 개로 하고 싶어"
+  },
+  {
+    "key": "K08346",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "enough to look impressive without costing too much",
+    "ko": "돈이 너무 많이 들지 않으면서도 충분히 멋져 보일 만큼"
+  },
+  {
+    "key": "K08347",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "transept gives the church its cross-like shape",
+    "ko": "익랑이 성당을 십자가 모양으로 만들어 주지"
+  },
+  {
+    "key": "K08348",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "here it starts right in the middle toward the chancel",
+    "ko": "여기서는 한가운데에서 내진 쪽으로 시작해"
+  },
+  {
+    "key": "K08349",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "with two bays it's perfectly proportioned",
+    "ko": "베이 두 개면 비율이 딱 맞아"
+  },
+  {
+    "key": "K08350",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "Tom said it takes many years to build a cathedral",
+    "ko": "톰 아저씨는 대성당을 짓는 데 몇 년이나 걸린다고 했어"
+  },
+  {
+    "key": "K08351",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "but only one night to burn it down",
+    "ko": "하지만 불태우는 데는 하룻밤이면 충분하지"
+  },
+  {
+    "key": "K08352",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "did I do right?",
+    "ko": "내가 잘한 걸까?"
+  },
+  {
+    "key": "K08353",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "Tom can draw so well",
+    "ko": "톰 아저씨는 그림을 정말 잘 그려"
+  },
+  {
+    "key": "K08354",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "I must watch him very very closely",
+    "ko": "아주아주 자세히 지켜봐야지"
+  },
+  {
+    "key": "K08355",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "till I can draw like that, too",
+    "ko": "나도 저렇게 그릴 수 있을 때까지"
+  },
+  {
+    "key": "K08356",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "where did they put all the horses?",
+    "ko": "말들은 다 어디에 둔 거지?"
+  },
+  {
+    "key": "K08357",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "I think she's starting to like it here",
+    "ko": "엄마도 여기가 좋아지기 시작한 것 같아"
+  },
+  {
+    "key": "K08358",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "even with all the noise",
+    "ko": "이렇게 시끄러운데도"
+  },
+  {
+    "key": "K08359",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "and the monks",
+    "ko": "수사들도 있는데"
+  },
+  {
+    "key": "K08360",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "why is he so friendly all of a sudden?",
+    "ko": "쟤가 왜 갑자기 이렇게 친절하지?"
+  },
+  {
+    "key": "K08361",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "he hasn't hit me in weeks",
+    "ko": "몇 주째 나를 안 때렸어"
+  },
+  {
+    "key": "K08362",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "am I scaring him?",
+    "ko": "내가 무서운가?"
+  },
+  {
+    "key": "K08363",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "why does Tom like him so much?",
+    "ko": "톰 아저씨는 왜 쟤를 그렇게 좋아할까?"
+  },
+  {
+    "key": "K08364",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "he never stopped hitting me",
+    "ko": "쟤는 나를 때리는 걸 멈춘 적이 없는데"
+  },
+  {
+    "key": "K08365",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "I hate him",
+    "ko": "쟤가 싫어"
+  },
+  {
+    "key": "K08366",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "I don't like them",
+    "ko": "저 사람들 싫어"
+  },
+  {
+    "key": "K08367",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "they always shout at me as if I was stupid",
+    "ko": "늘 내가 바보인 것처럼 소리를 질러"
+  },
+  {
+    "key": "K08368",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "I'm not talking to them",
+    "ko": "저 사람들하고는 말 안 할 거야"
+  },
+  {
+    "key": "K08369",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "they clapped their hands for Philip",
+    "ko": "필립을 위해 손뼉을 쳤어"
+  },
+  {
+    "key": "K08370",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "as if they wanted everyone to hear that he was coming",
+    "ko": "그가 온다는 걸 모두에게 알리려는 것처럼"
+  },
+  {
+    "key": "K08371",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "so much noise",
+    "ko": "너무 시끄러워"
+  },
+  {
+    "key": "K08372",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "he looks like an old tree",
+    "ko": "늙은 나무 같아"
+  },
+  {
+    "key": "K08373",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "I think he's as ancient as the forest",
+    "ko": "숲만큼이나 오래된 사람 같아"
+  },
+  {
+    "key": "K08374",
+    "speaker": "Thought",
+    "scene": "B205_Thoughts",
+    "en": "one day I'll be just like him!",
+    "ko": "언젠가 나도 저 할아버지처럼 될 거야!"
+  },
+  {
+    "key": "K08375",
+    "speaker": "",
+    "scene": "description_17_B203_order",
+    "en": "Philip cleaned up William's mess.",
+    "ko": "필립은 윌리엄이 어지럽힌 것을 정리했다."
+  },
+  {
+    "key": "K08376",
+    "speaker": "",
+    "scene": "description_18_B203_tuck",
+    "en": "Philip stole from the bishop at every opportunity.",
+    "ko": "필립은 기회 있을 때마다 주교의 것을 빼돌렸다."
+  },
+  {
+    "key": "K08377",
+    "speaker": "",
+    "scene": "description_19_B203_negotiation",
+    "en": "Philip made the most of the deal with the Hamleighs.",
+    "ko": "필립은 햄리 가문과의 거래에서 최대한 이득을 챙겼다."
+  },
+  {
+    "key": "K08378",
+    "speaker": "",
+    "scene": "description_20_B205_mysteryboy",
+    "en": "Jack kept his family history a secret.",
+    "ko": "잭은 가족의 과거를 비밀로 지켰다."
+  },
+  {
+    "key": "K08379",
+    "speaker": "",
+    "scene": "description_21_B205_episodeOneEnd",
+    "en": "You've completed Book One.",
+    "ko": "제1권을 마쳤다."
+  },
+  {
+    "key": "K08380",
+    "speaker": "",
+    "scene": "description_22_B202_twoOfUs",
+    "en": "Richard survived.",
+    "ko": "리처드가 살아남았다."
+  },
+  {
+    "key": "K08381",
+    "speaker": "",
+    "scene": "description_23_B202_brushDeath",
+    "en": "Aliena and Richard barely escaped William's men.",
+    "ko": "알리에나와 리처드는 윌리엄의 부하들에게서 간신히 벗어났다."
+  },
+  {
+    "key": "K08382",
+    "speaker": "",
+    "scene": "description_24_B204_profit",
+    "en": "Aliena made a profit in her first wool trade!",
+    "ko": "알리에나가 첫 양모 거래에서 이익을 냈다!"
+  },
+  {
+    "key": "K08383",
+    "speaker": "",
+    "scene": "teaserdescription_17_B203_order",
+    "en": "Bring order into William's chaos.",
+    "ko": "윌리엄이 어지럽힌 것을 바로잡는다."
+  },
+  {
+    "key": "K08384",
+    "speaker": "",
+    "scene": "teaserdescription_18_B203_tuck",
+    "en": "Steal from the bishop at every opportunity.",
+    "ko": "기회 있을 때마다 주교의 것을 빼돌린다."
+  },
+  {
+    "key": "K08385",
+    "speaker": "",
+    "scene": "teaserdescription_19_B203_negotiation",
+    "en": "Negotiate the best deal for Kingsbridge.",
+    "ko": "킹스브리지에 가장 유리한 거래를 성사시킨다."
+  },
+  {
+    "key": "K08386",
+    "speaker": "",
+    "scene": "teaserdescription_20_B205_mysteryboy",
+    "en": "Keep quiet about your past.",
+    "ko": "자신의 과거에 대해 입을 다문다."
+  },
+  {
+    "key": "K08387",
+    "speaker": "",
+    "scene": "teaserdescription_21_B205_episodeOneEnd",
+    "en": "Complete Book One.",
+    "ko": "제1권을 마친다."
+  },
+  {
+    "key": "K08388",
+    "speaker": "",
+    "scene": "teaserdescription_22_B202_twoOfUs",
+    "en": "Stay together.",
+    "ko": "함께 버틴다."
+  },
+  {
+    "key": "K08389",
+    "speaker": "",
+    "scene": "teaserdescription_23_B202_brushDeath",
+    "en": "Escape the knights.",
+    "ko": "기사들에게서 벗어난다."
+  },
+  {
+    "key": "K08390",
+    "speaker": "",
+    "scene": "teaserdescription_24_B204_profit",
+    "en": "Make a profit.",
+    "ko": "이익을 낸다."
+  },
+  {
+    "key": "K08391",
+    "speaker": "",
+    "scene": "title_17_B203_order",
+    "en": "Everything's in order",
+    "ko": "모든 것이 제자리에"
+  },
+  {
+    "key": "K08392",
+    "speaker": "",
+    "scene": "title_18_B203_tuck",
+    "en": "Friar Tuck",
+    "ko": "터크 수사"
+  },
+  {
+    "key": "K08393",
+    "speaker": "",
+    "scene": "title_19_B203_negotiation",
+    "en": "Negotiation skills",
+    "ko": "협상의 기술"
+  },
+  {
+    "key": "K08394",
+    "speaker": "",
+    "scene": "title_20_B205_mysteryboy",
+    "en": "Boy of mystery",
+    "ko": "수수께끼 소년"
+  },
+  {
+    "key": "K08395",
+    "speaker": "",
+    "scene": "title_21_B205_episodeOneEnd",
+    "en": "End of Book One",
+    "ko": "제1권 끝"
+  },
+  {
+    "key": "K08396",
+    "speaker": "",
+    "scene": "title_22_B202_twoOfUs",
+    "en": "Two of us",
+    "ko": "우리 둘"
+  },
+  {
+    "key": "K08397",
+    "speaker": "",
+    "scene": "title_23_B202_brushDeath",
+    "en": "A brush with death",
+    "ko": "죽을 고비"
+  },
+  {
+    "key": "K08398",
+    "speaker": "",
+    "scene": "title_24_B204_profit",
+    "en": "First profit",
+    "ko": "첫 이익"
+  }
+]

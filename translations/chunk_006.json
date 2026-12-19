@@ -1,0 +1,884 @@
+[
+  {
+    "key": "K00946",
+    "speaker": "Tom",
+    "scene": "B001_D03_Birth_Agnes",
+    "en": "Right, what can I do to help?",
+    "ko": "그래, 내가 어떻게 도와줄까?"
+  },
+  {
+    "key": "K00947",
+    "speaker": "Agnes",
+    "scene": "B001_D03_Birth_Agnes",
+    "en": "Stay with me.",
+    "ko": "내 곁에 있어 줘요."
+  },
+  {
+    "key": "K00948",
+    "speaker": "Alfred",
+    "scene": "B001_D03_Birth_Agnes",
+    "en": "Will she die? She'll die, right?",
+    "ko": "어머니가 죽을까? 죽는 거지, 그렇지?"
+  },
+  {
+    "key": "K00949",
+    "speaker": "Choice",
+    "scene": "B001_D03_Birth_Agnes",
+    "en": "Mama... (starts crying)",
+    "ko": "엄마... (울기 시작한다)"
+  },
+  {
+    "key": "K00950",
+    "speaker": "Agnes",
+    "scene": "B001_D03_Birth_Agnes",
+    "en": "Cover me.",
+    "ko": "덮어 줘요."
+  },
+  {
+    "key": "K00951",
+    "speaker": "Tom",
+    "scene": "B001_D03_Birth_Agnes",
+    "en": "What else can I do?",
+    "ko": "또 뭘 하면 될까?"
+  },
+  {
+    "key": "K00952",
+    "speaker": "Agnes",
+    "scene": "B001_D03_Birth_Agnes",
+    "en": "Give the children something to do.",
+    "ko": "아이들에게 할 일을 줘요."
+  },
+  {
+    "key": "K00953",
+    "speaker": "Agnes",
+    "scene": "B001_D03_Birth_Agnes",
+    "en": "Let Martha look for some reeds. We'll need them for the baby.",
+    "ko": "마사에게 갈대를 좀 찾아오라고 해요. 아기에게 필요할 거예요."
+  },
+  {
+    "key": "K00954",
+    "speaker": "Tom",
+    "scene": "B001_D03_Birth_Agnes",
+    "en": "I remember.",
+    "ko": "기억해."
+  },
+  {
+    "key": "K00955",
+    "speaker": "Agnes",
+    "scene": "B001_D03_Birth_Agnes",
+    "en": "Keep me warm.",
+    "ko": "따뜻하게 해 줘요."
+  },
+  {
+    "key": "K00956",
+    "speaker": "Agnes",
+    "scene": "B001_D03_Birth_Agnes",
+    "en": "Just stay with me.",
+    "ko": "그냥 내 곁에 있어 줘요."
+  },
+  {
+    "key": "K00957",
+    "speaker": "Tom",
+    "scene": "B001_D03_Birth_Agnes",
+    "en": "Remember when Martha was born, and the Lady Isabella acted as midwife?",
+    "ko": "마사가 태어났을 때 이사벨라 부인이 산파 노릇을 해 준 거 기억해?"
+  },
+  {
+    "key": "K00958",
+    "speaker": "Agnes",
+    "scene": "B001_D03_Birth_Agnes",
+    "en": "You were building a chapel, and you asked her to send her maid to fetch the midwife from the village.",
+    "ko": "당신이 예배당을 짓고 있을 때였죠. 부인께 하녀를 보내 마을에서 산파를 데려와 달라고 부탁했잖아요."
+  },
+  {
+    "key": "K00959",
+    "speaker": "Tom",
+    "scene": "B001_D03_Birth_Agnes",
+    "en": "And she said: ”That drunken old witch? I wouldn't let her deliver a litter of wolfhound pups!”",
+    "ko": "그랬더니 부인이 그랬지. “그 술주정뱅이 늙은 마녀? 늑대개 새끼 한 배도 그 손엔 못 맡겨!”"
+  },
+  {
+    "key": "K00960",
+    "speaker": "Tom",
+    "scene": "B001_D03_Birth_Agnes",
+    "en": "And she took us to her own chamber, and poor Lord Robert could not go to bed until Martha was born.",
+    "ko": "그리고 우릴 자기 침실로 데려가서는, 불쌍한 로버트 경은 마사가 태어날 때까지 잠자리에 들지도 못했지."
+  },
+  {
+    "key": "K00961",
+    "speaker": "NPC",
+    "scene": "B001_D03_Birth_Agnes",
+    "en": "(sobs)",
+    "ko": "(흐느낀다)"
+  },
+  {
+    "key": "K00962",
+    "speaker": "Alfred",
+    "scene": "B001_D03_Birth_Agnes",
+    "en": "Why are you talking about that now? She's bleeding!",
+    "ko": "지금 왜 그런 얘기를 해? 피가 나잖아!"
+  },
+  {
+    "key": "K00963",
+    "speaker": "Tom",
+    "scene": "B001_D03_Birth_Agnes",
+    "en": "I'd say, for a year as bad as this one, we've managed quite well.",
+    "ko": "올해처럼 힘든 해였는데도, 우린 꽤 잘 버텨 냈다고 봐."
+  },
+  {
+    "key": "K00964",
+    "speaker": "Agnes",
+    "scene": "B001_D03_Birth_Agnes",
+    "en": "You lost your work, and then Martha almost got killed by that pig thief. You call that well?",
+    "ko": "당신은 일자리를 잃었고, 마사는 그 돼지 도둑한테 죽을 뻔했어요. 그걸 잘 버텼다고 해요?"
+  },
+  {
+    "key": "K00965",
+    "speaker": "Tom",
+    "scene": "B001_D03_Birth_Agnes",
+    "en": "I know, but we're still here for each other, aren't we—holding together as a family.",
+    "ko": "알아, 그래도 우린 여전히 서로 곁을 지키고 있잖아—가족으로 똘똘 뭉쳐서."
+  },
+  {
+    "key": "K00966",
+    "speaker": "Tom",
+    "scene": "B001_D03_Birth_Agnes",
+    "en": "Us Builders aren't carved out of measly wood... never were.",
+    "ko": "우리 빌더 집안은 허술한 나무로 깎아 만든 사람들이 아니야... 예전부터 그랬어."
+  },
+  {
+    "key": "K00967",
+    "speaker": "Agnes",
+    "scene": "B001_D03_Birth_Agnes",
+    "en": "You expect a lump of granite to come falling from my legs?",
+    "ko": "내 다리 사이로 화강암 덩어리라도 떨어질 거라 생각하는 거예요?"
+  },
+  {
+    "key": "K00968",
+    "speaker": "Tom",
+    "scene": "B001_D03_Birth_Agnes",
+    "en": "I wouldn't be surprised.",
+    "ko": "그래도 놀라진 않을걸."
+  },
+  {
+    "key": "K00969",
+    "speaker": "Alfred",
+    "scene": "B001_D03_Birth_Agnes",
+    "en": "We're going through hell!",
+    "ko": "우린 지옥을 겪고 있다고!"
+  },
+  {
+    "key": "K00970",
+    "speaker": "NPC",
+    "scene": "B001_D03_Birth_Agnes",
+    "en": "(sniffs)",
+    "ko": "(훌쩍인다)"
+  },
+  {
+    "key": "K00971",
+    "speaker": "Tom",
+    "scene": "B001_D03_Birth_Agnes",
+    "en": "I am proud of you.",
+    "ko": "당신이 자랑스러워."
+  },
+  {
+    "key": "K00972",
+    "speaker": "Agnes",
+    "scene": "B001_D03_Birth_Agnes",
+    "en": "I feel so weak.",
+    "ko": "기운이 하나도 없어요."
+  },
+  {
+    "key": "K00973",
+    "speaker": "Tom",
+    "scene": "B001_D03_Birth_Agnes",
+    "en": "You will make it. You are a strong woman.",
+    "ko": "해낼 수 있어. 당신은 강한 여자잖아."
+  },
+  {
+    "key": "K00974",
+    "speaker": "Tom",
+    "scene": "B001_D03_Birth_Agnes",
+    "en": "That's why I love you so much.",
+    "ko": "그래서 내가 당신을 이토록 사랑하는 거야."
+  },
+  {
+    "key": "K00975",
+    "speaker": "Agnes",
+    "scene": "B001_D03_Birth_Agnes",
+    "en": "Two of a kind, eh?",
+    "ko": "우리 둘 다 똑같죠, 안 그래요?"
+  },
+  {
+    "key": "K00976",
+    "speaker": "Agnes",
+    "scene": "B001_D03_Birth_Agnes",
+    "en": "I'm sorry that I kept quiet all day. I didn't want anyone to worry.",
+    "ko": "하루 종일 말 안 하고 있어서 미안해요. 아무도 걱정시키고 싶지 않았어요."
+  },
+  {
+    "key": "K00977",
+    "speaker": "Alfred",
+    "scene": "B001_D03_Birth_Agnes",
+    "en": "She's losing too much blood!",
+    "ko": "피를 너무 많이 흘리고 있어!"
+  },
+  {
+    "key": "K00978",
+    "speaker": "Agnes",
+    "scene": "B001_D03_Birth_Agnes",
+    "en": "Oh, your hands are cold!",
+    "ko": "아, 당신 손이 차갑네요!"
+  },
+  {
+    "key": "K00979",
+    "speaker": "Tom",
+    "scene": "B001_D03_Birth_Agnes",
+    "en": "I could warm them for you.",
+    "ko": "손을 데워 올 수도 있어."
+  },
+  {
+    "key": "K00980",
+    "speaker": "Agnes",
+    "scene": "B001_D03_Birth_Agnes",
+    "en": "No, stay here, please.",
+    "ko": "아니요, 제발 여기 있어 줘요."
+  },
+  {
+    "key": "K00981",
+    "speaker": "Tom",
+    "scene": "B001_D03_Birth_Agnes",
+    "en": "I am here with you.",
+    "ko": "내가 여기 곁에 있어."
+  },
+  {
+    "key": "K00982",
+    "speaker": "Agnes",
+    "scene": "B001_D03_Birth_Agnes",
+    "en": "(groans)",
+    "ko": "(신음한다)"
+  },
+  {
+    "key": "K00983",
+    "speaker": "Tom",
+    "scene": "B001_D03_Birth_Agnes",
+    "en": "Well, you are worrying us now.",
+    "ko": "지금은 우리를 걱정시키고 있잖아."
+  },
+  {
+    "key": "K00984",
+    "speaker": "Tom",
+    "scene": "B001_D03_Birth_Agnes",
+    "en": "It's just like you to keep quiet about it.",
+    "ko": "말 안 하고 참는 건 정말 당신답네."
+  },
+  {
+    "key": "K00985",
+    "speaker": "Tom",
+    "scene": "B001_D03_Birth_Agnes",
+    "en": "It's all right.",
+    "ko": "괜찮아."
+  },
+  {
+    "key": "K00986",
+    "speaker": "Agnes",
+    "scene": "B001_D03_Birth_Agnes",
+    "en": "The day was hard enough on everyone without me complaining.",
+    "ko": "내가 투정 부리지 않아도 모두에게 충분히 힘든 하루였잖아요."
+  },
+  {
+    "key": "K00987",
+    "speaker": "Tom",
+    "scene": "B001_D03_Birth_Agnes",
+    "en": "I know. But we will get through this.",
+    "ko": "알아. 하지만 우린 이걸 이겨 낼 거야."
+  },
+  {
+    "key": "K00988",
+    "speaker": "Choice",
+    "scene": "B001_D4",
+    "en": "”Alfred.”",
+    "ko": "“앨프리드.”"
+  },
+  {
+    "key": "K00989",
+    "speaker": "Choice",
+    "scene": "B001_D4",
+    "en": "”Martha.”",
+    "ko": "“마사.”"
+  },
+  {
+    "key": "K00990",
+    "speaker": "Choice",
+    "scene": "B001_D4",
+    "en": "”Calm down, you two.”",
+    "ko": "“둘 다 진정해.”"
+  },
+  {
+    "key": "K00991",
+    "speaker": "Choice",
+    "scene": "B001_D4",
+    "en": "”I said, calm down.”",
+    "ko": "“진정하라고 했잖아.”"
+  },
+  {
+    "key": "K00992",
+    "speaker": "Choice",
+    "scene": "B001_D4",
+    "en": "”Get some warm water.”",
+    "ko": "“따뜻한 물을 좀 구해 와.”"
+  },
+  {
+    "key": "K00993",
+    "speaker": "Choice",
+    "scene": "B001_D4",
+    "en": "”Build a bigger fire.”",
+    "ko": "“불을 더 크게 피워.”"
+  },
+  {
+    "key": "K00994",
+    "speaker": "Choice",
+    "scene": "B001_D4",
+    "en": "”Take care of your sister.”",
+    "ko": "“동생을 돌봐.”"
+  },
+  {
+    "key": "K00995",
+    "speaker": "Choice",
+    "scene": "B001_D4",
+    "en": "(Talk to Martha)",
+    "ko": "(마사와 이야기하기)"
+  },
+  {
+    "key": "K00996",
+    "speaker": "Choice (Exit)",
+    "scene": "B001_D4",
+    "en": "(Turn back to Agnes)",
+    "ko": "(애그니스에게 돌아가기)"
+  },
+  {
+    "key": "K00997",
+    "speaker": "Choice",
+    "scene": "B001_D4",
+    "en": "”We're going to need some reeds soon.”",
+    "ko": "“곧 갈대가 좀 필요할 거야.”"
+  },
+  {
+    "key": "K00998",
+    "speaker": "Choice",
+    "scene": "B001_D4",
+    "en": "”I need you to remain steadfast.”",
+    "ko": "“굳건히 버텨 줘야 해.”"
+  },
+  {
+    "key": "K00999",
+    "speaker": "Choice",
+    "scene": "B001_D4",
+    "en": "(Talk to Alfred)",
+    "ko": "(앨프리드와 이야기하기)"
+  },
+  {
+    "key": "K01000",
+    "speaker": "Choice",
+    "scene": "B001_D4",
+    "en": "(Let Alfred fetch wood)",
+    "ko": "(앨프리드에게 장작을 구해 오게 하기)"
+  },
+  {
+    "key": "K01001",
+    "speaker": "Choice",
+    "scene": "B001_D4",
+    "en": "(Let Martha do it)",
+    "ko": "(마사에게 맡기기)"
+  },
+  {
+    "key": "K01002",
+    "speaker": "Tom",
+    "scene": "B001_D04_Birth_Children",
+    "en": "Children!",
+    "ko": "얘들아!"
+  },
+  {
+    "key": "K01003",
+    "speaker": "Tom",
+    "scene": "B001_D04_Birth_Children",
+    "en": "Alfred.",
+    "ko": "앨프리드."
+  },
+  {
+    "key": "K01004",
+    "speaker": "Tom",
+    "scene": "B001_D04_Birth_Children",
+    "en": "Martha.",
+    "ko": "마사."
+  },
+  {
+    "key": "K01005",
+    "speaker": "Tom",
+    "scene": "B001_D04_Birth_Children",
+    "en": "Calm down, you two. There's nothing to be afraid of.",
+    "ko": "둘 다 진정해. 무서워할 것 없어."
+  },
+  {
+    "key": "K01006",
+    "speaker": "Alfred",
+    "scene": "B001_D04_Birth_Children",
+    "en": "Let us help!",
+    "ko": "우리도 돕게 해 줘!"
+  },
+  {
+    "key": "K01007",
+    "speaker": "Tom",
+    "scene": "B001_D04_Birth_Children",
+    "en": "I said calm down!",
+    "ko": "진정하라고 했잖아!"
+  },
+  {
+    "key": "K01008",
+    "speaker": "Agnes",
+    "scene": "B001_D04_Birth_Children",
+    "en": "They're afraid, Tom. Don't make it worse.",
+    "ko": "애들이 무서워하잖아요, 톰. 더 겁주지 말아요."
+  },
+  {
+    "key": "K01009",
+    "speaker": "Tom",
+    "scene": "B001_D04_Birth_Children",
+    "en": "Get more water. Take snow if you must and make it warm.",
+    "ko": "물을 더 구해 와. 어쩔 수 없으면 눈이라도 떠서 따뜻하게 데워."
+  },
+  {
+    "key": "K01010",
+    "speaker": "Martha",
+    "scene": "B001_D04_Birth_Children",
+    "en": "What can I do?",
+    "ko": "난 뭘 할까?"
+  },
+  {
+    "key": "K01011",
+    "speaker": "Tom",
+    "scene": "B001_D04_Birth_Children",
+    "en": "Go and collect more wood. Let's have a bigger fire.",
+    "ko": "가서 장작을 더 주워 와. 불을 더 크게 피우자."
+  },
+  {
+    "key": "K01012",
+    "speaker": "Alfred",
+    "scene": "B001_D04_Birth_Children",
+    "en": "More wood?",
+    "ko": "장작을 더?"
+  },
+  {
+    "key": "K01013",
+    "speaker": "Martha",
+    "scene": "B001_D04_Birth_Children",
+    "en": "I can do it! Let me!",
+    "ko": "내가 할 수 있어! 내가 할래!"
+  },
+  {
+    "key": "K01014",
+    "speaker": "Agnes",
+    "scene": "B001_D04_Birth_Children",
+    "en": "Do what your father tells you!",
+    "ko": "아버지 말씀대로 해!"
+  },
+  {
+    "key": "K01015",
+    "speaker": "Alfred",
+    "scene": "B001_D04_Birth_Children",
+    "en": "Yes, Mother!",
+    "ko": "알았어, 어머니!"
+  },
+  {
+    "key": "K01016",
+    "speaker": "Tom",
+    "scene": "B001_D04_Birth_Children",
+    "en": "Take care of your little sister.",
+    "ko": "네 여동생을 잘 돌봐."
+  },
+  {
+    "key": "K01017",
+    "speaker": "Martha",
+    "scene": "B001_D04_Birth_Children",
+    "en": "I'm fine! Take care of Mama instead!",
+    "ko": "난 괜찮아! 대신 엄마를 돌봐!"
+  },
+  {
+    "key": "K01018",
+    "speaker": "Alfred",
+    "scene": "B001_D04_Birth_Children",
+    "en": "She's all right. She's busy! Let me help, too!",
+    "ko": "걘 괜찮아. 바쁘잖아! 나도 돕게 해 줘!"
+  },
+  {
+    "key": "K01019",
+    "speaker": "Tom",
+    "scene": "B001_D04_Birth_Children",
+    "en": "Don't worry. Everything will be fine.",
+    "ko": "걱정 마. 다 잘될 거야."
+  },
+  {
+    "key": "K01020",
+    "speaker": "Alfred",
+    "scene": "B001_D04_Birth_Children",
+    "en": "Uh-huh.",
+    "ko": "응."
+  },
+  {
+    "key": "K01021",
+    "speaker": "Tom",
+    "scene": "B001_D04_Birth_Children",
+    "en": "Now, Martha—",
+    "ko": "자, 마사—"
+  },
+  {
+    "key": "K01022",
+    "speaker": "Alfred",
+    "scene": "B001_D04_Birth_Children",
+    "en": "Let me do something!",
+    "ko": "나도 뭔가 하게 해 줘!"
+  },
+  {
+    "key": "K01023",
+    "speaker": "Tom",
+    "scene": "B001_D04_Birth_Children",
+    "en": "Collect some reeds and make me two lengths of string, each big enough for a necklace.",
+    "ko": "갈대를 좀 모아서 목걸이 길이만 한 끈 두 가닥을 만들어 줘."
+  },
+  {
+    "key": "K01024",
+    "speaker": "Martha",
+    "scene": "B001_D04_Birth_Children",
+    "en": "What for?",
+    "ko": "뭐 하게?"
+  },
+  {
+    "key": "K01025",
+    "speaker": "Tom",
+    "scene": "B001_D04_Birth_Children",
+    "en": "You'll see.",
+    "ko": "보면 알아."
+  },
+  {
+    "key": "K01026",
+    "speaker": "Alfred",
+    "scene": "B001_D04_Birth_Children",
+    "en": "What about me?",
+    "ko": "나는?"
+  },
+  {
+    "key": "K01027",
+    "speaker": "Alfred",
+    "scene": "B001_D04_Birth_Children",
+    "en": "Let me do it! I'm quicker than her.",
+    "ko": "내가 할게! 내가 쟤보다 빠르잖아."
+  },
+  {
+    "key": "K01028",
+    "speaker": "Martha",
+    "scene": "B001_D04_Birth_Children",
+    "en": "No, let me do it!",
+    "ko": "안 돼, 내가 하게 해 줘!"
+  },
+  {
+    "key": "K01029",
+    "speaker": "Martha",
+    "scene": "B001_D04_Birth_Children",
+    "en": "Um, all right.",
+    "ko": "음, 알았어."
+  },
+  {
+    "key": "K01030",
+    "speaker": "Tom",
+    "scene": "B001_D04_Birth_Children",
+    "en": "Show your strength and remain steadfast.",
+    "ko": "힘을 내서 굳건히 버텨 줘."
+  },
+  {
+    "key": "K01031",
+    "speaker": "Martha",
+    "scene": "B001_D04_Birth_Children",
+    "en": "I—I will.",
+    "ko": "그—그럴게."
+  },
+  {
+    "key": "K01032",
+    "speaker": "Tom",
+    "scene": "B001_D04_Birth_Children",
+    "en": "Alfred is faster. He has to do it.",
+    "ko": "앨프리드가 더 빨라. 앨프리드가 해야 해."
+  },
+  {
+    "key": "K01033",
+    "speaker": "Martha",
+    "scene": "B001_D04_Birth_Children",
+    "en": "But I want to help, too!",
+    "ko": "하지만 나도 돕고 싶단 말이야!"
+  },
+  {
+    "key": "K01034",
+    "speaker": "Tom",
+    "scene": "B001_D04_Birth_Children",
+    "en": "Let Martha do it.",
+    "ko": "마사에게 맡겨."
+  },
+  {
+    "key": "K01035",
+    "speaker": "Martha",
+    "scene": "B001_D04_Birth_Children",
+    "en": "I'll be quick!",
+    "ko": "금방 다녀올게!"
+  },
+  {
+    "key": "K01036",
+    "speaker": "Alfred",
+    "scene": "B001_D04_Birth_Children",
+    "en": "It'll take forever before she's back!",
+    "ko": "쟤가 돌아오려면 한세월 걸릴 거야!"
+  },
+  {
+    "key": "K01037",
+    "speaker": "Alfred",
+    "scene": "B001_D04_Birth_Children",
+    "en": "We don't have time. I'm doing it!",
+    "ko": "시간이 없어. 내가 할게!"
+  },
+  {
+    "key": "K01038",
+    "speaker": "Choice",
+    "scene": "B001_D5",
+    "en": "(Let it slide)",
+    "ko": "(그냥 넘어가기)"
+  },
+  {
+    "key": "K01039",
+    "speaker": "Choice",
+    "scene": "B001_D5",
+    "en": "(Scold him)",
+    "ko": "(꾸짖기)"
+  },
+  {
+    "key": "K01040",
+    "speaker": "Tom",
+    "scene": "B001_D05_Alfred",
+    "en": "Alfred?",
+    "ko": "앨프리드?"
+  },
+  {
+    "key": "K01041",
+    "speaker": "Alfred",
+    "scene": "B001_D05_Alfred",
+    "en": "What?",
+    "ko": "뭐?"
+  },
+  {
+    "key": "K01042",
+    "speaker": "Alfred",
+    "scene": "B001_D05_Alfred",
+    "en": "I am not keen on eating rotten leaves tonight.",
+    "ko": "오늘 밤 썩은 나뭇잎이나 먹고 싶진 않아."
+  },
+  {
+    "key": "K01043",
+    "speaker": "Tom",
+    "scene": "B001_D05_Alfred",
+    "en": "Don't mind him, dear.",
+    "ko": "신경 쓰지 마, 여보."
+  },
+  {
+    "key": "K01044",
+    "speaker": "Tom",
+    "scene": "B001_D05_Alfred",
+    "en": "Boys must act tough, if they want to get by.",
+    "ko": "사내아이는 살아남으려면 강하게 굴어야 하는 법이야."
+  },
+  {
+    "key": "K01045",
+    "speaker": "Agnes",
+    "scene": "B001_D05_Alfred",
+    "en": "Is that so?",
+    "ko": "그래요?"
+  },
+  {
+    "key": "K01046",
+    "speaker": "Tom",
+    "scene": "B001_D05_Alfred",
+    "en": "Right, I've had it with you!",
+    "ko": "그만해, 너한테 참을 만큼 참았어!"
+  },
+  {
+    "key": "K01047",
+    "speaker": "Tom",
+    "scene": "B001_D05_Alfred",
+    "en": "In times like these, we need to support each other. So be nice.",
+    "ko": "이런 때일수록 서로 의지해야 해. 그러니까 착하게 굴어."
+  },
+  {
+    "key": "K01048",
+    "speaker": "Agnes",
+    "scene": "B001_D05_Alfred",
+    "en": "Do as you're told.",
+    "ko": "시키는 대로 해."
+  },
+  {
+    "key": "K01049",
+    "speaker": "Alfred",
+    "scene": "B001_D05_Alfred",
+    "en": "Yes, Mother.",
+    "ko": "알았어, 어머니."
+  },
+  {
+    "key": "K01050",
+    "speaker": "Decision",
+    "scene": "B001_Decisions",
+    "en": "You were hesitant to accept just any job the bishop might offer.",
+    "ko": "주교가 제안할지 모르는 아무 일이나 선뜻 받아들이길 망설였다."
+  },
+  {
+    "key": "K01051",
+    "speaker": "Decision",
+    "scene": "B001_Decisions",
+    "en": "You want your cathedral to bring hope.",
+    "ko": "자신이 짓는 대성당이 희망을 가져다주기를 바란다."
+  },
+  {
+    "key": "K01052",
+    "speaker": "Decision",
+    "scene": "B001_Decisions",
+    "en": "You were strict with Alfred.",
+    "ko": "앨프리드에게 엄격하게 대했다."
+  },
+  {
+    "key": "K01053",
+    "speaker": "Decision",
+    "scene": "B001_Decisions",
+    "en": "You struggled to support Agnes during childbirth.",
+    "ko": "애그니스의 출산을 돕는 데 애를 먹었다."
+  },
+  {
+    "key": "K01054",
+    "speaker": "Decision",
+    "scene": "B001_Decisions",
+    "en": "You did your best to support Agnes during childbirth.",
+    "ko": "애그니스의 출산을 최선을 다해 도왔다."
+  },
+  {
+    "key": "K01055",
+    "speaker": "Decision",
+    "scene": "B001_Decisions",
+    "en": "You found information about Tom's past.",
+    "ko": "톰의 과거에 관한 정보를 찾아냈다."
+  },
+  {
+    "key": "K01056",
+    "speaker": "Decision",
+    "scene": "B001_Decisions",
+    "en": "You told Agnes you would accept any job offered by the bishop.",
+    "ko": "주교가 제안하는 어떤 일이든 받아들이겠다고 애그니스에게 말했다."
+  },
+  {
+    "key": "K01057",
+    "speaker": "Decision",
+    "scene": "B001_Decisions",
+    "en": "You think a cathedral should inspire awe.",
+    "ko": "대성당은 경외심을 불러일으켜야 한다고 생각한다."
+  },
+  {
+    "key": "K01058",
+    "speaker": "Decision",
+    "scene": "B001_Decisions",
+    "en": "You were forgiving of Alfred's behaviour.",
+    "ko": "앨프리드의 행동을 너그럽게 넘겼다."
+  },
+  {
+    "key": "K01059",
+    "speaker": "",
+    "scene": "B001_getwater",
+    "en": "Get water.",
+    "ko": "물 구하기"
+  },
+  {
+    "key": "K01060",
+    "speaker": "",
+    "scene": "B001_helpwife",
+    "en": "Help Agnes.",
+    "ko": "애그니스 돕기"
+  },
+  {
+    "key": "K01061",
+    "speaker": "Item",
+    "scene": "B001_i001_doc_toms_gnomon",
+    "en": "Tom's staff –<br/><br/>Tom received this mason's tool as a farewell gift in Exeter, 1125. He uses it to lay the groundwork for new buildings. Its shadow can tell time and point out the east, the direction a church must always face.<br/>Exeter was Tom's first time working on a cathedral, and initially it was like any other job. His master builder often scolded him for not working up to standard. But soon, Tom began to understand the importance of proportion, the symbolism of numbers, and the almost magical formulas for solid structures. The staff reminds him of his dream to one day build a perfect cathedral from the ground up.<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> ",
+    "ko": "톰의 지팡이 –<br/><br/>톰은 1125년 엑서터에서 작별 선물로 이 석공 도구를 받았다. 그는 새 건물의 기초를 잡을 때 이 지팡이를 사용한다. 지팡이의 그림자로 시간을 알 수 있고, 교회가 언제나 향해야 하는 방향인 동쪽도 찾을 수 있다.<br/>엑서터는 톰이 처음으로 대성당 건축에 참여한 곳이었으며, 처음에는 여느 일과 다름없었다. 건축 장인은 그가 기준에 못 미치게 일한다며 자주 꾸짖었다. 하지만 곧 톰은 비례의 중요성과 숫자의 상징성, 그리고 견고한 구조를 만드는 마법 같은 공식들을 이해하기 시작했다. 이 지팡이는 언젠가 처음부터 끝까지 완벽한 대성당을 짓겠다는 그의 꿈을 떠올리게 한다.<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> "
+  },
+  {
+    "key": "K01062",
+    "speaker": "Item",
+    "scene": "B001_Items",
+    "en": "The flint is dwindling, but the steel still shines.",
+    "ko": "부싯돌은 거의 다 닳았지만, 부싯쇠는 아직 반짝여."
+  },
+  {
+    "key": "K01063",
+    "speaker": "Item",
+    "scene": "B001_Items",
+    "en": "One of the last things we haven't had to sell yet.",
+    "ko": "아직 팔지 않고 남겨 둔 마지막 물건 중 하나야."
+  },
+  {
+    "key": "K01064",
+    "speaker": "Item",
+    "scene": "B001_Items",
+    "en": "That should do.",
+    "ko": "이 정도면 되겠어."
+  },
+  {
+    "key": "K01065",
+    "speaker": "Item",
+    "scene": "B001_Items",
+    "en": "A pot filled with snow doesn't make for a lot of water.",
+    "ko": "솥에 눈을 가득 담아 봤자 물은 얼마 안 나와."
+  },
+  {
+    "key": "K01066",
+    "speaker": "Item",
+    "scene": "B001_Items",
+    "en": "Tom's gnomon",
+    "ko": "톰의 노몬"
+  },
+  {
+    "key": "K01067",
+    "speaker": "",
+    "scene": "B001_makefire",
+    "en": "Make a fire.",
+    "ko": "불 피우기"
+  },
+  {
+    "key": "K01068",
+    "speaker": "Item",
+    "scene": "B001_System",
+    "en": "The jug is cracked and filthy.",
+    "ko": "물병에 금이 가고 더러워."
+  },
+  {
+    "key": "K01069",
+    "speaker": "",
+    "scene": "description_1_B001_midwife",
+    "en": "Tom was a big help during Agnes' delivery.",
+    "ko": "톰은 애그니스의 출산에 큰 도움이 되었다."
+  },
+  {
+    "key": "K01070",
+    "speaker": "",
+    "scene": "teaserdescription_1_B001_midwife",
+    "en": "Be especially supportive during birth.",
+    "ko": "출산 중 각별히 잘 보살핀다."
+  },
+  {
+    "key": "K01071",
+    "speaker": "",
+    "scene": "title_1_B001_midwife",
+    "en": "Good midwife",
+    "ko": "훌륭한 산파"
+  }
+]

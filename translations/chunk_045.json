@@ -1,0 +1,1780 @@
+[
+  {
+    "key": "K09332",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "You drunk bastard!",
+    "ko": "이 술주정뱅이 자식아!"
+  },
+  {
+    "key": "K09333",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "You pushy fat oaf!",
+    "ko": "이 막무가내 뚱땡이 얼간이야!"
+  },
+  {
+    "key": "K09334",
+    "speaker": "Remigius UPA",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Don't be distracted by what is going on outside.",
+    "ko": "밖에서 벌어지는 일에 정신 팔지 말게."
+  },
+  {
+    "key": "K09335",
+    "speaker": "Philip Fan 1 head UPA",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "No, Sub-Prior Remigius!",
+    "ko": "안 그러겠습니다, 레미기우스 부수도원장님!"
+  },
+  {
+    "key": "K09336",
+    "speaker": "Remigius UPA",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "The two have been quarreling the whole morning...",
+    "ko": "저 둘은 아침 내내 다투는군..."
+  },
+  {
+    "key": "K09337",
+    "speaker": "Remigius UPA",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "I wonder what their problem is.",
+    "ko": "대체 뭐가 문제인지."
+  },
+  {
+    "key": "K09338",
+    "speaker": "Remigius UPA",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Mh?",
+    "ko": "음?"
+  },
+  {
+    "key": "K09339",
+    "speaker": "Remigius UPA",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "What are you doing in the scriptorium?",
+    "ko": "자넨 필사실에서 뭘 하고 있나?"
+  },
+  {
+    "key": "K09340",
+    "speaker": "Jack",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "I wanted to have a look at your books.",
+    "ko": "책을 좀 보고 싶었습니다."
+  },
+  {
+    "key": "K09341",
+    "speaker": "Remigius UPA",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Everyone, listen up!",
+    "ko": "모두 잘 듣게!"
+  },
+  {
+    "key": "K09342",
+    "speaker": "Remigius UPA",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Is the work of a scribe not to copy texts and scripture?!",
+    "ko": "필경사의 일은 글과 성경을 베끼는 것 아닌가?!"
+  },
+  {
+    "key": "K09343",
+    "speaker": "Choirmonk 1 head UPA",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "It is, Sub-Prior Remigius!",
+    "ko": "그렇습니다, 레미기우스 부수도원장님!"
+  },
+  {
+    "key": "K09344",
+    "speaker": "Philip Fan 1 head UPA",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Yes, Sub-Prior Remigius.",
+    "ko": "네, 레미기우스 부수도원장님."
+  },
+  {
+    "key": "K09345",
+    "speaker": "Remigius UPA",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "And is it not the task of illuminators to illuminate these texts with pictures and colour?",
+    "ko": "그리고 채식사의 일은 그 글을 그림과 색으로 꾸미는 것 아닌가?"
+  },
+  {
+    "key": "K09346",
+    "speaker": "Philip Fan 2 UPA",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Yes, Sub-Prior.",
+    "ko": "그렇습니다, 부수도원장님."
+  },
+  {
+    "key": "K09347",
+    "speaker": "Remigius UPA",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "And what do you think is the work of Jack, the apprentice of Tom Builder?!",
+    "ko": "그럼 톰 빌더의 견습공 잭의 일은 뭐라고 생각하나?!"
+  },
+  {
+    "key": "K09348",
+    "speaker": "Choirmonk 1 head UPA",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Build?",
+    "ko": "건축이요?"
+  },
+  {
+    "key": "K09349",
+    "speaker": "Choirmonk 2 head UPA",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Working on the construction site.",
+    "ko": "공사장에서 일하는 겁니다."
+  },
+  {
+    "key": "K09350",
+    "speaker": "Philip Fan 2 UPA",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "He's carving statues and ornaments, I think.",
+    "ko": "조각상이랑 장식을 새기는 걸로 압니다."
+  },
+  {
+    "key": "K09351",
+    "speaker": "Philip Fan 1 head UPA",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Building things.",
+    "ko": "뭔가를 짓는 겁니다."
+  },
+  {
+    "key": "K09352",
+    "speaker": "Remigius UPA",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "I am not exactly sure what it is either, but it is not distracting our scribes and illuminators.",
+    "ko": "나도 정확히는 모르겠네만, 우리 필경사와 채식사를 방해하는 일은 아니지."
+  },
+  {
+    "key": "K09353",
+    "speaker": "Remigius UPA",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "I do not know what Prior Philip sees in you, Jack.",
+    "ko": "필립 수도원장님이 자네한테서 뭘 보시는지 모르겠군, 잭."
+  },
+  {
+    "key": "K09354",
+    "speaker": "Remigius UPA",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Now go back to your work and do not disturb us again!",
+    "ko": "이제 일하러 돌아가고 다시는 우리를 방해하지 말게!"
+  },
+  {
+    "key": "K09355",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "You shut up!",
+    "ko": "닥쳐!"
+  },
+  {
+    "key": "K09356",
+    "speaker": "Remigius UPA",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "And you. Don't be distracted.",
+    "ko": "자네도. 정신 팔지 말게."
+  },
+  {
+    "key": "K09357",
+    "speaker": "Philip Fan 1 head UPA",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "No, Sub-Prior Remigius.",
+    "ko": "안 그러겠습니다, 레미기우스 부수도원장님."
+  },
+  {
+    "key": "K09358",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "SUB-PRIOR REMIGIUS! YOU FOOL!",
+    "ko": "레미기우스 부수도원장! 이 멍청아!"
+  },
+  {
+    "key": "K09359",
+    "speaker": "Remigius UPA",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "How dare they!!??",
+    "ko": "감히 저것들이!!??"
+  },
+  {
+    "key": "K09360",
+    "speaker": "Jack",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Hey! Can I read what you are working on?",
+    "ko": "저기요! 작업하시는 거 읽어 봐도 돼요?"
+  },
+  {
+    "key": "K09361",
+    "speaker": "Choirmonk 1 body UPA",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "No, Remigius will get angry if I don't finish this!",
+    "ko": "안 돼요, 이거 못 끝내면 레미기우스가 화낼 거예요!"
+  },
+  {
+    "key": "K09362",
+    "speaker": "Item",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "I can't concentrate if you're breathing down my neck!",
+    "ko": "그렇게 코앞에서 숨 쉬면 집중이 안 돼요!"
+  },
+  {
+    "key": "K09363",
+    "speaker": "Item",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "There is nothing to see here!",
+    "ko": "여기 볼 거 없어요!"
+  },
+  {
+    "key": "K09364",
+    "speaker": "Item",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Just go, please!",
+    "ko": "그냥 가 줘요, 제발!"
+  },
+  {
+    "key": "K09365",
+    "speaker": "Item",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Oh no, I think I made a mistake!",
+    "ko": "아, 이런, 틀린 것 같아요!"
+  },
+  {
+    "key": "K09366",
+    "speaker": "Item",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Remigius will shout at both of us if he sees us talking!",
+    "ko": "우리가 얘기하는 걸 보면 레미기우스가 둘 다 혼낼 거예요!"
+  },
+  {
+    "key": "K09367",
+    "speaker": "Item",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Don't you have things to do, Jack?!",
+    "ko": "할 일 없어요, 잭?!"
+  },
+  {
+    "key": "K09368",
+    "speaker": "Jack",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "What are you working on?",
+    "ko": "뭐 작업하세요?"
+  },
+  {
+    "key": "K09369",
+    "speaker": "Choirmonk 2 head UPA",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Go away.",
+    "ko": "저리 가요."
+  },
+  {
+    "key": "K09370",
+    "speaker": "Choirmonk 2 head UPA",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "I have to focus.",
+    "ko": "집중해야 해요."
+  },
+  {
+    "key": "K09371",
+    "speaker": "Item",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "If I make a mistake it's your fault.",
+    "ko": "실수하면 잭 탓이에요."
+  },
+  {
+    "key": "K09372",
+    "speaker": "Item",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Go. Away.",
+    "ko": "저리. 가요."
+  },
+  {
+    "key": "K09373",
+    "speaker": "Item",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Please.",
+    "ko": "제발요."
+  },
+  {
+    "key": "K09374",
+    "speaker": "Item",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Don't distract me!",
+    "ko": "방해하지 말아요!"
+  },
+  {
+    "key": "K09375",
+    "speaker": "Item",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "The sub-prior could be back any moment!",
+    "ko": "부수도원장님이 언제 돌아오실지 몰라요!"
+  },
+  {
+    "key": "K09376",
+    "speaker": "Item",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Leave me alone, Jack.",
+    "ko": "날 좀 내버려 둬요, 잭."
+  },
+  {
+    "key": "K09377",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Alfred can't read.",
+    "ko": "앨프리드는 글을 못 읽지."
+  },
+  {
+    "key": "K09378",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "It's not here.",
+    "ko": "여기엔 없네."
+  },
+  {
+    "key": "K09379",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Maybe the monks know where I can find the book.",
+    "ko": "수사들이라면 그 책이 어디 있는지 알지도 몰라."
+  },
+  {
+    "key": "K09380",
+    "speaker": "Item",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "No, Philip would notice if I put it back.",
+    "ko": "아니, 다시 갖다 놓으면 필립 수도원장님이 눈치채실 거야."
+  },
+  {
+    "key": "K09381",
+    "speaker": "Item",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "He wants me to keep studying it.",
+    "ko": "계속 공부하길 바라시니까."
+  },
+  {
+    "key": "K09382",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Why can't I be a mason AND a scholar?",
+    "ko": "왜 석공이면서 학자도 되면 안 되는 거지?"
+  },
+  {
+    "key": "K09383",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "I don't get it...",
+    "ko": "모르겠어..."
+  },
+  {
+    "key": "K09384",
+    "speaker": "Jack",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "There are many I have not read.",
+    "ko": "안 읽은 책이 많아."
+  },
+  {
+    "key": "K09385",
+    "speaker": "Jack",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Most of them actually.",
+    "ko": "사실 대부분이지."
+  },
+  {
+    "key": "K09386",
+    "speaker": "Jack",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "If only I had more time to read.",
+    "ko": "읽을 시간이 더 있으면 좋을 텐데."
+  },
+  {
+    "key": "K09387",
+    "speaker": "Remigius",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Heathens!",
+    "ko": "이 이교도들!"
+  },
+  {
+    "key": "K09388",
+    "speaker": "Remigius",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "All of you!",
+    "ko": "너희 전부 다!"
+  },
+  {
+    "key": "K09389",
+    "speaker": "Jack",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "I better stay away from the window before I get into trouble, too.",
+    "ko": "나까지 혼나기 전에 창문에서 떨어져 있는 게 좋겠다."
+  },
+  {
+    "key": "K09390",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "He wasn't in here.",
+    "ko": "여기엔 안 왔었어."
+  },
+  {
+    "key": "K09391",
+    "speaker": "Item",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Why do you think Philip insists that I study the Bible?",
+    "ko": "필립 수도원장님이 왜 저한테 성경 공부를 고집하신다고 생각하세요?"
+  },
+  {
+    "key": "K09392",
+    "speaker": "Item",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "He always says the Bible is full of things our Lord wants us to see.",
+    "ko": "수도원장님은 늘 성경에는 주님께서 우리에게 보여 주시려는 것들이 가득하다고 하세요."
+  },
+  {
+    "key": "K09393",
+    "speaker": "Item",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "But it takes a great mind and a good heart to understand the messages.",
+    "ko": "하지만 그 뜻을 깨달으려면 큰 지혜와 선한 마음이 있어야 한대요."
+  },
+  {
+    "key": "K09394",
+    "speaker": "Item",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Maybe he thinks you have a great mind and a good heart.",
+    "ko": "잭에게 큰 지혜와 선한 마음이 있다고 보시는지도 모르죠."
+  },
+  {
+    "key": "K09395",
+    "speaker": "Item",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Oh, I'm sure he does. I know he does.",
+    "ko": "아, 분명 그러실 거예요. 그러시는 거 알아요."
+  },
+  {
+    "key": "K09396",
+    "speaker": "Item",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Too many monks and priests just read into the scripture what they want to read. If they read at all.",
+    "ko": "수도사나 사제 중엔 성경에서 자기가 읽고 싶은 것만 읽어 내는 사람이 너무 많아요. 읽기라도 하면 다행이고요."
+  },
+  {
+    "key": "K09397",
+    "speaker": "Item",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Maybe Philip really thinks I could be a scholar?",
+    "ko": "필립 수도원장님은 정말 내가 학자가 될 수 있다고 생각하시는 걸까?"
+  },
+  {
+    "key": "K09398",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "I have work to do.",
+    "ko": "저 할 일이 있어요."
+  },
+  {
+    "key": "K09399",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "That's good!",
+    "ko": "잘됐네요!"
+  },
+  {
+    "key": "K09400",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "I heard some of the workers are running out of stone.",
+    "ko": "일꾼 몇 명은 돌이 떨어져 간다던데."
+  },
+  {
+    "key": "K09401",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "It's good you still have enough to keep working.",
+    "ko": "아직 일할 만큼 남아 있다니 다행이에요."
+  },
+  {
+    "key": "K09402",
+    "speaker": "Philip Fan 1 head UPA",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Ah, Jack.",
+    "ko": "아, 잭."
+  },
+  {
+    "key": "K09403",
+    "speaker": "Philip Fan 1 head UPA",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "I knew you would be back.",
+    "ko": "다시 올 줄 알았어요."
+  },
+  {
+    "key": "K09404",
+    "speaker": "Philip Fan 1 head UPA",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Just be careful that Remigius doesn't see you.",
+    "ko": "레미기우스 눈에 띄지 않게만 조심해요."
+  },
+  {
+    "key": "K09405",
+    "speaker": "Jack",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "But Philip said I am welcome to read and study here.",
+    "ko": "하지만 필립 수도원장님이 여기서 마음껏 읽고 공부해도 된다고 하셨는데요."
+  },
+  {
+    "key": "K09406",
+    "speaker": "Philip Fan 1 head UPA",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Not while we are working.",
+    "ko": "우리가 일하는 동안은 안 돼요."
+  },
+  {
+    "key": "K09407",
+    "speaker": "Philip Fan 1 head UPA",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Remigius insisted.",
+    "ko": "레미기우스가 그렇게 못 박았어요."
+  },
+  {
+    "key": "K09408",
+    "speaker": "Jack",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "I'll try to be quick.",
+    "ko": "빨리 볼게요."
+  },
+  {
+    "key": "K09409",
+    "speaker": "Jack",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "What are you reading?",
+    "ko": "뭘 읽고 계세요?"
+  },
+  {
+    "key": "K09410",
+    "speaker": "Philip Fan 1 head UPA",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "The “Liber Regulae Pastoralis.“ The “Pastoral Care.“",
+    "ko": "『리베르 레굴라이 파스토랄리스』. 『사목 규칙』이요."
+  },
+  {
+    "key": "K09411",
+    "speaker": "Philip Fan 2 UPA",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Pope Gregory I wrote it more than 500 years ago.",
+    "ko": "교황 그레고리오 1세가 500년도 더 전에 쓴 책이에요."
+  },
+  {
+    "key": "K09412",
+    "speaker": "Philip Fan 2 UPA",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "We've made a few copies, some even in English.",
+    "ko": "사본을 몇 부 만들었는데, 영어로 된 것도 있어요."
+  },
+  {
+    "key": "K09413",
+    "speaker": "Philip Fan 1 head UPA",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Prior Philip wants all English priests to be able to read their tasks and duties as well.",
+    "ko": "필립 수도원장님은 잉글랜드의 모든 사제가 자기 임무와 본분을 읽을 수 있길 바라세요."
+  },
+  {
+    "key": "K09414",
+    "speaker": "Philip Fan 1 head UPA",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "If you want to look around better be quick about it.",
+    "ko": "둘러보고 싶으면 서두르는 게 좋을 거예요."
+  },
+  {
+    "key": "K09415",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Not recently, no.",
+    "ko": "최근엔 못 봤어요."
+  },
+  {
+    "key": "K09416",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "I am looking for a book by Ovid.",
+    "ko": "오비디우스의 책을 찾고 있어요."
+  },
+  {
+    "key": "K09417",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "We saw some in Shiring and in Winchester.",
+    "ko": "샤이어링하고 윈체스터에서 몇 권 봤어요."
+  },
+  {
+    "key": "K09418",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "There are also a few copies in Salisbury I believe.",
+    "ko": "솔즈베리에도 사본이 몇 부 있을 거예요."
+  },
+  {
+    "key": "K09419",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Which one are you looking for?",
+    "ko": "어떤 걸 찾는데요?"
+  },
+  {
+    "key": "K09420",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "The “Amores.“",
+    "ko": "『사랑의 노래』요."
+  },
+  {
+    "key": "K09421",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Have you heard of that?",
+    "ko": "들어 보셨어요?"
+  },
+  {
+    "key": "K09422",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "That was one of the copies in Winchester...I think...",
+    "ko": "그건 윈체스터에 있던 사본 중 하나였는데... 아마..."
+  },
+  {
+    "key": "K09423",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Did you read it?",
+    "ko": "읽어 보셨어요?"
+  },
+  {
+    "key": "K09424",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Me?",
+    "ko": "저요?"
+  },
+  {
+    "key": "K09425",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "I... I don't remember.",
+    "ko": "저... 기억이 안 나요."
+  },
+  {
+    "key": "K09426",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Just...a page or two...",
+    "ko": "그냥... 한두 장 정도..."
+  },
+  {
+    "key": "K09427",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Sounds like the right book. And Winchester's not far.",
+    "ko": "찾던 책 같네요. 윈체스터라면 멀지도 않고요."
+  },
+  {
+    "key": "K09428",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "I should tell Allie what I found out!",
+    "ko": "알아낸 걸 앨리한테 말해 줘야지!"
+  },
+  {
+    "key": "K09429",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "They said we can find a copy in Winchester!",
+    "ko": "윈체스터에서 사본을 찾을 수 있대!"
+  },
+  {
+    "key": "K09430",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "I have to go back to work soon.",
+    "ko": "전 곧 다시 일해야 해요."
+  },
+  {
+    "key": "K09431",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Just be careful not to run into Remigius.",
+    "ko": "레미기우스랑 마주치지 않게만 조심해요."
+  },
+  {
+    "key": "K09432",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "What is that you are working on?",
+    "ko": "지금 작업하시는 건 뭐예요?"
+  },
+  {
+    "key": "K09433",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "I'm copying pages of the book Prior Philip wrote. We finished the original last year.",
+    "ko": "필립 수도원장님이 쓰신 책을 베끼고 있어요. 원본은 작년에 끝냈고요."
+  },
+  {
+    "key": "K09434",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "I did not know he wrote a book.",
+    "ko": "수도원장님이 책을 쓰신 줄은 몰랐어요."
+  },
+  {
+    "key": "K09435",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Not many know of it. The content is...",
+    "ko": "아는 사람이 많지 않아요. 내용이..."
+  },
+  {
+    "key": "K09436",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "He is critical of the church and bishops.",
+    "ko": "교회와 주교들을 비판하거든요."
+  },
+  {
+    "key": "K09437",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "After his experience with Bishop Waleran he studied about what he calls “Iudicia Cleri.“",
+    "ko": "월러런 주교 일을 겪은 뒤로 수도원장님은 이른바 “이우디키아 클레리”를 연구하셨어요."
+  },
+  {
+    "key": "K09438",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "“Iudicia Cleri“?",
+    "ko": "“이우디키아 클레리”요?"
+  },
+  {
+    "key": "K09439",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "The judgements of the...clergy?",
+    "ko": "성직자들의... 심판이요?"
+  },
+  {
+    "key": "K09440",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "In the past there were many cruel tests that were made to discover whether a man was guilty or not.",
+    "ko": "옛날에는 사람이 죄가 있는지 없는지 가리려고 잔인한 시험을 많이 했어요."
+  },
+  {
+    "key": "K09441",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "The Lord was to judge them.",
+    "ko": "주님께서 심판하시게 한 거죠."
+  },
+  {
+    "key": "K09442",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "These ordeals were called iudicium Dei. The Judgement of God.",
+    "ko": "이런 시죄법을 이우디키움 데이, 곧 하느님의 심판이라고 불렀어요."
+  },
+  {
+    "key": "K09443",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Some had to hold burning iron in their bare hands.",
+    "ko": "어떤 사람은 달군 쇠를 맨손으로 쥐어야 했고요."
+  },
+  {
+    "key": "K09444",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Others were drowned.",
+    "ko": "어떤 사람은 물에 빠뜨려졌죠."
+  },
+  {
+    "key": "K09445",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Some were burned on the pyre.",
+    "ko": "화형대에서 불태워진 사람도 있었어요."
+  },
+  {
+    "key": "K09446",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "And if they were innocent God would save them.",
+    "ko": "그리고 죄가 없으면 하느님께서 구해 주신다는 거였죠."
+  },
+  {
+    "key": "K09447",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "There would be no martyrs if that were true. Even Adolphus would have been saved.",
+    "ko": "그게 사실이면 순교자는 하나도 없었겠네요. 아돌푸스 성인도 살아났을 거고요."
+  },
+  {
+    "key": "K09448",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Yes. God works in mysterious ways.",
+    "ko": "그렇죠. 하느님의 뜻은 헤아리기 어려운 법이니까요."
+  },
+  {
+    "key": "K09449",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "The prior wants these horrible ordeals to become a thing of the past. For cruelty only leads to more cruelty.",
+    "ko": "수도원장님은 이런 끔찍한 시죄법이 과거의 일이 되길 바라세요. 잔인함은 더 큰 잔인함을 낳을 뿐이니까요."
+  },
+  {
+    "key": "K09450",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "But I heard of miracles.",
+    "ko": "하지만 기적 이야기도 들었는데요."
+  },
+  {
+    "key": "K09451",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Saints that survived burnings.",
+    "ko": "화형에서 살아남은 성인들이요."
+  },
+  {
+    "key": "K09452",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "True.",
+    "ko": "맞아요."
+  },
+  {
+    "key": "K09453",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "However Prior Philip believes these were not judgements of God.",
+    "ko": "하지만 필립 수도원장님은 그게 하느님의 심판이 아니었다고 보세요."
+  },
+  {
+    "key": "K09454",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "But judgements of the clergy.",
+    "ko": "성직자들의 심판이었다고요."
+  },
+  {
+    "key": "K09455",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "“Iudicia Cleri.“",
+    "ko": "“이우디키아 클레리.”"
+  },
+  {
+    "key": "K09456",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Yes. Stories and fake ordeals to redeem friends and allies of the clergy.",
+    "ko": "네. 성직자의 친구나 한패를 구하려고 지어낸 이야기와 가짜 시죄였다는 거죠."
+  },
+  {
+    "key": "K09457",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Fake miracles?! By the church?",
+    "ko": "가짜 기적이요?! 교회가요?"
+  },
+  {
+    "key": "K09458",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "That sounds like Philip is asking for trouble.",
+    "ko": "필립 수도원장님이 화를 자초하시는 것 같은데요."
+  },
+  {
+    "key": "K09459",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Whoever is accused of fakery and heresy will not be likely to respond well to that.",
+    "ko": "사기에 이단이라는 소리를 들은 쪽이 곱게 받아들일 리 없잖아요."
+  },
+  {
+    "key": "K09460",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "But we believe Philip is right.",
+    "ko": "하지만 우리는 수도원장님이 옳다고 믿어요."
+  },
+  {
+    "key": "K09461",
+    "speaker": "Clue/Note",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "This is the second millennium. We must finally learn from past mistakes.",
+    "ko": "지금은 두 번째 천 년이에요. 이제는 과거의 잘못에서 배워야죠."
+  },
+  {
+    "key": "K09462",
+    "speaker": "Jack",
+    "scene": "B301_2083_Kingsbridge_Prior",
+    "en": "Fake miracles.",
+    "ko": "가짜 기적이라."
+  },
+  {
+    "key": "K09463",
+    "speaker": "Tom",
+    "scene": "B301_2090_Kingsbridge_Crypt",
+    "en": "Excuse me, Philip.",
+    "ko": "실례합니다, 수도원장님."
+  },
+  {
+    "key": "K09464",
+    "speaker": "Tom",
+    "scene": "B301_2090_Kingsbridge_Crypt",
+    "en": "Is everything all right?",
+    "ko": "괜찮으십니까?"
+  },
+  {
+    "key": "K09465",
+    "speaker": "Philip",
+    "scene": "B301_2090_Kingsbridge_Crypt",
+    "en": "I was just thinking about my brother.",
+    "ko": "동생 생각을 좀 하고 있었네."
+  },
+  {
+    "key": "K09466",
+    "speaker": "Tom",
+    "scene": "B301_2090_Kingsbridge_Crypt",
+    "en": "Aliena is ready to go to Shiring with you.",
+    "ko": "알리에나가 수도원장님과 샤이어링에 갈 채비를 마쳤습니다."
+  },
+  {
+    "key": "K09467",
+    "speaker": "Philip",
+    "scene": "B301_2090_Kingsbridge_Crypt",
+    "en": "Then I must not keep her waiting.",
+    "ko": "그럼 기다리게 해선 안 되겠군."
+  },
+  {
+    "key": "K09468",
+    "speaker": "Clue/Note",
+    "scene": "B301_2090_Kingsbridge_Crypt",
+    "en": "Have you ever been in love?",
+    "ko": "사랑해 본 적 있어?"
+  },
+  {
+    "key": "K09469",
+    "speaker": "Clue/Note",
+    "scene": "B301_2090_Kingsbridge_Crypt",
+    "en": "If Adolphus knows something then he is not letting it show.",
+    "ko": "아돌푸스가 뭔가 안다 해도 내색은 안 하네."
+  },
+  {
+    "key": "K09470",
+    "speaker": "Item",
+    "scene": "B301_2090_Kingsbridge_Crypt",
+    "en": "I'll read up on the End of Days, later.",
+    "ko": "종말에 대해선 나중에 읽어 봐야지."
+  },
+  {
+    "key": "K09471",
+    "speaker": "Clue/Note",
+    "scene": "B301_2090_Kingsbridge_Crypt",
+    "en": "Why aren't YOU working, eh?",
+    "ko": "넌 왜 일 안 해, 응?"
+  },
+  {
+    "key": "K09472",
+    "speaker": "Clue/Note",
+    "scene": "B301_2090_Kingsbridge_Crypt",
+    "en": "I bet his hands are worse than those of the fullers.",
+    "ko": "손이 축융공들보다 더 험하겠는데."
+  },
+  {
+    "key": "K09473",
+    "speaker": "Jack",
+    "scene": "B301_2090_Kingsbridge_Crypt",
+    "en": "Philip says he is only resting.",
+    "ko": "필립 수도원장님 말로는 그냥 쉬고 있는 거래."
+  },
+  {
+    "key": "K09474",
+    "speaker": "Jack",
+    "scene": "B301_2090_Kingsbridge_Crypt",
+    "en": "If Adolphus ever wakes up he will be in for quite a surprise. He is a long way away from home.",
+    "ko": "아돌푸스가 깨어나면 꽤 놀라겠는걸. 고향에서 아주 멀리 와 있으니까."
+  },
+  {
+    "key": "K09475",
+    "speaker": "Jack",
+    "scene": "B301_2090_Kingsbridge_Crypt",
+    "en": "I wonder if I'll ever get to see a faraway place like Córdoba.",
+    "ko": "나도 언젠가 코르도바 같은 먼 곳에 가 볼 수 있을까."
+  },
+  {
+    "key": "K09476",
+    "speaker": "Item",
+    "scene": "B301_2090_Kingsbridge_Crypt",
+    "en": "Not a good idea.",
+    "ko": "좋은 생각이 아니야."
+  },
+  {
+    "key": "K09477",
+    "speaker": "Jack",
+    "scene": "B301_2090_Kingsbridge_Crypt",
+    "en": "It's gone.",
+    "ko": "사라졌어."
+  },
+  {
+    "key": "K09478",
+    "speaker": "Jack",
+    "scene": "B301_2090_Kingsbridge_Crypt",
+    "en": "Where did it go?",
+    "ko": "어디로 갔지?"
+  },
+  {
+    "key": "K09479",
+    "speaker": "Jack",
+    "scene": "B301_2090_Kingsbridge_Crypt",
+    "en": "There must be some kind of cavity behind that wall.",
+    "ko": "벽 뒤에 무슨 빈 공간이 있는 게 틀림없어."
+  },
+  {
+    "key": "K09480",
+    "speaker": "Jack",
+    "scene": "B301_2090_Kingsbridge_Crypt",
+    "en": "The foundations and the whole crypt were part of the old cathedral.",
+    "ko": "토대랑 지하 묘소 전체가 옛 대성당의 일부였지."
+  },
+  {
+    "key": "K09481",
+    "speaker": "Jack",
+    "scene": "B301_2090_Kingsbridge_Crypt",
+    "en": "Who knows what secrets are hidden down here.",
+    "ko": "이 아래 무슨 비밀이 숨어 있을지 누가 알겠어."
+  },
+  {
+    "key": "K09482",
+    "speaker": "Jack",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "Jonathan, don't run off!",
+    "ko": "조너선, 멀리 가지 마!"
+  },
+  {
+    "key": "K09483",
+    "speaker": "Martha",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "Don't worry! He's here!",
+    "ko": "걱정 마! 여기 있어!"
+  },
+  {
+    "key": "K09484",
+    "speaker": "Jack",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "Ah, great! Thank you, Martha!",
+    "ko": "아, 잘됐다! 고마워, 마사!"
+  },
+  {
+    "key": "K09485",
+    "speaker": "Martha",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "And no, I don't have time to watch him!",
+    "ko": "그리고 아니, 나 걔 봐 줄 시간 없어!"
+  },
+  {
+    "key": "K09486",
+    "speaker": "Jack",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "Oh, damn.",
+    "ko": "아, 젠장."
+  },
+  {
+    "key": "K09487",
+    "speaker": "NPC",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "Aw no, it's all broken!",
+    "ko": "아이고, 다 깨졌잖아!"
+  },
+  {
+    "key": "K09488",
+    "speaker": "Jack",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "The sounds of the market.",
+    "ko": "시장 소리가 들리네."
+  },
+  {
+    "key": "K09489",
+    "speaker": "Jack",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "Maybe I should go before I buy anything.",
+    "ko": "뭘 사 버리기 전에 가는 게 좋겠어."
+  },
+  {
+    "key": "K09490",
+    "speaker": "NPC",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "Watch where you go, will ya!",
+    "ko": "앞 좀 보고 다녀!"
+  },
+  {
+    "key": "K09491",
+    "speaker": "NPC",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "Now it's come to that! Even the monks step on my chickens!",
+    "ko": "세상 말세로군! 이젠 수도사들까지 내 닭을 밟고 다니네!"
+  },
+  {
+    "key": "K09492",
+    "speaker": "Jack",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "If I talk to Tom now he'll insist I stay at the construction site and work.",
+    "ko": "지금 톰한테 말하면 공사장에 남아서 일하라고 할 거야."
+  },
+  {
+    "key": "K09493",
+    "speaker": "Jack",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "Am I really done out here?",
+    "ko": "여기서 할 일은 정말 다 끝났나?"
+  },
+  {
+    "key": "K09494",
+    "speaker": "Jack",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "I think I will go and see Tom later.",
+    "ko": "톰한테는 나중에 가 봐야겠다."
+  },
+  {
+    "key": "K09495",
+    "speaker": "Jack",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "The monk is not in there!",
+    "ko": "그 수도사는 거기 없어!"
+  },
+  {
+    "key": "K09496",
+    "speaker": "Jack",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "I would have seen him!",
+    "ko": "있었으면 내가 봤을 거야!"
+  },
+  {
+    "key": "K09497",
+    "speaker": "Clue/Note",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "I have never seen Alfred helping you with your cloth.",
+    "ko": "앨프리드가 네 천 일을 돕는 건 한 번도 못 봤어."
+  },
+  {
+    "key": "K09498",
+    "speaker": "Clue/Note",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "He does his work. And I do mine.",
+    "ko": "오빠는 오빠 일 하고, 나는 내 일 하는 거야."
+  },
+  {
+    "key": "K09499",
+    "speaker": "Clue/Note",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "Does Aliena help with the fulling?",
+    "ko": "알리에나도 축융을 도와?"
+  },
+  {
+    "key": "K09500",
+    "speaker": "Clue/Note",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "She did it all by herself first, but now she's paying the women of the village to do it.",
+    "ko": "처음엔 혼자 다 했는데, 지금은 마을 여자들한테 돈을 주고 맡겨."
+  },
+  {
+    "key": "K09501",
+    "speaker": "Clue/Note",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "But they don't like doing it. It's really hard work.",
+    "ko": "근데 다들 하기 싫어해. 정말 고된 일이거든."
+  },
+  {
+    "key": "K09502",
+    "speaker": "Clue/Note",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "At least I don't have to do the fulling.",
+    "ko": "적어도 난 축융은 안 해도 되니까."
+  },
+  {
+    "key": "K09503",
+    "speaker": "Clue/Note",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "There must be an easier way to do the fulling...",
+    "ko": "축융을 더 쉽게 하는 방법이 있을 텐데..."
+  },
+  {
+    "key": "K09504",
+    "speaker": "Clue/Note",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "We don't grind wheat with our hands anymore. So why do we still do the fulling like that?",
+    "ko": "밀은 이제 손으로 안 빻잖아. 그런데 축융은 왜 아직 그렇게 해?"
+  },
+  {
+    "key": "K09505",
+    "speaker": "Clue/Note",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "I don't know. Maybe because no one came up with a better way of doing it.",
+    "ko": "몰라. 더 나은 방법을 아무도 생각해 내지 못해서겠지."
+  },
+  {
+    "key": "K09506",
+    "speaker": "Jack",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "Fulling the wool is hard work, isn't it?",
+    "ko": "양모 축융은 고된 일이지?"
+  },
+  {
+    "key": "K09507",
+    "speaker": "Martha",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "Back breaking. That's why we don't have much cloth to sell.",
+    "ko": "허리가 끊어지지. 그래서 팔 천이 많지 않아."
+  },
+  {
+    "key": "K09508",
+    "speaker": "Martha",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "At least they sell well.",
+    "ko": "그래도 잘 팔리긴 해."
+  },
+  {
+    "key": "K09509",
+    "speaker": "Jack",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "I thought I had an idea.",
+    "ko": "좋은 생각이 난 줄 알았는데."
+  },
+  {
+    "key": "K09510",
+    "speaker": "Jack",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "Mh. Maybe not.",
+    "ko": "음. 아닌가 봐."
+  },
+  {
+    "key": "K09511",
+    "speaker": "Jack",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "Washing out the grease and the dirt from the wool takes hours.",
+    "ko": "양모에서 기름이랑 때를 빼는 데만 몇 시간이 걸려."
+  },
+  {
+    "key": "K09512",
+    "speaker": "Jack",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "There must be an easier way to do the fulling.",
+    "ko": "축융을 더 쉽게 하는 방법이 있을 텐데."
+  },
+  {
+    "key": "K09513",
+    "speaker": "Martha",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "I wish there was!",
+    "ko": "그런 게 있으면 좋겠다!"
+  },
+  {
+    "key": "K09514",
+    "speaker": "Item",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "No. That cloth is valuable.",
+    "ko": "안 돼. 그 천은 귀한 거야."
+  },
+  {
+    "key": "K09515",
+    "speaker": "Clue/Note",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "No, I haven't.",
+    "ko": "아니, 못 봤어."
+  },
+  {
+    "key": "K09516",
+    "speaker": "Clue/Note",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "Why? Did you pick a fight with him again?",
+    "ko": "왜? 또 오빠랑 싸웠어?"
+  },
+  {
+    "key": "K09517",
+    "speaker": "Clue/Note",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "He started it.",
+    "ko": "걔가 먼저 시작했어."
+  },
+  {
+    "key": "K09518",
+    "speaker": "Clue/Note",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "I heard that one before.",
+    "ko": "그 말 전에도 들었거든."
+  },
+  {
+    "key": "K09519",
+    "speaker": "Clue/Note",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "He did!",
+    "ko": "진짜라니까!"
+  },
+  {
+    "key": "K09520",
+    "speaker": "Clue/Note",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "She hasn't seen him.",
+    "ko": "마사는 못 봤대."
+  },
+  {
+    "key": "K09521",
+    "speaker": "Clue/Note",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "I doubt Martha knows about the book. But one of the monks might know.",
+    "ko": "마사가 그 책을 알 리는 없겠지. 그래도 수사들 중엔 아는 사람이 있을지도 몰라."
+  },
+  {
+    "key": "K09522",
+    "speaker": "Clue/Note",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "I have got ants in my pocket.",
+    "ko": "내 주머니에 개미가 있어."
+  },
+  {
+    "key": "K09523",
+    "speaker": "Clue/Note",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "Is that a good thing?",
+    "ko": "그게 좋은 거야?"
+  },
+  {
+    "key": "K09524",
+    "speaker": "Clue/Note",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "I don't know. Maybe you should ask Alfred, later...",
+    "ko": "글쎄. 나중에 앨프리드한테 물어보든가..."
+  },
+  {
+    "key": "K09525",
+    "speaker": "Clue/Note",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "Philip still wants me to read the Bible.",
+    "ko": "필립 수도원장님은 아직도 나더러 성경을 읽으래."
+  },
+  {
+    "key": "K09526",
+    "speaker": "Clue/Note",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "He sees something in you. I can tell by the way he talks to you.",
+    "ko": "잭한테서 뭔가를 보시는 거야. 말씀하시는 걸 보면 알아."
+  },
+  {
+    "key": "K09527",
+    "speaker": "Clue/Note",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "You mean when he's yelling at me with Tom?",
+    "ko": "톰이랑 같이 나한테 소리 지르실 때 말이야?"
+  },
+  {
+    "key": "K09528",
+    "speaker": "Clue/Note",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "No. I really think he believes you have a gift. I think that too, by the way.",
+    "ko": "아니. 정말로 재능이 있다고 믿으시는 것 같아. 참고로 나도 그렇게 생각해."
+  },
+  {
+    "key": "K09529",
+    "speaker": "Clue/Note",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "The gift of being yelled at, maybe.",
+    "ko": "혼나는 재능이겠지."
+  },
+  {
+    "key": "K09530",
+    "speaker": "Clue/Note",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "You think Philip wants me to work for him?",
+    "ko": "필립 수도원장님이 내가 자기 밑에서 일하길 바라시는 걸까?"
+  },
+  {
+    "key": "K09531",
+    "speaker": "Clue/Note",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "Maybe!",
+    "ko": "그럴지도!"
+  },
+  {
+    "key": "K09532",
+    "speaker": "Clue/Note",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "She's good at many things, but I won't let her finish my corbel.",
+    "ko": "마사는 못하는 게 없지만, 내 코벨을 마무리하게 두진 않을 거야."
+  },
+  {
+    "key": "K09533",
+    "speaker": "Jack",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "A monk in black. Did you see him?",
+    "ko": "검은 옷 입은 수도사 말이야. 혹시 봤어?"
+  },
+  {
+    "key": "K09534",
+    "speaker": "Martha",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "Yes. He was in a hurry to get away from the cathedral.",
+    "ko": "봤어. 대성당에서 엄청 급하게 빠져나가던데."
+  },
+  {
+    "key": "K09535",
+    "speaker": "Martha",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "Nearly knocked over a table.",
+    "ko": "탁자를 엎을 뻔했어."
+  },
+  {
+    "key": "K09536",
+    "speaker": "Jack",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "I'll tell you later!",
+    "ko": "나중에 말해 줄게!"
+  },
+  {
+    "key": "K09537",
+    "speaker": "Jack",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "He left the market!",
+    "ko": "시장을 빠져나갔어!"
+  },
+  {
+    "key": "K09538",
+    "speaker": "Clue/Note",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "If you ever want to borrow my slingshot, let me know.",
+    "ko": "새총 빌리고 싶으면 언제든 말해."
+  },
+  {
+    "key": "K09539",
+    "speaker": "Clue/Note",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "But that reminds me...",
+    "ko": "그러고 보니 생각났는데..."
+  },
+  {
+    "key": "K09540",
+    "speaker": "Clue/Note",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "There's wasps all over Kingsbridge.",
+    "ko": "킹스브리지 곳곳에 말벌이 있어."
+  },
+  {
+    "key": "K09541",
+    "speaker": "Clue/Note",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "If you find a wasp nest, you could put your slingshot to use.",
+    "ko": "말벌 둥지를 찾으면 새총을 써먹을 수 있겠네."
+  },
+  {
+    "key": "K09542",
+    "speaker": "Clue/Note",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "I will keep my eyes open and my slingshot ready!",
+    "ko": "눈 크게 뜨고 새총 준비해 둘게!"
+  },
+  {
+    "key": "K09543",
+    "speaker": "Clue/Note",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "Wasps in Kingsbridge? Nothing my slingshot can't handle.",
+    "ko": "킹스브리지에 말벌? 내 새총이면 문제없지."
+  },
+  {
+    "key": "K09544",
+    "speaker": "Clue/Note",
+    "scene": "B301_2110_Kingsbridge_Market",
+    "en": "I feel much safer already.",
+    "ko": "벌써 마음이 한결 놓인다."
+  },
+  {
+    "key": "K09545",
+    "speaker": "Clue/Note",
+    "scene": "B301_2131_Kingsbridge_Old_Mill",
+    "en": "No, they can't swim. Tried it.",
+    "ko": "아니, 개미는 헤엄 못 쳐. 해 봤어."
+  },
+  {
+    "key": "K09546",
+    "speaker": "Clue/Note",
+    "scene": "B301_2131_Kingsbridge_Old_Mill",
+    "en": "I should get back to work soon.",
+    "ko": "곧 일하러 돌아가야겠다."
+  },
+  {
+    "key": "K09547",
+    "speaker": "Clue/Note",
+    "scene": "B301_2131_Kingsbridge_Old_Mill",
+    "en": "Staring at the brook won't help.",
+    "ko": "개울만 쳐다본다고 뭐가 달라지진 않아."
+  },
+  {
+    "key": "K09548",
+    "speaker": "Jack",
+    "scene": "B301_2131_Kingsbridge_Old_Mill",
+    "en": "I don't see the Bible.",
+    "ko": "성경은 안 보이네."
+  },
+  {
+    "key": "K09549",
+    "speaker": "Jack",
+    "scene": "B301_2131_Kingsbridge_Old_Mill",
+    "en": "Even if I could find it, I doubt it would still be legible.",
+    "ko": "찾는다 해도 글씨를 알아볼 수 있을지 모르겠어."
+  },
+  {
+    "key": "K09550",
+    "speaker": "Item",
+    "scene": "B301_2131_Kingsbridge_Old_Mill",
+    "en": "That's a mad idea.",
+    "ko": "말도 안 되는 생각이야."
+  },
+  {
+    "key": "K09551",
+    "speaker": "Item",
+    "scene": "B301_2131_Kingsbridge_Old_Mill",
+    "en": "The Bible's gone.",
+    "ko": "성경은 사라졌어."
+  },
+  {
+    "key": "K09552",
+    "speaker": "Clue/Note",
+    "scene": "B301_2131_Kingsbridge_Old_Mill",
+    "en": "I wonder if Alfred would keep saying these things about Aliena if he knew that we were in love.",
+    "ko": "우리가 사랑하는 사이라는 걸 알아도 앨프리드가 알리에나에 대해 계속 그런 말을 할까."
+  },
+  {
+    "key": "K09553",
+    "speaker": "Item",
+    "scene": "B301_2131_Kingsbridge_Old_Mill",
+    "en": "I don't want to set them free. Not yet.",
+    "ko": "아직 풀어 주고 싶지 않아. 아직은."
+  },
+  {
+    "key": "K09554",
+    "speaker": "Clue/Note",
+    "scene": "B301_2131_Kingsbridge_Old_Mill",
+    "en": "I've spent too much time out here already. I should make haste.",
+    "ko": "여기서 너무 오래 있었어. 서둘러야겠다."
+  },
+  {
+    "key": "K09555",
+    "speaker": "Item",
+    "scene": "B301_2131_Kingsbridge_Old_Mill",
+    "en": "Mh. I don't see any squirrels or birds.",
+    "ko": "음. 다람쥐도 새도 안 보이네."
+  },
+  {
+    "key": "K09556",
+    "speaker": "Clue/Note",
+    "scene": "B301_2131_Kingsbridge_Old_Mill",
+    "en": "How can I focus on my corbel if I always have new ideas?",
+    "ko": "새 생각이 자꾸 떠오르는데 코벨에 어떻게 집중하라는 거야?"
+  },
+  {
+    "key": "K09557",
+    "speaker": "Clue/Note",
+    "scene": "B301_2131_Kingsbridge_Old_Mill",
+    "en": "Maybe one day we can build a mill that will do a fulling motion!",
+    "ko": "언젠가 축융하는 동작을 하는 방앗간을 지을 수 있을지도 몰라!"
+  },
+  {
+    "key": "K09558",
+    "speaker": "Clue/Note",
+    "scene": "B301_2131_Kingsbridge_Old_Mill",
+    "en": "That's not a bad idea!",
+    "ko": "나쁘지 않은 생각인데!"
+  },
+  {
+    "key": "K09559",
+    "speaker": "Clue/Note",
+    "scene": "B301_2131_Kingsbridge_Old_Mill",
+    "en": "But then the fullers would be out of a job.",
+    "ko": "그럼 축융공들은 일자리를 잃겠지."
+  },
+  {
+    "key": "K09560",
+    "speaker": "Clue/Note",
+    "scene": "B301_2131_Kingsbridge_Old_Mill",
+    "en": "But they were complaining about their hands...and there is probably other work for them.",
+    "ko": "하지만 다들 손이 아프다고 불평했고... 다른 일거리도 있을 거야."
+  },
+  {
+    "key": "K09561",
+    "speaker": "Clue/Note",
+    "scene": "B301_2131_Kingsbridge_Old_Mill",
+    "en": "And Allie and Martha could sell even more cloth and save money on the fulling.",
+    "ko": "그리고 앨리랑 마사는 천을 더 많이 팔고 축융 비용도 아낄 수 있고."
+  },
+  {
+    "key": "K09562",
+    "speaker": "Clue/Note",
+    "scene": "B301_2131_Kingsbridge_Old_Mill",
+    "en": "I won't do it today, but hell, I have to try to build a fulling mill!",
+    "ko": "오늘은 말고, 그래도 젠장, 축융 방앗간은 꼭 지어 봐야겠어!"
+  },
+  {
+    "key": "K09563",
+    "speaker": "Jack",
+    "scene": "B301_2131_Kingsbridge_Old_Mill",
+    "en": "I will build a fulling mill—not just yet, but soon!",
+    "ko": "축융 방앗간을 지을 거야—당장은 아니어도, 곧!"
+  },
+  {
+    "key": "K09564",
+    "speaker": "Jack",
+    "scene": "B301_2131_Kingsbridge_Old_Mill",
+    "en": "The water flow turns the wheel.",
+    "ko": "물살이 바퀴를 돌리고."
+  },
+  {
+    "key": "K09565",
+    "speaker": "Jack",
+    "scene": "B301_2131_Kingsbridge_Old_Mill",
+    "en": "Then there is more wheels.",
+    "ko": "그다음에 바퀴가 더 있고."
+  },
+  {
+    "key": "K09566",
+    "speaker": "Jack",
+    "scene": "B301_2131_Kingsbridge_Old_Mill",
+    "en": "And the millstone.",
+    "ko": "그리고 맷돌."
+  },
+  {
+    "key": "K09567",
+    "speaker": "Jack",
+    "scene": "B301_2131_Kingsbridge_Old_Mill",
+    "en": "The water flow turns the millstone.",
+    "ko": "물살이 맷돌을 돌리는 거야."
+  },
+  {
+    "key": "K09568",
+    "speaker": "Jack",
+    "scene": "B301_2131_Kingsbridge_Old_Mill",
+    "en": "So the motion of the water is used and transformed into another motion. The grinding.",
+    "ko": "그러니까 물의 움직임을 이용해서 다른 움직임으로 바꾸는 거지. 빻는 움직임으로."
+  },
+  {
+    "key": "K09569",
+    "speaker": "Jack",
+    "scene": "B301_2131_Kingsbridge_Old_Mill",
+    "en": "Shouldn't there be all kinds of motions possible?",
+    "ko": "그렇다면 온갖 움직임이 다 가능하지 않을까?"
+  },
+  {
+    "key": "K09570",
+    "speaker": "Jack",
+    "scene": "B301_2131_Kingsbridge_Old_Mill",
+    "en": "We use wheels to lift timber and stone up at the construction site.",
+    "ko": "공사장에서도 바퀴로 목재랑 돌을 끌어올리잖아."
+  },
+  {
+    "key": "K09571",
+    "speaker": "Jack",
+    "scene": "B301_2131_Kingsbridge_Old_Mill",
+    "en": "Maybe the right kind of mill could make a sawing motion. Or a hammering motion.",
+    "ko": "알맞은 방앗간이라면 톱질하는 움직임도 낼 수 있을지 몰라. 망치질하는 움직임도."
+  },
+  {
+    "key": "K09572",
+    "speaker": "Jack",
+    "scene": "B301_2131_Kingsbridge_Old_Mill",
+    "en": "I guess that's a challenge for another day.",
+    "ko": "그건 다음에 도전해 볼 일이겠지."
+  },
+  {
+    "key": "K09573",
+    "speaker": "Jack",
+    "scene": "B301_2131_Kingsbridge_Old_Mill",
+    "en": "When I find more time I will try to think of other mills we can build.",
+    "ko": "시간이 더 나면 우리가 지을 수 있는 다른 방앗간도 생각해 봐야지."
+  },
+  {
+    "key": "K09574",
+    "speaker": "Jack",
+    "scene": "B301_2131_Kingsbridge_Old_Mill",
+    "en": "The water is there - the wheels are there. Why stop at grinding?",
+    "ko": "물도 있고 - 바퀴도 있어. 왜 빻는 데서 멈춰?"
+  },
+  {
+    "key": "K09575",
+    "speaker": "Clue/Note",
+    "scene": "B301_2160_Kingsbridge_Mill_Int",
+    "en": "Do you know what I call your brother Alfred sometimes?",
+    "ko": "내가 가끔 네 형 앨프리드를 뭐라고 부르는지 알아?"
+  },
+  {
+    "key": "K09576",
+    "speaker": "Clue/Note",
+    "scene": "B301_2160_Kingsbridge_Mill_Int",
+    "en": "Ant face!",
+    "ko": "개미 낯짝!"
+  },
+  {
+    "key": "K09577",
+    "speaker": "Clue/Note",
+    "scene": "B301_2160_Kingsbridge_Mill_Int",
+    "en": "You'll see!",
+    "ko": "두고 봐!"
+  },
+  {
+    "key": "K09578",
+    "speaker": "Clue/Note",
+    "scene": "B301_2160_Kingsbridge_Mill_Int",
+    "en": "Sometimes I don't even know if he's listening...",
+    "ko": "가끔은 걔가 듣고 있기나 한지 모르겠어..."
+  },
+  {
+    "key": "K09579",
+    "speaker": "Item",
+    "scene": "B301_2160_Kingsbridge_Mill_Int",
+    "en": "No. I'll keep mine.",
+    "ko": "아니. 내 건 내가 가질래."
+  },
+  {
+    "key": "K09580",
+    "speaker": "Clue/Note",
+    "scene": "B301_2160_Kingsbridge_Mill_Int",
+    "en": "What am I doing here? Tom will kill me if he finds out I was just playing with ants.",
+    "ko": "내가 여기서 뭐 하는 거지? 개미나 가지고 놀았다는 걸 알면 톰이 날 죽이려 들 거야."
+  },
+  {
+    "key": "K09581",
+    "speaker": "Jack",
+    "scene": "B301_2160_Kingsbridge_Mill_Int",
+    "en": "Do you mind?",
+    "ko": "이봐, 뭐 하는 거야?"
+  },
+  {
+    "key": "K09582",
+    "speaker": "Jonathan",
+    "scene": "B301_2160_Kingsbridge_Mill_Int",
+    "en": "My ants!",
+    "ko": "내 개미!"
+  },
+  {
+    "key": "K09583",
+    "speaker": "Jack",
+    "scene": "B301_2160_Kingsbridge_Mill_Int",
+    "en": "I just took a few.",
+    "ko": "몇 마리만 가져갔어."
+  },
+  {
+    "key": "K09584",
+    "speaker": "Jack",
+    "scene": "B301_2160_Kingsbridge_Mill_Int",
+    "en": "They aren't all your ants.",
+    "ko": "개미가 다 네 거는 아니잖아."
+  },
+  {
+    "key": "K09585",
+    "speaker": "Jack",
+    "scene": "B301_2160_Kingsbridge_Mill_Int",
+    "en": "No, the other ants are his.",
+    "ko": "아니, 나머지 개미는 쟤 거야."
+  }
+]

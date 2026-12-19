@@ -1,0 +1,1892 @@
+[
+  {
+    "key": "K09956",
+    "speaker": "Jack",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Don't always run off, Jonathan! Or I'll get in trouble with...",
+    "ko": "자꾸 도망가지 마, 조너선! 안 그러면 내가 혼나..."
+  },
+  {
+    "key": "K09957",
+    "speaker": "Jack",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Do you mind if we sit here?",
+    "ko": "여기 좀 앉아도 돼?"
+  },
+  {
+    "key": "K09958",
+    "speaker": "Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "And how are you two?",
+    "ko": "둘 다 잘 지냈어?"
+  },
+  {
+    "key": "K09959",
+    "speaker": "Jack",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Say. I wanted to talk to you, because...",
+    "ko": "저기. 할 얘기가 있어서 왔는데..."
+  },
+  {
+    "key": "K09960",
+    "speaker": "Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Yes, Jack Jackson?",
+    "ko": "응, 잭 잭슨?"
+  },
+  {
+    "key": "K09961",
+    "speaker": "Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Yes, Jack Builder?",
+    "ko": "응, 잭 빌더?"
+  },
+  {
+    "key": "K09962",
+    "speaker": "Jonathan",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "I like you. You are beautiful!",
+    "ko": "누나 좋아. 예뻐!"
+  },
+  {
+    "key": "K09963",
+    "speaker": "Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Why, thank you, Jonathan.",
+    "ko": "어머, 고마워, 조너선."
+  },
+  {
+    "key": "K09964",
+    "speaker": "Philip",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Jonathan!",
+    "ko": "조너선!"
+  },
+  {
+    "key": "K09965",
+    "speaker": "Jack",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "He's here!",
+    "ko": "왔다!"
+  },
+  {
+    "key": "K09966",
+    "speaker": "Jonathan",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "I'm coming!",
+    "ko": "가요!"
+  },
+  {
+    "key": "K09967",
+    "speaker": "Jonathan",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Jack loves you!",
+    "ko": "잭이 누나 사랑한대!"
+  },
+  {
+    "key": "K09968",
+    "speaker": "NPC",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "(laughs heartily)",
+    "ko": "(호탕하게 웃는다)"
+  },
+  {
+    "key": "K09969",
+    "speaker": "Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "I was just about to ask if you think that Jonathan suspects anything.",
+    "ko": "조너선이 뭔가 눈치챈 것 같냐고 물어보려던 참이었어."
+  },
+  {
+    "key": "K09970",
+    "speaker": "Jack",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "I swear on this very Bible that I don't know what you are talking about.",
+    "ko": "이 성경에 대고 맹세하는데, 무슨 말인지 전혀 모르겠어."
+  },
+  {
+    "key": "K09971",
+    "speaker": "Choice",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "(falls)",
+    "ko": "(빠진다)"
+  },
+  {
+    "key": "K09972",
+    "speaker": "Jack",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "(coughs and spits water)",
+    "ko": "(콜록거리며 물을 뱉는다)"
+  },
+  {
+    "key": "K09973",
+    "speaker": "Jack",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Cold!",
+    "ko": "차가워!"
+  },
+  {
+    "key": "K09974",
+    "speaker": "Jack",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Cold, cold cold!",
+    "ko": "차가워, 차가워, 차가워!"
+  },
+  {
+    "key": "K09975",
+    "speaker": "Jack",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "I lost my Bible.",
+    "ko": "성경 잃어버렸어."
+  },
+  {
+    "key": "K09976",
+    "speaker": "Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "I'm sorry. But no bad deed goes unpunished.",
+    "ko": "안됐다. 하지만 나쁜 짓은 꼭 벌을 받는 법이지."
+  },
+  {
+    "key": "K09977",
+    "speaker": "Jack",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "But we haven't done anything bad, yet.",
+    "ko": "우린 아직 나쁜 짓 안 했잖아."
+  },
+  {
+    "key": "K09978",
+    "speaker": "Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "You burned down the cathedral.",
+    "ko": "대성당을 태워 먹었잖아."
+  },
+  {
+    "key": "K09979",
+    "speaker": "Jack",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "My lady!",
+    "ko": "아가씨!"
+  },
+  {
+    "key": "K09980",
+    "speaker": "Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "You dangerous feral beast from the woods.",
+    "ko": "숲에서 온 위험한 야생 짐승 같으니."
+  },
+  {
+    "key": "K09981",
+    "speaker": "Jack",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "If God hates me for that, he has a strange way of showing it.",
+    "ko": "하느님이 그 일로 날 미워하신다면, 참 묘한 방식으로 보여 주시네."
+  },
+  {
+    "key": "K09982",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "(hums Jack's song)",
+    "ko": "(잭의 노래를 흥얼거린다)"
+  },
+  {
+    "key": "K09983",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "You remembered it.",
+    "ko": "기억하고 있었네."
+  },
+  {
+    "key": "K09984",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "You sang it the first time when we sat here together.",
+    "ko": "우리가 처음 여기 같이 앉았을 때 불러 줬잖아."
+  },
+  {
+    "key": "K09985",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "And you were dangling your feet in the brook lost in thought. Just like today.",
+    "ko": "그리고 넌 생각에 잠겨 개울에 발을 담그고 있었지. 오늘처럼."
+  },
+  {
+    "key": "K09986",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Why can't it be always like this, Jack?",
+    "ko": "왜 늘 이럴 수는 없을까, 잭?"
+  },
+  {
+    "key": "K09987",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "I know what you mean.",
+    "ko": "무슨 말인지 알아."
+  },
+  {
+    "key": "K09988",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "I hate pretending that I don't love you.",
+    "ko": "사랑하지 않는 척하는 거 정말 싫어."
+  },
+  {
+    "key": "K09989",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Then don't!",
+    "ko": "그럼 하지 마!"
+  },
+  {
+    "key": "K09990",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Jack—",
+    "ko": "잭—"
+  },
+  {
+    "key": "K09991",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "I know—",
+    "ko": "알아—"
+  },
+  {
+    "key": "K09992",
+    "speaker": "Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Shouldn't you be working, Jack Jackson?",
+    "ko": "일하고 있어야 하는 거 아니야, 잭 잭슨?"
+  },
+  {
+    "key": "K09993",
+    "speaker": "Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Shouldn't you be working, Jack Builder?",
+    "ko": "일하고 있어야 하는 거 아니야, 잭 빌더?"
+  },
+  {
+    "key": "K09994",
+    "speaker": "Jack",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Us?",
+    "ko": "우리?"
+  },
+  {
+    "key": "K09995",
+    "speaker": "Jack",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "No, as it happens my young friend here is a bit disgruntled with his superiors and needed a break.",
+    "ko": "아니, 마침 여기 내 어린 친구가 윗사람들한테 좀 불만이 있어서 쉬어야 했거든."
+  },
+  {
+    "key": "K09996",
+    "speaker": "Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Oh, is that so?",
+    "ko": "어머, 그래?"
+  },
+  {
+    "key": "K09997",
+    "speaker": "Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Maybe you would like to come and work for me, Jonathan?",
+    "ko": "그럼 나한테 와서 일할래, 조너선?"
+  },
+  {
+    "key": "K09998",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "You know—",
+    "ko": "있잖아—"
+  },
+  {
+    "key": "K09999",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Back in the forest my mother made up the rules herself. But they all made sense, somehow.",
+    "ko": "숲에서는 어머니가 규칙을 직접 정했어. 그래도 다 어떻게든 말이 됐지."
+  },
+  {
+    "key": "K10000",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Here everything is complicated.",
+    "ko": "여기선 모든 게 복잡해."
+  },
+  {
+    "key": "K10001",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "I know. Rules everywhere.",
+    "ko": "알아. 어딜 가나 규칙이지."
+  },
+  {
+    "key": "K10002",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Why is it that Tom can't tell Philip that Jonathan is his son?",
+    "ko": "톰은 왜 조너선이 자기 아들이라고 필립한테 말 못 하는 걸까?"
+  },
+  {
+    "key": "K10003",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "He's so happy when he's around Jonathan.",
+    "ko": "조너선이랑 있으면 그렇게 행복해하는데."
+  },
+  {
+    "key": "K10004",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Tom's rules. And Philip's, probably.",
+    "ko": "톰의 규칙이지. 아마 필립의 규칙이기도 하고."
+  },
+  {
+    "key": "K10005",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Tom believes he has lost the right to be Jonathan's father.",
+    "ko": "톰은 조너선의 아버지가 될 자격을 잃었다고 생각해."
+  },
+  {
+    "key": "K10006",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "As he gave up on him when he was born.",
+    "ko": "태어났을 때 버렸으니까."
+  },
+  {
+    "key": "K10007",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "That's what Martha said.",
+    "ko": "마사가 그러더라."
+  },
+  {
+    "key": "K10008",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "And what about us?",
+    "ko": "그럼 우리는?"
+  },
+  {
+    "key": "K10009",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "When will we tell the other people about us?",
+    "ko": "우리 얘기는 언제 사람들한테 할 거야?"
+  },
+  {
+    "key": "K10010",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "I guess when we are ready to play by their rules.",
+    "ko": "우리가 그 사람들 규칙대로 할 준비가 되면."
+  },
+  {
+    "key": "K10011",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Or they by ours!",
+    "ko": "아니면 그 사람들이 우리 규칙대로 하든지!"
+  },
+  {
+    "key": "K10012",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Your father meant well.",
+    "ko": "아버님은 좋은 뜻으로 그러신 거야."
+  },
+  {
+    "key": "K10013",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "I'm sure he did.",
+    "ko": "분명 그러셨을 거야."
+  },
+  {
+    "key": "K10014",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Did he? He never loved anyone. Not even my mother.",
+    "ko": "그랬을까? 아버지는 아무도 사랑하지 않았어. 어머니조차도."
+  },
+  {
+    "key": "K10015",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "It was not my fault we lost the earldom.",
+    "ko": "백작령을 잃은 건 내 잘못이 아니었어."
+  },
+  {
+    "key": "K10016",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "How could Father make me swear that oath?",
+    "ko": "아버지는 어떻게 나한테 그런 맹세를 시킬 수 있었을까?"
+  },
+  {
+    "key": "K10017",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "It's not my responsibility.",
+    "ko": "그건 내 책임이 아니야."
+  },
+  {
+    "key": "K10018",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "The war never ends, and he always needs more money.",
+    "ko": "전쟁은 끝나지 않고, 돈은 늘 더 필요하대."
+  },
+  {
+    "key": "K10019",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "And I pay him to fight for the man who killed our father.",
+    "ko": "게다가 난 아버지를 죽인 사람을 위해 싸우라고 돈을 대고 있어."
+  },
+  {
+    "key": "K10020",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "King Stephen. To get the earldom back from him.",
+    "ko": "스티븐 왕. 그 사람한테서 백작령을 되찾으려고."
+  },
+  {
+    "key": "K10021",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Yes. But you know, I don't even want that.",
+    "ko": "응. 그런데 있잖아, 난 그걸 원하지도 않아."
+  },
+  {
+    "key": "K10022",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Everything I've built here, what we have—",
+    "ko": "내가 여기서 일군 것, 우리가 가진 것—"
+  },
+  {
+    "key": "K10023",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "I have all that because I'm not my father's daughter anymore.",
+    "ko": "그걸 다 가질 수 있는 건 내가 더는 아버지의 딸이 아니라서야."
+  },
+  {
+    "key": "K10024",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "I'm afraid that, if Richard becomes earl, I'll lose much more than the money he's wasting now.",
+    "ko": "리처드가 백작이 되면, 지금 그 애가 날리는 돈보다 훨씬 많은 걸 잃을까 봐 두려워."
+  },
+  {
+    "key": "K10025",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "I'm afraid that, if Sir Catface wins back our earldom, I'll lose much more than the money he's wasting now.",
+    "ko": "캣페이스 경이 백작령을 되찾으면, 지금 그 사람이 날리는 돈보다 훨씬 많은 걸 잃을까 봐 두려워."
+  },
+  {
+    "key": "K10026",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Have you heard from Sir Catface?",
+    "ko": "캣페이스 경한테서 소식 있어?"
+  },
+  {
+    "key": "K10027",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Have you heard from your brother?",
+    "ko": "동생한테서 소식 있어?"
+  },
+  {
+    "key": "K10028",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Don't be cross with Tom.",
+    "ko": "톰한테 화내지 마."
+  },
+  {
+    "key": "K10029",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "I think he wishes Alfred was more capable than he really is.",
+    "ko": "톰은 앨프리드가 실제보다 더 유능했으면 하는 것 같아."
+  },
+  {
+    "key": "K10030",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "He wants Alfred to be his successor, after all.",
+    "ko": "어쨌든 앨프리드를 후계자로 삼고 싶어 하잖아."
+  },
+  {
+    "key": "K10031",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Perhaps he could be, if he only put his mind to it!",
+    "ko": "마음만 먹으면 될 수도 있겠지!"
+  },
+  {
+    "key": "K10032",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "I mean, even I could do it!",
+    "ko": "아니, 나도 할 수 있겠다!"
+  },
+  {
+    "key": "K10033",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "I'm sure you could!",
+    "ko": "당연히 할 수 있지!"
+  },
+  {
+    "key": "K10034",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "But who would want to build a cathedral anyway?",
+    "ko": "근데 대성당 같은 걸 누가 짓고 싶어 하겠어?"
+  },
+  {
+    "key": "K10035",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Did you fight with Tom again?",
+    "ko": "톰이랑 또 싸웠어?"
+  },
+  {
+    "key": "K10036",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Tom always takes Alfred's side.",
+    "ko": "톰은 늘 앨프리드 편만 들어."
+  },
+  {
+    "key": "K10037",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "He is Alfred's father. He worries about him.",
+    "ko": "앨프리드 아버지잖아. 걱정되는 거지."
+  },
+  {
+    "key": "K10038",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "It was the same with Richard.",
+    "ko": "리처드도 그랬어."
+  },
+  {
+    "key": "K10039",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "If Tom's worried about Alfred, then why is he always telling me off?",
+    "ko": "앨프리드가 걱정되면서 왜 맨날 나만 혼내?"
+  },
+  {
+    "key": "K10040",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Because you are the clever one. He probably worries about Alfred.",
+    "ko": "네가 똑똑하니까. 아마 앨프리드가 걱정돼서일 거야."
+  },
+  {
+    "key": "K10041",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Hey, it's not my fault that he's a bit...slow in the head.",
+    "ko": "아니, 걔가 좀... 머리가 둔한 게 내 잘못은 아니잖아."
+  },
+  {
+    "key": "K10042",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Hey, it's not my fault that I'm smarter than Alfred. Everyone's smarter than Alfred.",
+    "ko": "아니, 내가 앨프리드보다 똑똑한 게 내 잘못은 아니잖아. 앨프리드보다는 다 똑똑하다고."
+  },
+  {
+    "key": "K10043",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Tom thinks you should know better.",
+    "ko": "톰은 네가 더 철이 들었어야 한다고 생각하는 거야."
+  },
+  {
+    "key": "K10044",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "What was that book called, again?",
+    "ko": "그 책 제목이 뭐였지?"
+  },
+  {
+    "key": "K10045",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "The ”Amores.”",
+    "ko": "『사랑의 노래』."
+  },
+  {
+    "key": "K10046",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "By Ovid.",
+    "ko": "오비디우스가 쓴 거."
+  },
+  {
+    "key": "K10047",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Were you still reading the Bible?",
+    "ko": "아직도 성경 읽고 있었어?"
+  },
+  {
+    "key": "K10048",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Philip insists. I bet he'll be angry that I lost it.",
+    "ko": "필립이 꼭 읽으래. 잃어버렸다고 화낼 게 뻔해."
+  },
+  {
+    "key": "K10049",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Don't worry - he will still keep teaching you. I think he sees something in you!",
+    "ko": "걱정 마. 그래도 계속 가르쳐 줄 거야. 너한테서 뭔가를 본 것 같거든!"
+  },
+  {
+    "key": "K10050",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Maybe I should become a monk!",
+    "ko": "차라리 수도사가 될까 봐!"
+  },
+  {
+    "key": "K10051",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Oh, but you aren't allowed to kiss monks...",
+    "ko": "어머, 수도사한테는 입 맞추면 안 되는데..."
+  },
+  {
+    "key": "K10052",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "I shall love you like a brother then.",
+    "ko": "그럼 형제처럼 사랑해 줄게."
+  },
+  {
+    "key": "K10053",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "That's not funny.",
+    "ko": "하나도 안 웃겨."
+  },
+  {
+    "key": "K10054",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Say. What was that book called you told me about last time we met?",
+    "ko": "그런데. 지난번에 만났을 때 말해 준 그 책 제목이 뭐였지?"
+  },
+  {
+    "key": "K10055",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "The “Amores.“ By Ovid.",
+    "ko": "『사랑의 노래』. 오비디우스가 쓴 거야."
+  },
+  {
+    "key": "K10056",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "I've only heard about it. From a travelling scholar.",
+    "ko": "이름만 들어 봤어. 떠돌이 학자한테서."
+  },
+  {
+    "key": "K10057",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "The title sounds promising—",
+    "ko": "제목은 그럴듯한데—"
+  },
+  {
+    "key": "K10058",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "But maybe it's not as interesting as we think.",
+    "ko": "생각만큼 재미있지 않을 수도 있어."
+  },
+  {
+    "key": "K10059",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Let's find out.",
+    "ko": "알아보자."
+  },
+  {
+    "key": "K10060",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "I'll ask around Kingsbridge and see what I can find!",
+    "ko": "킹스브리지에서 수소문해 볼게!"
+  },
+  {
+    "key": "K10061",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "It's like stone carving.",
+    "ko": "돌 조각이랑 비슷해."
+  },
+  {
+    "key": "K10062",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "When I first look at a piece of stone, I start to imagine what it could become. ",
+    "ko": "처음 돌덩이를 보면 그게 뭐가 될 수 있을지 상상하기 시작해. "
+  },
+  {
+    "key": "K10063",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Corbels. Squirrels. It's like I can already see them.",
+    "ko": "코벨. 다람쥐. 벌써 눈에 보이는 것 같아."
+  },
+  {
+    "key": "K10064",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "But it's only when you work on it that you learn what you can and you can't do with it.",
+    "ko": "하지만 직접 다뤄 봐야 그 돌로 뭘 할 수 있고 뭘 못 하는지 알게 돼."
+  },
+  {
+    "key": "K10065",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "If you do this the stone will break - if you do that it will look great.",
+    "ko": "이렇게 하면 돌이 깨지고, 저렇게 하면 멋지게 나오지."
+  },
+  {
+    "key": "K10066",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "We will tell people about us when we're sure it won't...break anything.",
+    "ko": "우리 얘기는 아무것도... 깨지지 않겠다는 확신이 들 때 사람들한테 하자."
+  },
+  {
+    "key": "K10067",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "I bet only good stone can be used for the pillars, right?",
+    "ko": "기둥에는 좋은 돌만 쓸 수 있겠지?"
+  },
+  {
+    "key": "K10068",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Because they carry all the weight?",
+    "ko": "무게를 다 떠받치니까?"
+  },
+  {
+    "key": "K10069",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "That's why Tom and Philip keep nagging you.",
+    "ko": "그래서 톰이랑 필립이 자꾸 잔소리하는 거야."
+  },
+  {
+    "key": "K10070",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "They want the best for you and for themselves—which is you.",
+    "ko": "너한테도, 자기들한테도 제일 좋은 걸 바라는 거지—그게 바로 너고."
+  },
+  {
+    "key": "K10071",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "If you say so.",
+    "ko": "그렇다면야."
+  },
+  {
+    "key": "K10072",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "I know so. I want the same.",
+    "ko": "그렇다니까. 나도 같은 걸 바라."
+  },
+  {
+    "key": "K10073",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "One day we'll tell everyone everything about us, Allie! All of them!",
+    "ko": "언젠가는 우리 얘기를 다 털어놓을 거야, 앨리! 모두한테!"
+  },
+  {
+    "key": "K10074",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Maybe not everything, Jack Jackson.",
+    "ko": "다는 말고, 잭 잭슨."
+  },
+  {
+    "key": "K10075",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Maybe not everything, Jack Builder.",
+    "ko": "다는 말고, 잭 빌더."
+  },
+  {
+    "key": "K10076",
+    "speaker": "Jack",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "What's going on!?",
+    "ko": "무슨 일이지!?"
+  },
+  {
+    "key": "K10077",
+    "speaker": "Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "We better go and find out.",
+    "ko": "가서 알아보는 게 좋겠어."
+  },
+  {
+    "key": "K10078",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "It's like trading wool.",
+    "ko": "양모 거래랑 비슷해."
+  },
+  {
+    "key": "K10079",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Trading wool is a bit like what my father did.",
+    "ko": "양모 거래는 아버지가 하던 일이랑 좀 비슷해."
+  },
+  {
+    "key": "K10080",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Talking to people, negotiating, trading—it's fun, actually!",
+    "ko": "사람들이랑 얘기하고, 흥정하고, 거래하고—사실 재미있어!"
+  },
+  {
+    "key": "K10081",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Talking to people is fun?",
+    "ko": "사람들이랑 얘기하는 게 재미있어?"
+  },
+  {
+    "key": "K10082",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "You listen to what they have to say. What they have to offer. What they're looking for.",
+    "ko": "상대가 하는 말을 들어. 뭘 내놓을 수 있는지. 뭘 찾고 있는지."
+  },
+  {
+    "key": "K10083",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "Then you come up with an offer where everyone profits. Including you.",
+    "ko": "그다음에 모두가 이득을 보는 제안을 내놓는 거지. 나까지 포함해서."
+  },
+  {
+    "key": "K10084",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "I get it.",
+    "ko": "알겠어."
+  },
+  {
+    "key": "K10085",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "We'll tell people about us when we come up with an offer that suits them and us.",
+    "ko": "우리 얘기는 그 사람들과 우리 모두에게 맞는 제안이 떠오르면 하자."
+  },
+  {
+    "key": "K10086",
+    "speaker": "Jack and Aliena",
+    "scene": "B301_D07_AlienaJackDate",
+    "en": "And you should try to remember why Tom and Philip keep nagging you.",
+    "ko": "그리고 톰이랑 필립이 왜 자꾸 잔소리하는지 잊지 마."
+  },
+  {
+    "key": "K10087",
+    "speaker": "Choice",
+    "scene": "B301_D8",
+    "en": "(Look at Aliena)",
+    "ko": "(알리에나를 본다)"
+  },
+  {
+    "key": "K10088",
+    "speaker": "Choice",
+    "scene": "B301_D8",
+    "en": "(Continue working)",
+    "ko": "(계속 일한다)"
+  },
+  {
+    "key": "K10089",
+    "speaker": "Choice",
+    "scene": "B301_D08_TravelDialogs",
+    "en": "The earl had been right to destroy the mill, and I told them that. The peasants shouted and cried that the earl had also burnt their fields, destroyed their houses and taken their livestock from them. A few of them had even been killed. Philip told them to go to Kingsbridge for food. As we rode on, he said nothing. Maybe he wondered about my defence of Percy Hamleigh. Or he had begun to lose hope that he would solve his problems with the earl in Shiring.",
+    "ko": "백작이 방앗간을 부순 건 옳았다고 나는 말했다. 농민들은 백작이 밭도 불태우고 집도 부수고 가축도 빼앗아 갔다며 소리치고 울부짖었다. 몇 명은 죽기까지 했다고 했다. 필립은 그들에게 킹스브리지로 가서 먹을 것을 얻으라고 했다. 다시 길을 떠난 뒤 필립은 아무 말도 하지 않았다. 내가 퍼시 햄리를 두둔한 것이 마음에 걸렸는지도 모른다. 아니면 샤이어링에서 백작과의 문제를 풀 수 있으리라는 희망을 잃기 시작했는지도."
+  },
+  {
+    "key": "K10090",
+    "speaker": "Choice",
+    "scene": "B301_D08_TravelDialogs",
+    "en": "I asked why they had built an illegal mill. The peasants told us that milling taxes had doubled in their village. The peasants shouted and cried that the earl had also burnt their fields, destroyed their houses and taken their livestock from them. A few of them had even been killed. Philip told them to go to Kingsbridge for food. As we rode on, he said nothing. Maybe he had begun to lose hope that he would ever solve his problems with the earl in Shiring.",
+    "ko": "나는 왜 불법 방앗간을 지었느냐고 물었다. 농민들은 마을의 방아세가 두 배로 올랐다고 했다. 농민들은 백작이 밭도 불태우고 집도 부수고 가축도 빼앗아 갔다며 소리치고 울부짖었다. 몇 명은 죽기까지 했다고 했다. 필립은 그들에게 킹스브리지로 가서 먹을 것을 얻으라고 했다. 다시 길을 떠난 뒤 필립은 아무 말도 하지 않았다. 샤이어링에서 백작과의 문제를 풀 수 있으리라는 희망을 잃기 시작했는지도 모른다."
+  },
+  {
+    "key": "K10091",
+    "speaker": "Choice",
+    "scene": "B301_D08_TravelDialogs",
+    "en": "I asked with a stern voice what had happened to the men. The old woman cackled and said that they had played with fire. When Philip asked that she should, by God, answer my question she became serious. She told him that these men were poachers caught by the earl's men hunting in his forests. Philip rode on and when I caught up with him I could see that now more than ever, he was determined to talk to Percy Hamleigh.",
+    "ko": "나는 엄한 목소리로 저 남자들에게 무슨 일이 있었느냐고 물었다. 노파는 낄낄거리며 그자들이 불장난을 했다고 했다. 필립이 하느님께 맹세코 내 물음에 대답하라고 하자 노파는 진지해졌다. 노파는 그 남자들이 백작의 숲에서 사냥하다 백작의 부하들에게 붙잡힌 밀렵꾼이라고 했다. 필립은 말을 몰아 떠났고, 내가 따라잡았을 때 그는 어느 때보다도 퍼시 햄리와 담판을 짓겠다는 결심이 굳어 보였다."
+  },
+  {
+    "key": "K10092",
+    "speaker": "Choice",
+    "scene": "B301_D08_TravelDialogs",
+    "en": "I confronted the old woman and called her a thief. The old woman cackled and said that there is nothing wrong in taking from dead thieves. When Philip told her it was still a sin, she became serious and gave him the coins. She told him that these men were poachers who were caught by the earl's men hunting in his forests. Philip rode on, and when I caught up with him I could see that now more than ever, he was determined to talk to Percy Hamleigh.",
+    "ko": "나는 노파를 몰아세우며 도둑이라고 불렀다. 노파는 낄낄거리며 죽은 도둑들 물건을 가져가는 게 무슨 잘못이냐고 했다. 필립이 그래도 죄라고 하자 노파는 진지해지더니 그에게 동전을 내주었다. 노파는 그 남자들이 백작의 숲에서 사냥하다 백작의 부하들에게 붙잡힌 밀렵꾼이라고 했다. 필립은 말을 몰아 떠났고, 내가 따라잡았을 때 그는 어느 때보다도 퍼시 햄리와 담판을 짓겠다는 결심이 굳어 보였다."
+  },
+  {
+    "key": "K10093",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_D08_Workers",
+    "en": "Now he's a hard worker, isn't he?",
+    "ko": "저 양반 참 열심히 일하지, 안 그래?"
+  },
+  {
+    "key": "K10094",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_D08_Workers",
+    "en": "True he's a hard worker—that he is!",
+    "ko": "맞아, 열심히 일하지—암, 그렇고말고!"
+  },
+  {
+    "key": "K10095",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_D08_Workers",
+    "en": "But also the man knows how to take a break!",
+    "ko": "근데 쉴 줄도 아는 사람이야!"
+  },
+  {
+    "key": "K10096",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_D08_Workers",
+    "en": "And he knows when to give others room for a break!",
+    "ko": "남들 쉬게 해 줄 줄도 알고!"
+  },
+  {
+    "key": "K10097",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_D08_Workers",
+    "en": "This is not your break!",
+    "ko": "지금 네 쉬는 시간 아니거든!"
+  },
+  {
+    "key": "K10098",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_D08_Workers",
+    "en": "You've been taking a shit for half a day and used up yours. Now don't you start and ruin mine too!",
+    "ko": "넌 반나절이나 똥 싸느라 네 쉬는 시간 다 써 버렸잖아. 내 쉬는 시간까지 망치지 마!"
+  },
+  {
+    "key": "K10099",
+    "speaker": "Jack",
+    "scene": "B301_D08_Workers",
+    "en": "Oh wow. Look at them go.",
+    "ko": "와. 제대로 붙었네."
+  },
+  {
+    "key": "K10100",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_D08_Workers",
+    "en": "When I take a break you take one too!",
+    "ko": "쉬려면 나 쉴 때 같이 쉬어!"
+  },
+  {
+    "key": "K10101",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_D08_Workers",
+    "en": "Has your wife been cooking again, eh?!",
+    "ko": "마누라가 또 요리했냐, 응?!"
+  },
+  {
+    "key": "K10102",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_D08_Workers",
+    "en": "How dare you! Go drink yourself to death!",
+    "ko": "이게 감히! 가서 술이나 퍼마시다 뒈져라!"
+  },
+  {
+    "key": "K10103",
+    "speaker": "Jack",
+    "scene": "B301_D08_Workers",
+    "en": "The Prior.",
+    "ko": "수도원장님."
+  },
+  {
+    "key": "K10104",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_D08_Workers",
+    "en": "Oh yes! Prior Philip's not running around drunk now, is he?!",
+    "ko": "아, 그래! 필립 수도원장님은 지금 술 취해서 돌아다니진 않잖아, 안 그래?!"
+  },
+  {
+    "key": "K10105",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_D08_Workers",
+    "en": "No, he's not! And I'm not either—I'm sitting!",
+    "ko": "안 그러시지! 나도 안 그래—난 앉아 있잖아!"
+  },
+  {
+    "key": "K10106",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_D08_Workers",
+    "en": "And there's my problem, right there!",
+    "ko": "바로 그게 문제라고!"
+  },
+  {
+    "key": "K10107",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_D08_Workers",
+    "en": "Get up and push!",
+    "ko": "일어나서 밀어!"
+  },
+  {
+    "key": "K10108",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_D08_Workers",
+    "en": "Philip would!",
+    "ko": "필립 님이라면 미셨을 거다!"
+  },
+  {
+    "key": "K10109",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_D08_Workers",
+    "en": "No he wouldn't!",
+    "ko": "아니, 안 미셨을걸!"
+  },
+  {
+    "key": "K10110",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_D08_Workers",
+    "en": "A break is like a Sunday!",
+    "ko": "쉬는 시간은 주일 같은 거야!"
+  },
+  {
+    "key": "K10111",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_D08_Workers",
+    "en": "It's a sin to work on a Sunday!",
+    "ko": "주일에 일하는 건 죄라고!"
+  },
+  {
+    "key": "K10112",
+    "speaker": "Jack",
+    "scene": "B301_D08_Workers",
+    "en": "That's true.",
+    "ko": "그건 맞는 말이네."
+  },
+  {
+    "key": "K10113",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_D08_Workers",
+    "en": "It's not a Sunday!",
+    "ko": "오늘 주일 아니거든!"
+  },
+  {
+    "key": "K10114",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_D08_Workers",
+    "en": "But it's my break!",
+    "ko": "그래도 내 쉬는 시간이야!"
+  },
+  {
+    "key": "K10115",
+    "speaker": "Jack",
+    "scene": "B301_D08_Workers",
+    "en": "Alfred Builder.",
+    "ko": "앨프리드 빌더."
+  },
+  {
+    "key": "K10116",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_D08_Workers",
+    "en": "Oh, he's a good example.",
+    "ko": "아, 그 친구 좋은 본보기지."
+  },
+  {
+    "key": "K10117",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_D08_Workers",
+    "en": "He's a master builder now!",
+    "ko": "이제 건축 장인이잖아!"
+  },
+  {
+    "key": "K10118",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_D08_Workers",
+    "en": "But he likes his beer, doesn't he?",
+    "ko": "그래도 맥주 좋아하잖아, 안 그래?"
+  },
+  {
+    "key": "K10119",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_D08_Workers",
+    "en": "Oh, yes he does.",
+    "ko": "아, 좋아하지."
+  },
+  {
+    "key": "K10120",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_D08_Workers",
+    "en": "But he's always sober when he's working!",
+    "ko": "그래도 일할 때는 늘 맨정신이야!"
+  },
+  {
+    "key": "K10121",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_D08_Workers",
+    "en": "Always!",
+    "ko": "늘 그렇지!"
+  },
+  {
+    "key": "K10122",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_D08_Workers",
+    "en": "You know, maybe I should be a bit more like Alfred Builder.",
+    "ko": "있잖아, 나도 앨프리드 빌더를 좀 닮아야겠어."
+  },
+  {
+    "key": "K10123",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_D08_Workers",
+    "en": "Me too.",
+    "ko": "나도."
+  },
+  {
+    "key": "K10124",
+    "speaker": "Jack",
+    "scene": "B301_D08_Workers",
+    "en": "You have got to be kidding me.",
+    "ko": "농담이겠지."
+  },
+  {
+    "key": "K10125",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_D08_Workers",
+    "en": "Well then, back to work!",
+    "ko": "자, 그럼 다시 일하자!"
+  },
+  {
+    "key": "K10126",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_D08_Workers",
+    "en": "No, I'm not done with my break yet!",
+    "ko": "싫어, 아직 쉬는 시간 안 끝났어!"
+  },
+  {
+    "key": "K10127",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_D08_Workers",
+    "en": "Alfred Builder would know when his break is up!",
+    "ko": "앨프리드 빌더라면 쉬는 시간이 끝난 걸 알 거다!"
+  },
+  {
+    "key": "K10128",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_D08_Workers",
+    "en": "Alfred Builder would know when to shut the hell up!",
+    "ko": "앨프리드 빌더라면 닥칠 때를 알 거다!"
+  },
+  {
+    "key": "K10129",
+    "speaker": "Jack",
+    "scene": "B301_D08_Workers",
+    "en": "I doubt he would.",
+    "ko": "과연 그럴까."
+  },
+  {
+    "key": "K10130",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_D08_Workers",
+    "en": "Which one?",
+    "ko": "어느 쪽?"
+  },
+  {
+    "key": "K10131",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_D08_Workers",
+    "en": "Earl Bartholomew or the fat one? The new one?",
+    "ko": "바살러뮤 백작 말이야, 아니면 그 뚱보? 새로 온 놈?"
+  },
+  {
+    "key": "K10132",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_D08_Workers",
+    "en": "Percy Hamleigh!",
+    "ko": "퍼시 햄리!"
+  },
+  {
+    "key": "K10133",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_D08_Workers",
+    "en": "You don't know the name of our earl?!",
+    "ko": "우리 백작 이름도 몰라?!"
+  },
+  {
+    "key": "K10134",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_D08_Workers",
+    "en": "He's not my earl!",
+    "ko": "내 백작 아니야!"
+  },
+  {
+    "key": "K10135",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_D08_Workers",
+    "en": "I'm from Earlscastle! Bartholomew was my earl and a great man!",
+    "ko": "난 얼스캐슬 출신이야! 바살러뮤 님이 내 백작이었고 훌륭한 분이었다고!"
+  },
+  {
+    "key": "K10136",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_D08_Workers",
+    "en": "But he's dead now isn't he! Gone!",
+    "ko": "근데 이제 죽었잖아! 갔다고!"
+  },
+  {
+    "key": "K10137",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_D08_Workers",
+    "en": "You should know the name of your new earl!",
+    "ko": "새 백작 이름은 알아야지!"
+  },
+  {
+    "key": "K10138",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_D08_Workers",
+    "en": "What? The fat one?!",
+    "ko": "뭐? 그 뚱보?!"
+  },
+  {
+    "key": "K10139",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_D08_Workers",
+    "en": "You know what? I refuse to remember that name!",
+    "ko": "있잖아? 난 그 이름 절대 안 외울 거야!"
+  },
+  {
+    "key": "K10140",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_D08_Workers",
+    "en": "For spite! It wasn't right what he did to my earl!",
+    "ko": "괘씸해서! 그놈이 우리 백작님한테 한 짓은 옳지 않았어!"
+  },
+  {
+    "key": "K10141",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_D08_Workers",
+    "en": "You know what? What you're doing isn't right either!",
+    "ko": "있잖아? 너 지금 하는 짓도 옳지 않거든!"
+  },
+  {
+    "key": "K10142",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_D08_Workers",
+    "en": "I refuse to remember your name as well!",
+    "ko": "나도 네 이름 안 외울 거야!"
+  },
+  {
+    "key": "K10143",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_D08_Workers",
+    "en": "You wouldn't dare!",
+    "ko": "그러기만 해 봐!"
+  },
+  {
+    "key": "K10144",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_D08_Workers",
+    "en": "Already did it!",
+    "ko": "벌써 잊었다!"
+  },
+  {
+    "key": "K10145",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_D08_Workers",
+    "en": "Who's that?",
+    "ko": "그게 누구야?"
+  },
+  {
+    "key": "K10146",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_D08_Workers",
+    "en": "Never heard that name.",
+    "ko": "처음 듣는 이름인데."
+  },
+  {
+    "key": "K10147",
+    "speaker": "Jack",
+    "scene": "B301_D08_Workers",
+    "en": "That's me!",
+    "ko": "그거 저예요!"
+  },
+  {
+    "key": "K10148",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_D08_Workers",
+    "en": "I thought you were Jack Builder?",
+    "ko": "너 잭 빌더 아니었어?"
+  },
+  {
+    "key": "K10149",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_D08_Workers",
+    "en": "I don't know what to make of you to be honest.",
+    "ko": "솔직히 너를 어떻게 봐야 할지 모르겠다."
+  },
+  {
+    "key": "K10150",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_D08_Workers",
+    "en": "Shouldn't you be working?",
+    "ko": "일 안 하냐?"
+  },
+  {
+    "key": "K10151",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_D08_Workers",
+    "en": "You're just running about everywhere and never get anything done.",
+    "ko": "만날 여기저기 뛰어다니기만 하고 되는 일이 하나도 없잖아."
+  },
+  {
+    "key": "K10152",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_D08_Workers",
+    "en": "At least don't keep us from working, thank you very much.",
+    "ko": "적어도 우리 일하는 건 방해하지 마라, 고맙다."
+  },
+  {
+    "key": "K10153",
+    "speaker": "Jack",
+    "scene": "B301_D08_Workers",
+    "en": "What about King Stephen?",
+    "ko": "스티븐 왕은요?"
+  },
+  {
+    "key": "K10154",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_D08_Workers",
+    "en": "Now, that is a man who sits a lot!",
+    "ko": "아, 그분이야말로 앉아 있는 데는 도가 튼 분이지!"
+  },
+  {
+    "key": "K10155",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_D08_Workers",
+    "en": "How would you know?",
+    "ko": "네가 어떻게 알아?"
+  },
+  {
+    "key": "K10156",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_D08_Workers",
+    "en": "He's got a throne!",
+    "ko": "왕좌가 있잖아!"
+  },
+  {
+    "key": "K10157",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_D08_Workers",
+    "en": "He's the king! Of course he's got a throne!",
+    "ko": "왕이니까! 당연히 왕좌가 있지!"
+  },
+  {
+    "key": "K10158",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_D08_Workers",
+    "en": "And he's sitting on it! He's got a throne! Of course the man knows how to sit!",
+    "ko": "그리고 거기 앉아 있잖아! 왕좌가 있다고! 당연히 앉을 줄 알지!"
+  },
+  {
+    "key": "K10159",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_D08_Workers",
+    "en": "Oh—like you, you mean?",
+    "ko": "아—너처럼 말이야?"
+  },
+  {
+    "key": "K10160",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_D08_Workers",
+    "en": "Yeah, like me on my well-deserved break...",
+    "ko": "그래, 마땅히 누려야 할 쉬는 시간의 나처럼..."
+  },
+  {
+    "key": "K10161",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_D08_Workers",
+    "en": "Or you on yours when you are sitting on the shitter for half a day!",
+    "ko": "아니면 쉬는 시간에 반나절이나 변소에 앉아 있는 너처럼!"
+  },
+  {
+    "key": "K10162",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_D08_Workers",
+    "en": "I was not!",
+    "ko": "안 그랬거든!"
+  },
+  {
+    "key": "K10163",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_D08_Workers",
+    "en": "I heard you farting from here!",
+    "ko": "여기까지 방귀 소리 다 들렸어!"
+  },
+  {
+    "key": "K10164",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_D08_Workers",
+    "en": "You think I want to shit for half a day? You think that?! Well, you better think again!",
+    "ko": "내가 반나절이나 똥 싸고 싶어서 그러는 줄 알아? 그렇게 생각해?! 다시 생각해 봐!"
+  },
+  {
+    "key": "K10165",
+    "speaker": "Jack",
+    "scene": "B301_D08_Workers",
+    "en": "The sub-prior.",
+    "ko": "부수도원장님."
+  },
+  {
+    "key": "K10166",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_D08_Workers",
+    "en": "Oh, don't get me started on Sub-Prior Remigius!",
+    "ko": "아, 레미기우스 부수도원장 얘기는 꺼내지도 마!"
+  },
+  {
+    "key": "K10167",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_D08_Workers",
+    "en": "He is a hard-working man!",
+    "ko": "그분은 열심히 일하는 사람이야!"
+  },
+  {
+    "key": "K10168",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_D08_Workers",
+    "en": "He is!",
+    "ko": "그렇지!"
+  },
+  {
+    "key": "K10169",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_D08_Workers",
+    "en": "And don't you doubt it!",
+    "ko": "의심하지 마!"
+  },
+  {
+    "key": "K10170",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_D08_Workers",
+    "en": "That he is a hard-working man!!",
+    "ko": "열심히 일하는 사람이라는 거!!"
+  },
+  {
+    "key": "K10171",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_D08_Workers",
+    "en": "Good example, indeed!",
+    "ko": "좋은 본보기고말고!"
+  },
+  {
+    "key": "K10172",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_D08_Workers",
+    "en": "That poor man is as good as dead!",
+    "ko": "그 불쌍한 양반은 죽은 거나 다름없어!"
+  },
+  {
+    "key": "K10173",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_D08_Workers",
+    "en": "What's your excuse for lying around in the cemetery?!",
+    "ko": "넌 무슨 핑계로 묘지에 드러누워 있는 건데?!"
+  },
+  {
+    "key": "K10174",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_D08_Workers",
+    "en": "What's your excuse for having a beard like a bear's arse?",
+    "ko": "넌 무슨 핑계로 수염이 곰 엉덩이 같은데?"
+  },
+  {
+    "key": "K10175",
+    "speaker": "Mixer Worker UPA",
+    "scene": "B301_D08_Workers",
+    "en": "Get back to work!",
+    "ko": "일이나 해!"
+  },
+  {
+    "key": "K10176",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_D08_Workers",
+    "en": "Never!",
+    "ko": "싫어!"
+  },
+  {
+    "key": "K10177",
+    "speaker": "Worker Beer UPA",
+    "scene": "B301_D08_Workers",
+    "en": "Never!!",
+    "ko": "절대 싫어!!"
+  },
+  {
+    "key": "K10178",
+    "speaker": "Choice",
+    "scene": "B301_D9",
+    "en": "(Continue work later)",
+    "ko": "(나중에 다시 일한다)"
+  },
+  {
+    "key": "K10179",
+    "speaker": "Choice",
+    "scene": "B301_D9",
+    "en": "(Continue work now)",
+    "ko": "(지금 다시 일한다)"
+  },
+  {
+    "key": "K10180",
+    "speaker": "Choice",
+    "scene": "B301_D10",
+    "en": "“An earl has to punish thieves.“",
+    "ko": "“백작은 도둑을 벌해야 해요.”"
+  },
+  {
+    "key": "K10181",
+    "speaker": "Choice",
+    "scene": "B301_D10",
+    "en": "“An earl has to show understanding.“",
+    "ko": "“백작은 사정을 헤아려야 해요.”"
+  },
+  {
+    "key": "K10182",
+    "speaker": "Choice",
+    "scene": "B301_D10",
+    "en": "“What happened to them?“",
+    "ko": "“저 사람들은 어떻게 된 거예요?”"
+  },
+  {
+    "key": "K10183",
+    "speaker": "Choice",
+    "scene": "B301_D10",
+    "en": "“Stealing from the dead, eh?“",
+    "ko": "“죽은 사람 물건에 손을 대요?”"
+  },
+  {
+    "key": "K10184",
+    "speaker": "Choice",
+    "scene": "B301_D11",
+    "en": "(Return to work now)",
+    "ko": "(지금 일하러 돌아간다)"
+  },
+  {
+    "key": "K10185",
+    "speaker": "Choice",
+    "scene": "B301_D11",
+    "en": "(Stay outside a while longer)",
+    "ko": "(밖에 조금 더 있는다)"
+  },
+  {
+    "key": "K10186",
+    "speaker": "Choice",
+    "scene": "B301_D11",
+    "en": "(Knock at Aliena's door)",
+    "ko": "(알리에나의 집 문을 두드린다)"
+  },
+  {
+    "key": "K10187",
+    "speaker": "Choice",
+    "scene": "B301_D11",
+    "en": "(Do not knock yet)",
+    "ko": "(아직 두드리지 않는다)"
+  },
+  {
+    "key": "K10188",
+    "speaker": "Choice",
+    "scene": "B301_D12",
+    "en": "“Tom Builder.“",
+    "ko": "“톰 빌더.”"
+  },
+  {
+    "key": "K10189",
+    "speaker": "Choice",
+    "scene": "B301_D12",
+    "en": "“The Prior.“",
+    "ko": "“수도원장님.”"
+  },
+  {
+    "key": "K10190",
+    "speaker": "Choice",
+    "scene": "B301_D12",
+    "en": "(Think of other people...)",
+    "ko": "(다른 사람을 떠올린다...)"
+  },
+  {
+    "key": "K10191",
+    "speaker": "Choice",
+    "scene": "B301_D12",
+    "en": "“Alfred Builder.“",
+    "ko": "“앨프리드 빌더.”"
+  },
+  {
+    "key": "K10192",
+    "speaker": "Choice",
+    "scene": "B301_D12",
+    "en": "“The earl of Shiring.“",
+    "ko": "“샤이어링 백작.”"
+  },
+  {
+    "key": "K10193",
+    "speaker": "Choice",
+    "scene": "B301_D12",
+    "en": "“Jack Jackson.“",
+    "ko": "“잭 잭슨.”"
+  },
+  {
+    "key": "K10194",
+    "speaker": "Choice",
+    "scene": "B301_D12",
+    "en": "“King Stephen.“",
+    "ko": "“스티븐 왕.”"
+  },
+  {
+    "key": "K10195",
+    "speaker": "Choice",
+    "scene": "B301_D12",
+    "en": "“The sub-prior.“",
+    "ko": "“부수도원장님.”"
+  },
+  {
+    "key": "K10196",
+    "speaker": "Choice",
+    "scene": "B301_D12",
+    "en": "“Brother Arnaldus.“",
+    "ko": "“아르날두스 수사.”"
+  },
+  {
+    "key": "K10197",
+    "speaker": "Decision",
+    "scene": "B301_Decisions",
+    "en": "You did your best to finish your corbel.",
+    "ko": "코벨을 완성하려고 최선을 다했다."
+  },
+  {
+    "key": "K10198",
+    "speaker": "Decision",
+    "scene": "B301_Decisions",
+    "en": "You did not try hard enough to finish your corbel.",
+    "ko": "코벨을 완성하려는 노력이 부족했다."
+  },
+  {
+    "key": "K10199",
+    "speaker": "Decision",
+    "scene": "B301_Decisions",
+    "en": "With Ellen's and Milius' support, you managed to help the fullers!",
+    "ko": "엘런과 밀리우스의 도움으로 축융공들을 도왔다!"
+  },
+  {
+    "key": "K10200",
+    "speaker": "Choice",
+    "scene": "B301_Decisions",
+    "en": "Ellen was expelled from Kingsbridge but now wants to marry Tom.",
+    "ko": "엘런은 킹스브리지에서 쫓겨났지만 이제 톰과 결혼하고 싶어 한다."
+  },
+  {
+    "key": "K10201",
+    "speaker": "Decision",
+    "scene": "B301_Decisions",
+    "en": "Alfred likes you, but you took revenge on him three times!",
+    "ko": "앨프리드는 호감을 보였지만, 그에게 세 번이나 복수했다!"
+  },
+  {
+    "key": "K10202",
+    "speaker": "Decision",
+    "scene": "B301_Decisions",
+    "en": "Alfred likes you, but you took revenge on him.",
+    "ko": "앨프리드는 호감을 보였지만, 그에게 복수했다."
+  },
+  {
+    "key": "K10203",
+    "speaker": "Decision",
+    "scene": "B301_Decisions",
+    "en": "Alfred likes you, but you took revenge on him two times.",
+    "ko": "앨프리드는 호감을 보였지만, 그에게 두 번 복수했다."
+  },
+  {
+    "key": "K10204",
+    "speaker": "Decision",
+    "scene": "B301_Decisions",
+    "en": "Alfred said that your father was hanged as a thief in Shiring!",
+    "ko": "앨프리드에게서 아버지가 샤이어링에서 도둑으로 교수형을 당했다는 말을 들었다!"
+  },
+  {
+    "key": "K10205",
+    "speaker": "Decision",
+    "scene": "B301_Decisions",
+    "en": "You saw a rat disappear in the crypt. How peculiar...",
+    "ko": "지하 묘소에서 쥐 한 마리가 사라지는 것을 봤다. 묘한 일이다..."
+  },
+  {
+    "key": "K10206",
+    "speaker": "Decision",
+    "scene": "B301_Decisions",
+    "en": "After Richard's death, Sir Catface is trying to reclaim the earldom for Aliena.",
+    "ko": "리처드가 죽은 뒤, 캣페이스 경이 알리에나를 위해 백작령을 되찾으려 하고 있다."
+  },
+  {
+    "key": "K10207",
+    "speaker": "Decision",
+    "scene": "B301_Decisions",
+    "en": "Richard is trying to reclaim the earldom for himself and Aliena.",
+    "ko": "리처드가 자신과 알리에나를 위해 백작령을 되찾으려 하고 있다."
+  },
+  {
+    "key": "K10208",
+    "speaker": "Decision",
+    "scene": "B301_Decisions",
+    "en": "You visited Cuthbert and told Brother Arnaldus you will bury him.",
+    "ko": "커스버트를 찾아가 묻어 주겠다고 아르날두스 수사에게 말했다."
+  },
+  {
+    "key": "K10209",
+    "speaker": "Decision",
+    "scene": "B301_Decisions",
+    "en": "You destroyed two wasp nests.",
+    "ko": "말벌 집 두 개를 부쉈다."
+  },
+  {
+    "key": "K10210",
+    "speaker": "Decision",
+    "scene": "B301_Decisions",
+    "en": "You destroyed all three wasp nests!",
+    "ko": "말벌 집 세 개를 모두 부쉈다!"
+  },
+  {
+    "key": "K10211",
+    "speaker": "Decision",
+    "scene": "B301_Decisions",
+    "en": "You destroyed one wasp nest.",
+    "ko": "말벌 집 하나를 부쉈다."
+  },
+  {
+    "key": "K10212",
+    "speaker": "Decision",
+    "scene": "B301_Decisions",
+    "en": "You came up with the brilliant idea for a fulling mill!",
+    "ko": "축융 방앗간이라는 기막힌 생각을 해냈다!"
+  },
+  {
+    "key": "K10213",
+    "speaker": "Decision",
+    "scene": "B301_Decisions",
+    "en": "You caught the assassin! Ellen forced him to report that Tom is dead.",
+    "ko": "암살자를 붙잡았다! 엘런은 그를 시켜 톰이 죽었다고 보고하게 했다."
+  },
+  {
+    "key": "K10214",
+    "speaker": "Decision",
+    "scene": "B301_Decisions",
+    "en": "Alfred hates you, and you took revenge on him.",
+    "ko": "앨프리드의 미움을 샀고, 그에게 복수했다."
+  },
+  {
+    "key": "K10215",
+    "speaker": "Decision",
+    "scene": "B301_Decisions",
+    "en": "Alfred hates you, and you took revenge on him two times.",
+    "ko": "앨프리드의 미움을 샀고, 그에게 두 번 복수했다."
+  },
+  {
+    "key": "K10216",
+    "speaker": "Decision",
+    "scene": "B301_Decisions",
+    "en": "Alfred hates you, and you took revenge on him three times!",
+    "ko": "앨프리드의 미움을 샀고, 그에게 세 번이나 복수했다!"
+  },
+  {
+    "key": "K10217",
+    "speaker": "Decision",
+    "scene": "B301_Decisions",
+    "en": "You lost the trail of the monk in black, who tried to kill Tom.",
+    "ko": "톰을 죽이려 한 검은 옷 수도사의 행방을 놓쳤다."
+  },
+  {
+    "key": "K10218",
+    "speaker": "",
+    "scene": "B301_findbook",
+    "en": "Find out about book for Allie.",
+    "ko": "앨리에게 줄 책 알아보기"
+  },
+  {
+    "key": "K10219",
+    "speaker": "",
+    "scene": "B301_followmonk",
+    "en": "Find the monk in black!",
+    "ko": "검은 옷 수도사를 찾아라!"
+  },
+  {
+    "key": "K10220",
+    "speaker": "Item",
+    "scene": "B301_i001_doc_messageEllen",
+    "en": "Message from Ellen, 1141<br/><br/>Cub –<br/><br/>I need to talk to you.<br/><br/>I will be at the small clearing near the river.",
+    "ko": "엘런의 전언, 1141년<br/><br/>아가 –<br/><br/>할 얘기가 있다.<br/><br/>강가의 작은 빈터에 있을게."
+  },
+  {
+    "key": "K10221",
+    "speaker": "Item",
+    "scene": "B301_i002_doc_letterFrancis",
+    "en": "Letter dated February, 1141<br/><br/>My dear Philip –<br/> <br/>It has been far too long since we spoke last. To tell the truth, there is little I can write, as all of Earl Robert's scribes are sworn to secrecy. I remember well, when we saw each other on a New Year's Day and talked about the world of politics. Now that a few years have passed and the conflict between my Earl Robert and Stephen is still raging on, I can understand why you chose the life of a prior. Involving oneself in politics has always led to only more suffering.<br/><br/>I am accompanying Robert of Gloucester on his quest against Stephen through England. Wherever we go, everyone talks about the wonderful work Prior Philip of Kingsbridge is doing. Your Saint Adolphus is well-known even in Wales and Scotland now.<br/> <br/>Your brother, Francis<br/><br/><br/><br/>",
+    "ko": "1141년 2월에 쓴 편지<br/><br/>사랑하는 필립 형에게 –<br/> <br/>마지막으로 이야기를 나눈 지 너무 오래됐네. 사실 로버트 백작의 필경사들은 모두 비밀을 지키기로 맹세한 터라 쓸 수 있는 말이 별로 없어. 어느 새해 첫날 만나서 정치 이야기를 나눈 게 생생히 기억나. 몇 년이 지나도록 로버트 백작님과 스티븐의 다툼이 여전히 이어지는 걸 보니, 형이 왜 수도원장의 길을 택했는지 알 것 같아. 정치에 몸담으면 늘 고통만 더 커질 뿐이니까.<br/><br/>나는 글로스터의 로버트를 따라 스티븐과 맞서 잉글랜드 곳곳을 다니고 있어. 가는 곳마다 다들 킹스브리지의 필립 수도원장이 하는 훌륭한 일을 이야기해. 형의 성 아돌푸스는 이제 웨일스와 스코틀랜드에서도 유명하더라.<br/> <br/>형의 동생, 프랜시스가<br/><br/><br/><br/>"
+  },
+  {
+    "key": "K10222",
+    "speaker": "Item",
+    "scene": "B301_i003_doc_letterGloucester",
+    "en": "Letter dated February, 1141<br/><br/>Philip of Gwynedd –<br/> <br/>Regarding your question concerning your brother Francis, I regret to tell you that he has not been seen in our diocese for over five years. I believe this to be due to his work for Robert of Gloucester. After making an inquiry at Earl Robert's court, I found that his scribes were sworn to secrecy and could not answer our request. These times of war are times of secrecy. I have faith that your brother Francis is well and working hard to support Earl Robert in his quest. I pray that his fight for the throne in the name of his sister Maude will be fruitful and bring an end to the anarchy.<br/> <br/>We are all aware of the wonderful work you are doing in Kingsbridge. Your Saint Adolphus is well-known even in the Holy Roman Empire now.<br/> <br/>Sub-Prior Sebastian, Priory of Gloucester<br/><br/> <br/><br/><br/><br/> <br/><br/>",
+    "ko": "1141년 2월에 쓴 편지<br/><br/>귀네드의 필립께 –<br/> <br/>동생 프랜시스에 관한 문의에 답을 드리자면, 유감스럽게도 그는 5년 넘게 저희 교구에서 모습을 보이지 않았습니다. 글로스터의 로버트를 위해 일하고 있기 때문으로 생각됩니다. 로버트 백작의 궁정에 알아보았으나, 백작의 필경사들은 비밀을 지키기로 맹세하여 저희 요청에 답할 수 없다고 했습니다. 전쟁의 시대는 비밀의 시대입니다. 저는 동생 프랜시스가 무사히 로버트 백작의 대의를 힘써 돕고 있으리라 믿습니다. 누이 모드의 이름으로 왕좌를 위해 싸우는 백작의 노력이 결실을 맺어 무정부 시대를 끝내기를 기도합니다.<br/><br/>킹스브리지에서 하시는 훌륭한 일은 저희 모두 잘 알고 있습니다. 수도원장님의 성 아돌푸스는 이제 신성 로마 제국에서도 유명합니다.<br/> <br/>글로스터 수도원 부수도원장 서배스천<br/><br/> <br/><br/><br/><br/> <br/><br/>"
+  },
+  {
+    "key": "K10223",
+    "speaker": "Item",
+    "scene": "B301_i004_doc_alfredsRemark",
+    "en": "Alfred's remark, spring of 1141 –<br/><br/>When he was fighting with Jack, Alfred mentioned a rumor about Jack Shareburg. In a tavern, Alfred overheard people talking about Jack's father. They said that he was a thief and hanged in Shiring. Could that be true? Who was Jack's father, really?<br/><br/> <br/><br/><br/><br/> <br/><br/>",
+    "ko": "앨프리드의 말, 1141년 봄 –<br/><br/>잭과 싸우던 중 앨프리드가 잭 셰어버그에 관한 소문을 꺼냈다. 앨프리드는 주점에서 사람들이 잭의 아버지 이야기를 하는 것을 엿들었다고 한다. 그는 도둑이었고 샤이어링에서 교수형을 당했다고 했다. 정말일까? 잭의 아버지는 대체 누구였을까?<br/><br/> <br/><br/><br/><br/> <br/><br/>"
+  },
+  {
+    "key": "K10224",
+    "speaker": "Item",
+    "scene": "B301_i005_doc_cuthbertsFate",
+    "en": "Cuthbert's last days –<br/><br/>Cuthbert died in the first weeks of 1141. It had been a harsh winter. In the days before his death he had complained that he had trouble breathing and was suffering from a pain in his chest. He instructed Milius to find him a herb called Mary's Tears. The tea he made from the herb seemed to help for a few hours, but the same night Cuthbert's fever got worse and his breathing shallow. Milius stayed with him and talked to him until he fell asleep. The next morning he did not wake again.<br/><br/>When Cuthbert died, he was 68 years old. 58 years of his life he had spent in Kingsbridge. There was no one old enough to remember the day he had come to the priory. Cuthbert had never talked about his family. But to most monks he had been like a father. And to Jonathan a grandfather - which had given Cuthbert great joy during the last years of his life. May he rest in peace.<br/><br/><br/><br/>",
+    "ko": "커스버트의 마지막 나날 –<br/><br/>커스버트는 1141년 초 몇 주 사이에 세상을 떠났다. 혹독한 겨울이었다. 죽기 며칠 전부터 그는 숨쉬기가 힘들고 가슴이 아프다고 호소했다. 그는 밀리우스에게 마리아의 눈물이라는 약초를 구해 오라고 했다. 그 약초로 달인 차는 몇 시간 동안은 효과가 있는 듯했지만, 그날 밤 커스버트의 열은 더 심해지고 숨은 얕아졌다. 밀리우스는 그가 잠들 때까지 곁에서 말을 걸어 주었다. 이튿날 아침 그는 다시 깨어나지 않았다.<br/><br/>세상을 떠날 때 커스버트는 68세였다. 그중 58년을 킹스브리지에서 보냈다. 그가 수도원에 들어온 날을 기억할 만큼 나이 든 사람은 아무도 없었다. 커스버트는 가족 이야기를 한 번도 하지 않았다. 하지만 대부분의 수도사에게 그는 아버지 같은 존재였다. 조너선에게는 할아버지 같은 존재였고, 이는 말년의 커스버트에게 큰 기쁨이었다. 그가 평안히 잠들기를.<br/><br/><br/><br/>"
+  },
+  {
+    "key": "K10225",
+    "speaker": "Item",
+    "scene": "B301_i006_doc_manifestPhilip",
+    "en": "Philip's book ”The Justice of the Church”, written in 1140  –<br/><br/>Written in Latin, Philip's book is copied by the scribes and illuminators of Kingsbridge and has found its way into the larger libraries of England and Normandy. It is mostly read in the higher circles of the clergy because its content is of a complicated and delicate nature.<br/><br/>In his book, Philip writes critically about ordeals by fire, water and other means. For centuries the official purpose of these ordeals was to decided whether a man or a woman was guilty or not. According to the clergy, if someone was not guilty, he or she will be saved by God from a cruel and certain death. Prior Philip writes, the Lord simply cannot be summoned by man, not even the pope, to pass judgement. Man must serve the Lord. The Lord does not serve man.<br/> <br/>Philip believes that miracles that have happened during these ordeals were nothing but lies to protect and exonerate members and allies of the clergy. Enemies of the clergy on the other hand were killed or seriously hurt and disgraced. Furthermore, Philip writes that the suffering of the martyrs of the past proofs that God is not simply saving people from burning or drowning. According to Philip, these ordeals must be stopped at all costs.<br/><br/><br/><br/><br/>",
+    "ko": "1140년에 쓴 필립의 책 『교회의 정의』 –<br/><br/>라틴어로 쓰인 필립의 책은 킹스브리지의 필경사와 채식사들이 필사하여 잉글랜드와 노르망디의 큰 도서관들에까지 퍼졌다. 내용이 복잡하고 민감해서 주로 고위 성직자들 사이에서 읽힌다.<br/><br/>필립은 이 책에서 불과 물 등을 이용한 시죄법을 비판한다. 수 세기 동안 이 시죄법의 공식적인 목적은 남자든 여자든 유죄인지 아닌지를 가리는 것이었다. 성직자들에 따르면, 죄가 없는 사람은 잔혹하고 확실한 죽음에서 하느님이 구해 주신다는 것이다. 필립 수도원장은 주님은 사람이, 설령 교황이라 해도, 심판을 내리라고 불러낼 수 있는 분이 아니라고 쓴다. 사람이 주님을 섬겨야 한다. 주님이 사람을 섬기시는 것이 아니다.<br/> <br/>필립은 시죄 중에 일어났다는 기적들이 성직자들과 그 동맹을 보호하고 무죄로 만들기 위한 거짓말에 불과하다고 본다. 반면 성직자들의 적은 죽거나 크게 다치고 치욕을 당했다. 나아가 필립은 과거 순교자들의 고난이야말로 하느님이 사람들을 불타거나 물에 빠져 죽는 데서 그냥 구해 주시지 않는다는 증거라고 쓴다. 필립에 따르면 이런 시죄법은 무슨 일이 있어도 멈춰야 한다.<br/><br/><br/><br/><br/>"
+  }
+]

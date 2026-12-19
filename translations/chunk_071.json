@@ -1,0 +1,1703 @@
+[
+  {
+    "key": "K15297",
+    "speaker": "Philip",
+    "scene": "B505_D03_Reynold",
+    "en": "What country did you say you came from?",
+    "ko": "어느 나라에서 오셨다고 했지요?"
+  },
+  {
+    "key": "K15298",
+    "speaker": "Reynold",
+    "scene": "B505_D03_Reynold",
+    "en": "We have travelled all the way from a place of wonders too marvelous to behold...",
+    "ko": "저희는 눈으로 보기에도 벅찬 경이의 땅에서 머나먼 길을 왔습니다..."
+  },
+  {
+    "key": "K15299",
+    "speaker": "Reynold",
+    "scene": "B505_D03_Reynold",
+    "en": "...the far-away land of Africa.",
+    "ko": "...저 멀리 아프리카에서 말입니다."
+  },
+  {
+    "key": "K15300",
+    "speaker": "Philip",
+    "scene": "B505_D03_Reynold",
+    "en": "Africa has many countries, I've heard.",
+    "ko": "아프리카에는 나라가 많다고 들었습니다만."
+  },
+  {
+    "key": "K15301",
+    "speaker": "Reynold",
+    "scene": "B505_D03_Reynold",
+    "en": "Yes, it does.",
+    "ko": "예, 그렇지요."
+  },
+  {
+    "key": "K15302",
+    "speaker": "Philip",
+    "scene": "B505_D03_Reynold",
+    "en": "Please, tell us more.",
+    "ko": "더 들려주시지요."
+  },
+  {
+    "key": "K15303",
+    "speaker": "Reynold",
+    "scene": "B505_D03_Reynold",
+    "en": "Of course! My words shall prepare you for the sight of the holy Madonna...",
+    "ko": "물론입니다! 제 말을 들으시면 거룩한 성모상을 뵐 마음의 준비가 될 겁니다..."
+  },
+  {
+    "key": "K15304",
+    "speaker": "Philip",
+    "scene": "B505_D03_Reynold",
+    "en": "What’s it like in Africa?",
+    "ko": "아프리카는 어떤 곳입니까?"
+  },
+  {
+    "key": "K15305",
+    "speaker": "Reynold",
+    "scene": "B505_D03_Reynold",
+    "en": "The sun is always shining and miracles happen every day...",
+    "ko": "늘 해가 빛나고 날마다 기적이 일어나는 곳이지요..."
+  },
+  {
+    "key": "K15306",
+    "speaker": "Reynold",
+    "scene": "B505_D03_Reynold",
+    "en": "It's a land of great deserts, fig trees and creatures that an Englishman can't even dream up!",
+    "ko": "거대한 사막과 무화과나무, 그리고 잉글랜드 사람은 꿈도 못 꿀 짐승들이 사는 땅입니다!"
+  },
+  {
+    "key": "K15307",
+    "speaker": "Philip",
+    "scene": "B505_D03_Reynold",
+    "en": "Like these horses? Are they horses?",
+    "ko": "이 말들처럼요? 이게 말입니까?"
+  },
+  {
+    "key": "K15308",
+    "speaker": "Reynold",
+    "scene": "B505_D03_Reynold",
+    "en": "They are not! To you they might resemble horses, but the name the Africans have for these creatures is impossible to pronounce, even for me.",
+    "ko": "아닙니다! 원장님 눈에는 말처럼 보이겠지만, 아프리카 사람들이 이 짐승을 부르는 이름은 저조차 발음할 수가 없답니다."
+  },
+  {
+    "key": "K15309",
+    "speaker": "Philip",
+    "scene": "B505_D03_Reynold",
+    "en": "If what you brought us comes from such a wondrous place, it must be very impressive...",
+    "ko": "그토록 경이로운 곳에서 가져오셨다니, 분명 대단한 것이겠군요..."
+  },
+  {
+    "key": "K15310",
+    "speaker": "Reynold",
+    "scene": "B505_D03_Reynold",
+    "en": "Indeed. Soon, you too shall witness the miracle of the holy Madonna...",
+    "ko": "그렇습니다. 곧 원장님께서도 거룩한 성모상의 기적을 보시게 될 겁니다..."
+  },
+  {
+    "key": "K15311",
+    "speaker": "Philip",
+    "scene": "B505_D03_Reynold",
+    "en": "You mentioned there were fig trees in Africa. What are they?",
+    "ko": "아프리카에 무화과나무가 있다고 하셨지요. 그게 무엇입니까?"
+  },
+  {
+    "key": "K15312",
+    "speaker": "Reynold",
+    "scene": "B505_D03_Reynold",
+    "en": "It’s...it’s a fruit, of course!",
+    "ko": "그건... 그건 물론 과일이지요!"
+  },
+  {
+    "key": "K15313",
+    "speaker": "Reynold",
+    "scene": "B505_D03_Reynold",
+    "en": "It looks like a strawberry and tastes like a pear.",
+    "ko": "생긴 건 딸기 같고 맛은 배 같습니다."
+  },
+  {
+    "key": "K15314",
+    "speaker": "Philip",
+    "scene": "B505_D03_Reynold",
+    "en": "The scripture mentions these...figs...and they sound nothing like that. Why is that?",
+    "ko": "성경에도 그... 무화과가 나오는데, 전혀 그렇게 묘사되지 않습니다. 어째서지요?"
+  },
+  {
+    "key": "K15315",
+    "speaker": "Reynold",
+    "scene": "B505_D03_Reynold",
+    "en": "No two apples look or taste alike. The same goes for figs. And doubly so.",
+    "ko": "사과도 생김새와 맛이 다 다르지 않습니까. 무화과도 마찬가지입니다. 아니, 두 배로 그렇지요."
+  },
+  {
+    "key": "K15316",
+    "speaker": "Philip",
+    "scene": "B505_D03_Reynold",
+    "en": "I'm getting the impression that this man has never even been to Africa...",
+    "ko": "이 사람, 아프리카에 가 본 적도 없는 것 같은데..."
+  },
+  {
+    "key": "K15317",
+    "speaker": "Philip",
+    "scene": "B505_D03_Reynold",
+    "en": "But why would he lie?",
+    "ko": "그런데 왜 거짓말을 하지?"
+  },
+  {
+    "key": "K15318",
+    "speaker": "Philip",
+    "scene": "B505_D03_Reynold",
+    "en": "What you told me about Africa sounds very different from what we know here...",
+    "ko": "말씀하신 아프리카는 우리가 아는 것과 많이 다르군요..."
+  },
+  {
+    "key": "K15319",
+    "speaker": "Reynold",
+    "scene": "B505_D03_Reynold",
+    "en": "Just like the miracle you're about to witness!",
+    "ko": "곧 보실 기적처럼 말입니다!"
+  },
+  {
+    "key": "K15320",
+    "speaker": "Choice",
+    "scene": "B505_D4",
+    "en": "(Ask boy why he's hiding)",
+    "ko": "(아이에게 왜 숨었는지 묻는다)"
+  },
+  {
+    "key": "K15321",
+    "speaker": "Choice",
+    "scene": "B505_D4",
+    "en": "(Ask boy for his name)",
+    "ko": "(아이에게 이름을 묻는다)"
+  },
+  {
+    "key": "K15322",
+    "speaker": "Choice",
+    "scene": "B505_D4",
+    "en": "(Ask boy if he doesn't want to see the miracle)",
+    "ko": "(아이에게 기적을 보고 싶지 않은지 묻는다)"
+  },
+  {
+    "key": "K15323",
+    "speaker": "Philip",
+    "scene": "B505_D04_Tommy",
+    "en": "Why are you hiding?",
+    "ko": "왜 숨어 있니?"
+  },
+  {
+    "key": "K15324",
+    "speaker": "Philip",
+    "scene": "B505_D04_Tommy",
+    "en": "I am Philip. Who are you, young man?",
+    "ko": "나는 필립이란다. 넌 누구니, 꼬마 신사?"
+  },
+  {
+    "key": "K15325",
+    "speaker": "Tommy",
+    "scene": "B505_D04_Tommy",
+    "en": "(inhales)",
+    "ko": "(숨을 들이쉰다)"
+  },
+  {
+    "key": "K15326",
+    "speaker": "Tommy",
+    "scene": "B505_D04_Tommy",
+    "en": "Mh!",
+    "ko": "음!"
+  },
+  {
+    "key": "K15327",
+    "speaker": "Tommy",
+    "scene": "B505_D04_Tommy",
+    "en": "Nuh-uh!",
+    "ko": "우웅!"
+  },
+  {
+    "key": "K15328",
+    "speaker": "Philip",
+    "scene": "B505_D04_Tommy",
+    "en": "Don't you want to see the miracle, too?",
+    "ko": "너도 기적을 보고 싶지 않니?"
+  },
+  {
+    "key": "K15329",
+    "speaker": "Choice",
+    "scene": "B505_D5",
+    "en": "”Where have you been?”",
+    "ko": "“어디 있었나?”"
+  },
+  {
+    "key": "K15330",
+    "speaker": "Choice",
+    "scene": "B505_D5",
+    "en": "”What is all this?”",
+    "ko": "“이게 다 뭔가?”"
+  },
+  {
+    "key": "K15331",
+    "speaker": "Choice",
+    "scene": "B505_D5",
+    "en": "(Doubt that the money suffices)",
+    "ko": "(그 돈으로 충분할지 의심한다)"
+  },
+  {
+    "key": "K15332",
+    "speaker": "Choice",
+    "scene": "B505_D5",
+    "en": "(Condemn their lies)",
+    "ko": "(그들의 거짓을 꾸짖는다)"
+  },
+  {
+    "key": "K15333",
+    "speaker": "Philip",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "But this is...",
+    "ko": "하지만 이건..."
+  },
+  {
+    "key": "K15334",
+    "speaker": "Jack Masked",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "A miracle, isn't it?",
+    "ko": "기적이죠, 안 그래요?"
+  },
+  {
+    "key": "K15335",
+    "speaker": "Jack Masked",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "Or something along those lines.",
+    "ko": "아니면 뭐 그 비슷한 거요."
+  },
+  {
+    "key": "K15336",
+    "speaker": "Philip",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "But how...",
+    "ko": "하지만 어떻게..."
+  },
+  {
+    "key": "K15337",
+    "speaker": "Jack Masked",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "We thought it was time to give Tommy a home.",
+    "ko": "이제 토미에게 집을 마련해 줄 때가 된 것 같아서요."
+  },
+  {
+    "key": "K15338",
+    "speaker": "Philip",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "The boy? Your boy?",
+    "ko": "이 아이? 자네 아이인가?"
+  },
+  {
+    "key": "K15339",
+    "speaker": "Aliena Masked",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "Well, Philip...",
+    "ko": "그러니까요, 필립..."
+  },
+  {
+    "key": "K15340",
+    "speaker": "Aliena Masked",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "Do you recognise him? Our little Tommy?",
+    "ko": "알아보시겠어요? 우리 꼬마 토미요."
+  },
+  {
+    "key": "K15341",
+    "speaker": "Philip",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "Tommy? But...",
+    "ko": "토미라고? 하지만..."
+  },
+  {
+    "key": "K15342",
+    "speaker": "Philip",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "It's been almost three years since I last saw you, Jack.",
+    "ko": "자네를 마지막으로 본 게 거의 3년 전이군, 잭."
+  },
+  {
+    "key": "K15343",
+    "speaker": "Philip",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "Where on earth did you find him?",
+    "ko": "대체 어디서 찾았나?"
+  },
+  {
+    "key": "K15344",
+    "speaker": "Aliena Masked",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "I had almost given up looking for him. Then Tommy found him.",
+    "ko": "거의 포기하고 있었어요. 그런데 토미가 찾아냈지 뭐예요."
+  },
+  {
+    "key": "K15345",
+    "speaker": "Philip",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "And you decided to come back.",
+    "ko": "그래서 돌아오기로 했군."
+  },
+  {
+    "key": "K15346",
+    "speaker": "Aliena Masked",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "This is our home, after all.",
+    "ko": "어쨌든 여기가 우리 집이니까요."
+  },
+  {
+    "key": "K15347",
+    "speaker": "Philip",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "Then what on earth is all this? This miracle?",
+    "ko": "그럼 이건 대체 다 뭔가? 이 기적은?"
+  },
+  {
+    "key": "K15348",
+    "speaker": "Philip",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "Just what are you doing here with these people?",
+    "ko": "이 사람들과 여기서 대체 뭘 하는 건가?"
+  },
+  {
+    "key": "K15349",
+    "speaker": "Philip",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "Do you think I wouldn't notice it's all artifice?",
+    "ko": "다 꾸며 낸 걸 내가 모를 줄 알았나?"
+  },
+  {
+    "key": "K15350",
+    "speaker": "Philip",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "Your ”camels” are horses...",
+    "ko": "자네들 “낙타”는 말이고..."
+  },
+  {
+    "key": "K15351",
+    "speaker": "Philip",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "Your ”foreigners” are English faking their accent.",
+    "ko": "자네들 “외국인”은 억양을 흉내 내는 잉글랜드 사람이지."
+  },
+  {
+    "key": "K15352",
+    "speaker": "Philip",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "Your ”shrine” is an old cart with decorations...",
+    "ko": "자네들 “성물함”은 장식을 단 낡은 수레고..."
+  },
+  {
+    "key": "K15353",
+    "speaker": "Philip",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "And Reynold is just a dubious man speaking nothing but lies...",
+    "ko": "레이널드는 거짓말만 늘어놓는 수상한 자일 뿐이야..."
+  },
+  {
+    "key": "K15354",
+    "speaker": "Philip",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "Remigius has heard of him, and nothing good.",
+    "ko": "레미기우스가 그자 얘기를 들었다는데, 좋은 얘기는 하나도 없더군."
+  },
+  {
+    "key": "K15355",
+    "speaker": "Jack Masked",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "The camels were a bit too much, weren't they?",
+    "ko": "낙타는 좀 지나쳤죠?"
+  },
+  {
+    "key": "K15356",
+    "speaker": "Philip",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "Yes! I said that it was not right that the church is faking miracles!",
+    "ko": "그래! 교회가 기적을 꾸며 내는 건 옳지 않다고 내가 말했잖나!"
+  },
+  {
+    "key": "K15357",
+    "speaker": "Jack Masked",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "But it works, doesn't it.",
+    "ko": "그래도 효과는 있잖아요."
+  },
+  {
+    "key": "K15358",
+    "speaker": "Aliena Masked",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "With the Madonna, we were able to collect donations.",
+    "ko": "성모상 덕분에 헌금을 모을 수 있었어요."
+  },
+  {
+    "key": "K15359",
+    "speaker": "Aliena Masked",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "For your priory. And for Kingsbridge.",
+    "ko": "원장님 수도원을 위해서요. 그리고 킹스브리지를 위해서요."
+  },
+  {
+    "key": "K15360",
+    "speaker": "Jack Masked",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "We can start anew. We can rebuild the cathedral.",
+    "ko": "새로 시작할 수 있어요. 대성당을 다시 지을 수 있다고요."
+  },
+  {
+    "key": "K15361",
+    "speaker": "Philip",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "What's the catch?",
+    "ko": "조건이 뭔가?"
+  },
+  {
+    "key": "K15362",
+    "speaker": "Jack Masked",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "I'll get to be master builder.",
+    "ko": "제가 건축 장인이 되는 거요."
+  },
+  {
+    "key": "K15363",
+    "speaker": "Jack Masked",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "I've studied the cathedrals, churches and houses they build in France and Spain.",
+    "ko": "프랑스와 스페인에서 짓는 대성당이랑 교회, 집들을 연구했어요."
+  },
+  {
+    "key": "K15364",
+    "speaker": "Jack Masked",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "I saw how different their constructions were.",
+    "ko": "짓는 방식이 얼마나 다른지 봤죠."
+  },
+  {
+    "key": "K15365",
+    "speaker": "Jack Masked",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "With new shapes, colours and ideas.",
+    "ko": "새로운 모양, 색, 발상으로요."
+  },
+  {
+    "key": "K15366",
+    "speaker": "Jack Masked",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "You should have seen it! They combined rib-vaulting and pointed arches!",
+    "ko": "직접 보셨어야 해요! 리브 궁륭이랑 첨두아치를 함께 썼다니까요!"
+  },
+  {
+    "key": "K15367",
+    "speaker": "Jack Masked",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "I want to do that. That's why.",
+    "ko": "저도 그렇게 짓고 싶어요. 그래서예요."
+  },
+  {
+    "key": "K15368",
+    "speaker": "Philip",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "Why here?",
+    "ko": "왜 여기인가?"
+  },
+  {
+    "key": "K15369",
+    "speaker": "Jack Masked",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "Because this is home.",
+    "ko": "여기가 집이니까요."
+  },
+  {
+    "key": "K15370",
+    "speaker": "Philip",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "The townspeople probably think that’s enough to build a whole cathedral.",
+    "ko": "마을 사람들은 이 정도면 대성당 하나를 통째로 지을 수 있다고 여기겠지."
+  },
+  {
+    "key": "K15371",
+    "speaker": "Philip",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "But to me, it looks like about a hundred pounds.",
+    "ko": "하지만 내가 보기엔 100파운드쯤이야."
+  },
+  {
+    "key": "K15372",
+    "speaker": "Philip",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "You know that won’t even pay for a year’s work.",
+    "ko": "1년 치 공사비도 안 된다는 건 자네도 알 테지."
+  },
+  {
+    "key": "K15373",
+    "speaker": "Jack Masked",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "Like all of this, it is a symbol.",
+    "ko": "이것도 다른 것들처럼 상징이에요."
+  },
+  {
+    "key": "K15374",
+    "speaker": "Jack Masked",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "Enough for a fresh start.",
+    "ko": "새로 시작하기엔 충분하죠."
+  },
+  {
+    "key": "K15375",
+    "speaker": "Aliena Masked",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "And the Madonna will stay here. Kingsbridge will attract visitors and donations again.",
+    "ko": "그리고 성모상은 여기 남을 거예요. 킹스브리지에 다시 방문객과 헌금이 모일 거예요."
+  },
+  {
+    "key": "K15376",
+    "speaker": "Philip",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "You mean I should be thankful for these lies and tricks?",
+    "ko": "이런 거짓과 속임수에 고마워하라는 말인가?"
+  },
+  {
+    "key": "K15377",
+    "speaker": "Philip",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "What you're doing is selling the people a lie.",
+    "ko": "자네들은 사람들에게 거짓을 팔고 있는 거야."
+  },
+  {
+    "key": "K15378",
+    "speaker": "Jack Masked",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "This is a harmless deception.",
+    "ko": "해가 없는 속임수예요."
+  },
+  {
+    "key": "K15379",
+    "speaker": "Philip",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "There is no such thing as a harmless deception!",
+    "ko": "해가 없는 속임수 같은 건 없네!"
+  },
+  {
+    "key": "K15380",
+    "speaker": "Jack Masked",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "It serves the same purpose as an illuminated drawing in the Bible.",
+    "ko": "성경에 그린 채색 삽화랑 같은 역할을 하는 거예요."
+  },
+  {
+    "key": "K15381",
+    "speaker": "Aliena Masked",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "Our show illustrates the truth that the Weeping Madonna comes from a far-away land. Which it does.",
+    "ko": "우리 공연은 눈물 흘리는 성모상이 먼 땅에서 왔다는 진실을 보여 주는 거예요. 실제로도 그렇고요."
+  },
+  {
+    "key": "K15382",
+    "speaker": "Jack Masked",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "And she can weep, too. Though that is more of a technical achievement.",
+    "ko": "게다가 진짜 울 수도 있어요. 그건 기술의 성과에 가깝지만요."
+  },
+  {
+    "key": "K15383",
+    "speaker": "Philip",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "You want to sell something explainable as a miracle?",
+    "ko": "설명할 수 있는 걸 기적이라고 팔겠다는 건가?"
+  },
+  {
+    "key": "K15384",
+    "speaker": "Jack Masked",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "The church does the same. You said so yourself. You even wrote a book about it!",
+    "ko": "교회도 똑같이 하잖아요. 원장님이 직접 그러셨죠. 그걸로 책까지 쓰셨으면서!"
+  },
+  {
+    "key": "K15385",
+    "speaker": "Martha",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "Jack! Aliena!",
+    "ko": "잭! 알리에나!"
+  },
+  {
+    "key": "K15386",
+    "speaker": "Martha",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "You came back.",
+    "ko": "돌아왔구나."
+  },
+  {
+    "key": "K15387",
+    "speaker": "Jack Masked",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "We wanted to see you, little sister.",
+    "ko": "너 보고 싶어서 왔지, 막내야."
+  },
+  {
+    "key": "K15388",
+    "speaker": "Martha",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "Oh I'm fine...but look at you. And the little one!",
+    "ko": "아, 난 잘 지내... 그보다 둘 좀 봐. 그리고 이 꼬맹이!"
+  },
+  {
+    "key": "K15389",
+    "speaker": "Jack Masked",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "Tommy.",
+    "ko": "토미야."
+  },
+  {
+    "key": "K15390",
+    "speaker": "Aliena Masked",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "How are the others?",
+    "ko": "다른 사람들은 어때?"
+  },
+  {
+    "key": "K15391",
+    "speaker": "Martha",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "Alfred left Kingsbridge.",
+    "ko": "앨프리드 오빠는 킹스브리지를 떠났어."
+  },
+  {
+    "key": "K15392",
+    "speaker": "Martha",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "Richard shows up every now and then.",
+    "ko": "리처드는 가끔 얼굴을 비춰."
+  },
+  {
+    "key": "K15393",
+    "speaker": "Martha",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "Catface shows up every now and then.",
+    "ko": "캣페이스는 가끔 얼굴을 비춰."
+  },
+  {
+    "key": "K15394",
+    "speaker": "Martha",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "And Ellen returned to the forest.",
+    "ko": "그리고 엘런은 숲으로 돌아갔어."
+  },
+  {
+    "key": "K15395",
+    "speaker": "Jack Masked",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "We need to visit her.",
+    "ko": "찾아가 봐야겠다."
+  },
+  {
+    "key": "K15396",
+    "speaker": "Martha",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "Father lives with her now!",
+    "ko": "아빠도 이제 엘런이랑 같이 살아!"
+  },
+  {
+    "key": "K15397",
+    "speaker": "Aliena Masked",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "What's wrong, Martha?",
+    "ko": "왜 그래, 마사?"
+  },
+  {
+    "key": "K15398",
+    "speaker": "Martha",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "I am glad you're back!",
+    "ko": "돌아와서 정말 기뻐!"
+  },
+  {
+    "key": "K15399",
+    "speaker": "Aliena Masked",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "I am too. Very glad.",
+    "ko": "나도 그래. 정말 기뻐."
+  },
+  {
+    "key": "K15400",
+    "speaker": "Andrew Sacrist / ChoirMonk3 / peasant1",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "(gasp)",
+    "ko": "(헉)"
+  },
+  {
+    "key": "K15401",
+    "speaker": "peasant2",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "Her eyes! They're shining!",
+    "ko": "눈 좀 봐! 반짝거려!"
+  },
+  {
+    "key": "K15402",
+    "speaker": "Andrew Sacrist",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "Christ in Heaven.",
+    "ko": "하늘에 계신 그리스도여."
+  },
+  {
+    "key": "K15403",
+    "speaker": "Reynold",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "Look at her! She cannot hold her tears any longer.",
+    "ko": "보십시오! 성모님께서 더는 눈물을 참지 못하십니다."
+  },
+  {
+    "key": "K15404",
+    "speaker": "ChoirMonk3",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "She looks like she's about to cry.",
+    "ko": "곧 우실 것만 같아요."
+  },
+  {
+    "key": "K15405",
+    "speaker": "Reynold",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "She will weep for your suffering, Kingsbridge!",
+    "ko": "성모님께서 그대들의 고통을 위해 우실 것입니다, 킹스브리지여!"
+  },
+  {
+    "key": "K15406",
+    "speaker": "Remigius",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "She is made of wood! It's impossible!",
+    "ko": "나무로 만든 겁니다! 말도 안 돼요!"
+  },
+  {
+    "key": "K15407",
+    "speaker": "Reynold",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "She knows your pain.",
+    "ko": "성모님께서는 그대들의 아픔을 아십니다."
+  },
+  {
+    "key": "K15408",
+    "speaker": "peasant1",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "Her eyes are wet! Look!",
+    "ko": "눈이 젖었어! 봐!"
+  },
+  {
+    "key": "K15409",
+    "speaker": "Martha",
+    "scene": "B505_D05_Jack_Aliena",
+    "en": "The miracle!",
+    "ko": "기적이야!"
+  },
+  {
+    "key": "K15410",
+    "speaker": "Choice",
+    "scene": "B505_D6",
+    "en": "(Condone miracle)",
+    "ko": "(기적을 묵인한다)"
+  },
+  {
+    "key": "K15411",
+    "speaker": "Choice",
+    "scene": "B505_D6",
+    "en": "(Condemn deception)",
+    "ko": "(속임수를 꾸짖는다)"
+  },
+  {
+    "key": "K15412",
+    "speaker": "Philip",
+    "scene": "B505_D06_Remigius",
+    "en": "We can't keep trying to repair Kingsbridge by ourselves.",
+    "ko": "우리끼리 킹스브리지를 계속 고쳐 나갈 수는 없네."
+  },
+  {
+    "key": "K15413",
+    "speaker": "Philip",
+    "scene": "B505_D06_Remigius",
+    "en": "Things are not improving—we're struggling to keep things as they are.",
+    "ko": "나아지기는커녕—지금 상태를 지키기도 벅차."
+  },
+  {
+    "key": "K15414",
+    "speaker": "Remigius",
+    "scene": "B505_D06_Remigius",
+    "en": "But we can't afford to hire help.",
+    "ko": "하지만 사람을 쓸 돈이 없습니다."
+  },
+  {
+    "key": "K15415",
+    "speaker": "Philip",
+    "scene": "B505_D06_Remigius",
+    "en": "Without farming and fairs, we're back to Prior James' time.",
+    "ko": "농사도 시장도 없으니 제임스 수도원장 시절로 돌아간 셈일세."
+  },
+  {
+    "key": "K15416",
+    "speaker": "Remigius",
+    "scene": "B505_D06_Remigius",
+    "en": "All these past years my advice was good enough for you...",
+    "ko": "지난 몇 년 동안은 제 조언으로 충분하셨지요..."
+  },
+  {
+    "key": "K15417",
+    "speaker": "Remigius",
+    "scene": "B505_D06_Remigius",
+    "en": "But it appears you've changed your mind now. Again.",
+    "ko": "그런데 이제 또 마음이 바뀌신 모양입니다. 또다시요."
+  },
+  {
+    "key": "K15418",
+    "speaker": "Philip",
+    "scene": "B505_D06_Remigius",
+    "en": "It is time we...started doing something. To wake up and make Kingsbridge what it used to be! We did before and we can do it again!",
+    "ko": "이제... 뭔가 시작할 때가 됐네. 정신을 차리고 킹스브리지를 예전처럼 되돌려야 해! 전에도 해냈으니 다시 할 수 있네!"
+  },
+  {
+    "key": "K15419",
+    "speaker": "Remigius",
+    "scene": "B505_D06_Remigius",
+    "en": "I'm not willing to accept a risk like that.",
+    "ko": "저는 그런 위험을 받아들일 생각이 없습니다."
+  },
+  {
+    "key": "K15420",
+    "speaker": "Remigius",
+    "scene": "B505_D06_Remigius",
+    "en": "Don't you remember what happened last time?",
+    "ko": "지난번에 무슨 일이 있었는지 잊으셨습니까?"
+  },
+  {
+    "key": "K15421",
+    "speaker": "Remigius",
+    "scene": "B505_D06_Remigius",
+    "en": "My, my, how easily we forget.",
+    "ko": "이런, 이런. 참 쉽게도 잊으시는군요."
+  },
+  {
+    "key": "K15422",
+    "speaker": "Philip",
+    "scene": "B505_D06_Remigius",
+    "en": "I remember well.",
+    "ko": "잘 기억하고 있네."
+  },
+  {
+    "key": "K15423",
+    "speaker": "Remigius",
+    "scene": "B505_D06_Remigius",
+    "en": "And still, you put your trust into a group of random strangers to make things better.",
+    "ko": "그런데도 웬 낯선 자들을 믿고 일이 나아지길 바라시는군요."
+  },
+  {
+    "key": "K15424",
+    "speaker": "Remigius",
+    "scene": "B505_D06_Remigius",
+    "en": "Philip, why in God's name have you stood by and let this happen?",
+    "ko": "필립, 대체 왜 이런 일을 보고만 계셨습니까?"
+  },
+  {
+    "key": "K15425",
+    "speaker": "Remigius",
+    "scene": "B505_D06_Remigius",
+    "en": "They're tricking us into giving them money for false idols!",
+    "ko": "저자들은 우리를 속여 거짓 우상에 돈을 바치게 하고 있습니다!"
+  },
+  {
+    "key": "K15426",
+    "speaker": "Philip",
+    "scene": "B505_D06_Remigius",
+    "en": "They are giving us money.",
+    "ko": "돈을 주는 건 저들일세."
+  },
+  {
+    "key": "K15427",
+    "speaker": "Remigius",
+    "scene": "B505_D06_Remigius",
+    "en": "So that we'll place this idol in our priory?",
+    "ko": "이 우상을 우리 수도원에 들이게 하려고요?"
+  },
+  {
+    "key": "K15428",
+    "speaker": "Remigius",
+    "scene": "B505_D06_Remigius",
+    "en": "Do you approve of this?",
+    "ko": "이걸 허락하시는 겁니까?"
+  },
+  {
+    "key": "K15429",
+    "speaker": "Philip",
+    "scene": "B505_D06_Remigius",
+    "en": "People need hope, and these travellers are giving them hope.",
+    "ko": "사람들에겐 희망이 필요하네. 저 떠돌이들이 그 희망을 주고 있고."
+  },
+  {
+    "key": "K15430",
+    "speaker": "Philip",
+    "scene": "B505_D06_Remigius",
+    "en": "Yes, it is a deception, but with good intentions.",
+    "ko": "그래, 속임수지. 하지만 좋은 뜻에서 나온 걸세."
+  },
+  {
+    "key": "K15431",
+    "speaker": "Philip",
+    "scene": "B505_D06_Remigius",
+    "en": "Mary speaks again. Is that not a true miracle?",
+    "ko": "메리가 다시 말을 하네. 그게 진짜 기적이 아니고 뭔가?"
+  },
+  {
+    "key": "K15432",
+    "speaker": "Remigius",
+    "scene": "B505_D06_Remigius",
+    "en": "You fell for them. You really did. And now you joyfully take part in their deceptions!",
+    "ko": "저들에게 넘어가셨군요. 정말로요. 그리고 이제 그 속임수에 기꺼이 가담하시는군요!"
+  },
+  {
+    "key": "K15433",
+    "speaker": "Philip",
+    "scene": "B505_D06_Remigius",
+    "en": "No, I don't approve of their deception.",
+    "ko": "아니, 저들의 속임수를 인정하는 건 아닐세."
+  },
+  {
+    "key": "K15434",
+    "speaker": "Philip",
+    "scene": "B505_D06_Remigius",
+    "en": "The Madonna is a trick, no miracle.",
+    "ko": "성모상은 속임수지 기적이 아니네."
+  },
+  {
+    "key": "K15435",
+    "speaker": "Philip",
+    "scene": "B505_D06_Remigius",
+    "en": "But the people have already decided...and I won't take away the hope they found.",
+    "ko": "하지만 사람들은 이미 마음을 정했어... 그들이 찾은 희망을 빼앗지는 않겠네."
+  },
+  {
+    "key": "K15436",
+    "speaker": "Philip",
+    "scene": "B505_D06_Remigius",
+    "en": "Did you not see what happened to Mary?",
+    "ko": "메리에게 무슨 일이 있었는지 못 봤나?"
+  },
+  {
+    "key": "K15437",
+    "speaker": "Remigius",
+    "scene": "B505_D06_Remigius",
+    "en": "I saw. And I see that you intentionally turn a blind eye to the lies of your friends.",
+    "ko": "봤습니다. 그리고 원장님께서 친구들의 거짓에 일부러 눈감으시는 것도 보고 있지요."
+  },
+  {
+    "key": "K15438",
+    "speaker": "Remigius",
+    "scene": "B505_D06_Remigius",
+    "en": "I'm warning you.",
+    "ko": "경고하겠습니다."
+  },
+  {
+    "key": "K15439",
+    "speaker": "Remigius",
+    "scene": "B505_D06_Remigius",
+    "en": "I cannot support a prior who tolerates heresy!",
+    "ko": "이단을 용인하는 수도원장은 따를 수 없습니다!"
+  },
+  {
+    "key": "K15440",
+    "speaker": "Philip",
+    "scene": "B505_D06_Remigius",
+    "en": "Your threat won't sway me.",
+    "ko": "자네가 위협해도 나는 흔들리지 않네."
+  },
+  {
+    "key": "K15441",
+    "speaker": "Philip",
+    "scene": "B505_D06_Remigius",
+    "en": "No matter how unconventional...their return and their gift are a blessing.",
+    "ko": "방식이 아무리 별나도... 그들이 돌아온 것과 그들의 선물은 축복일세."
+  },
+  {
+    "key": "K15442",
+    "speaker": "Remigius",
+    "scene": "B505_D06_Remigius",
+    "en": "You made your decision, Philip of Gwynedd. And now I make mine.",
+    "ko": "결정을 내리셨군요, 귀네드의 필립. 이제 저도 결정하겠습니다."
+  },
+  {
+    "key": "K15443",
+    "speaker": "Remigius",
+    "scene": "B505_D06_Remigius",
+    "en": "I resign. I am leaving the priory!",
+    "ko": "저는 물러나겠습니다. 수도원을 떠나겠습니다!"
+  },
+  {
+    "key": "K15444",
+    "speaker": "Choice",
+    "scene": "B505_D7",
+    "en": "(Follow masked man)",
+    "ko": "(가면 쓴 남자를 따라간다)"
+  },
+  {
+    "key": "K15445",
+    "speaker": "Choice",
+    "scene": "B505_D7",
+    "en": "(Continue to listen)",
+    "ko": "(계속 듣는다)"
+  },
+  {
+    "key": "K15446",
+    "speaker": "Reynold",
+    "scene": "B505_D07_dialogchoice",
+    "en": "Can you feel it, brothers and sisters?",
+    "ko": "느껴지십니까, 형제자매 여러분?"
+  },
+  {
+    "key": "K15447",
+    "speaker": "Reynold",
+    "scene": "B505_D07_dialogchoice",
+    "en": "You are about to witness a miracle.",
+    "ko": "여러분은 곧 기적을 보게 될 것입니다."
+  },
+  {
+    "key": "K15448",
+    "speaker": "Reynold",
+    "scene": "B505_D07_dialogchoice",
+    "en": "The Madonna knows how you have suffered.",
+    "ko": "성모님께서는 여러분이 얼마나 고통받았는지 아십니다."
+  },
+  {
+    "key": "K15449",
+    "speaker": "Reynold",
+    "scene": "B505_D07_dialogchoice",
+    "en": "The Virgin Mother had to witness the rise and fall of her son, our Lord Jesus Christ, and never stopped believing.",
+    "ko": "동정녀 성모께서는 아드님이신 우리 주 예수 그리스도께서 일어서고 쓰러지시는 것을 지켜보셔야 했지만, 결코 믿음을 잃지 않으셨습니다."
+  },
+  {
+    "key": "K15450",
+    "speaker": "Reynold",
+    "scene": "B505_D07_dialogchoice",
+    "en": "Kingsbridge has endured many hardships.",
+    "ko": "킹스브리지는 수많은 고난을 견뎌 왔습니다."
+  },
+  {
+    "key": "K15451",
+    "speaker": "Reynold",
+    "scene": "B505_D07_dialogchoice",
+    "en": "Prior James left you before his time, when you needed him the most.",
+    "ko": "제임스 수도원장은 여러분이 그를 가장 필요로 할 때 너무 일찍 떠나셨지요."
+  },
+  {
+    "key": "K15452",
+    "speaker": "Reynold",
+    "scene": "B505_D07_dialogchoice",
+    "en": "Your old cathedral was burned to the ground...",
+    "ko": "옛 대성당은 불에 타 무너졌고..."
+  },
+  {
+    "key": "K15453",
+    "speaker": "Philip",
+    "scene": "B505_D07_dialogchoice",
+    "en": "How do you know this?",
+    "ko": "그걸 어떻게 아시오?"
+  },
+  {
+    "key": "K15454",
+    "speaker": "Reynold",
+    "scene": "B505_D07_dialogchoice",
+    "en": "And your new one collapsed even before construction was finished.",
+    "ko": "새 대성당은 완공되기도 전에 무너졌습니다."
+  },
+  {
+    "key": "K15455",
+    "speaker": "Reynold",
+    "scene": "B505_D07_dialogchoice",
+    "en": "You have suffered the ruthless destruction of your market, homes and lives.",
+    "ko": "여러분은 시장과 집과 삶이 무자비하게 짓밟히는 고통을 겪었습니다."
+  },
+  {
+    "key": "K15456",
+    "speaker": "Tommy 2027CU2 UPA",
+    "scene": "B505_D07_dialogchoice",
+    "en": "Dada?",
+    "ko": "아빠?"
+  },
+  {
+    "key": "K15457",
+    "speaker": "Reynold",
+    "scene": "B505_D07_dialogchoice",
+    "en": "All of you have lost husbands, wives and children. Family and friends.",
+    "ko": "여러분 모두 남편과 아내와 자식을 잃었습니다. 가족과 친구를 잃었습니다."
+  },
+  {
+    "key": "K15458",
+    "speaker": "Tommy 2027CU2 UPA",
+    "scene": "B505_D07_dialogchoice",
+    "en": "Dada!",
+    "ko": "아빠!"
+  },
+  {
+    "key": "K15459",
+    "speaker": "Reynold",
+    "scene": "B505_D07_dialogchoice",
+    "en": "All of you know how it is to be hungry and afraid.",
+    "ko": "여러분 모두 굶주림과 두려움이 어떤 것인지 압니다."
+  },
+  {
+    "key": "K15460",
+    "speaker": "Reynold",
+    "scene": "B505_D07_dialogchoice",
+    "en": "But you have kept your faith. And the Madonna knows.",
+    "ko": "그래도 여러분은 믿음을 지켰습니다. 그리고 성모님께서는 아십니다."
+  },
+  {
+    "key": "K15461",
+    "speaker": "Reynold",
+    "scene": "B505_D07_dialogchoice",
+    "en": "She will weep for you and the suffering of mankind.",
+    "ko": "성모님께서는 여러분과 인류의 고통을 위해 우실 것입니다."
+  },
+  {
+    "key": "K15462",
+    "speaker": "Reynold",
+    "scene": "B505_D07_dialogchoice",
+    "en": "For she knows how it is to lose a son, and feel like God has abandoned you.",
+    "ko": "아들을 잃고 하느님께 버림받은 듯한 심정이 어떤 것인지 아시기 때문입니다."
+  },
+  {
+    "key": "K15463",
+    "speaker": "Reynold",
+    "scene": "B505_D07_dialogchoice",
+    "en": "She knows.",
+    "ko": "성모님께서는 아십니다."
+  },
+  {
+    "key": "K15464",
+    "speaker": "Reynold",
+    "scene": "B505_D07_dialogchoice",
+    "en": "Let me repeat...",
+    "ko": "다시 말씀드리지요..."
+  },
+  {
+    "key": "K15465",
+    "speaker": "",
+    "scene": "B505_helpjonathan",
+    "en": "Help Jonathan.",
+    "ko": "조너선을 돕는다."
+  },
+  {
+    "key": "K15466",
+    "speaker": "Item",
+    "scene": "B505_i001_doc_letterArchbishop",
+    "en": "Letter dated January 20th, 1141– <br/><br/>Philip of Kingsbridge,<br/>I hereby implore you to accept the grace of the Weeping Madonna, for she has chosen Kingsbridge as her shrine. After the rumours of a miracle had come to my ears, I had called for the procession to see me. I then saw it with my own eyes — she is real. I have claimed the miracle for England, and had intended to retain her in Winchester. The guardians of the Madonna have convinced me otherwise: they have come to England only to support the rebuilding of Kingsbridge. You have my blessings, Philip of Kingsbridge. I expect you to restore your priory to be worthy of the holy Madonna.<br/><br/>Theobald – Archbishop of Canterbury<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/><br/>",
+    "ko": "1141년 1월 20일 자 서신 – <br/><br/>킹스브리지의 필립에게,<br/>눈물 흘리는 성모상의 은총을 받아들일 것을 간곡히 청하오. 성모께서 킹스브리지를 당신의 성소로 택하셨기 때문이오. 기적에 관한 소문이 내 귀에 들어와 행렬을 불러들였고, 나는 내 눈으로 직접 보았소 — 성모상은 진짜요. 나는 이 기적을 잉글랜드의 것으로 삼고 윈체스터에 모셔 둘 생각이었소. 그러나 성모상을 지키는 이들이 나를 설득했소. 그들은 오직 킹스브리지 재건을 돕고자 잉글랜드에 왔다는 것이오. 그대에게 축복을 내리오, 킹스브리지의 필립. 거룩한 성모상에 걸맞도록 수도원을 재건하길 바라오.<br/><br/>시어볼드 – 캔터베리 대주교<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/><br/>"
+  },
+  {
+    "key": "K15467",
+    "speaker": "Item",
+    "scene": "B505_Items",
+    "en": "Letter from the archbishop of Canterbury",
+    "ko": "캔터베리 대주교의 서신"
+  },
+  {
+    "key": "K15468",
+    "speaker": "Item",
+    "scene": "B505_Items",
+    "en": "My Bible. The word of God, they say.",
+    "ko": "내 성경. 하느님의 말씀이라고들 하지."
+  },
+  {
+    "key": "K15469",
+    "speaker": "",
+    "scene": "B505_strangers",
+    "en": "Who are those strangers?",
+    "ko": "저 낯선 사람들은 누구지?"
+  },
+  {
+    "key": "K15470",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "a small crack",
+    "ko": "작은 금"
+  },
+  {
+    "key": "K15471",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "preaching to the people",
+    "ko": "사람들에게 설교하고 있다"
+  },
+  {
+    "key": "K15472",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "interrupted my sermon",
+    "ko": "내 설교를 끊었지"
+  },
+  {
+    "key": "K15473",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "NOW they listen",
+    "ko": "이제야 듣는군"
+  },
+  {
+    "key": "K15474",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "there's nobody in the back",
+    "ko": "뒤에는 아무도 없다"
+  },
+  {
+    "key": "K15475",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "a very colourful cart",
+    "ko": "아주 화려한 수레"
+  },
+  {
+    "key": "K15476",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "something's not right",
+    "ko": "뭔가 이상해"
+  },
+  {
+    "key": "K15477",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "strange animals",
+    "ko": "이상한 짐승들"
+  },
+  {
+    "key": "K15478",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "two bumps on their back",
+    "ko": "등에 혹이 두 개"
+  },
+  {
+    "key": "K15479",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "”camels”?",
+    "ko": "“낙타”라고?"
+  },
+  {
+    "key": "K15480",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "doesn't trust this either",
+    "ko": "이 사람도 믿지 않는군"
+  },
+  {
+    "key": "K15481",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "always opposed to the new",
+    "ko": "늘 새로운 것에 반대하지"
+  },
+  {
+    "key": "K15482",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "and to everything I say",
+    "ko": "내가 하는 말 전부에도"
+  },
+  {
+    "key": "K15483",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "such a trusting boy",
+    "ko": "참 남을 잘 믿는 아이야"
+  },
+  {
+    "key": "K15484",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "maybe too much for his own good",
+    "ko": "지나칠 정도로"
+  },
+  {
+    "key": "K15485",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "easy to win over",
+    "ko": "쉽게 넘어오겠군"
+  },
+  {
+    "key": "K15486",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "poor Mary",
+    "ko": "가엾은 메리"
+  },
+  {
+    "key": "K15487",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "hasn't spoken in years",
+    "ko": "몇 년째 말을 안 했지"
+  },
+  {
+    "key": "K15488",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "seems optimistic",
+    "ko": "희망에 차 보이는군"
+  },
+  {
+    "key": "K15489",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "curious as ever",
+    "ko": "여전히 호기심이 많아"
+  },
+  {
+    "key": "K15490",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "usually not the naive type",
+    "ko": "원래 순진한 편은 아닌데"
+  },
+  {
+    "key": "K15491",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "peacock feathers",
+    "ko": "공작 깃털"
+  },
+  {
+    "key": "K15492",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "are there peacocks in Africa?",
+    "ko": "아프리카에 공작이 있던가?"
+  },
+  {
+    "key": "K15493",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "a mere costume",
+    "ko": "그냥 의상이야"
+  },
+  {
+    "key": "K15494",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "an act",
+    "ko": "연극이군"
+  },
+  {
+    "key": "K15495",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "what are they up to",
+    "ko": "무슨 꿍꿍이지"
+  },
+  {
+    "key": "K15496",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "hope in their eyes",
+    "ko": "눈에 희망이 가득해"
+  },
+  {
+    "key": "K15497",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "already won over",
+    "ko": "벌써 넘어갔군"
+  },
+  {
+    "key": "K15498",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "might be dangerous",
+    "ko": "위험할지도 몰라"
+  },
+  {
+    "key": "K15499",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "familiar garbs",
+    "ko": "낯익은 옷차림"
+  },
+  {
+    "key": "K15500",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "must be part of the procession",
+    "ko": "행렬의 일원인가 보군"
+  },
+  {
+    "key": "K15501",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "he can talk",
+    "ko": "말을 잘하는군"
+  },
+  {
+    "key": "K15502",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "a little too well",
+    "ko": "지나치게 잘해"
+  },
+  {
+    "key": "K15503",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "dubious",
+    "ko": "수상해"
+  },
+  {
+    "key": "K15504",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "what is in there?",
+    "ko": "안에 뭐가 있지?"
+  },
+  {
+    "key": "K15505",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "reserved for palm sunday and saints",
+    "ko": "종려 주일과 성인 축일에만 쓰는 건데"
+  },
+  {
+    "key": "K15506",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "a travelling shrine?",
+    "ko": "이동식 성물함인가?"
+  },
+  {
+    "key": "K15507",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "people donated for us?",
+    "ko": "사람들이 우리를 위해 헌금했다고?"
+  },
+  {
+    "key": "K15508",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "expensive fabric",
+    "ko": "비싼 천이군"
+  },
+  {
+    "key": "K15509",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "at least judging from here",
+    "ko": "적어도 여기서 보기엔"
+  },
+  {
+    "key": "K15510",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "symbolises victory of spirit over flesh",
+    "ko": "육신에 대한 영의 승리를 상징하지"
+  },
+  {
+    "key": "K15511",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "or of the faithful over the non-believers...",
+    "ko": "아니면 이교도에 대한 신자들의 승리거나..."
+  },
+  {
+    "key": "K15512",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "parts look like reliquaries",
+    "ko": "성유물함처럼 보이는 부분도 있어"
+  },
+  {
+    "key": "K15513",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "how would they know about us?",
+    "ko": "우리 일을 어떻게 알았지?"
+  },
+  {
+    "key": "K15514",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "what is going on here?",
+    "ko": "대체 무슨 일이지?"
+  },
+  {
+    "key": "K15515",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "there's something odd about them",
+    "ko": "저 사람들, 뭔가 이상해"
+  },
+  {
+    "key": "K15516",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "not very Christian",
+    "ko": "그다지 기독교인답지 않군"
+  },
+  {
+    "key": "K15517",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "more like entertainers",
+    "ko": "차라리 광대들 같아"
+  },
+  {
+    "key": "K15518",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "what is he doing there?",
+    "ko": "저기서 뭘 하는 거지?"
+  },
+  {
+    "key": "K15519",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "don't know him",
+    "ko": "모르는 사람인데"
+  },
+  {
+    "key": "K15520",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "somehow seems familiar",
+    "ko": "어딘가 낯익어"
+  },
+  {
+    "key": "K15521",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "old rags",
+    "ko": "낡은 넝마"
+  },
+  {
+    "key": "K15522",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "very unlike the front",
+    "ko": "앞쪽과는 딴판이군"
+  },
+  {
+    "key": "K15523",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "wood",
+    "ko": "나무"
+  },
+  {
+    "key": "K15524",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "looks old and jaded",
+    "ko": "낡고 닳아 보여"
+  },
+  {
+    "key": "K15525",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "invisible from the front",
+    "ko": "앞에서는 안 보여"
+  },
+  {
+    "key": "K15526",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "tapestry hides white cover",
+    "ko": "태피스트리로 흰 덮개를 가렸군"
+  },
+  {
+    "key": "K15527",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "very simple cloth",
+    "ko": "아주 소박한 천"
+  },
+  {
+    "key": "K15528",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "Tom had such great plans",
+    "ko": "톰에게는 원대한 계획이 있었지"
+  },
+  {
+    "key": "K15529",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "they've become smaller and smaller",
+    "ko": "계획이 점점 작아졌어"
+  },
+  {
+    "key": "K15530",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "the money too...",
+    "ko": "돈도 마찬가지고..."
+  },
+  {
+    "key": "K15531",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "ever since she's been widowed",
+    "ko": "남편을 잃은 뒤로 줄곧"
+  },
+  {
+    "key": "K15532",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "only the dead lie there",
+    "ko": "거기엔 죽은 이들만 누워 있지"
+  },
+  {
+    "key": "K15533",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "I mustn't leave",
+    "ko": "떠나면 안 돼"
+  },
+  {
+    "key": "K15534",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "will have a closer look",
+    "ko": "좀 더 자세히 봐야겠어"
+  },
+  {
+    "key": "K15535",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "nobody inside",
+    "ko": "안에 아무도 없군"
+  },
+  {
+    "key": "K15536",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "they all came out to watch",
+    "ko": "다들 구경하러 나왔나 봐"
+  },
+  {
+    "key": "K15537",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "now is not the time",
+    "ko": "지금은 그럴 때가 아니야"
+  },
+  {
+    "key": "K15538",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "will look around here",
+    "ko": "여기를 둘러봐야겠어"
+  },
+  {
+    "key": "K15539",
+    "speaker": "Thought",
+    "scene": "B505_Thoughts",
+    "en": "maybe I should look around",
+    "ko": "좀 둘러보는 게 좋겠어"
+  }
+]

@@ -1,0 +1,1031 @@
+[
+  {
+    "key": "K09185",
+    "speaker": "Jack",
+    "scene": "B301_2062_Kitchen",
+    "en": "Hello Milius.",
+    "ko": "안녕하세요, 밀리우스."
+  },
+  {
+    "key": "K09186",
+    "speaker": "Milius UPA",
+    "scene": "B301_2062_Kitchen",
+    "en": "Jack. And Jonathan.",
+    "ko": "잭. 그리고 조너선도 왔군."
+  },
+  {
+    "key": "K09187",
+    "speaker": "Milius UPA",
+    "scene": "B301_2062_Kitchen",
+    "en": "This is not the best of times.",
+    "ko": "지금은 때가 좋지 않네."
+  },
+  {
+    "key": "K09188",
+    "speaker": "Andrew Sacrist",
+    "scene": "B301_2062_Kitchen",
+    "en": "Brother Cuthbert could have been a little more careful in storing the apples down here!",
+    "ko": "커스버트 수사가 사과를 여기 보관할 때 조금만 더 신경 썼더라면 좋았을 텐데요!"
+  },
+  {
+    "key": "K09189",
+    "speaker": "Milius UPA",
+    "scene": "B301_2062_Kitchen",
+    "en": "I'm sure it's fine, Brother Andrew!",
+    "ko": "괜찮을 거예요, 앤드루 수사!"
+  },
+  {
+    "key": "K09190",
+    "speaker": "Andrew Sacrist",
+    "scene": "B301_2062_Kitchen",
+    "en": "I am not so sure. Even the salt is damp!",
+    "ko": "난 잘 모르겠네요. 소금까지 눅눅해요!"
+  },
+  {
+    "key": "K09191",
+    "speaker": "Milius UPA",
+    "scene": "B301_2062_Kitchen",
+    "en": "Cuthbert knew what he was doing.",
+    "ko": "커스버트는 자기가 뭘 하는지 알고 있었어요."
+  },
+  {
+    "key": "K09192",
+    "speaker": "Jack",
+    "scene": "B301_2062_Kitchen",
+    "en": "What is Brother Andrew up to?",
+    "ko": "앤드루 수사는 뭘 하시는 거예요?"
+  },
+  {
+    "key": "K09193",
+    "speaker": "Milius UPA",
+    "scene": "B301_2062_Kitchen",
+    "en": "We will get a new cellarer soon. Andrew is preparing everything.",
+    "ko": "곧 새 식료 담당 수사가 올 걸세. 앤드루가 이것저것 준비하는 중이지."
+  },
+  {
+    "key": "K09194",
+    "speaker": "Milius UPA",
+    "scene": "B301_2062_Kitchen",
+    "en": "Maybe they should get a new kitchener as well.",
+    "ko": "새 주방 담당 수사도 들이는 게 나을지 모르겠군."
+  },
+  {
+    "key": "K09195",
+    "speaker": "Milius UPA",
+    "scene": "B301_2062_Kitchen",
+    "en": "If what Cuthbert did was not good enough then what I can do can't be much better.",
+    "ko": "커스버트가 한 일도 성에 안 찬다면 내가 하는 일이야 나을 게 없을 테니."
+  },
+  {
+    "key": "K09196",
+    "speaker": "Milius UPA",
+    "scene": "B301_2062_Kitchen",
+    "en": "Cuthbert knew so much more than I did.",
+    "ko": "커스버트는 나보다 아는 게 훨씬 많았네."
+  },
+  {
+    "key": "K09197",
+    "speaker": "Andrew Sacrist",
+    "scene": "B301_2062_Kitchen",
+    "en": "One.",
+    "ko": "하나."
+  },
+  {
+    "key": "K09198",
+    "speaker": "Andrew Sacrist",
+    "scene": "B301_2062_Kitchen",
+    "en": "Two.",
+    "ko": "둘."
+  },
+  {
+    "key": "K09199",
+    "speaker": "Andrew Sacrist",
+    "scene": "B301_2062_Kitchen",
+    "en": "Three.",
+    "ko": "셋."
+  },
+  {
+    "key": "K09200",
+    "speaker": "Andrew Sacrist",
+    "scene": "B301_2062_Kitchen",
+    "en": "Four.",
+    "ko": "넷."
+  },
+  {
+    "key": "K09201",
+    "speaker": "Andrew Sacrist",
+    "scene": "B301_2062_Kitchen",
+    "en": "Five.",
+    "ko": "다섯."
+  },
+  {
+    "key": "K09202",
+    "speaker": "Andrew Sacrist",
+    "scene": "B301_2062_Kitchen",
+    "en": "Six.",
+    "ko": "여섯."
+  },
+  {
+    "key": "K09203",
+    "speaker": "Andrew Sacrist",
+    "scene": "B301_2062_Kitchen",
+    "en": "There is a sausage missing.",
+    "ko": "소시지가 하나 비네요."
+  },
+  {
+    "key": "K09204",
+    "speaker": "Milius UPA",
+    "scene": "B301_2062_Kitchen",
+    "en": "No there's not.",
+    "ko": "아니, 안 비어요."
+  },
+  {
+    "key": "K09205",
+    "speaker": "Andrew Sacrist",
+    "scene": "B301_2062_Kitchen",
+    "en": "Ah no. Here it is.",
+    "ko": "아, 아니군요. 여기 있네요."
+  },
+  {
+    "key": "K09206",
+    "speaker": "Andrew Sacrist",
+    "scene": "B301_2062_Kitchen",
+    "en": "We were thinking of getting a novice to do the work of the cellarer for a while.",
+    "ko": "당분간 수련 수사 하나에게 식료 담당 일을 맡길까 생각 중이었어요."
+  },
+  {
+    "key": "K09207",
+    "speaker": "Milius UPA",
+    "scene": "B301_2062_Kitchen",
+    "en": "You mean until I taught him everything and he then IS a cellarer?",
+    "ko": "그러니까 제가 다 가르쳐서 그 애가 결국 식료 담당 수사가 될 때까지요?"
+  },
+  {
+    "key": "K09208",
+    "speaker": "Andrew Sacrist",
+    "scene": "B301_2062_Kitchen",
+    "en": "These are hard times. We cannot just bring a new monk into our priory.",
+    "ko": "지금은 어려운 때예요. 새 수도사를 덜컥 수도원에 들일 수는 없어요."
+  },
+  {
+    "key": "K09209",
+    "speaker": "Milius UPA",
+    "scene": "B301_2062_Kitchen",
+    "en": "If I have to teach someone then I can just do it myself.",
+    "ko": "누굴 가르쳐야 한다면 차라리 제가 직접 하고 말죠."
+  },
+  {
+    "key": "K09210",
+    "speaker": "Andrew Sacrist",
+    "scene": "B301_2062_Kitchen",
+    "en": "Do you have the time to do that?",
+    "ko": "그럴 시간은 있어요?"
+  },
+  {
+    "key": "K09211",
+    "speaker": "Milius UPA",
+    "scene": "B301_2062_Kitchen",
+    "en": "No, I do not.",
+    "ko": "아니요, 없어요."
+  },
+  {
+    "key": "K09212",
+    "speaker": "Milius UPA",
+    "scene": "B301_2062_Kitchen",
+    "en": "Maybe the sacrist has time to be cellarer at the same time?",
+    "ko": "성물 담당 수사가 식료 담당까지 겸할 시간이 있으려나요?"
+  },
+  {
+    "key": "K09213",
+    "speaker": "Andrew Sacrist",
+    "scene": "B301_2062_Kitchen",
+    "en": "Me? No, no, that couldn't possibly work.",
+    "ko": "저요? 아니, 아니요, 그건 절대 안 돼요."
+  },
+  {
+    "key": "K09214",
+    "speaker": "Milius UPA",
+    "scene": "B301_2062_Kitchen",
+    "en": "Then why would you assume that the kitchener has time?",
+    "ko": "그럼 주방 담당 수사는 시간이 있을 거라고 왜 생각하신 거죠?"
+  },
+  {
+    "key": "K09215",
+    "speaker": "Andrew Sacrist",
+    "scene": "B301_2062_Kitchen",
+    "en": "Ah yes.",
+    "ko": "아, 그렇군요."
+  },
+  {
+    "key": "K09216",
+    "speaker": "Andrew Sacrist",
+    "scene": "B301_2062_Kitchen",
+    "en": "It's over here. Now I see.",
+    "ko": "이쪽에 있었네요. 이제 알겠어요."
+  },
+  {
+    "key": "K09217",
+    "speaker": "Andrew Sacrist",
+    "scene": "B301_2062_Kitchen",
+    "en": "That shouldn't be here.",
+    "ko": "이게 여기 있으면 안 되는데."
+  },
+  {
+    "key": "K09218",
+    "speaker": "Andrew Sacrist",
+    "scene": "B301_2062_Kitchen",
+    "en": "Now where is the cheese?",
+    "ko": "그럼 치즈는 어디 있죠?"
+  },
+  {
+    "key": "K09219",
+    "speaker": "Andrew Sacrist",
+    "scene": "B301_2062_Kitchen",
+    "en": "How long has that been down here?",
+    "ko": "이게 여기 얼마나 오래 있었던 거죠?"
+  },
+  {
+    "key": "K09220",
+    "speaker": "Milius UPA",
+    "scene": "B301_2062_Kitchen",
+    "en": "It is a blessing that Brother Cuthbert doesn't have to see this.",
+    "ko": "커스버트 수사가 이 꼴을 안 보게 된 게 차라리 다행이네요."
+  },
+  {
+    "key": "K09221",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "Even looking at the mortar is better than looking at my corbel, right now.",
+    "ko": "지금은 내 코벨을 보느니 절구라도 보는 게 낫겠다."
+  },
+  {
+    "key": "K09222",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "That would be too much.",
+    "ko": "그건 너무 심하지."
+  },
+  {
+    "key": "K09223",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "I would like to sit by a cozy fire with Allie.",
+    "ko": "앨리랑 아늑한 불가에 앉아 있고 싶다."
+  },
+  {
+    "key": "K09224",
+    "speaker": "Item",
+    "scene": "B301_2062_Kitchen",
+    "en": "That would be horrible.",
+    "ko": "그건 끔찍할 거야."
+  },
+  {
+    "key": "K09225",
+    "speaker": "Item",
+    "scene": "B301_2062_Kitchen",
+    "en": "No, never!",
+    "ko": "안 돼, 절대!"
+  },
+  {
+    "key": "K09226",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "I shouldn't be staring at the fire.",
+    "ko": "불만 멍하니 보고 있으면 안 되지."
+  },
+  {
+    "key": "K09227",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "I need to hurry up or Tom will be really angry with me.",
+    "ko": "서둘러야 해. 안 그러면 톰이 엄청 화낼 거야."
+  },
+  {
+    "key": "K09228",
+    "speaker": "Item",
+    "scene": "B301_2062_Kitchen",
+    "en": "No. I'm more careful with fire since that incident.",
+    "ko": "아니. 그 일 이후로 불은 더 조심하고 있어."
+  },
+  {
+    "key": "K09229",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "These are not my tools of trade.",
+    "ko": "이건 내 일에 쓰는 연장이 아니야."
+  },
+  {
+    "key": "K09230",
+    "speaker": "Item",
+    "scene": "B301_2062_Kitchen",
+    "en": "No. I need a mortar.",
+    "ko": "아니. 절구가 필요해."
+  },
+  {
+    "key": "K09231",
+    "speaker": "Item",
+    "scene": "B301_2062_Kitchen",
+    "en": "My slingshot would look nice hanging on the wall.",
+    "ko": "내 새총을 벽에 걸어 두면 보기 좋겠는데."
+  },
+  {
+    "key": "K09232",
+    "speaker": "Item",
+    "scene": "B301_2062_Kitchen",
+    "en": "But I'll keep it.",
+    "ko": "그래도 그냥 갖고 있을래."
+  },
+  {
+    "key": "K09233",
+    "speaker": "Item",
+    "scene": "B301_2062_Kitchen",
+    "en": "Where do I get these strange ideas? Sometimes I really start worrying about myself.",
+    "ko": "이런 이상한 생각은 어디서 나오는 걸까? 가끔은 내가 정말 걱정돼."
+  },
+  {
+    "key": "K09234",
+    "speaker": "Item",
+    "scene": "B301_2062_Kitchen",
+    "en": "Now let's see.",
+    "ko": "자, 어디 보자."
+  },
+  {
+    "key": "K09235",
+    "speaker": "Jack",
+    "scene": "B301_2062_Kitchen",
+    "en": "Almost.",
+    "ko": "거의 다 됐다."
+  },
+  {
+    "key": "K09236",
+    "speaker": "Jack",
+    "scene": "B301_2062_Kitchen",
+    "en": "And I thought I'm getting the hang of this.",
+    "ko": "이제 좀 요령이 생긴 줄 알았는데."
+  },
+  {
+    "key": "K09237",
+    "speaker": "Jack",
+    "scene": "B301_2062_Kitchen",
+    "en": "It's not as easy as it looks.",
+    "ko": "보기보다 쉽지 않네."
+  },
+  {
+    "key": "K09238",
+    "speaker": "Jack",
+    "scene": "B301_2062_Kitchen",
+    "en": "Just a little more.",
+    "ko": "조금만 더."
+  },
+  {
+    "key": "K09239",
+    "speaker": "Jack",
+    "scene": "B301_2062_Kitchen",
+    "en": "And now...what?",
+    "ko": "그리고 이제... 뭐지?"
+  },
+  {
+    "key": "K09240",
+    "speaker": "Jack",
+    "scene": "B301_2062_Kitchen",
+    "en": "Milius?",
+    "ko": "밀리우스?"
+  },
+  {
+    "key": "K09241",
+    "speaker": "Jack",
+    "scene": "B301_2062_Kitchen",
+    "en": "Do you know how to make a balm?",
+    "ko": "연고는 어떻게 만드는지 아세요?"
+  },
+  {
+    "key": "K09242",
+    "speaker": "Milius UPA",
+    "scene": "B301_2062_Kitchen",
+    "en": "All it takes is some hot fat and beeswax.",
+    "ko": "뜨거운 기름이랑 밀랍만 있으면 되네."
+  },
+  {
+    "key": "K09243",
+    "speaker": "Jack",
+    "scene": "B301_2062_Kitchen",
+    "en": "Oh, thank you!",
+    "ko": "아, 고마워요!"
+  },
+  {
+    "key": "K09244",
+    "speaker": "Milius UPA",
+    "scene": "B301_2062_Kitchen",
+    "en": "You know, you really wouldn't make a bad monk, Jack.",
+    "ko": "자네는 정말 괜찮은 수도사가 될 걸세, 잭."
+  },
+  {
+    "key": "K09245",
+    "speaker": "Jack",
+    "scene": "B301_2062_Kitchen",
+    "en": "What, me?",
+    "ko": "네? 제가요?"
+  },
+  {
+    "key": "K09246",
+    "speaker": "Jack",
+    "scene": "B301_2062_Kitchen",
+    "en": "I think that would be a problem.",
+    "ko": "그건 좀 곤란할 것 같은데요."
+  },
+  {
+    "key": "K09247",
+    "speaker": "Milius UPA",
+    "scene": "B301_2062_Kitchen",
+    "en": "Why? You can read, you know about herbs and you are good company.",
+    "ko": "왜 그런가? 글도 읽을 줄 알고, 약초도 알고, 같이 있으면 즐거운데."
+  },
+  {
+    "key": "K09248",
+    "speaker": "Andrew Sacrist",
+    "scene": "B301_2062_Kitchen",
+    "en": "Is this supposed to be wine?",
+    "ko": "이게 포도주라는 건가요?"
+  },
+  {
+    "key": "K09249",
+    "speaker": "Andrew Sacrist",
+    "scene": "B301_2062_Kitchen",
+    "en": "Here in the corner.",
+    "ko": "여기 구석에 있는 거요."
+  },
+  {
+    "key": "K09250",
+    "speaker": "Milius UPA",
+    "scene": "B301_2062_Kitchen",
+    "en": "No, it's vinegar.",
+    "ko": "아니요, 식초예요."
+  },
+  {
+    "key": "K09251",
+    "speaker": "Andrew Sacrist",
+    "scene": "B301_2062_Kitchen",
+    "en": "(spits out)",
+    "ko": "(퉤 뱉는다)"
+  },
+  {
+    "key": "K09252",
+    "speaker": "Andrew Sacrist",
+    "scene": "B301_2062_Kitchen",
+    "en": "It's vinegar!",
+    "ko": "식초잖아요!"
+  },
+  {
+    "key": "K09253",
+    "speaker": "Andrew Sacrist",
+    "scene": "B301_2062_Kitchen",
+    "en": "That shouldn't be here!",
+    "ko": "이게 여기 있으면 안 되죠!"
+  },
+  {
+    "key": "K09254",
+    "speaker": "Andrew Sacrist",
+    "scene": "B301_2062_Kitchen",
+    "en": "What was Cuthbert thinking?",
+    "ko": "커스버트는 대체 무슨 생각이었던 거죠?"
+  },
+  {
+    "key": "K09255",
+    "speaker": "Milius UPA",
+    "scene": "B301_2062_Kitchen",
+    "en": "Oh Lord.",
+    "ko": "오, 주님."
+  },
+  {
+    "key": "K09256",
+    "speaker": "Milius UPA",
+    "scene": "B301_2062_Kitchen",
+    "en": "Give me the strength to endure this without chasing Brother Andrew from my kitchen.",
+    "ko": "앤드루 수사를 제 주방에서 쫓아내지 않고 견딜 힘을 주소서."
+  },
+  {
+    "key": "K09257",
+    "speaker": "Jack",
+    "scene": "B301_2062_Kitchen",
+    "en": "I don't think I would make a good monk.",
+    "ko": "전 좋은 수도사는 못 될 것 같아요."
+  },
+  {
+    "key": "K09258",
+    "speaker": "Milius UPA",
+    "scene": "B301_2062_Kitchen",
+    "en": "Why not? Philip thinks so too. He told me.",
+    "ko": "왜 아닌가? 필립도 그렇게 생각하네. 내게 그러더군."
+  },
+  {
+    "key": "K09259",
+    "speaker": "Jack",
+    "scene": "B301_2062_Kitchen",
+    "en": "Never mind why. I don't need to be a monk to come around and talk to you, right?",
+    "ko": "이유는 됐어요. 수도사가 아니어도 여기 와서 이야기할 수는 있잖아요, 그렇죠?"
+  },
+  {
+    "key": "K09260",
+    "speaker": "Milius UPA",
+    "scene": "B301_2062_Kitchen",
+    "en": "That is true...",
+    "ko": "그건 그렇지..."
+  },
+  {
+    "key": "K09261",
+    "speaker": "Jack",
+    "scene": "B301_2062_Kitchen",
+    "en": "Aaand I think I should get back to work soon.",
+    "ko": "그리고오... 이제 슬슬 일하러 돌아가야겠어요."
+  },
+  {
+    "key": "K09262",
+    "speaker": "Jack",
+    "scene": "B301_2062_Kitchen",
+    "en": "Thank you for your help!",
+    "ko": "도와주셔서 고마워요!"
+  },
+  {
+    "key": "K09263",
+    "speaker": "Jack",
+    "scene": "B301_2062_Kitchen",
+    "en": "Can I use the mortar?",
+    "ko": "절구 좀 써도 돼요?"
+  },
+  {
+    "key": "K09264",
+    "speaker": "Milius UPA",
+    "scene": "B301_2062_Kitchen",
+    "en": "The mortar?",
+    "ko": "절구?"
+  },
+  {
+    "key": "K09265",
+    "speaker": "Milius UPA",
+    "scene": "B301_2062_Kitchen",
+    "en": "Why shouldn't you.",
+    "ko": "안 될 거야 없지."
+  },
+  {
+    "key": "K09266",
+    "speaker": "Milius UPA",
+    "scene": "B301_2062_Kitchen",
+    "en": "What do you want to use it for?",
+    "ko": "어디에 쓰려고 그러나?"
+  },
+  {
+    "key": "K09267",
+    "speaker": "Jack",
+    "scene": "B301_2062_Kitchen",
+    "en": "I'm not quite sure yet.",
+    "ko": "아직 잘 모르겠어요."
+  },
+  {
+    "key": "K09268",
+    "speaker": "Jack",
+    "scene": "B301_2062_Kitchen",
+    "en": "Milius said I could use it.",
+    "ko": "밀리우스가 써도 된대."
+  },
+  {
+    "key": "K09269",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "Was Alfred here?",
+    "ko": "앨프리드가 여기 왔었어요?"
+  },
+  {
+    "key": "K09270",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "Are you quarreling again?",
+    "ko": "또 싸우는 건가?"
+  },
+  {
+    "key": "K09271",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "No. He would only ask why I'm looking for her.",
+    "ko": "아니야. 물어봤자 왜 그녀를 찾냐고만 하겠지."
+  },
+  {
+    "key": "K09272",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "I am looking for a book.",
+    "ko": "책을 찾고 있어요."
+  },
+  {
+    "key": "K09273",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "The kitchen is not the best place to start looking for a book.",
+    "ko": "책을 찾으려면 주방은 그리 좋은 출발점이 아니지."
+  },
+  {
+    "key": "K09274",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "You should try the scriptorium instead.",
+    "ko": "차라리 필사실에 가 보게."
+  },
+  {
+    "key": "K09275",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "But you need to get past Remigius to get into the prior's house.",
+    "ko": "하지만 수도원장 숙소에 들어가려면 레미기우스를 지나가야 할 걸세."
+  },
+  {
+    "key": "K09276",
+    "speaker": "Item",
+    "scene": "B301_2062_Kitchen",
+    "en": "Why does Philip want me to read the Bible?",
+    "ko": "필립 수도원장님은 왜 제가 성경을 읽길 바라시는 거예요?"
+  },
+  {
+    "key": "K09277",
+    "speaker": "Item",
+    "scene": "B301_2062_Kitchen",
+    "en": "He thinks that if you put that mind of yours to good use you could be a great scholar.",
+    "ko": "자네 그 머리를 제대로 쓰면 훌륭한 학자가 될 수 있다고 생각하거든."
+  },
+  {
+    "key": "K09278",
+    "speaker": "Item",
+    "scene": "B301_2062_Kitchen",
+    "en": "Are you saying I'm not putting it to good use right now?",
+    "ko": "그럼 지금은 제대로 안 쓰고 있다는 말씀이에요?"
+  },
+  {
+    "key": "K09279",
+    "speaker": "Item",
+    "scene": "B301_2062_Kitchen",
+    "en": "No. But there is still so much you could learn.",
+    "ko": "아니. 하지만 아직 배울 게 아주 많다는 거지."
+  },
+  {
+    "key": "K09280",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "Milius, what do you do when you don't want to work?",
+    "ko": "밀리우스, 일하기 싫을 때는 어떻게 하세요?"
+  },
+  {
+    "key": "K09281",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "Well.",
+    "ko": "글쎄."
+  },
+  {
+    "key": "K09282",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "I just take a step back and think about why I have trouble doing my work.",
+    "ko": "한 발짝 물러서서 왜 일이 손에 안 잡히는지 생각해 보지."
+  },
+  {
+    "key": "K09283",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "Usually I am just distracted by an idea or thought and I start pondering.",
+    "ko": "대개는 어떤 생각에 정신이 팔려서 골똘히 빠져들고 말더군."
+  },
+  {
+    "key": "K09284",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "Exactly!",
+    "ko": "바로 그거예요!"
+  },
+  {
+    "key": "K09285",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "That's what happens to me too.",
+    "ko": "저도 그래요."
+  },
+  {
+    "key": "K09286",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "Try to not follow your thoughts like will-o'-the-wisps.",
+    "ko": "생각을 도깨비불처럼 쫓아가지 말게."
+  },
+  {
+    "key": "K09287",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "Just notice them for a second, see them fading away and then continue working.",
+    "ko": "잠깐 알아차리기만 하고, 사라지는 걸 지켜본 다음 다시 일을 하게."
+  },
+  {
+    "key": "K09288",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "Do the next step and the next.",
+    "ko": "다음 단계, 또 그다음 단계를 하는 걸세."
+  },
+  {
+    "key": "K09289",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "I was listening. Really.",
+    "ko": "듣고 있었어. 진짜로."
+  },
+  {
+    "key": "K09290",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "He said something about will-o'-the-wisps.",
+    "ko": "도깨비불 어쩌고 했었지."
+  },
+  {
+    "key": "K09291",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "The fullers have trouble with their hands.",
+    "ko": "축융공들 손이 엉망이에요."
+  },
+  {
+    "key": "K09292",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "Of course they have.",
+    "ko": "그렇겠지."
+  },
+  {
+    "key": "K09293",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "It's worse than salting fish.",
+    "ko": "생선을 소금에 절이는 일보다 고되니까."
+  },
+  {
+    "key": "K09294",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "What can we do about it?",
+    "ko": "어떻게 하면 좋을까요?"
+  },
+  {
+    "key": "K09295",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "Do you think there's a remedy?",
+    "ko": "약이 있을까요?"
+  },
+  {
+    "key": "K09296",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "Unfortunately she left.",
+    "ko": "안타깝게도 그 사람은 떠났지."
+  },
+  {
+    "key": "K09297",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "Philip forced her to.",
+    "ko": "필립이 떠나게 만들었으니."
+  },
+  {
+    "key": "K09298",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "I know that.",
+    "ko": "알아요."
+  },
+  {
+    "key": "K09299",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "But she would have known.",
+    "ko": "그래도 그 사람이라면 알았을 텐데."
+  },
+  {
+    "key": "K09300",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "Cuthbert, too.",
+    "ko": "커스버트도 그렇고."
+  },
+  {
+    "key": "K09301",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "I don't know much about herbs.",
+    "ko": "난 약초는 잘 모르네."
+  },
+  {
+    "key": "K09302",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "I still haven't got around to start a garden.",
+    "ko": "아직 약초밭도 못 만들었고."
+  },
+  {
+    "key": "K09303",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "I don't know if I'll ever be able to start it without Cuthbert's help.",
+    "ko": "커스버트 도움 없이 언제 만들 수 있을지 모르겠네."
+  },
+  {
+    "key": "K09304",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "Then what about the fullers?",
+    "ko": "그럼 축융공들은요?"
+  },
+  {
+    "key": "K09305",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "Sorry, Jack.",
+    "ko": "미안하네, 잭."
+  },
+  {
+    "key": "K09306",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "I don't think I can help them.",
+    "ko": "내가 도울 수 있을 것 같지 않네."
+  },
+  {
+    "key": "K09307",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "He can't help.",
+    "ko": "도와줄 수 없대."
+  },
+  {
+    "key": "K09308",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "If only Mother was still around.",
+    "ko": "어머니가 아직 여기 계셨더라면."
+  },
+  {
+    "key": "K09309",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "Your mother should know. She knows all about herbs.",
+    "ko": "자네 어머니라면 알 걸세. 약초라면 모르는 게 없으니."
+  },
+  {
+    "key": "K09310",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "Well! I'll ask Mother then!",
+    "ko": "그래! 그럼 어머니께 여쭤봐야지!"
+  },
+  {
+    "key": "K09311",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "She's probably at the small clearing by the river.",
+    "ko": "아마 강가의 작은 빈터에 계실 거야."
+  },
+  {
+    "key": "K09312",
+    "speaker": "Clue/Note",
+    "scene": "B301_2062_Kitchen",
+    "en": "I should ask mother for a herb to help the fullers.",
+    "ko": "축융공들을 도울 약초를 어머니께 여쭤봐야겠어."
+  },
+  {
+    "key": "K09313",
+    "speaker": "Item",
+    "scene": "B301_2062_Kitchen",
+    "en": "Do I smell nettle?",
+    "ko": "쐐기풀 냄새가 나는군?"
+  },
+  {
+    "key": "K09314",
+    "speaker": "Item",
+    "scene": "B301_2062_Kitchen",
+    "en": "Yes. I want to make a balm.",
+    "ko": "네. 연고를 만들려고요."
+  },
+  {
+    "key": "K09315",
+    "speaker": "Item",
+    "scene": "B301_2062_Kitchen",
+    "en": "Mother said nettle balm will help to ease the fullers' rough and cracked hands.",
+    "ko": "어머니가 쐐기풀 연고가 축융공들의 거칠고 갈라진 손에 좋다고 하셨어요."
+  },
+  {
+    "key": "K09316",
+    "speaker": "Item",
+    "scene": "B301_2062_Kitchen",
+    "en": "That is good of you, Jack.",
+    "ko": "기특하구먼, 잭."
+  },
+  {
+    "key": "K09317",
+    "speaker": "Item",
+    "scene": "B301_2062_Kitchen",
+    "en": "You could use Cuthbert's mortar over there on the table.",
+    "ko": "저기 탁자 위에 있는 커스버트의 절구를 쓰게."
+  },
+  {
+    "key": "K09318",
+    "speaker": "Item",
+    "scene": "B301_2062_Kitchen",
+    "en": "He would have been happy to see that someone is putting it to good use.",
+    "ko": "누군가 그걸 요긴하게 쓰는 걸 보면 그도 기뻐했을 걸세."
+  },
+  {
+    "key": "K09319",
+    "speaker": "Item",
+    "scene": "B301_2062_Kitchen",
+    "en": "Milius said I can use the mortar to make balm.",
+    "ko": "밀리우스가 연고 만들 때 절구를 써도 된대."
+  },
+  {
+    "key": "K09320",
+    "speaker": "Jack",
+    "scene": "B301_2062_Kitchen",
+    "en": "You miss Cuthbert, mh?",
+    "ko": "커스버트 수사님이 그립죠, 네?"
+  },
+  {
+    "key": "K09321",
+    "speaker": "Milius UPA",
+    "scene": "B301_2062_Kitchen",
+    "en": "The thought of being here without him...",
+    "ko": "그 사람 없이 여기 있을 생각을 하면..."
+  },
+  {
+    "key": "K09322",
+    "speaker": "Jack",
+    "scene": "B301_2062_Kitchen",
+    "en": "But you won't be alone.",
+    "ko": "그래도 혼자는 아니잖아요."
+  },
+  {
+    "key": "K09323",
+    "speaker": "Milius UPA",
+    "scene": "B301_2062_Kitchen",
+    "en": "I'd rather be alone than spend the rest of my days cooped up in here with someone like Brother Andrew.",
+    "ko": "앤드루 수사 같은 사람과 여기 갇혀 여생을 보내느니 차라리 혼자가 낫네."
+  },
+  {
+    "key": "K09324",
+    "speaker": "Milius UPA",
+    "scene": "B301_2062_Kitchen",
+    "en": "Or whoever will be the new cellarer.",
+    "ko": "아니면 새 식료 담당 수사가 누가 되든 말이지."
+  },
+  {
+    "key": "K09325",
+    "speaker": "Jack",
+    "scene": "B301_2062_Kitchen",
+    "en": "Did you talk to Philip about it?",
+    "ko": "필립 수도원장님께 말씀드려 봤어요?"
+  },
+  {
+    "key": "K09326",
+    "speaker": "Milius UPA",
+    "scene": "B301_2062_Kitchen",
+    "en": "You know. I think I should.",
+    "ko": "글쎄. 그래야겠지."
+  },
+  {
+    "key": "K09327",
+    "speaker": "Milius UPA",
+    "scene": "B301_2062_Kitchen",
+    "en": "But Philip and I haven't talked since Cuthbert passed on.",
+    "ko": "하지만 커스버트가 세상을 떠난 뒤로 필립과는 이야기를 못 했네."
+  },
+  {
+    "key": "K09328",
+    "speaker": "Milius UPA",
+    "scene": "B301_2062_Kitchen",
+    "en": "As prior he always has something else to worry about.",
+    "ko": "수도원장이니 늘 다른 걱정거리가 있지."
+  },
+  {
+    "key": "K09329",
+    "speaker": "Jack",
+    "scene": "B301_2062_Kitchen",
+    "en": "I have never seen him so sad.",
+    "ko": "그렇게 슬퍼하는 모습은 처음 보네."
+  },
+  {
+    "key": "K09330",
+    "speaker": "Item",
+    "scene": "B301_2062_Kitchen",
+    "en": "I doubt my slingshot will make him happier.",
+    "ko": "새총으로 원장님 기분이 나아질 것 같진 않은데."
+  },
+  {
+    "key": "K09331",
+    "speaker": "Jack",
+    "scene": "B301_2062_Kitchen",
+    "en": "I don't want to disturb him.",
+    "ko": "방해하고 싶지 않네."
+  }
+]

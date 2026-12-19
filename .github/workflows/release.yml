@@ -1,0 +1,72 @@
+name: release
+
+# Push a tag like v1.0.0 to build the patcher for Windows / macOS / Linux and attach it to a GitHub Release.
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            asset: PillarsKoreanPatch-windows.exe
+          - os: macos-latest  # Apple Silicon
+            asset: PillarsKoreanPatch-macos.dmg
+          - os: ubuntu-22.04  # older glibc = runs on more distros
+            asset: PillarsKoreanPatch-linux.tar.gz
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyinstaller
+
+      - name: Bundle mkvmerge (Windows)
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          choco install mkvtoolnix -y --no-progress
+          New-Item -ItemType Directory -Force bin | Out-Null
+          Copy-Item "C:\Program Files\MKVToolNix\mkvmerge.exe" bin\
+          # must run on its own, without the rest of the MKVToolNix install
+          .\bin\mkvmerge.exe --version
+
+      - name: Build
+        shell: bash
+        run: |
+          ARGS=(--noconfirm --windowed --name PillarsKoreanPatch --paths tools
+                --add-data "translations:translations" --add-data "data:data"
+                --add-data "docs/glossary.json:docs")
+          if [ "$RUNNER_OS" = "Windows" ]; then ARGS+=(--onefile --add-binary "bin/mkvmerge.exe:bin"); fi
+          if [ "$RUNNER_OS" = "Linux" ]; then ARGS+=(--onefile); fi
+          pyinstaller "${ARGS[@]}" patcher/patcher.py
+
+      - name: Package
+        shell: bash
+        run: |
+          mkdir -p release
+          case "$RUNNER_OS" in
+            Windows) cp dist/PillarsKoreanPatch.exe "release/${{ matrix.asset }}" ;;
+            macOS)
+              mkdir dmg && cp -R dist/PillarsKoreanPatch.app dmg/ && ln -s /Applications dmg/Applications
+              hdiutil create -volname "PillarsKoreanPatch" -srcfolder dmg -ov -format UDZO "release/${{ matrix.asset }}" ;;
+            Linux) tar -czf "release/${{ matrix.asset }}" -C dist PillarsKoreanPatch ;;
+          esac
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.asset }}
+          path: release/${{ matrix.asset }}
+
+      - uses: softprops/action-gh-release@v2
+        if: startsWith(github.ref, 'refs/tags/')
+        with:
+          files: release/${{ matrix.asset }}

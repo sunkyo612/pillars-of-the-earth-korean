@@ -1,0 +1,1472 @@
+[
+  {
+    "key": "K10226",
+    "speaker": "Item",
+    "scene": "B301_Items",
+    "en": "My trusty slingshot.",
+    "ko": "믿음직한 내 새총."
+  },
+  {
+    "key": "K10227",
+    "speaker": "Item",
+    "scene": "B301_Items",
+    "en": "The Bible. Philip wants me to read.",
+    "ko": "성경. 필립 수도원장님이 읽으라고 하셨다."
+  },
+  {
+    "key": "K10228",
+    "speaker": "Item",
+    "scene": "B301_Items",
+    "en": "Message from Ellen",
+    "ko": "엘런의 쪽지"
+  },
+  {
+    "key": "K10229",
+    "speaker": "Item",
+    "scene": "B301_Items",
+    "en": "A handful of ants. Busy little creatures.",
+    "ko": "개미 한 줌. 부지런한 녀석들."
+  },
+  {
+    "key": "K10230",
+    "speaker": "Item",
+    "scene": "B301_Items",
+    "en": "Stinging nettle. If I find a mortar I can make a balm for the fullers.",
+    "ko": "쐐기풀. 절구가 있으면 축융공들 손에 바를 연고를 만들 수 있겠다."
+  },
+  {
+    "key": "K10231",
+    "speaker": "Item",
+    "scene": "B301_Items",
+    "en": "Balm for the fullers' hands.",
+    "ko": "축융공들 손에 바를 연고."
+  },
+  {
+    "key": "K10232",
+    "speaker": "Item",
+    "scene": "B301_Items",
+    "en": "Letter from Francis",
+    "ko": "프랜시스의 편지"
+  },
+  {
+    "key": "K10233",
+    "speaker": "Item",
+    "scene": "B301_Items",
+    "en": "A letter from Gloucester",
+    "ko": "글로스터에서 온 편지"
+  },
+  {
+    "key": "K10234",
+    "speaker": "Item",
+    "scene": "B301_Items",
+    "en": "Alfred's remark",
+    "ko": "앨프리드의 말"
+  },
+  {
+    "key": "K10235",
+    "speaker": "Item",
+    "scene": "B301_Items",
+    "en": "Cuthbert's fate",
+    "ko": "커스버트의 마지막"
+  },
+  {
+    "key": "K10236",
+    "speaker": "Item",
+    "scene": "B301_Items",
+    "en": "Philip's book ”The Justice of the Church”",
+    "ko": "필립의 책 “교회의 정의”"
+  },
+  {
+    "key": "K10237",
+    "speaker": "Object",
+    "scene": "B301_Maptravel",
+    "en": "As we rode, Aliena expressed relief that Percy Hamleigh held court in Shiring town during the fleece fair and not in her father's castle. I had not yet confessed to Aliena that I blamed myself for her father's fate. I felt the guilt and shame starting to rise, when we came to a large group of peasants looking as desperate as the refugees that had come from Earlscastle back then.",
+    "ko": "말을 타고 가는 동안, 알리에나는 퍼시 햄리가 양모 시장 기간에 아버지의 성이 아니라 샤이어링 읍내에서 재판을 연다니 다행이라고 했다. 나는 알리에나의 아버지가 그렇게 된 게 내 탓이라는 걸 아직 털어놓지 못했다. 죄책감과 부끄러움이 치밀어 오르려는 참에, 그 옛날 얼스캐슬에서 몰려왔던 피란민들처럼 절박해 보이는 농민 무리와 마주쳤다."
+  },
+  {
+    "key": "K10238",
+    "speaker": "",
+    "scene": "B301_Maptravel",
+    "en": "Le cordonnier nous a longuement regardé. Tout en écoutant mes suppliques, il a remarqué l'arme que portait Richard.<br/><br/>Il a fini par me tendre les chaussures sur lesquelles il était en train de travailler, qui n'étaient clairement pas terminées, et dont le tissu était rugueux, voire élimé par endroits. Il en demandait un prix à peine plus raisonnable.",
+    "ko": "Le cordonnier nous a longuement regardé. Tout en écoutant mes suppliques, il a remarqué l'arme que portait Richard.<br/><br/>Il a fini par me tendre les chaussures sur lesquelles il était en train de travailler, qui n'étaient clairement pas terminées, et dont le tissu était rugueux, voire élimé par endroits. Il en demandait un prix à peine plus raisonnable."
+  },
+  {
+    "key": "K10239",
+    "speaker": "Object",
+    "scene": "B301_Maptravel",
+    "en": "Philip stopped to talk to the peasants, and so did I. Of course he couldn't pass by people in need of help. Not even when he was on his way to try and save Kingsbridge from another attack by the Hamleighs. Two of the peasants broke into tears and begged for food. Philip was mortified as they grabbed the hem of his robe and pleaded for mercy.",
+    "ko": "필립 수도원장님이 멈춰 서서 농민들과 이야기했고, 나도 그랬다. 당연히 그분은 도움이 필요한 사람들을 지나치지 못했다. 햄리 가문의 또 다른 공격에서 킹스브리지를 지키러 가는 길이었는데도 말이다. 농민 둘이 울음을 터뜨리며 먹을 것을 구걸했다. 그들이 옷자락을 붙잡고 자비를 빌자 필립 수도원장님은 몹시 괴로워했다."
+  },
+  {
+    "key": "K10240",
+    "speaker": "Object",
+    "scene": "B301_Maptravel",
+    "en": "They said that they were from Wigleigh. They had illegally erected a mill and hadn't paid taxes to the earl of Shiring for grinding flour. I bit my lip when they mentioned the title that used to belong to my father. As punishment the earl had destroyed their mill. Philip seemed unsure what to say about Percy Hamleigh's punishment for these peasants. I was less hesitant.",
+    "ko": "그들은 위글리에서 왔다고 했다. 몰래 방앗간을 세우고는 밀가루를 빻으면서 샤이어링 백작에게 세금을 내지 않았다고 했다. 한때 아버지의 것이었던 그 작위가 나오자 나는 입술을 깨물었다. 백작은 벌로 그들의 방앗간을 부숴 버렸다. 필립 수도원장님은 퍼시 햄리가 내린 벌에 대해 뭐라 해야 할지 망설이는 듯했다. 나는 덜 망설였다."
+  },
+  {
+    "key": "K10241",
+    "speaker": "Object",
+    "scene": "B301_Maptravel",
+    "en": "I had never trusted the Hamleighs, but it seemed I had grown careless over the years. They had thus far kept their word to King Stephen. But now I felt I should have known that they would eventually break it. As I was thinking these grim thoughts, we passed by a gallows with two men dangling by their necks. An old woman stood by one of the corpses and snarled at us.",
+    "ko": "햄리 가문을 믿은 적은 한 번도 없었지만, 세월이 흐르며 내가 방심했던 모양이다. 그들은 지금까지 스티븐 왕에게 한 약속을 지켜 왔다. 하지만 결국 그 약속을 깨리라는 걸 알았어야 했다는 생각이 들었다. 그런 어두운 생각에 잠겨 있을 때, 두 남자가 목이 매달린 교수대를 지나쳤다. 시체 하나 곁에 서 있던 노파가 우리를 보고 으르렁거렸다."
+  },
+  {
+    "key": "K10242",
+    "speaker": "Object",
+    "scene": "B301_Maptravel",
+    "en": "The old woman looked at us like a cornered animal. Philip demanded to know what happened. She cackled and shook her head. She continued looking through the dead men's clothes. She had already taken off their shoes and found a couple of coins on one of the corpses.<br/><br/>Only now I realised that someone had tied foxtails to the corpses, their hands had been cut off and their faces were burnt.",
+    "ko": "노파는 궁지에 몰린 짐승처럼 우리를 쳐다봤다. 필립 수도원장님이 무슨 일이냐고 다그쳤다. 노파는 낄낄대며 고개를 저었다. 그러고는 죽은 남자들의 옷을 계속 뒤졌다. 이미 신발을 벗겨 갔고, 시체 하나에서 동전 몇 닢도 찾아낸 뒤였다.<br/><br/>그제야 시체에 여우 꼬리가 묶여 있고, 손은 잘려 있고, 얼굴은 불에 타 있다는 걸 알아차렸다."
+  },
+  {
+    "key": "K10243",
+    "speaker": "Object",
+    "scene": "B301_Maptravel",
+    "en": "Aliena rode by my side without knowing that I had long been responsible for her family's fate. Ever since I had made the mistake of trusting Waleran Bigod. I felt like a fly in a cobweb. Every move I made seemed to lead to further calamities. But then I heard Aliena as she sped past me. “Shiring!“ she exclaimed.",
+    "ko": "알리에나는 내가 오래전부터 자기 가족이 몰락한 원인이었다는 걸 모른 채 내 곁에서 말을 몰았다. 월러런 비고드를 믿는 실수를 저지른 그때부터였다. 거미줄에 걸린 파리가 된 기분이었다. 무엇을 하든 더 큰 재앙만 불러오는 것 같았다. 그때 알리에나가 나를 앞질러 달려가며 외쳤다. “샤이어링이야!”"
+  },
+  {
+    "key": "K10244",
+    "speaker": "",
+    "scene": "B301_returntowork",
+    "en": "Return to work.",
+    "ko": "일하러 돌아간다."
+  },
+  {
+    "key": "K10245",
+    "speaker": "",
+    "scene": "B301_seealiena",
+    "en": "Go see Aliena.",
+    "ko": "알리에나를 만나러 간다."
+  },
+  {
+    "key": "K10246",
+    "speaker": "",
+    "scene": "B301_talktophilip",
+    "en": "Talk to Philip.",
+    "ko": "필립 수도원장님과 이야기한다."
+  },
+  {
+    "key": "K10247",
+    "speaker": "",
+    "scene": "B301_tellaliena",
+    "en": "Tell Allie about book.",
+    "ko": "앨리에게 책 이야기를 한다."
+  },
+  {
+    "key": "K10248",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "face isn't right yet",
+    "ko": "얼굴이 아직 마음에 안 들어"
+  },
+  {
+    "key": "K10249",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "Philip asked for look of humbleness, love and sorrow",
+    "ko": "필립 수도원장님은 겸손과 사랑과 슬픔이 담긴 표정을 원하셨지"
+  },
+  {
+    "key": "K10250",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "need to get much better at this",
+    "ko": "훨씬 더 잘해야 해"
+  },
+  {
+    "key": "K10251",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "never finish things?",
+    "ko": "난 뭘 끝내는 법이 없나?"
+  },
+  {
+    "key": "K10252",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "Tom in for a surprise",
+    "ko": "톰 아버지가 깜짝 놀라시겠지"
+  },
+  {
+    "key": "K10253",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "question is: finish it now or later?",
+    "ko": "문제는 지금 끝내느냐 나중에 끝내느냐야"
+  },
+  {
+    "key": "K10254",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "Alfred doesn't get it",
+    "ko": "앨프리드는 이해를 못 해"
+  },
+  {
+    "key": "K10255",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "these walls will only hold a wooden ceiling",
+    "ko": "이 벽은 나무 천장밖에 못 받쳐"
+  },
+  {
+    "key": "K10256",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "they weren't meant to hold stone",
+    "ko": "돌을 받치도록 만든 게 아니야"
+  },
+  {
+    "key": "K10257",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "will go up over the entrance",
+    "ko": "입구 위에 올라갈 거야"
+  },
+  {
+    "key": "K10258",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "everybody will see it",
+    "ko": "모두가 보게 되겠지"
+  },
+  {
+    "key": "K10259",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "doesn't feel finished yet",
+    "ko": "아직 덜 끝난 느낌이야"
+  },
+  {
+    "key": "K10260",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "crack keeps on coming back",
+    "ko": "금이 자꾸 다시 생겨"
+  },
+  {
+    "key": "K10261",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "mortar might be the problem",
+    "ko": "회반죽이 문제일지도"
+  },
+  {
+    "key": "K10262",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "but why here? not even Tom knows",
+    "ko": "그런데 왜 하필 여기지? 톰 아버지도 모르셔"
+  },
+  {
+    "key": "K10263",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "my little quarry",
+    "ko": "나만의 작은 채석장"
+  },
+  {
+    "key": "K10264",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "here I carve what I want",
+    "ko": "여기선 내가 깎고 싶은 걸 깎아"
+  },
+  {
+    "key": "K10265",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "and when I want",
+    "ko": "깎고 싶을 때"
+  },
+  {
+    "key": "K10266",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "did this a while ago",
+    "ko": "얼마 전에 만든 거야"
+  },
+  {
+    "key": "K10267",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "could be better—but I like it",
+    "ko": "더 잘할 수도 있었지만, 마음에 들어"
+  },
+  {
+    "key": "K10268",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "reminds me how easy things could be",
+    "ko": "세상일이 얼마나 쉬울 수 있는지 떠올리게 해"
+  },
+  {
+    "key": "K10269",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "on this bridge met Aliena again",
+    "ko": "이 다리에서 알리에나를 다시 만났지"
+  },
+  {
+    "key": "K10270",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "Philip had invited her",
+    "ko": "필립 수도원장님이 초대하셨었어"
+  },
+  {
+    "key": "K10271",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "a lifetime ago",
+    "ko": "아주 오래전 일 같아"
+  },
+  {
+    "key": "K10272",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "Paul gets more and more forgetful",
+    "ko": "폴 수사님이 점점 깜빡깜빡하셔"
+  },
+  {
+    "key": "K10273",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "insists on working",
+    "ko": "그래도 일하겠다고 고집하시네"
+  },
+  {
+    "key": "K10274",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "no travels for me today",
+    "ko": "오늘은 어디 갈 일 없어"
+  },
+  {
+    "key": "K10275",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "unless Tom goes to the quarry",
+    "ko": "톰 아버지가 채석장에 가시지 않는 한"
+  },
+  {
+    "key": "K10276",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "crypt survived the fire",
+    "ko": "지하 묘소는 불에 타지 않았지"
+  },
+  {
+    "key": "K10277",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "almost a miracle",
+    "ko": "거의 기적이야"
+  },
+  {
+    "key": "K10278",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "more reasons for pilgrims to come",
+    "ko": "순례자들이 올 이유가 하나 더 생겼네"
+  },
+  {
+    "key": "K10279",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "Tom taught Alfred and me all about the cathedral",
+    "ko": "톰 아버지가 앨프리드와 나에게 대성당에 관한 모든 걸 가르쳐 주셨지"
+  },
+  {
+    "key": "K10280",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "I could draw these plans in my sleep",
+    "ko": "이 설계도는 자면서도 그릴 수 있어"
+  },
+  {
+    "key": "K10281",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "Alfred doesn't get most of it",
+    "ko": "앨프리드는 대부분 이해 못 하고"
+  },
+  {
+    "key": "K10282",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "Cuthbert died half a year ago",
+    "ko": "커스버트 수사님이 돌아가신 지 반년이 됐네"
+  },
+  {
+    "key": "K10283",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "miss Cuthbert",
+    "ko": "커스버트 수사님이 그리워"
+  },
+  {
+    "key": "K10284",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "from here cathedral looks finished",
+    "ko": "여기서 보면 대성당이 다 지어진 것 같아"
+  },
+  {
+    "key": "K10285",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "one day I might travel to Gloucester",
+    "ko": "언젠가 글로스터에 가 볼지도 몰라"
+  },
+  {
+    "key": "K10286",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "when the war is over",
+    "ko": "전쟁이 끝나면"
+  },
+  {
+    "key": "K10287",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "but not today",
+    "ko": "하지만 오늘은 아니야"
+  },
+  {
+    "key": "K10288",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "ever growing",
+    "ko": "계속 커지고 있어"
+  },
+  {
+    "key": "K10289",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "old monks can't stand all the noise",
+    "ko": "나이 든 수도사들은 이 소음을 못 견뎌 해"
+  },
+  {
+    "key": "K10290",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "only on Sundays it's quiet",
+    "ko": "조용한 건 일요일뿐이야"
+  },
+  {
+    "key": "K10291",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "remember when I first knocked here",
+    "ko": "처음 여기 문을 두드렸던 때가 생각나"
+  },
+  {
+    "key": "K10292",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "was so nervous",
+    "ko": "엄청 떨렸지"
+  },
+  {
+    "key": "K10293",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "great place to read and think",
+    "ko": "책 읽고 생각하기 좋은 곳이야"
+  },
+  {
+    "key": "K10294",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "only allowed to read Bible there",
+    "ko": "거기선 성경만 읽을 수 있어"
+  },
+  {
+    "key": "K10295",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "read another book there—was admonished",
+    "ko": "다른 책을 읽다가 꾸중 들었지"
+  },
+  {
+    "key": "K10296",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "Milius liked having mother around",
+    "ko": "밀리우스 수사님은 어머니가 곁에 있는 걸 좋아하셨지"
+  },
+  {
+    "key": "K10297",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "mother taught Milius to use herbs",
+    "ko": "어머니가 밀리우스 수사님께 약초 쓰는 법을 가르쳐 드렸어"
+  },
+  {
+    "key": "K10298",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "Remigius only allows salt now",
+    "ko": "이제 레미기우스는 소금만 허락해"
+  },
+  {
+    "key": "K10299",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "mother always sneaks herbs into food",
+    "ko": "어머니는 늘 음식에 몰래 약초를 넣으시지"
+  },
+  {
+    "key": "K10300",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "Remigius only allows salt",
+    "ko": "레미기우스는 소금만 허락해"
+  },
+  {
+    "key": "K10301",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "learned a lot from them",
+    "ko": "저 사람들한테 많이 배웠어"
+  },
+  {
+    "key": "K10302",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "hard and honest workers",
+    "ko": "성실하고 정직한 일꾼들이야"
+  },
+  {
+    "key": "K10303",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "would be hard to find better craftsmen",
+    "ko": "이보다 나은 장인은 찾기 힘들걸"
+  },
+  {
+    "key": "K10304",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "know the layout by heart",
+    "ko": "배치는 훤히 외우고 있어"
+  },
+  {
+    "key": "K10305",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "worked hard to understand all of this",
+    "ko": "이걸 다 이해하려고 열심히 공부했는데"
+  },
+  {
+    "key": "K10306",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "yet Tom won't make me a builder",
+    "ko": "톰 아버지는 날 건축가로 만들어 주지 않으셔"
+  },
+  {
+    "key": "K10307",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "the workers are unhappy",
+    "ko": "일꾼들이 불만이 많아"
+  },
+  {
+    "key": "K10308",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "another day without pay and they leave",
+    "ko": "하루만 더 임금이 밀리면 떠날 거야"
+  },
+  {
+    "key": "K10309",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "Tom has hard time keeping them here",
+    "ko": "톰 아버지가 저 사람들을 붙잡아 두느라 애쓰셔"
+  },
+  {
+    "key": "K10310",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "Martha and Ellen dyed these",
+    "ko": "마사랑 엘런 어머니가 염색한 거야"
+  },
+  {
+    "key": "K10311",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "part of Aliena's business",
+    "ko": "알리에나 장사의 일부지"
+  },
+  {
+    "key": "K10312",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "fetch a high price",
+    "ko": "비싸게 팔리지"
+  },
+  {
+    "key": "K10313",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "Martha dyed these",
+    "ko": "마사가 염색한 거야"
+  },
+  {
+    "key": "K10314",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "my little sister",
+    "ko": "내 여동생"
+  },
+  {
+    "key": "K10315",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "she's always busy and worried",
+    "ko": "늘 바쁘고 걱정이 많아"
+  },
+  {
+    "key": "K10316",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "market wouldn't run without her",
+    "ko": "마사 없으면 시장이 안 돌아갈 거야"
+  },
+  {
+    "key": "K10317",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "if Alfred won't apologise...",
+    "ko": "앨프리드가 사과하지 않으면..."
+  },
+  {
+    "key": "K10318",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "...he's got it coming",
+    "ko": "...각오해야 할 거야"
+  },
+  {
+    "key": "K10319",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "I love him like a brother",
+    "ko": "형제처럼 아끼긴 하는데"
+  },
+  {
+    "key": "K10320",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "but he drives me mad",
+    "ko": "사람을 미치게 해"
+  },
+  {
+    "key": "K10321",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "thinks he knows it all because he's a master builder now",
+    "ko": "이제 건축 장인이라고 다 아는 줄 알아"
+  },
+  {
+    "key": "K10322",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "always lost in thought",
+    "ko": "늘 생각에 잠겨 있어"
+  },
+  {
+    "key": "K10323",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "wonder if he ever thinks of women",
+    "ko": "여자 생각도 할까"
+  },
+  {
+    "key": "K10324",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "probably thinking of one right now",
+    "ko": "아마 지금도 누군가를 생각하는 중일걸"
+  },
+  {
+    "key": "K10325",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "he looks lost",
+    "ko": "길을 잃은 것 같은 얼굴이야"
+  },
+  {
+    "key": "K10326",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "he is afraid of heights",
+    "ko": "높은 데를 무서워하시지"
+  },
+  {
+    "key": "K10327",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "just like Philip",
+    "ko": "필립 수도원장님처럼"
+  },
+  {
+    "key": "K10328",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "that's a big one!",
+    "ko": "큰 놈이다!"
+  },
+  {
+    "key": "K10329",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "vile creatures",
+    "ko": "징그러운 것들"
+  },
+  {
+    "key": "K10330",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "where did it go?",
+    "ko": "어디 갔지?"
+  },
+  {
+    "key": "K10331",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "what is behind that wall?",
+    "ko": "저 벽 너머엔 뭐가 있을까?"
+  },
+  {
+    "key": "K10332",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "crypt and foundation are old",
+    "ko": "지하 묘소와 기초는 오래됐어"
+  },
+  {
+    "key": "K10333",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "the construction site is always busy",
+    "ko": "공사장은 늘 북적여"
+  },
+  {
+    "key": "K10334",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "even busier on market day",
+    "ko": "장날엔 더 북적이고"
+  },
+  {
+    "key": "K10335",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "market draws people from all over Shiring",
+    "ko": "시장 때문에 샤이어링 곳곳에서 사람들이 몰려와"
+  },
+  {
+    "key": "K10336",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "my Bible is somewhere in there",
+    "ko": "내 성경이 저기 어딘가에 있어"
+  },
+  {
+    "key": "K10337",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "Philip will be pretty upset",
+    "ko": "필립 수도원장님이 꽤 언짢아하시겠지"
+  },
+  {
+    "key": "K10338",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "we always meet here",
+    "ko": "우린 늘 여기서 만나"
+  },
+  {
+    "key": "K10339",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "Aliena and I",
+    "ko": "알리에나와 나"
+  },
+  {
+    "key": "K10340",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "can't wait to see her again",
+    "ko": "빨리 다시 보고 싶다"
+  },
+  {
+    "key": "K10341",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "what a great invention",
+    "ko": "정말 대단한 발명이야"
+  },
+  {
+    "key": "K10342",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "what else can you do with a wheel like that?",
+    "ko": "저런 바퀴로 또 뭘 할 수 있을까?"
+  },
+  {
+    "key": "K10343",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "wish I could get that excited about ants",
+    "ko": "나도 개미에 저렇게 신날 수 있으면 좋겠다"
+  },
+  {
+    "key": "K10344",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "such a brilliant machine",
+    "ko": "정말 훌륭한 기계야"
+  },
+  {
+    "key": "K10345",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "so many possibilities",
+    "ko": "가능성이 무궁무진해"
+  },
+  {
+    "key": "K10346",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "so much to learn",
+    "ko": "배울 게 너무 많아"
+  },
+  {
+    "key": "K10347",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "someone carved something into that beam",
+    "ko": "누가 저 들보에 뭔가를 새겼네"
+  },
+  {
+    "key": "K10348",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "all faded and weathered",
+    "ko": "다 바래고 닳았어"
+  },
+  {
+    "key": "K10349",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "can't read them",
+    "ko": "못 읽겠다"
+  },
+  {
+    "key": "K10350",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "hard at work",
+    "ko": "열심히 일하는 중"
+  },
+  {
+    "key": "K10351",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "Aliena pays them well",
+    "ko": "알리에나가 품삯을 넉넉히 주지"
+  },
+  {
+    "key": "K10352",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "...still it is backbreaking work",
+    "ko": "...그래도 허리가 끊어질 일이야"
+  },
+  {
+    "key": "K10353",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "priory earns a lot of taxes",
+    "ko": "수도원이 세금을 많이 거둬"
+  },
+  {
+    "key": "K10354",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "was more crowded yesterday",
+    "ko": "어제는 더 붐볐는데"
+  },
+  {
+    "key": "K10355",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "people move on to fleece fair in Shiring",
+    "ko": "사람들이 샤이어링 양모 시장으로 옮겨 가"
+  },
+  {
+    "key": "K10356",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "only a few more years",
+    "ko": "몇 년만 더 있으면"
+  },
+  {
+    "key": "K10357",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "Tom's name will be known in all of England",
+    "ko": "톰 아버지 이름이 잉글랜드 전역에 알려질 거야"
+  },
+  {
+    "key": "K10358",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "now includes a scriptorium",
+    "ko": "이제 필사실도 있어"
+  },
+  {
+    "key": "K10359",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "Philip began training scribes and illuminators",
+    "ko": "필립 수도원장님이 필사가와 채식사를 길러 내기 시작하셨지"
+  },
+  {
+    "key": "K10360",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "also taught me a bit",
+    "ko": "나한테도 조금 가르쳐 주셨어"
+  },
+  {
+    "key": "K10361",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "wasn't here a few days ago",
+    "ko": "며칠 전엔 여기 없었는데"
+  },
+  {
+    "key": "K10362",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "last year they killed a sheep",
+    "ko": "작년엔 양을 한 마리 죽였지"
+  },
+  {
+    "key": "K10363",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "careful Jonathan doesn't get too close",
+    "ko": "조너선이 너무 가까이 가지 않게 조심해야지"
+  },
+  {
+    "key": "K10364",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "doesn't seem like they work well together",
+    "ko": "손발이 잘 맞는 것 같지 않네"
+  },
+  {
+    "key": "K10365",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "why can't they just get along?",
+    "ko": "왜 그냥 사이좋게 못 지낼까?"
+  },
+  {
+    "key": "K10366",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "always on Alfred's side",
+    "ko": "늘 앨프리드 편이셔"
+  },
+  {
+    "key": "K10367",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "doesn't believe I can be a builder?",
+    "ko": "내가 건축가가 될 수 있다고 안 믿으시나?"
+  },
+  {
+    "key": "K10368",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "I know I can be a builder",
+    "ko": "난 건축가가 될 수 있어"
+  },
+  {
+    "key": "K10369",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "read his Bible twice",
+    "ko": "그분 성경을 두 번 읽었어"
+  },
+  {
+    "key": "K10370",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "still like my books better",
+    "ko": "그래도 내 책들이 더 좋아"
+  },
+  {
+    "key": "K10371",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "won't tell him",
+    "ko": "말씀드리진 않을 거야"
+  },
+  {
+    "key": "K10372",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "or Remigius will start scolding me, too",
+    "ko": "안 그러면 레미기우스까지 잔소리를 시작할 테니까"
+  },
+  {
+    "key": "K10373",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "better stay away",
+    "ko": "가까이 안 가는 게 낫겠어"
+  },
+  {
+    "key": "K10374",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "so many stories",
+    "ko": "이야기가 이렇게나 많다니"
+  },
+  {
+    "key": "K10375",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "so much wisdom",
+    "ko": "지혜가 이렇게나 많다니"
+  },
+  {
+    "key": "K10376",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "most of them more interesting than the Bible",
+    "ko": "대부분 성경보다 재미있어"
+  },
+  {
+    "key": "K10377",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "Remigius still down there",
+    "ko": "레미기우스가 아직 저 아래 있어"
+  },
+  {
+    "key": "K10378",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "he is really upset",
+    "ko": "단단히 화났네"
+  },
+  {
+    "key": "K10379",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "good guy",
+    "ko": "좋은 사람이야"
+  },
+  {
+    "key": "K10380",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "a monk, but a friend",
+    "ko": "수도사지만 친구지"
+  },
+  {
+    "key": "K10381",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "smart monk",
+    "ko": "똑똑한 수도사"
+  },
+  {
+    "key": "K10382",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "always good to talk to him",
+    "ko": "그 사람이랑 이야기하면 늘 좋아"
+  },
+  {
+    "key": "K10383",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "working hard",
+    "ko": "열심히 일하네"
+  },
+  {
+    "key": "K10384",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "should relax",
+    "ko": "좀 쉬어야 할 텐데"
+  },
+  {
+    "key": "K10385",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "at least while Remigius is gone",
+    "ko": "적어도 레미기우스가 없을 때만이라도"
+  },
+  {
+    "key": "K10386",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "very focused?",
+    "ko": "아주 집중한 건가?"
+  },
+  {
+    "key": "K10387",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "or just afraid?",
+    "ko": "아니면 그냥 겁먹은 건가?"
+  },
+  {
+    "key": "K10388",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "should take a break",
+    "ko": "좀 쉬어야 할 텐데"
+  },
+  {
+    "key": "K10389",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "blocked",
+    "ko": "막혀 있어"
+  },
+  {
+    "key": "K10390",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "can't get in here",
+    "ko": "여긴 못 들어가"
+  },
+  {
+    "key": "K10391",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "the chapter house",
+    "ko": "참사회당"
+  },
+  {
+    "key": "K10392",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "here monks convene",
+    "ko": "수도사들이 여기 모이지"
+  },
+  {
+    "key": "K10393",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "for elections and discussions",
+    "ko": "선거하고 토론하려고"
+  },
+  {
+    "key": "K10394",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "useless monks",
+    "ko": "쓸모없는 수도사들"
+  },
+  {
+    "key": "K10395",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "why would they hang out with Alfred?",
+    "ko": "왜 앨프리드랑 어울리는 거지?"
+  },
+  {
+    "key": "K10396",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "Mother was right",
+    "ko": "어머니 말씀이 맞았어"
+  },
+  {
+    "key": "K10397",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "to the market",
+    "ko": "시장으로"
+  },
+  {
+    "key": "K10398",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "much quieter in here",
+    "ko": "여긴 훨씬 조용하네"
+  },
+  {
+    "key": "K10399",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "always hated me",
+    "ko": "늘 날 미워했지"
+  },
+  {
+    "key": "K10400",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "Tom doesn't see what a pig Alfred is",
+    "ko": "톰 아버지는 앨프리드가 얼마나 돼지 같은 놈인지 모르셔"
+  },
+  {
+    "key": "K10401",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "how could he make him a master builder?",
+    "ko": "어떻게 저런 놈을 건축 장인으로 삼으셨지?"
+  },
+  {
+    "key": "K10402",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "good idea, Jonathan",
+    "ko": "좋은 생각이야, 조너선"
+  },
+  {
+    "key": "K10403",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "still spends more time here than in Kingsbridge",
+    "ko": "아직도 킹스브리지보다 여기서 더 많이 지내셔"
+  },
+  {
+    "key": "K10404",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "says she can't stand being around people",
+    "ko": "사람들 곁에 있는 게 견디기 힘들다고 하셔"
+  },
+  {
+    "key": "K10405",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "wonder why Milius stays in here",
+    "ko": "밀리우스 수사님은 왜 여기 계시는 걸까"
+  },
+  {
+    "key": "K10406",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "seems to be in a bad mood",
+    "ko": "기분이 안 좋아 보이네"
+  },
+  {
+    "key": "K10407",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "much too warm in here",
+    "ko": "여긴 너무 덥다"
+  },
+  {
+    "key": "K10408",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "couldn't stand around here all day",
+    "ko": "여기서 하루 종일은 못 버티겠어"
+  },
+  {
+    "key": "K10409",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "not my kind of tools",
+    "ko": "내가 쓰는 연장이 아니야"
+  },
+  {
+    "key": "K10410",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "maybe I should learn cooking",
+    "ko": "요리를 배워 볼까"
+  },
+  {
+    "key": "K10411",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "can't be that hard",
+    "ko": "그렇게 어렵진 않겠지"
+  },
+  {
+    "key": "K10412",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "Cuthbert's mortar",
+    "ko": "커스버트 수사님의 절구"
+  },
+  {
+    "key": "K10413",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "I miss him",
+    "ko": "그분이 그리워"
+  },
+  {
+    "key": "K10414",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "looks sad",
+    "ko": "슬퍼 보이네"
+  },
+  {
+    "key": "K10415",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "misses Cuthbert",
+    "ko": "커스버트 수사님이 그리운 거야"
+  },
+  {
+    "key": "K10416",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "taking stock",
+    "ko": "재고 조사 중"
+  },
+  {
+    "key": "K10417",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "new cellarer to come soon",
+    "ko": "곧 새 식료 담당 수사가 오겠지"
+  },
+  {
+    "key": "K10418",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "where did he go?",
+    "ko": "어디로 갔지?"
+  },
+  {
+    "key": "K10419",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "no time to lose",
+    "ko": "지체할 시간 없어"
+  },
+  {
+    "key": "K10420",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "he could have killed Tom and me",
+    "ko": "톰 아버지랑 내가 죽을 뻔했어"
+  },
+  {
+    "key": "K10421",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "damn",
+    "ko": "젠장"
+  },
+  {
+    "key": "K10422",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "I'm sure he must be somewhere",
+    "ko": "분명 어딘가 있을 거야"
+  },
+  {
+    "key": "K10423",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "I must hurry",
+    "ko": "서둘러야 해"
+  },
+  {
+    "key": "K10424",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "Alfred tried to blame the worker",
+    "ko": "앨프리드가 일꾼한테 뒤집어씌우려 했지"
+  },
+  {
+    "key": "K10425",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "would have cost him more than his job",
+    "ko": "그랬으면 그 일꾼은 일자리보다 더한 걸 잃었을 거야"
+  },
+  {
+    "key": "K10426",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "if I don't hurry I'll lose him",
+    "ko": "서두르지 않으면 놓치겠어"
+  },
+  {
+    "key": "K10427",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "he'll probably try to leave Kingsbridge",
+    "ko": "아마 킹스브리지를 뜨려고 하겠지"
+  },
+  {
+    "key": "K10428",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "first market was two years ago",
+    "ko": "첫 시장이 열린 게 2년 전이야"
+  },
+  {
+    "key": "K10429",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "Philip's idea",
+    "ko": "필립 수도원장님 생각이었지"
+  },
+  {
+    "key": "K10430",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "Aliena and Martha helped a lot",
+    "ko": "알리에나와 마사가 많이 도왔어"
+  },
+  {
+    "key": "K10431",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "spends too much time with monks",
+    "ko": "수도사들과 너무 많이 어울려"
+  },
+  {
+    "key": "K10432",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "wonder when he'll ask about his father",
+    "ko": "언제쯤 자기 아버지에 대해 물어볼까"
+  },
+  {
+    "key": "K10433",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "remember the winter he was born",
+    "ko": "그 애가 태어난 겨울이 생각나"
+  },
+  {
+    "key": "K10434",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "they keep this gate locked now",
+    "ko": "이제 이 문은 늘 잠가 둬"
+  },
+  {
+    "key": "K10435",
+    "speaker": "Thought",
+    "scene": "B301_Thoughts",
+    "en": "monks don't want even more people disturbing them",
+    "ko": "수도사들은 더 많은 사람이 방해하는 걸 원치 않아"
+  }
+]

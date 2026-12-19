@@ -1,0 +1,1871 @@
+[
+  {
+    "key": "K05550",
+    "speaker": "Item",
+    "scene": "B202_4040_Priest_Alley",
+    "en": "Oh, is this yours? ",
+    "ko": "오, 이게 당신 건가요?"
+  },
+  {
+    "key": "K05551",
+    "speaker": "Item",
+    "scene": "B202_4040_Priest_Alley",
+    "en": "Didn't think a poor monk could afford something like this.",
+    "ko": "가난한 수도사가 이런 걸 살 여유가 있을 줄은 몰랐네요."
+  },
+  {
+    "key": "K05552",
+    "speaker": "Thought",
+    "scene": "B202_4040_Priest_Alley",
+    "en": "There's nothing more to spill.",
+    "ko": "더 쏟을 것도 없어."
+  },
+  {
+    "key": "K05553",
+    "speaker": "Thought",
+    "scene": "B202_4040_Priest_Alley",
+    "en": "It's too heavy...",
+    "ko": "너무 무거워..."
+  },
+  {
+    "key": "K05554",
+    "speaker": "Thought",
+    "scene": "B202_4040_Priest_Alley",
+    "en": "It smells like the monk.",
+    "ko": "그 수도사 냄새가 나."
+  },
+  {
+    "key": "K05555",
+    "speaker": "Thought",
+    "scene": "B202_4040_Priest_Alley",
+    "en": "Better not—he gets drunk too easily.",
+    "ko": "안 하는 게 낫겠어—쟤는 너무 쉽게 취하거든."
+  },
+  {
+    "key": "K05556",
+    "speaker": "Thought",
+    "scene": "B202_4040_Priest_Alley",
+    "en": "Richard. You go over there.",
+    "ko": "리처드. 넌 저쪽으로 가."
+  },
+  {
+    "key": "K05557",
+    "speaker": "Clue/Note",
+    "scene": "B202_4040_Priest_Alley",
+    "en": "Make sure no one's watching.",
+    "ko": "아무도 안 보는지 잘 살펴."
+  },
+  {
+    "key": "K05558",
+    "speaker": "Clue/Note",
+    "scene": "B202_4040_Priest_Alley",
+    "en": "Go back. Guard the entrance.",
+    "ko": "뒤로 가. 입구를 지켜."
+  },
+  {
+    "key": "K05559",
+    "speaker": "Aliena",
+    "scene": "B202_4040_Priest_Alley",
+    "en": "Richard! I've found it!",
+    "ko": "리처드! 찾았어!"
+  },
+  {
+    "key": "K05560",
+    "speaker": "Aliena",
+    "scene": "B202_4040_Priest_Alley",
+    "en": "Oh, no!",
+    "ko": "아, 안 돼!"
+  },
+  {
+    "key": "K05561",
+    "speaker": "Aliena",
+    "scene": "B202_4040_Priest_Alley",
+    "en": "He took all the money!",
+    "ko": "돈을 몽땅 빼 갔어!"
+  },
+  {
+    "key": "K05562",
+    "speaker": "Thought",
+    "scene": "B202_4040_Priest_Alley",
+    "en": "Ah... I've been freezing all day.",
+    "ko": "아... 온종일 얼어붙어 있었는데."
+  },
+  {
+    "key": "K05563",
+    "speaker": "Thought",
+    "scene": "B202_4040_Priest_Alley",
+    "en": "Mhh.",
+    "ko": "음."
+  },
+  {
+    "key": "K05564",
+    "speaker": "Thought",
+    "scene": "B202_4040_Priest_Alley",
+    "en": "There are quicker ways to hurt him...",
+    "ko": "그자를 아프게 할 더 빠른 방법이 있지..."
+  },
+  {
+    "key": "K05565",
+    "speaker": "Item",
+    "scene": "B202_4040_Priest_Alley",
+    "en": "Can we buy a chicken?",
+    "ko": "닭 한 마리 살 수 있을까요?"
+  },
+  {
+    "key": "K05566",
+    "speaker": "Item",
+    "scene": "B202_4040_Priest_Alley",
+    "en": "If you want something, go to the market.",
+    "ko": "뭔가 사고 싶으면 시장에나 가."
+  },
+  {
+    "key": "K05567",
+    "speaker": "Item",
+    "scene": "B202_4040_Priest_Alley",
+    "en": "He won't sell...",
+    "ko": "안 팔려고 하네..."
+  },
+  {
+    "key": "K05568",
+    "speaker": "Clue/Note",
+    "scene": "B202_4040_Priest_Alley",
+    "en": "Are these yours?",
+    "ko": "이것들 당신 건가요?"
+  },
+  {
+    "key": "K05569",
+    "speaker": "Clue/Note",
+    "scene": "B202_4040_Priest_Alley",
+    "en": "None of your business.",
+    "ko": "네가 상관할 바 아니야."
+  },
+  {
+    "key": "K05570",
+    "speaker": "Thought",
+    "scene": "B202_4040_Priest_Alley",
+    "en": "There's no need to enter.",
+    "ko": "들어갈 필요는 없어."
+  },
+  {
+    "key": "K05571",
+    "speaker": "Thought",
+    "scene": "B202_4040_Priest_Alley",
+    "en": "It's locked...",
+    "ko": "잠겨 있어..."
+  },
+  {
+    "key": "K05572",
+    "speaker": "Thought",
+    "scene": "B202_4040_Priest_Alley",
+    "en": "He's sitting over there...",
+    "ko": "저쪽에 앉아 있는데..."
+  },
+  {
+    "key": "K05573",
+    "speaker": "Item",
+    "scene": "B202_4040_Priest_Alley",
+    "en": "To think he spent it all...",
+    "ko": "그 돈을 다 써 버렸다니..."
+  },
+  {
+    "key": "K05574",
+    "speaker": "Monk Father Ralph",
+    "scene": "B202_4040_Priest_Alley",
+    "en": "I will call the sheriff.",
+    "ko": "주 장관을 부를 거다."
+  },
+  {
+    "key": "K05575",
+    "speaker": "Monk Father Ralph",
+    "scene": "B202_4040_Priest_Alley",
+    "en": "Stop that!",
+    "ko": "그만둬!"
+  },
+  {
+    "key": "K05576",
+    "speaker": "Monk Father Ralph",
+    "scene": "B202_4040_Priest_Alley",
+    "en": "I warn you, I have friends nearby.",
+    "ko": "경고하는데, 근처에 내 친구들이 있어."
+  },
+  {
+    "key": "K05577",
+    "speaker": "Aliena",
+    "scene": "B202_4040_Priest_Alley",
+    "en": "If you scream, I will show them your beer-soaked belt and tell them what a thieving liar you are.",
+    "ko": "소리 지르면 맥주에 젖은 네 허리띠를 보여 주고, 네가 도둑질한 거짓말쟁이라고 다 말해 버릴 거야."
+  },
+  {
+    "key": "K05578",
+    "speaker": "Monk Father Ralph",
+    "scene": "B202_4040_Priest_Alley",
+    "en": "You wouldn't harm me. ",
+    "ko": "넌 날 해치지 못해."
+  },
+  {
+    "key": "K05579",
+    "speaker": "Monk Father Ralph",
+    "scene": "B202_4040_Priest_Alley",
+    "en": "You wouldn't harm anyone.",
+    "ko": "넌 아무도 해치지 못해."
+  },
+  {
+    "key": "K05580",
+    "speaker": "Monk Father Ralph",
+    "scene": "B202_4040_Priest_Alley",
+    "en": "You're just a scared little girl.",
+    "ko": "넌 그저 겁먹은 어린 계집애일 뿐이야."
+  },
+  {
+    "key": "K05581",
+    "speaker": "Thought",
+    "scene": "B202_4040_Priest_Alley",
+    "en": "It must be him...",
+    "ko": "틀림없이 저 사람일 거야..."
+  },
+  {
+    "key": "K05582",
+    "speaker": "Clue/Note",
+    "scene": "B202_4040_Priest_Alley",
+    "en": "My brother is carrying a sword.",
+    "ko": "내 동생은 검을 차고 있어요."
+  },
+  {
+    "key": "K05583",
+    "speaker": "Clue/Note",
+    "scene": "B202_4040_Priest_Alley",
+    "en": "He shouldn't. He can barely lift it.",
+    "ko": "안 차는 게 나을걸. 제대로 들지도 못하던데."
+  },
+  {
+    "key": "K05584",
+    "speaker": "Item",
+    "scene": "B202_4040_Priest_Alley",
+    "en": "Where did it all go?",
+    "ko": "돈이 다 어디로 간 걸까?"
+  },
+  {
+    "key": "K05585",
+    "speaker": "Item",
+    "scene": "B202_4040_Priest_Alley",
+    "en": "As nervous as he looks, he probably has it on him.",
+    "ko": "저렇게 안절부절못하는 걸 보면 아마 몸에 지니고 있을 거야."
+  },
+  {
+    "key": "K05586",
+    "speaker": "Item",
+    "scene": "B202_4040_Priest_Alley",
+    "en": "It's barely enough for us two.",
+    "ko": "우리 둘 쓰기에도 빠듯해."
+  },
+  {
+    "key": "K05587",
+    "speaker": "Aliena",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "He has enough to carry with his sword.",
+    "ko": "검 하나 들고 다니는 것만으로도 벅차 보여."
+  },
+  {
+    "key": "K05588",
+    "speaker": "Richard",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "How could they put Father in a jail?",
+    "ko": "어떻게 아버지를 감옥에 가둘 수가 있어?"
+  },
+  {
+    "key": "K05589",
+    "speaker": "Richard",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "I hope Father's all right.",
+    "ko": "아버지가 무사하시면 좋겠어."
+  },
+  {
+    "key": "K05590",
+    "speaker": "Richard",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "I can work. I'm sure I can.",
+    "ko": "나도 일할 수 있어. 분명 할 수 있어."
+  },
+  {
+    "key": "K05591",
+    "speaker": "Richard",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "Why didn't Father leave us any money?",
+    "ko": "아버지는 왜 우리한테 돈을 하나도 안 남겨 두신 거지?"
+  },
+  {
+    "key": "K05592",
+    "speaker": "Richard",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "Come on, Allie! We need to find that monk!",
+    "ko": "어서, 앨리! 그 수도사를 찾아야 해!"
+  },
+  {
+    "key": "K05593",
+    "speaker": "Aliena",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "Richard's mind's wandered off. Let's just find Aunt Edith and Uncle Simon.",
+    "ko": "리처드가 딴생각에 빠져 있어. 그냥 이디스 숙모와 사이먼 삼촌을 찾으러 가자."
+  },
+  {
+    "key": "K05594",
+    "speaker": "Richard",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "Allie, we can't go! We need to see Father first!",
+    "ko": "앨리, 갈 수 없어! 아버지부터 만나 뵈어야 해!"
+  },
+  {
+    "key": "K05595",
+    "speaker": "Aliena",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "No. We have to find Father.",
+    "ko": "안 돼. 아버지를 찾아야 해."
+  },
+  {
+    "key": "K05596",
+    "speaker": "Stock Guard2",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "You heard me. Now move along!",
+    "ko": "내 말 들었지. 어서 비켜!"
+  },
+  {
+    "key": "K05597",
+    "speaker": "Richard",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "Get out of my way, guard. Every citizen has the right to petition the king.",
+    "ko": "비켜, 경비병. 모든 백성에게는 왕께 청원할 권리가 있어."
+  },
+  {
+    "key": "K05598",
+    "speaker": "Stock Guard2",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "But the poorer sort are generally not foolish enough to exercise that right—",
+    "ko": "하지만 가난한 족속들은 대개 그 권리를 행사할 만큼 어리석진 않지—"
+  },
+  {
+    "key": "K05599",
+    "speaker": "Richard",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "What are you saying?",
+    "ko": "지금 뭐라고 한 거야?"
+  },
+  {
+    "key": "K05600",
+    "speaker": "Aliena",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "You are talking to the son of the earl of Shiring. I am his daughter!",
+    "ko": "넌 지금 샤이어링 백작의 아들에게 말하고 있는 거야. 난 그분의 딸이고!"
+  },
+  {
+    "key": "K05601",
+    "speaker": "Aliena",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "If you don't let us pass, we'll have you locked away and make you rot in a dungeon.",
+    "ko": "지나가게 하지 않으면 널 지하 감옥에 가두고 거기서 썩게 만들어 주겠어."
+  },
+  {
+    "key": "K05602",
+    "speaker": "Stock Guard2",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "Like your father, you mean.",
+    "ko": "너희 아버지처럼 말이냐."
+  },
+  {
+    "key": "K05603",
+    "speaker": "Richard",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "What? You know where he is?",
+    "ko": "뭐? 아버지가 어디 계신지 알아?"
+  },
+  {
+    "key": "K05604",
+    "speaker": "Stock Guard2",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "Of course. And you should, too, if you're who you say you are.",
+    "ko": "물론이지. 너희가 정말 그 백작의 자식들이라면 너희도 알고 있어야 할 텐데."
+  },
+  {
+    "key": "K05605",
+    "speaker": "Stock Guard2",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "He's in the jail right here in the castle.",
+    "ko": "바로 여기 성 안 감옥에 있지."
+  },
+  {
+    "key": "K05606",
+    "speaker": "Aliena",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "How do we get there?",
+    "ko": "거기 어떻게 가?"
+  },
+  {
+    "key": "K05607",
+    "speaker": "Stock Guard2",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "Go left before the gate and cross the yard.",
+    "ko": "성문 앞에서 왼쪽으로 돌아 안뜰을 건너가."
+  },
+  {
+    "key": "K05608",
+    "speaker": "Stock Guard2",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "You will need to talk to the jailer, though. His name is Odo, and he's got deep pockets.",
+    "ko": "그래도 간수한테 말을 걸어야 할 거야. 이름은 오도고, 주머니가 아주 깊지."
+  },
+  {
+    "key": "K05609",
+    "speaker": "Richard",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "Deep pockets?",
+    "ko": "주머니가 깊다고?"
+  },
+  {
+    "key": "K05610",
+    "speaker": "Stock Guard2",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "Well, you lower sort cannot expect any favours for nothing. Better get used to it, if you want to survive.",
+    "ko": "뭐, 너희 같은 하층민이 공짜로 호의를 바랄 수는 없지. 살아남고 싶으면 익숙해지는 게 좋을 거야."
+  },
+  {
+    "key": "K05611",
+    "speaker": "Stock Guard2",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "Now, clear the way. There are people who want to see the king.",
+    "ko": "자, 이제 비켜. 왕을 뵈려는 분들이 계시니까."
+  },
+  {
+    "key": "K05612",
+    "speaker": "Richard",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "I could have done this on my own.",
+    "ko": "나 혼자서도 할 수 있었어."
+  },
+  {
+    "key": "K05613",
+    "speaker": "Aliena",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "Just like you could run away on your own, without telling me anything?",
+    "ko": "나한테 아무 말도 안 하고 혼자 도망쳤던 것처럼?"
+  },
+  {
+    "key": "K05614",
+    "speaker": "Richard",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "Hush, Allie! The people are watching us!",
+    "ko": "쉿, 앨리! 사람들이 우리를 쳐다보잖아!"
+  },
+  {
+    "key": "K05615",
+    "speaker": "Aliena",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "I have to find Richard first.",
+    "ko": "리처드부터 찾아야 해."
+  },
+  {
+    "key": "K05616",
+    "speaker": "Stock Guard1",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "And where do you think you're going, my girl?",
+    "ko": "어딜 가려는 거냐, 꼬마 아가씨?"
+  },
+  {
+    "key": "K05617",
+    "speaker": "Aliena",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "We're here to petition the king. Let us pass.",
+    "ko": "왕께 청원하러 왔어. 지나가게 해 줘."
+  },
+  {
+    "key": "K05618",
+    "speaker": "Stock Guard1",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "You? ",
+    "ko": "네가?"
+  },
+  {
+    "key": "K05619",
+    "speaker": "Stock Guard1",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "Wearing a pair of clogs that my gran would be ashamed of? I don't think so.",
+    "ko": "우리 할머니도 창피해할 나막신을 신고서? 어림도 없지."
+  },
+  {
+    "key": "K05620",
+    "speaker": "Aliena",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "Father forbade us to petition the king. We need to get going.",
+    "ko": "아버지가 왕께 청원하지 말라고 하셨어. 이제 가야 해."
+  },
+  {
+    "key": "K05621",
+    "speaker": "Aliena",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "Let's not go there until we've spoken with Father.",
+    "ko": "아버지랑 이야기를 나누기 전에는 저기 가지 말자."
+  },
+  {
+    "key": "K05622",
+    "speaker": "Item",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "They would only laugh or kill me right here.",
+    "ko": "비웃거나 이 자리에서 날 죽여 버릴 뿐일 거야."
+  },
+  {
+    "key": "K05623",
+    "speaker": "Stock Knight2",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "That old man had quite a bit of fight in him, I heard.",
+    "ko": "그 노인네, 꽤나 깡이 있었다고 들었어."
+  },
+  {
+    "key": "K05624",
+    "speaker": "Stock Knight2",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "They whipped him for days. And when it was over he just asked for a mug of wine. ",
+    "ko": "며칠 내내 채찍질을 당했는데, 끝나자마자 포도주 한 잔 달라고 했대."
+  },
+  {
+    "key": "K05625",
+    "speaker": "Stock Knight2",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "Didn't beg, but asked. ”Hurry up, I'm thirsty!” Like it was some kind of feast or something.",
+    "ko": "구걸한 것도 아니고 그냥 시켰대. “서둘러, 목마르니까!” 무슨 연회라도 벌어진 것처럼 말이야."
+  },
+  {
+    "key": "K05626",
+    "speaker": "Stock Knight2",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "Makes you wish he was still on our side. What a shame.",
+    "ko": "아직 우리 편이었으면 좋았을 텐데 싶어지네. 참 아까운 인물이야."
+  },
+  {
+    "key": "K05627",
+    "speaker": "Stock Knight1",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "Nah! He's not fighting - he's giving up. Burned down to the stump he is.",
+    "ko": "에이! 버티는 게 아니야 - 포기한 거지. 밑동까지 싹 타 버렸어."
+  },
+  {
+    "key": "K05628",
+    "speaker": "Stock Knight2",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "Nah! Giving up looks different.",
+    "ko": "아니야! 포기한 사람은 저렇지 않아."
+  },
+  {
+    "key": "K05629",
+    "speaker": "Stock Knight1",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "Not if you've lost it all. Heard he even sacrificed his own children. ",
+    "ko": "모든 걸 다 잃었다면 다르지. 자기 자식들까지 희생시켰다는 소문이 있잖아."
+  },
+  {
+    "key": "K05630",
+    "speaker": "Stock Knight1",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "Thought he knew better than the king and paid for it. Can't make myself feel for a bugger like that.",
+    "ko": "왕보다 자기가 더 잘난 줄 알다가 대가를 치른 거야. 그런 놈한테는 동정심이 안 생겨."
+  },
+  {
+    "key": "K05631",
+    "speaker": "Aliena",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "They are talking about Father...",
+    "ko": "아버지 이야기를 하고 있어..."
+  },
+  {
+    "key": "K05632",
+    "speaker": "Aliena",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "I can't stand them talking about Father like that.",
+    "ko": "아버지에 대해 저렇게 말하는 걸 도저히 못 듣겠어."
+  },
+  {
+    "key": "K05633",
+    "speaker": "Item",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "They don't even deserve that.",
+    "ko": "그럴 가치조차 없는 자들이야."
+  },
+  {
+    "key": "K05634",
+    "speaker": "Aliena",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "I know them!",
+    "ko": "저 사람들, 내가 아는 사람들이야!"
+  },
+  {
+    "key": "K05635",
+    "speaker": "Stock Noble2",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "This is all such nonsense—Maud as queen.",
+    "ko": "말도 안 되는 소리죠—모드가 여왕이라니."
+  },
+  {
+    "key": "K05636",
+    "speaker": "Stock Noble2",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "What was that old man thinking?",
+    "ko": "그 노인은 대체 무슨 생각이었던 걸까요?"
+  },
+  {
+    "key": "K05637",
+    "speaker": "Stock Noble3",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "I believe he just got too comfortable with King Henry.",
+    "ko": "아마 헨리 왕 곁에서 너무 편하게 지냈던 탓이겠죠."
+  },
+  {
+    "key": "K05638",
+    "speaker": "Stock Noble1",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "You got to admit, Henry was a decent monarch. Sneaky and harsh, but decent.",
+    "ko": "인정할 건 인정해야죠, 헨리는 괜찮은 군주였어요. 교활하고 가혹했지만, 그래도 괜찮았죠."
+  },
+  {
+    "key": "K05639",
+    "speaker": "Stock Noble2",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "But would Maud have been the same—just because she's his daughter?",
+    "ko": "하지만 모드도 그랬을까요—그저 그분의 딸이라는 이유만으로?"
+  },
+  {
+    "key": "K05640",
+    "speaker": "Stock Noble3",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "Well, ever since William the Conqueror, no ruler of the English was born as such.",
+    "ko": "글쎄요, 정복왕 윌리엄 이래로 태어날 때부터 잉글랜드의 통치자였던 사람은 없었죠."
+  },
+  {
+    "key": "K05641",
+    "speaker": "Stock Noble3",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "They all had to fight for their claim. And if Stephen is better than Maud, then so be it.",
+    "ko": "다들 왕위를 차지하려고 싸워야 했어요. 스티븐이 모드보다 낫다면, 그렇게 되는 게 맞죠."
+  },
+  {
+    "key": "K05642",
+    "speaker": "Stock Noble2",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "Bartholomew steered the wrong wave and look where it brought him.",
+    "ko": "바살러뮤는 잘못된 물결을 탔고, 그 결과 어떻게 됐는지 보세요."
+  },
+  {
+    "key": "K05643",
+    "speaker": "Stock Noble2",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "You got to stay adrift with the tide. That's what I always say. ",
+    "ko": "흐름을 따라 떠가야 하는 법이에요. 제가 늘 하는 말이죠."
+  },
+  {
+    "key": "K05644",
+    "speaker": "Stock Noble3",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "Maybe it's time for Shiring to get some new blood into Earlscastle.",
+    "ko": "이제 샤이어링의 얼스캐슬에도 새 피가 들어올 때가 된 것 같네요."
+  },
+  {
+    "key": "K05645",
+    "speaker": "Stock Noble1",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "Hm, maybe you're right.",
+    "ko": "흠, 당신 말이 맞을지도 모르겠군요."
+  },
+  {
+    "key": "K05646",
+    "speaker": "Aliena",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "I used to pour them wine. Those backstabbing creatures!",
+    "ko": "예전에 저자들에게 내가 포도주를 따라 주곤 했어. 저 뒤통수치는 족속들 같으니!"
+  },
+  {
+    "key": "K05647",
+    "speaker": "Aliena",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "Whenever I get close they look away.",
+    "ko": "내가 가까이 가기만 하면 시선을 피해."
+  },
+  {
+    "key": "K05648",
+    "speaker": "Aliena",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "I don't expect any help from them.",
+    "ko": "저자들에게 도움 따윈 기대하지 않아."
+  },
+  {
+    "key": "K05649",
+    "speaker": "Stock Noble4",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "On our way here we had to stay at an inn. They made us eat peasant food.",
+    "ko": "여기로 오는 길에 여관에서 묵어야 했어요. 글쎄 농민들이나 먹는 음식을 먹게 하더군요."
+  },
+  {
+    "key": "K05650",
+    "speaker": "Stock Noble5",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "Gruel?",
+    "ko": "죽이요?"
+  },
+  {
+    "key": "K05651",
+    "speaker": "Stock Noble4",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "And not a pinch of meat.",
+    "ko": "고기 한 점 없이요."
+  },
+  {
+    "key": "K05652",
+    "speaker": "Stock Noble5",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "Isn't there a law against that?",
+    "ko": "그걸 금지하는 법이 없나요?"
+  },
+  {
+    "key": "K05653",
+    "speaker": "Stock Noble4",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "Well, they aren't allowed to eat our food, but they can make us eat theirs.",
+    "ko": "글쎄요, 그자들은 우리 음식을 못 먹게 되어 있는데, 우리한테 자기들 음식을 먹이는 건 되나 봐요."
+  },
+  {
+    "key": "K05654",
+    "speaker": "Stock Noble5",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "We had a fowl butchered and smoked before we left. ",
+    "ko": "저희는 떠나기 전에 닭을 잡아 훈제해 왔어요."
+  },
+  {
+    "key": "K05655",
+    "speaker": "Stock Noble4",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "We'll do the same next time. ",
+    "ko": "다음엔 저희도 그렇게 해야겠어요."
+  },
+  {
+    "key": "K05656",
+    "speaker": "Stock Noble4",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "This common food may help with working the fields, but I heard it also makes you stupid.",
+    "ko": "그런 천한 음식은 밭일하는 데는 도움이 될지 몰라도, 사람을 멍청하게 만든다고 들었어요."
+  },
+  {
+    "key": "K05657",
+    "speaker": "Aliena",
+    "scene": "B202_4060_Winchester_Courtyard",
+    "en": "They don't care about me, and I even less about them.",
+    "ko": "저들도 나한테 관심 없고, 난 저들한테 더더욱 관심 없어."
+  },
+  {
+    "key": "K05658",
+    "speaker": "Williamsmen e",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "They could be hiding in one of those crates.",
+    "ko": "저 상자들 중 하나에 숨어 있을지도 몰라."
+  },
+  {
+    "key": "K05659",
+    "speaker": "Williamsmen d",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "Just stab them with your sword! One by one!",
+    "ko": "그냥 칼로 찔러 버려! 하나씩 전부!"
+  },
+  {
+    "key": "K05660",
+    "speaker": "Hugh Axe",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "Hey, William wants them alive!",
+    "ko": "이봐, 윌리엄은 산 채로 잡으라고 했어!"
+  },
+  {
+    "key": "K05661",
+    "speaker": "Hugh Axe",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "If someone's gonna stab them it's him!",
+    "ko": "누가 찔러 죽이더라도 그건 그분이 할 일이야!"
+  },
+  {
+    "key": "K05662",
+    "speaker": "Williamsmen e",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "What a pity...",
+    "ko": "참 아쉽네..."
+  },
+  {
+    "key": "K05663",
+    "speaker": "Williamsmen d",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "Wait, that's them! Look!",
+    "ko": "잠깐, 저기 놈들이야! 봐!"
+  },
+  {
+    "key": "K05664",
+    "speaker": "Hugh Axe",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "There you are! You gave us a lot of trouble when you ran away!",
+    "ko": "여기 있었군! 도망치는 바람에 우리를 아주 고생시켰지!"
+  },
+  {
+    "key": "K05665",
+    "speaker": "Hugh Axe",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "Time to go home!",
+    "ko": "집에 갈 시간이다!"
+  },
+  {
+    "key": "K05666",
+    "speaker": "Aliena",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "Richard, run!",
+    "ko": "리처드, 뛰어!"
+  },
+  {
+    "key": "K05667",
+    "speaker": "Richard",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "Allie!",
+    "ko": "앨리!"
+  },
+  {
+    "key": "K05668",
+    "speaker": "Aliena",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "Ah!",
+    "ko": "아!"
+  },
+  {
+    "key": "K05669",
+    "speaker": "Hugh Axe",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "Not this time, little weasels!",
+    "ko": "이번엔 어림없다, 이 족제비 같은 꼬맹이들아!"
+  },
+  {
+    "key": "K05670",
+    "speaker": "Williamsmen b",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "Do you think he'll let us watch?",
+    "ko": "그분이 우리도 구경하게 해 줄까?"
+  },
+  {
+    "key": "K05671",
+    "speaker": "Williamsmen a",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "I don't care what he'll do with them. I just hope the coin's right.",
+    "ko": "그분이 애들한테 무슨 짓을 하든 상관없어. 돈이나 제대로 쳐 줬으면 좋겠군."
+  },
+  {
+    "key": "K05672",
+    "speaker": "Hugh Axe",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "You're playing hide and seek with two children.",
+    "ko": "애 둘하고 숨바꼭질이나 하고 있잖아."
+  },
+  {
+    "key": "K05673",
+    "speaker": "Hugh Axe",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "You should pay us! Or are you not having any fun?!",
+    "ko": "오히려 너희가 우리한테 돈을 내야지! 재미없기라도 하냐?!"
+  },
+  {
+    "key": "K05674",
+    "speaker": "Williamsmen a",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "Oh no, loads of fun...",
+    "ko": "아이고, 엄청 재밌지..."
+  },
+  {
+    "key": "K05675",
+    "speaker": "Williamsmen b",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "Hey, there they are! Over there!",
+    "ko": "어이, 저기 있다! 저쪽이야!"
+  },
+  {
+    "key": "K05676",
+    "speaker": "Hugh Axe",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "All right then...",
+    "ko": "자, 그럼..."
+  },
+  {
+    "key": "K05677",
+    "speaker": "Hugh Axe",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "Let's get you back home. You have a lot to answer for!",
+    "ko": "집으로 데려가 주지. 치러야 할 대가가 클 거다!"
+  },
+  {
+    "key": "K05678",
+    "speaker": "Aliena",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "Stay away from us!",
+    "ko": "우리한테 가까이 오지 마!"
+  },
+  {
+    "key": "K05679",
+    "speaker": "Hugh Axe",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "You can't run. You can't hide!",
+    "ko": "도망칠 수도, 숨을 수도 없어!"
+  },
+  {
+    "key": "K05680",
+    "speaker": "Meg",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "Don't push your luck, Allie.",
+    "ko": "너무 욕심부리지 마, 앨리."
+  },
+  {
+    "key": "K05681",
+    "speaker": "Meg",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "You're right. I'll leave them be.",
+    "ko": "네 말이 맞아. 그냥 내버려 둘게."
+  },
+  {
+    "key": "K05682",
+    "speaker": "Meg",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "They've done enough for us already.",
+    "ko": "이미 우리를 충분히 도와줬으니까."
+  },
+  {
+    "key": "K05683",
+    "speaker": "WoolMerchant",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "Not right now. I need to count.",
+    "ko": "지금은 안 돼요. 숫자를 세야 해서요."
+  },
+  {
+    "key": "K05684",
+    "speaker": "Aliena",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "He seems busy.",
+    "ko": "바쁜 모양이야."
+  },
+  {
+    "key": "K05685",
+    "speaker": "WoolMerchant",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "Oh, hello. Did you see your father?",
+    "ko": "아, 안녕하세요. 아버지는 만나 뵈었나요?"
+  },
+  {
+    "key": "K05686",
+    "speaker": "Richard",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "We did.",
+    "ko": "네, 만났어요."
+  },
+  {
+    "key": "K05687",
+    "speaker": "WoolMerchant",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "I'm glad.",
+    "ko": "다행이네요."
+  },
+  {
+    "key": "K05688",
+    "speaker": "Aliena",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "Is the woman still around?",
+    "ko": "그 여자분은 아직 계신가요?"
+  },
+  {
+    "key": "K05689",
+    "speaker": "WoolMerchant",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "You just missed her. She's on her way to Wareham to take the ship to Normandy.",
+    "ko": "방금 엇갈렸네요. 노르망디행 배를 타려고 웨어럼으로 떠났어요."
+  },
+  {
+    "key": "K05690",
+    "speaker": "WoolMerchant",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "She has to tell the Flemish merchants that even without her husband, her business is still alive.",
+    "ko": "남편이 없어도 장사는 계속된다고 플랑드르 상인들에게 알려야 하거든요."
+  },
+  {
+    "key": "K05691",
+    "speaker": "Aliena",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "Well, when she's back, tell her how grateful we were for her help.",
+    "ko": "그럼 돌아오시거든, 도와주셔서 정말 감사했다고 전해 주세요."
+  },
+  {
+    "key": "K05692",
+    "speaker": "Clue/Note",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "It's barely enough for both of us.",
+    "ko": "우리 둘 쓰기에도 빠듯해."
+  },
+  {
+    "key": "K05693",
+    "speaker": "Clue/Note",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "I'm fine, Allie.",
+    "ko": "난 괜찮아, 앨리."
+  },
+  {
+    "key": "K05694",
+    "speaker": "WoolMerchant",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "Hands off that cart! We just loaded it!",
+    "ko": "그 수레에서 손 떼! 방금 짐을 실었단 말이야!"
+  },
+  {
+    "key": "K05695",
+    "speaker": "WoolMerchant",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "Don't make me repeat myself.",
+    "ko": "두 번 말하게 하지 마."
+  },
+  {
+    "key": "K05696",
+    "speaker": "Jack / WoolMerchant",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "Again.",
+    "ko": "또야."
+  },
+  {
+    "key": "K05697",
+    "speaker": "Aliena",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "We can't afford it.",
+    "ko": "살 형편이 안 돼."
+  },
+  {
+    "key": "K05698",
+    "speaker": "Aliena",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "I could use a new pouch, but no.",
+    "ko": "새 주머니가 있으면 좋겠지만, 안 돼."
+  },
+  {
+    "key": "K05699",
+    "speaker": "Aliena",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "We just need to find out where to go.",
+    "ko": "어디로 가야 할지부터 알아내야 해."
+  },
+  {
+    "key": "K05700",
+    "speaker": "Item",
+    "scene": "B202_4070_Winchester_Market",
+    "en": "We mustn't be wasteful.",
+    "ko": "낭비하면 안 돼."
+  },
+  {
+    "key": "K05701",
+    "speaker": "Richard",
+    "scene": "B202_4080_Winchester_Woolstall",
+    "en": "One...",
+    "ko": "하나..."
+  },
+  {
+    "key": "K05702",
+    "speaker": "Richard",
+    "scene": "B202_4080_Winchester_Woolstall",
+    "en": "...six...",
+    "ko": "...여섯..."
+  },
+  {
+    "key": "K05703",
+    "speaker": "Richard",
+    "scene": "B202_4080_Winchester_Woolstall",
+    "en": "...nine...",
+    "ko": "...아홉..."
+  },
+  {
+    "key": "K05704",
+    "speaker": "Richard",
+    "scene": "B202_4080_Winchester_Woolstall",
+    "en": "...thirteen, fourteen...",
+    "ko": "...열셋, 열넷..."
+  },
+  {
+    "key": "K05705",
+    "speaker": "Richard",
+    "scene": "B202_4080_Winchester_Woolstall",
+    "en": "...twenty...",
+    "ko": "...스물..."
+  },
+  {
+    "key": "K05706",
+    "speaker": "Richard",
+    "scene": "B202_4080_Winchester_Woolstall",
+    "en": "All right. I got it!",
+    "ko": "좋아. 다 셌어!"
+  },
+  {
+    "key": "K05707",
+    "speaker": "Richard",
+    "scene": "B202_4080_Winchester_Woolstall",
+    "en": "I'll tell you when you're done.",
+    "ko": "끝났는지는 내가 말해 줄게."
+  },
+  {
+    "key": "K05708",
+    "speaker": "Richard",
+    "scene": "B202_4080_Winchester_Woolstall",
+    "en": "One, two...",
+    "ko": "하나, 둘..."
+  },
+  {
+    "key": "K05709",
+    "speaker": "Richard",
+    "scene": "B202_4080_Winchester_Woolstall",
+    "en": "...eight, nine...",
+    "ko": "...여덟, 아홉..."
+  },
+  {
+    "key": "K05710",
+    "speaker": "Richard",
+    "scene": "B202_4080_Winchester_Woolstall",
+    "en": "...eleven...",
+    "ko": "...열하나..."
+  },
+  {
+    "key": "K05711",
+    "speaker": "Richard",
+    "scene": "B202_4080_Winchester_Woolstall",
+    "en": "...sixteen...",
+    "ko": "...열여섯..."
+  },
+  {
+    "key": "K05712",
+    "speaker": "Richard",
+    "scene": "B202_4080_Winchester_Woolstall",
+    "en": "I'm done!",
+    "ko": "다 끝났어!"
+  },
+  {
+    "key": "K05713",
+    "speaker": "Richard",
+    "scene": "B202_4080_Winchester_Woolstall",
+    "en": "This time it's twenty-two.",
+    "ko": "이번엔 스물둘이야."
+  },
+  {
+    "key": "K05714",
+    "speaker": "Aliena",
+    "scene": "B202_4080_Winchester_Woolstall",
+    "en": "How many have you got?",
+    "ko": "몇 개야?"
+  },
+  {
+    "key": "K05715",
+    "speaker": "Richard",
+    "scene": "B202_4080_Winchester_Woolstall",
+    "en": "Don't rush me!",
+    "ko": "재촉하지 마!"
+  },
+  {
+    "key": "K05716",
+    "speaker": "Richard",
+    "scene": "B202_4080_Winchester_Woolstall",
+    "en": "Twenty-three.",
+    "ko": "스물셋."
+  },
+  {
+    "key": "K05717",
+    "speaker": "Aliena",
+    "scene": "B202_4080_Winchester_Woolstall",
+    "en": "Are you certain?",
+    "ko": "확실해?"
+  },
+  {
+    "key": "K05718",
+    "speaker": "Richard",
+    "scene": "B202_4080_Winchester_Woolstall",
+    "en": "I think so.",
+    "ko": "그런 것 같아."
+  },
+  {
+    "key": "K05719",
+    "speaker": "Aliena",
+    "scene": "B202_4080_Winchester_Woolstall",
+    "en": "And?",
+    "ko": "그래서?"
+  },
+  {
+    "key": "K05720",
+    "speaker": "Richard",
+    "scene": "B202_4080_Winchester_Woolstall",
+    "en": "I'm still counting!",
+    "ko": "아직 세고 있잖아!"
+  },
+  {
+    "key": "K05721",
+    "speaker": "Richard",
+    "scene": "B202_4080_Winchester_Woolstall",
+    "en": "Hm...still twenty-three?",
+    "ko": "음... 여전히 스물셋인가?"
+  },
+  {
+    "key": "K05722",
+    "speaker": "Aliena",
+    "scene": "B202_4080_Winchester_Woolstall",
+    "en": "And now?",
+    "ko": "이제는?"
+  },
+  {
+    "key": "K05723",
+    "speaker": "Richard",
+    "scene": "B202_4080_Winchester_Woolstall",
+    "en": "I'm not counting anymore, Allie.",
+    "ko": "나 이제 안 셀래, 앨리."
+  },
+  {
+    "key": "K05724",
+    "speaker": "Richard",
+    "scene": "B202_4080_Winchester_Woolstall",
+    "en": "I'm certain it's twenty-two.",
+    "ko": "스물둘이 확실해."
+  },
+  {
+    "key": "K05725",
+    "speaker": "Aliena",
+    "scene": "B202_4080_Winchester_Woolstall",
+    "en": "So?",
+    "ko": "그래서?"
+  },
+  {
+    "key": "K05726",
+    "speaker": "Richard",
+    "scene": "B202_4080_Winchester_Woolstall",
+    "en": "Grmbl!",
+    "ko": "으으!"
+  },
+  {
+    "key": "K05727",
+    "speaker": "Winchestermonk 1",
+    "scene": "B202_7777_BONUS",
+    "en": "Please, come in.",
+    "ko": "어서 들어오세요."
+  },
+  {
+    "key": "K05728",
+    "speaker": "Winchestermonk 1",
+    "scene": "B202_7777_BONUS",
+    "en": "Our monks have taken a vow of silence.",
+    "ko": "저희 수도사들은 침묵의 서원을 했어요."
+  },
+  {
+    "key": "K05729",
+    "speaker": "Richard",
+    "scene": "B202_7777_BONUS",
+    "en": "It smells so musty in here...",
+    "ko": "여기 퀴퀴한 냄새가 너무 심해..."
+  },
+  {
+    "key": "K05730",
+    "speaker": "Aliena",
+    "scene": "B202_7777_BONUS",
+    "en": "Hush.",
+    "ko": "쉿."
+  },
+  {
+    "key": "K05731",
+    "speaker": "Winchestermonk 1",
+    "scene": "B202_7777_BONUS",
+    "en": "They live for their work. Their work for our Lord.",
+    "ko": "이분들은 일을 위해 살아요. 주님을 위한 일이죠."
+  },
+  {
+    "key": "K05732",
+    "speaker": "Winchestermonk 1",
+    "scene": "B202_7777_BONUS",
+    "en": "They have travelled all of Shiring and beyond and now work for our cloister to depict England in all its heavenly glory.",
+    "ko": "이분들은 샤이어링 전역과 그 너머까지 여행한 뒤, 지금은 잉글랜드의 천상 같은 영광을 그려 내기 위해 저희 수도원에서 일하고 계세요."
+  },
+  {
+    "key": "K05733",
+    "speaker": "Winchestermonk 1",
+    "scene": "B202_7777_BONUS",
+    "en": "Have a look around!",
+    "ko": "편히 둘러보세요!"
+  },
+  {
+    "key": "K05734",
+    "speaker": "Winchestermonk 1",
+    "scene": "B202_7777_BONUS",
+    "en": "But do not disturb them please. They do not have much time to finish their work.",
+    "ko": "하지만 방해는 하지 말아 주세요. 작업을 끝마칠 시간이 얼마 없거든요."
+  },
+  {
+    "key": "K05735",
+    "speaker": "Aliena",
+    "scene": "B202_7777_BONUS",
+    "en": "Of course... Thank you. This is all very interesting.",
+    "ko": "물론이죠... 감사합니다. 정말 흥미롭네요."
+  },
+  {
+    "key": "K05736",
+    "speaker": "Winchestermonk 1",
+    "scene": "B202_7777_BONUS",
+    "en": "Are you leaving already?",
+    "ko": "벌써 가시나요?"
+  },
+  {
+    "key": "K05737",
+    "speaker": "Richard",
+    "scene": "B202_7777_BONUS",
+    "en": "We really need to go.",
+    "ko": "정말 가 봐야 해요."
+  },
+  {
+    "key": "K05738",
+    "speaker": "Aliena",
+    "scene": "B202_7777_BONUS",
+    "en": "Yes. Have a nice day.",
+    "ko": "네. 좋은 하루 보내세요."
+  },
+  {
+    "key": "K05739",
+    "speaker": "Richard",
+    "scene": "B202_7777_BONUS",
+    "en": "What were you thinking, Allie?",
+    "ko": "대체 무슨 생각이었던 거야, 앨리?"
+  },
+  {
+    "key": "K05740",
+    "speaker": "Aliena",
+    "scene": "B202_7777_BONUS",
+    "en": "I know... I should have told him that we don't have time! I'm sorry.",
+    "ko": "알아... 시간 없다고 말했어야 했는데! 미안해."
+  },
+  {
+    "key": "K05741",
+    "speaker": "Richard",
+    "scene": "B202_7777_BONUS",
+    "en": "Who are these people, Allie?",
+    "ko": "이 사람들은 누구야, 앨리?"
+  },
+  {
+    "key": "K05742",
+    "speaker": "Aliena",
+    "scene": "B202_7777_BONUS",
+    "en": "I have no idea.",
+    "ko": "전혀 모르겠어."
+  },
+  {
+    "key": "K05743",
+    "speaker": "Aliena",
+    "scene": "B202_7777_BONUS",
+    "en": "I am not sure I want to know.",
+    "ko": "알고 싶은지도 잘 모르겠어."
+  },
+  {
+    "key": "K05744",
+    "speaker": "Aliena",
+    "scene": "B202_7777_BONUS",
+    "en": "No... We better just leave.",
+    "ko": "아니... 그냥 나가는 게 낫겠어."
+  },
+  {
+    "key": "K05745",
+    "speaker": "Aliena",
+    "scene": "B202_7777_BONUS",
+    "en": "Or he will just go and show us more.",
+    "ko": "안 그러면 이것저것 더 보여 주려고 할 거야."
+  },
+  {
+    "key": "K05746",
+    "speaker": "Clue/Note",
+    "scene": "B202_Clues",
+    "en": "Father gave his money to a priest near the West Gate.",
+    "ko": "아버지가 서문 근처의 한 사제에게 돈을 맡기셨어."
+  },
+  {
+    "key": "K05747",
+    "speaker": "Clue/Note",
+    "scene": "B202_Clues",
+    "en": "A priest spent a lot of money at an inn called ”The Boar.”",
+    "ko": "한 사제가 “멧돼지 여관”이라는 곳에서 돈을 잔뜩 썼어."
+  },
+  {
+    "key": "K05748",
+    "speaker": "Clue/Note",
+    "scene": "B202_Clues",
+    "en": "Father Ralph from a church named St. Michael probably has our money.",
+    "ko": "아마 성 미카엘 교회의 랠프 신부가 우리 돈을 가지고 있을 거야."
+  },
+  {
+    "key": "K05749",
+    "speaker": "Clue/Note",
+    "scene": "B202_Clues",
+    "en": "Where is Richard?",
+    "ko": "리처드는 어디 있지?"
+  },
+  {
+    "key": "K05750",
+    "speaker": "Clue/Note",
+    "scene": "B202_Clues",
+    "en": "A stable boy from ”The Boar” might know the priest. He wears a green cap.",
+    "ko": "“멧돼지 여관”의 마구간 소년이 그 사제를 알지도 몰라. 초록색 모자를 쓰고 있어."
+  },
+  {
+    "key": "K05751",
+    "speaker": "Clue/Note",
+    "scene": "B202_Clues",
+    "en": "Where is Father?",
+    "ko": "아버지는 어디 계시지?"
+  },
+  {
+    "key": "K05752",
+    "speaker": "Clue/Note",
+    "scene": "B202_Clues",
+    "en": "We have the money—now we need to travel to Uncle Simon near Gloucester.",
+    "ko": "돈을 되찾았어—이제 글로스터 근처에 계신 사이먼 삼촌 댁으로 가야 해."
+  },
+  {
+    "key": "K05753",
+    "speaker": "Clue/Note",
+    "scene": "B202_Clues",
+    "en": "Meg might have work for us, so we can pay the jailer.",
+    "ko": "메그에게 일거리가 있을지도 몰라. 그래야 간수에게 돈을 줄 수 있어."
+  },
+  {
+    "key": "K05754",
+    "speaker": "Clue/Note",
+    "scene": "B202_Clues",
+    "en": "We need a place to sleep for the night.",
+    "ko": "하룻밤 묵을 곳이 필요해."
+  },
+  {
+    "key": "K05755",
+    "speaker": "Clue/Note",
+    "scene": "B202_Clues",
+    "en": "They're keeping Father in the jail. We must go see him.",
+    "ko": "아버지가 감옥에 갇혀 계셔. 가서 만나 뵈어야 해."
+  },
+  {
+    "key": "K05756",
+    "speaker": "Clue/Note",
+    "scene": "B202_Clues",
+    "en": "Maybe Richard can help.",
+    "ko": "어쩌면 리처드가 도울 수 있을지도 몰라."
+  },
+  {
+    "key": "K05757",
+    "speaker": "Richard 401",
+    "scene": "B202_Cutscenes",
+    "en": "We made it! ",
+    "ko": "해냈어!"
+  },
+  {
+    "key": "K05758",
+    "speaker": "Richard 401",
+    "scene": "B202_Cutscenes",
+    "en": "They can't harm us anymore, can they?",
+    "ko": "이제 그자들이 우리를 해치지 못하겠지, 그렇지?"
+  },
+  {
+    "key": "K05759",
+    "speaker": "Richard 401",
+    "scene": "B202_Cutscenes",
+    "en": "After all there are laws in place to protect us here, right?",
+    "ko": "여긴 우리를 지켜 줄 법이 있으니까, 맞지?"
+  },
+  {
+    "key": "K05760",
+    "speaker": "Aliena",
+    "scene": "B202_Cutscenes",
+    "en": "I think so. ",
+    "ko": "그런 것 같아."
+  },
+  {
+    "key": "K05761",
+    "speaker": "Aliena",
+    "scene": "B202_Cutscenes",
+    "en": "But we shouldn't risk finding out.",
+    "ko": "그래도 굳이 시험해 볼 필요는 없어."
+  },
+  {
+    "key": "K05762",
+    "speaker": "Richard 401",
+    "scene": "B202_Cutscenes",
+    "en": "Then let's go!",
+    "ko": "그럼 가자!"
+  },
+  {
+    "key": "K05763",
+    "speaker": "Aliena",
+    "scene": "B202_Cutscenes",
+    "en": "Where are you going?",
+    "ko": "어디 가는 거야?"
+  },
+  {
+    "key": "K05764",
+    "speaker": "Richard 401",
+    "scene": "B202_Cutscenes",
+    "en": "To our town house, of course!",
+    "ko": "당연히 우리 시내 저택으로 가지!"
+  },
+  {
+    "key": "K05765",
+    "speaker": "Aliena",
+    "scene": "B202_Cutscenes",
+    "en": "The monks are calling for evening mass. ",
+    "ko": "수도사들이 저녁 미사를 알리고 있어."
+  },
+  {
+    "key": "K05766",
+    "speaker": "Aliena",
+    "scene": "B202_Cutscenes",
+    "en": "When I woke up that morning, I was alone.",
+    "ko": "그날 아침 눈을 떴을 때, 나는 혼자였다."
+  },
+  {
+    "key": "K05767",
+    "speaker": "Aliena",
+    "scene": "B202_Cutscenes",
+    "en": "I hoped that Richard had risen early. Maybe to go to the castle.",
+    "ko": "리처드가 일찍 일어났길 바랐다. 어쩌면 성으로 갔을지도 모른다."
+  },
+  {
+    "key": "K05768",
+    "speaker": "Aliena",
+    "scene": "B202_Cutscenes",
+    "en": "I left to search for him right away.",
+    "ko": "나는 곧장 그를 찾으러 나섰다."
+  },
+  {
+    "key": "K05769",
+    "speaker": "Odo",
+    "scene": "B202_Cutscenes",
+    "en": "Did you like what you saw, mistress?",
+    "ko": "보시니 마음에 드셨습니까, 부인?"
+  },
+  {
+    "key": "K05770",
+    "speaker": "Meg",
+    "scene": "B202_Cutscenes",
+    "en": "Of course not. But my husband seems to be in good health. I hope it'll stay that way.",
+    "ko": "당연히 아니죠. 하지만 남편은 건강해 보이네요. 계속 그렇길 바라요."
+  },
+  {
+    "key": "K05771",
+    "speaker": "Odo",
+    "scene": "B202_Cutscenes",
+    "en": "I hope so, too. But, you know, nowadays good food is just so hard to come by.",
+    "ko": "저도 그러길 바랍니다. 하지만 아시다시피, 요즘은 좋은 음식을 구하기가 워낙 힘들어서요."
+  },
+  {
+    "key": "K05772",
+    "speaker": "Odo",
+    "scene": "B202_Cutscenes",
+    "en": "Oh, you're so kind. That'll help to keep him fed for a while, surely.",
+    "ko": "아이고, 참으로 후하시군요. 덕분에 한동안 굶지 않게 챙겨 줄 수 있겠습니다."
+  },
+  {
+    "key": "K05773",
+    "speaker": "Meg",
+    "scene": "B202_Cutscenes",
+    "en": "Take good care of him. I'll be at the market. ",
+    "ko": "잘 돌봐 주세요. 저는 시장에 있을게요."
+  },
+  {
+    "key": "K05774",
+    "speaker": "Odo",
+    "scene": "B202_Cutscenes",
+    "en": "Will do! Good business, mistress!",
+    "ko": "그러지요! 장사 번창하십시오, 부인!"
+  },
+  {
+    "key": "K05775",
+    "speaker": "Richard",
+    "scene": "B202_Cutscenes",
+    "en": "What are you staring at?",
+    "ko": "뭘 그렇게 쳐다보는 거야?"
+  },
+  {
+    "key": "K05776",
+    "speaker": "Meg",
+    "scene": "B202_Cutscenes",
+    "en": "Your ear. You should take better care of yourself.",
+    "ko": "네 귀 말이야. 몸 좀 잘 챙기렴."
+  },
+  {
+    "key": "K05777",
+    "speaker": "Richard",
+    "scene": "B202_Cutscenes",
+    "en": "What was that all about?",
+    "ko": "방금 그건 뭐였어?"
+  },
+  {
+    "key": "K05778",
+    "speaker": "Aliena",
+    "scene": "B202_Cutscenes",
+    "en": "I don't know. But we have our own problems. So come on.",
+    "ko": "몰라. 하지만 우리도 당장 급한 문제가 있잖아. 어서 가자."
+  },
+  {
+    "key": "K05779",
+    "speaker": "Richard",
+    "scene": "B202_Cutscenes",
+    "en": "Are you crying?",
+    "ko": "울고 있어?"
+  },
+  {
+    "key": "K05780",
+    "speaker": "Aliena",
+    "scene": "B202_Cutscenes",
+    "en": "Didn't you hear what he said?",
+    "ko": "그자가 한 말 못 들었어?"
+  },
+  {
+    "key": "K05781",
+    "speaker": "Richard",
+    "scene": "B202_Cutscenes",
+    "en": "Yes, but he was lying. The last time we saw Father he was very much alive and healthy.",
+    "ko": "들었지, 하지만 거짓말이야. 우리가 마지막으로 뵈었을 때 아버지는 아주 건강하게 살아 계셨잖아."
+  },
+  {
+    "key": "K05782",
+    "speaker": "Aliena",
+    "scene": "B202_Cutscenes",
+    "en": "Sometimes I wonder what is going on in that head of yours.",
+    "ko": "가끔은 네 머릿속에 뭐가 들어 있는지 궁금해."
+  },
+  {
+    "key": "K05783",
+    "speaker": "Aliena",
+    "scene": "B202_Cutscenes",
+    "en": "So how are we going to get a penny?",
+    "ko": "그럼 1페니는 어떻게 구하지?"
+  },
+  {
+    "key": "K05784",
+    "speaker": "Richard",
+    "scene": "B202_Cutscenes",
+    "en": "We could beg.",
+    "ko": "구걸해 볼 수도 있잖아."
+  },
+  {
+    "key": "K05785",
+    "speaker": "Aliena",
+    "scene": "B202_Cutscenes",
+    "en": "Beggars usually ask for food or clothes. I never heard of anyone giving them money.",
+    "ko": "거지들은 보통 음식이나 옷을 구걸해. 누가 돈을 줬다는 얘긴 들어 본 적이 없어."
+  },
+  {
+    "key": "K05786",
+    "speaker": "Richard",
+    "scene": "B202_Cutscenes",
+    "en": "Well, how do people get money? ",
+    "ko": "그럼 사람들은 돈을 어떻게 벌어?"
+  },
+  {
+    "key": "K05787",
+    "speaker": "Aliena",
+    "scene": "B202_Cutscenes",
+    "en": "The king gets money from taxes. Lords have rents. Priests have tithes. Shopkeepers have something to sell. Craftsmen get wages.",
+    "ko": "왕은 세금으로 돈을 벌어. 영주들은 지대를 받고. 사제들은 십일조를 받지. 상인들은 팔 물건이 있고. 장인들은 품삯을 받아."
+  },
+  {
+    "key": "K05788",
+    "speaker": "Aliena",
+    "scene": "B202_Cutscenes",
+    "en": "And peasants don't need money because they have fields. ",
+    "ko": "그리고 농민들은 밭이 있으니까 돈이 필요 없지."
+  },
+  {
+    "key": "K05789",
+    "speaker": "Richard",
+    "scene": "B202_Cutscenes",
+    "en": "Apprentices get wages, too. So do labourers.",
+    "ko": "견습생들도 품삯을 받아. 일꾼들도 마찬가지고."
+  },
+  {
+    "key": "K05790",
+    "speaker": "Aliena",
+    "scene": "B202_Cutscenes",
+    "en": "But Allie, I can't work like a common man. I'm the son of an earl.",
+    "ko": "하지만 앨리, 난 평민처럼 일할 수 없어. 난 백작의 아들이라고."
+  },
+  {
+    "key": "K05791",
+    "speaker": "Aliena",
+    "scene": "B202_Cutscenes",
+    "en": "Not anymore. You heard what the jailer said.",
+    "ko": "이제는 아니야. 간수가 하는 말 들었잖아."
+  },
+  {
+    "key": "K05792",
+    "speaker": "Aliena",
+    "scene": "B202_Cutscenes",
+    "en": "We're no better than anyone else, now.",
+    "ko": "우린 이제 다른 사람들과 다를 게 없어."
+  },
+  {
+    "key": "K05793",
+    "speaker": "Father 403",
+    "scene": "B202_Cutscenes",
+    "en": "Who's there?",
+    "ko": "거기 누구냐?"
+  },
+  {
+    "key": "K05794",
+    "speaker": "Aliena",
+    "scene": "B202_Cutscenes",
+    "en": "Father?",
+    "ko": "아버지?"
+  },
+  {
+    "key": "K05795",
+    "speaker": "Father 403",
+    "scene": "B202_Cutscenes",
+    "en": "Aliena?",
+    "ko": "알리에나?"
+  },
+  {
+    "key": "K05796",
+    "speaker": "Father 403",
+    "scene": "B202_Cutscenes",
+    "en": "Is that you Aliena?",
+    "ko": "알리에나, 정말 너냐?"
+  },
+  {
+    "key": "K05797",
+    "speaker": "Aliena",
+    "scene": "B202_Cutscenes",
+    "en": "Oh, Father! What have they done to you?",
+    "ko": "아, 아버지! 저들이 아버지께 무슨 짓을 한 거예요?"
+  },
+  {
+    "key": "K05798",
+    "speaker": "Father 403",
+    "scene": "B202_Cutscenes",
+    "en": "It is you!",
+    "ko": "정말 너구나!"
+  },
+  {
+    "key": "K05799",
+    "speaker": "Father 403",
+    "scene": "B202_Cutscenes",
+    "en": "And is that tall young man my Richard?",
+    "ko": "그리고 저 키 큰 청년은 내 아들 리처드냐?"
+  },
+  {
+    "key": "K05800",
+    "speaker": "Richard",
+    "scene": "B202_Cutscenes",
+    "en": "Yes, Father.",
+    "ko": "네, 아버지."
+  },
+  {
+    "key": "K05801",
+    "speaker": "Father 403",
+    "scene": "B202_Cutscenes",
+    "en": "You’ve grown! Have you got a beard yet?",
+    "ko": "참 많이 컸구나! 벌써 수염도 났니?"
+  },
+  {
+    "key": "K05802",
+    "speaker": "Richard",
+    "scene": "B202_Cutscenes",
+    "en": "Only just—it's still very fair.",
+    "ko": "이제 막 나기 시작했어요—아직 아주 연해요."
+  },
+  {
+    "key": "K05803",
+    "speaker": "Father 403",
+    "scene": "B202_Cutscenes",
+    "en": "Are you both well?",
+    "ko": "둘 다 무사한 거냐?"
+  },
+  {
+    "key": "K05804",
+    "speaker": "Father 403",
+    "scene": "B202_Cutscenes",
+    "en": "How have you managed? Where have you been living?",
+    "ko": "어떻게 버텨 왔니? 어디서 살고 있니?"
+  },
+  {
+    "key": "K05805",
+    "speaker": "Father 403",
+    "scene": "B202_Cutscenes",
+    "en": "They wouldn’t tell me anything about you—it was the worst of the torture.<br/>",
+    "ko": "저들이 너희 소식을 아무것도 알려 주지 않더구나—그게 가장 끔찍한 고문이었어.<br/>"
+  },
+  {
+    "key": "K05806",
+    "speaker": "Aliena",
+    "scene": "B202_Cutscenes",
+    "en": "Richard! We have to go.",
+    "ko": "리처드! 이제 가야 해."
+  },
+  {
+    "key": "K05807",
+    "speaker": "Richard",
+    "scene": "B202_Cutscenes",
+    "en": "We have to go...",
+    "ko": "가야 해..."
+  },
+  {
+    "key": "K05808",
+    "speaker": "Aliena",
+    "scene": "B202_Cutscenes",
+    "en": "Guard!!",
+    "ko": "경비병!!"
+  },
+  {
+    "key": "K05809",
+    "speaker": "Aliena",
+    "scene": "B202_Cutscenes",
+    "en": "Open up!",
+    "ko": "문 열어!"
+  },
+  {
+    "key": "K05810",
+    "speaker": "Richard",
+    "scene": "B202_Cutscenes",
+    "en": "Allie! Allie!",
+    "ko": "앨리! 앨리!"
+  },
+  {
+    "key": "K05811",
+    "speaker": "Aliena",
+    "scene": "B202_Cutscenes",
+    "en": "Those horrid people are about to talk to the king!",
+    "ko": "저 끔찍한 자들이 곧 왕을 만나려 하고 있어!"
+  },
+  {
+    "key": "K05812",
+    "speaker": "Richard",
+    "scene": "B202_Cutscenes",
+    "en": "We knew that they would, didn't we?",
+    "ko": "그럴 줄 알고 있었잖아, 안 그래?"
+  },
+  {
+    "key": "K05813",
+    "speaker": "Aliena",
+    "scene": "B202_Cutscenes",
+    "en": "Yes. Yes, we did.",
+    "ko": "그래. 그랬지."
+  },
+  {
+    "key": "K05814",
+    "speaker": "Aliena",
+    "scene": "B202_Cutscenes",
+    "en": "Father was right. They are all tied together. The Hamleighs, the king, even the church!",
+    "ko": "아버지 말씀이 맞았어. 다들 한통속이야. 햄리 가문도, 왕도, 심지어 교회까지!"
+  },
+  {
+    "key": "K05815",
+    "speaker": "Richard",
+    "scene": "B202_Cutscenes",
+    "en": "Do you think Father's priest is also in on this?",
+    "ko": "아버지의 사제도 이 일에 한패일까?"
+  },
+  {
+    "key": "K05816",
+    "speaker": "Aliena",
+    "scene": "B202_Cutscenes",
+    "en": "Well, we'll have to find him first. Then we will know.",
+    "ko": "글쎄, 우선 그 사람을 찾아봐야지. 그러면 알게 될 거야."
+  }
+]

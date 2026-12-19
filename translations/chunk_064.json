@@ -1,0 +1,1892 @@
+[
+  {
+    "key": "K13521",
+    "speaker": "2140CU Aliena pregnant",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "It's finished.",
+    "ko": "다 완성됐어."
+  },
+  {
+    "key": "K13522",
+    "speaker": "2140CU Aliena pregnant",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "I want you to wear it when you go to battle.",
+    "ko": "전장에 나갈 때 이걸 달고 나가 줘."
+  },
+  {
+    "key": "K13523",
+    "speaker": "2140CU Aliena pregnant",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "To remind us of what we are fighting for.",
+    "ko": "우리가 무엇을 위해 싸우는지 잊지 않도록."
+  },
+  {
+    "key": "K13524",
+    "speaker": "Richard knight",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "Why a lion?",
+    "ko": "왜 사자야?"
+  },
+  {
+    "key": "K13525",
+    "speaker": "Richard knight",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "Why a bear?",
+    "ko": "왜 곰이야?"
+  },
+  {
+    "key": "K13526",
+    "speaker": "Richard knight",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "Why an eagle?",
+    "ko": "왜 독수리야?"
+  },
+  {
+    "key": "K13527",
+    "speaker": "Richard knight",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "Why a fox?",
+    "ko": "왜 여우야?"
+  },
+  {
+    "key": "K13528",
+    "speaker": "Catface",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "That's fancy.",
+    "ko": "근사하군요."
+  },
+  {
+    "key": "K13529",
+    "speaker": "Aliena",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "Because it's a noble and proud animal.",
+    "ko": "고귀하고 당당한 동물이니까."
+  },
+  {
+    "key": "K13530",
+    "speaker": "Aliena",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "It symbolises what we should ceaselessly strive to be.",
+    "ko": "우리가 끊임없이 추구해야 할 모습을 상징하잖아."
+  },
+  {
+    "key": "K13531",
+    "speaker": "Aliena",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "Because it's a strong animal—one which is in command.",
+    "ko": "강하고 위엄 있는 동물이니까—모든 것을 호령하는 존재지."
+  },
+  {
+    "key": "K13532",
+    "speaker": "Aliena",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "Because it's a strong and clever animal.",
+    "ko": "힘세고 영리한 동물이니까."
+  },
+  {
+    "key": "K13533",
+    "speaker": "Aliena",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "It urges us to be its equal. If we don't use our power and wits, we have no chance of survival in this wilderness.",
+    "ko": "우리도 그만큼 강해지라고 일깨워 주잖아. 힘과 지혜를 쓰지 않으면 이 험한 세상에서 살아남을 수 없어."
+  },
+  {
+    "key": "K13534",
+    "speaker": "Aliena",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "Because of its strong family bonds.",
+    "ko": "가족애가 강한 동물이니까."
+  },
+  {
+    "key": "K13535",
+    "speaker": "Aliena",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "A bear takes care of its kin and so should we.",
+    "ko": "곰은 제 핏줄을 지키잖아. 우리도 그래야 해."
+  },
+  {
+    "key": "K13536",
+    "speaker": "Aliena",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "Because it is a beautiful and elegant beast.",
+    "ko": "아름답고 우아한 짐승이니까."
+  },
+  {
+    "key": "K13537",
+    "speaker": "Aliena",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "We must never forget our noble cause and that we have to be an example for the people who look up to us.",
+    "ko": "우리의 고귀한 대의와, 우리를 우러러보는 이들에게 본보기가 되어야 한다는 사실을 절대 잊어서는 안 돼."
+  },
+  {
+    "key": "K13538",
+    "speaker": "Aliena",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "Because it rises higher than any other animal and proudly rules from the skies.",
+    "ko": "그 어떤 동물보다 높이 날아올라 하늘을 당당히 지배하니까."
+  },
+  {
+    "key": "K13539",
+    "speaker": "Aliena",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "A fox is stealthy and cunning. ",
+    "ko": "여우는 은밀하고 교활하잖아."
+  },
+  {
+    "key": "K13540",
+    "speaker": "Aliena",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "We can't always be straightforward and noble if we want to survive in this wilderness.",
+    "ko": "이 험한 세상에서 살아남으려면 언제나 정정당당하고 고귀하게만 굴 수는 없어."
+  },
+  {
+    "key": "K13541",
+    "speaker": "Aliena",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "Because we are not lions nor eagles nor bears—",
+    "ko": "우리는 사자도, 독수리도, 곰도 아니라—"
+  },
+  {
+    "key": "K13542",
+    "speaker": "Aliena",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "—but outcasts.",
+    "ko": "—쫓겨난 신세니까."
+  },
+  {
+    "key": "K13543",
+    "speaker": "Aliena",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "And as such we need to play by the rules of a fox.",
+    "ko": "그러니 여우의 방식대로 살아가야 해."
+  },
+  {
+    "key": "K13544",
+    "speaker": "Richard knight",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "You hear that, Alfred?",
+    "ko": "들었어, 앨프리드?"
+  },
+  {
+    "key": "K13545",
+    "speaker": "Richard knight",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "I'm a lion!",
+    "ko": "난 사자야!"
+  },
+  {
+    "key": "K13546",
+    "speaker": "Richard knight",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "I'm a bear!",
+    "ko": "난 곰이야!"
+  },
+  {
+    "key": "K13547",
+    "speaker": "Richard knight",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "I'm an eagle!",
+    "ko": "난 독수리야!"
+  },
+  {
+    "key": "K13548",
+    "speaker": "Richard knight",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "I'm a fox.",
+    "ko": "난 여우야."
+  },
+  {
+    "key": "K13549",
+    "speaker": "Aliena",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "Grow up, Richard. This is important.",
+    "ko": "철 좀 들어, 리처드. 이건 중요한 일이야."
+  },
+  {
+    "key": "K13550",
+    "speaker": "Catface",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "Bloody well put. ",
+    "ko": "정말 기가 막힌 말씀입니다."
+  },
+  {
+    "key": "K13551",
+    "speaker": "Catface",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "From now on I shall be your lion, milady.",
+    "ko": "이제부터 제가 부인의 사자가 되겠습니다."
+  },
+  {
+    "key": "K13552",
+    "speaker": "Catface",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "For you, I shall be a bear, milady.",
+    "ko": "부인을 위해서라면 곰이 되겠습니다."
+  },
+  {
+    "key": "K13553",
+    "speaker": "Catface",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "From now on I shall be your eagle, milady.",
+    "ko": "이제부터 제가 부인의 독수리가 되겠습니다."
+  },
+  {
+    "key": "K13554",
+    "speaker": "Catface",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "For you, I shall be a fox, milady.",
+    "ko": "부인을 위해서라면 여우가 되겠습니다."
+  },
+  {
+    "key": "K13555",
+    "speaker": "Catface",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "I will wear your emblem in battle and I will make you proud.",
+    "ko": "전장에 부인의 문장을 달고 나가 자랑스럽게 해 드리겠습니다."
+  },
+  {
+    "key": "K13556",
+    "speaker": "Alfred",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "How's the war going, by the way?",
+    "ko": "그런데 전쟁은 어떻게 되어 가나요?"
+  },
+  {
+    "key": "K13557",
+    "speaker": "Aliena",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "It can't go on forever, can it?",
+    "ko": "영원히 계속될 순 없잖아, 그렇지?"
+  },
+  {
+    "key": "K13558",
+    "speaker": "Aliena",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "How is your standing with the king?",
+    "ko": "왕과의 사이는 어때?"
+  },
+  {
+    "key": "K13559",
+    "speaker": "Richard knight",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "It's getting better and better.",
+    "ko": "점점 더 좋아지고 있어."
+  },
+  {
+    "key": "K13560",
+    "speaker": "Richard knight",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "The good thing is William Hamleigh is turning out to be quite the lousy player.",
+    "ko": "다행인 건 윌리엄 햄리가 영 형편없는 놈으로 드러나고 있다는 거야."
+  },
+  {
+    "key": "K13561",
+    "speaker": "Richard knight",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "In our last battle he ran away, when things started to get a bit tight.",
+    "ko": "지난 전투에서 상황이 조금 불리해지자 도망쳐 버렸거든."
+  },
+  {
+    "key": "K13562",
+    "speaker": "Richard knight",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "They say he was afraid to die before he settled matters with his mother.",
+    "ko": "어머니와 일을 매듭짓기 전에 죽을까 봐 겁을 먹었다더군."
+  },
+  {
+    "key": "K13563",
+    "speaker": "Aliena",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "His mother?",
+    "ko": "어머니라고?"
+  },
+  {
+    "key": "K13564",
+    "speaker": "Richard knight",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "No one's seen her in years, not since her husband died.",
+    "ko": "남편이 죽은 뒤로 몇 년 동안 아무도 그 여자를 본 적이 없어."
+  },
+  {
+    "key": "K13565",
+    "speaker": "Richard knight",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "But rumour has it she's still alive and joyfully pulling his strings.",
+    "ko": "하지만 소문에는 아직 살아서 신나게 아들을 조종하고 있다더군."
+  },
+  {
+    "key": "K13566",
+    "speaker": "Richard knight",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "Mention her to William and he goes as pale as a sheep.",
+    "ko": "윌리엄 앞에서 어머니 얘기만 꺼내면 양털처럼 새하얗게 질려 버려."
+  },
+  {
+    "key": "K13567",
+    "speaker": "Aliena",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "This is great news!",
+    "ko": "정말 좋은 소식이네!"
+  },
+  {
+    "key": "K13568",
+    "speaker": "Aliena",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "If Hamleigh falls from grace, the king might strip him of his title.",
+    "ko": "햄리가 눈밖에 나면 왕이 그놈의 작위를 박탈할지도 몰라."
+  },
+  {
+    "key": "K13569",
+    "speaker": "Richard knight",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "It's what we've been fighting for all these years.",
+    "ko": "우리가 지난 몇 년간 싸워 온 이유잖아."
+  },
+  {
+    "key": "K13570",
+    "speaker": "Richard knight",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "Allie, we are so close. But we need to be careful. We mustn't let our guard down.",
+    "ko": "앨리, 거의 다 왔어. 하지만 조심해야 해. 방심해서는 안 돼."
+  },
+  {
+    "key": "K13571",
+    "speaker": "Alfred",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "Is there anything you need from me, Richard?",
+    "ko": "리처드, 나한테 필요한 건 없나요?"
+  },
+  {
+    "key": "K13572",
+    "speaker": "Richard knight",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "Well, a new saddle would be nice.",
+    "ko": "글쎄, 새 안장이 하나 있으면 좋겠네."
+  },
+  {
+    "key": "K13573",
+    "speaker": "Alfred",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "I'll see to it.",
+    "ko": "내가 알아볼게요."
+  },
+  {
+    "key": "K13574",
+    "speaker": "Richard knight",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "And a horse to put it on, of course. The last one caught quite a few arrows.",
+    "ko": "물론 그걸 얹을 말도 필요하고. 전에 타던 놈은 화살을 꽤 많이 맞았거든."
+  },
+  {
+    "key": "K13575",
+    "speaker": "Catface",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "Sooner or later everything dies, even a war.",
+    "ko": "조만간 모든 건 끝나기 마련입니다, 전쟁이라도요."
+  },
+  {
+    "key": "K13576",
+    "speaker": "Catface",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "I'm working on it.",
+    "ko": "열심히 힘쓰고 있습니다."
+  },
+  {
+    "key": "K13577",
+    "speaker": "Aliena",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "What about William Hamleigh?",
+    "ko": "윌리엄 햄리는 어때?"
+  },
+  {
+    "key": "K13578",
+    "speaker": "Catface",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "Far as I'm concerned, that toad is losing his edge. Stole my horse during a cutdown and ran off.",
+    "ko": "내가 보기엔 그 두꺼비 같은 놈도 예전 같지 않습니다. 난전 중에 내 말을 훔쳐 타고 도망쳤지 뭡니까."
+  },
+  {
+    "key": "K13579",
+    "speaker": "Catface",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "I guess the boy either got bored due to a major lack of bloodshed, or lost his wits because of his mother.",
+    "ko": "피를 못 봐서 심심해졌거나, 어머니 때문에 정신이 나간 게 틀림없지요."
+  },
+  {
+    "key": "K13580",
+    "speaker": "Catface",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "Rumour has it, she's bedridden and William blames himself for it.",
+    "ko": "소문으로는 그 여자가 병석에 누웠는데 윌리엄이 자기 탓이라 여긴다더군요."
+  },
+  {
+    "key": "K13581",
+    "speaker": "Catface",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "It's turning him into a coward. And I know for a fact that the king spits on cowards.",
+    "ko": "덕분에 겁쟁이가 다 됐습니다. 그리고 왕께서 겁쟁이를 경멸하신다는 건 내가 확실히 압니다."
+  },
+  {
+    "key": "K13582",
+    "speaker": "Aliena",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "Catface, this is excellent news!",
+    "ko": "캣페이스, 정말 반가운 소식이야!"
+  },
+  {
+    "key": "K13583",
+    "speaker": "Alfred",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "You think William might lose his title soon? Is that what you're saying?",
+    "ko": "윌리엄이 곧 작위를 잃을 수도 있다는 말씀인가요?"
+  },
+  {
+    "key": "K13584",
+    "speaker": "Catface",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "It is! But we mustn't let down our guard just yet.",
+    "ko": "그렇소! 하지만 아직 방심해서는 안 되지요."
+  },
+  {
+    "key": "K13585",
+    "speaker": "Aliena",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "So, what do we do now?",
+    "ko": "그럼 이제 어떻게 하지?"
+  },
+  {
+    "key": "K13586",
+    "speaker": "Catface",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "I will wiggle my nuts in the king's direction and keep fighting.",
+    "ko": "저는 왕 쪽을 향해 내 불알이라도 흔들어 대며 계속 싸우겠습니다."
+  },
+  {
+    "key": "K13587",
+    "speaker": "Catface",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "There might come the day when he will strip William from his title and hand it back over to your kin.",
+    "ko": "언젠가 왕께서 윌리엄의 작위를 박탈하고 부인의 집안에 돌려주실 날이 올지도 모르지요."
+  },
+  {
+    "key": "K13588",
+    "speaker": "Catface",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "But, erm...",
+    "ko": "하지만, 음..."
+  },
+  {
+    "key": "K13589",
+    "speaker": "Aliena",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "That only works if I have a male heir first.",
+    "ko": "그것도 내게 아들이 있어야 가능한 얘기지."
+  },
+  {
+    "key": "K13590",
+    "speaker": "Catface",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "I need to fight, and you need to... ",
+    "ko": "전 싸워야 하고, 부인께선..."
+  },
+  {
+    "key": "K13591",
+    "speaker": "Catface",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "Well, you know what you have to do.",
+    "ko": "뭐, 뭘 하셔야 할지 아실 겁니다."
+  },
+  {
+    "key": "K13592",
+    "speaker": "Catface",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "By the way—Alfred, you remember me mentioning William stealing my horse earlier?",
+    "ko": "그런데—앨프리드, 아까 윌리엄이 내 말을 훔쳐 갔다고 한 얘기 기억하시오?"
+  },
+  {
+    "key": "K13593",
+    "speaker": "Alfred",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "You need a new one.",
+    "ko": "새 말이 필요하시군요."
+  },
+  {
+    "key": "K13594",
+    "speaker": "Catface",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "That would be so very kind of you.",
+    "ko": "그렇게 해 주신다면 정말 고맙겠수다."
+  },
+  {
+    "key": "K13595",
+    "speaker": "Catface",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "Milady, your husband here is a bloody saint, did you know that?",
+    "ko": "부인, 여기 남편분은 빌어먹을 성자십니다, 알고 계셨습니까?"
+  },
+  {
+    "key": "K13596",
+    "speaker": "Aliena",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "I'll be out for a while. I've got some business at the market with Martha.",
+    "ko": "잠깐 나갔다 올게. 마사랑 장터에 볼일이 있어."
+  },
+  {
+    "key": "K13597",
+    "speaker": "Catface",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "Send my regards to the pretty lady.",
+    "ko": "그 어여쁜 아가씨께 안부 전해 주십시오."
+  },
+  {
+    "key": "K13598",
+    "speaker": "Catface",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "I'll be heading back to court once we're done here.",
+    "ko": "여기 일이 끝나면 곧바로 궁정으로 돌아가겠습니다."
+  },
+  {
+    "key": "K13599",
+    "speaker": "Aliena",
+    "scene": "B403_D06_Richard_sc07",
+    "en": "It was good having you here, Sir Catface.",
+    "ko": "와 줘서 좋았어, 캣페이스 경."
+  },
+  {
+    "key": "K13600",
+    "speaker": "Aliena",
+    "scene": "B403_D07_Martha_sc08",
+    "en": "I always wondered what it would have been like to grow up in a forest.",
+    "ko": "숲속에서 자라는 건 어땠을까 늘 궁금했어."
+  },
+  {
+    "key": "K13601",
+    "speaker": "Martha",
+    "scene": "B403_D07_Martha_sc08",
+    "en": "Ooh, it's cold, very very cold.",
+    "ko": "으으, 추워, 아주아주 춥지."
+  },
+  {
+    "key": "K13602",
+    "speaker": "Martha",
+    "scene": "B403_D07_Martha_sc08",
+    "en": "When I was young I spent a night in Ellen's cave. ",
+    "ko": "어렸을 때 엘런의 동굴에서 하룻밤을 보낸 적이 있어."
+  },
+  {
+    "key": "K13603",
+    "speaker": "Martha",
+    "scene": "B403_D07_Martha_sc08",
+    "en": "If it hadn't been for her soup, I would have died for sure.",
+    "ko": "엘런이 끓여 준 수프가 아니었으면 틀림없이 죽었을 거야."
+  },
+  {
+    "key": "K13604",
+    "speaker": "Aliena",
+    "scene": "B403_D07_Martha_sc08",
+    "en": "What kind of soup?",
+    "ko": "무슨 수프였는데?"
+  },
+  {
+    "key": "K13605",
+    "speaker": "Martha",
+    "scene": "B403_D07_Martha_sc08",
+    "en": "I think it had...deer in it.",
+    "ko": "아마... 사슴고기가 들어 있었을 거야."
+  },
+  {
+    "key": "K13606",
+    "speaker": "Aliena",
+    "scene": "B403_D07_Martha_sc08",
+    "en": "Deer?!",
+    "ko": "사슴?!"
+  },
+  {
+    "key": "K13607",
+    "speaker": "Martha",
+    "scene": "B403_D07_Martha_sc08",
+    "en": "Yes, Jack had caught it before we met him. I think it was the only one he ever caught.",
+    "ko": "응, 우리가 잭을 만나기 전에 잡아 둔 거였어. 아마 평생 잡은 유일한 사슴일걸."
+  },
+  {
+    "key": "K13608",
+    "speaker": "Martha",
+    "scene": "B403_D07_Martha_sc08",
+    "en": "Just some broth.",
+    "ko": "그냥 묽은 국이었어."
+  },
+  {
+    "key": "K13609",
+    "speaker": "Martha",
+    "scene": "B403_D07_Martha_sc08",
+    "en": "Jack had tried to kill a deer earlier that day, but failed.",
+    "ko": "그날 낮에 잭이 사슴을 잡으려 했지만 실패했거든."
+  },
+  {
+    "key": "K13610",
+    "speaker": "Martha",
+    "scene": "B403_D07_Martha_sc08",
+    "en": "Jack had killed a deer earlier that day, but had let it spoil.",
+    "ko": "그날 낮에 잭이 사슴을 잡긴 했는데 상하게 내버려 뒀거든."
+  },
+  {
+    "key": "K13611",
+    "speaker": "Martha",
+    "scene": "B403_D07_Martha_sc08",
+    "en": "So it was just turnips and nuts.",
+    "ko": "그래서 그냥 순무랑 견과류만 넣었어."
+  },
+  {
+    "key": "K13612",
+    "speaker": "Aliena",
+    "scene": "B403_D07_Martha_sc08",
+    "en": "But hunting deer is—",
+    "ko": "하지만 사슴 사냥은—"
+  },
+  {
+    "key": "K13613",
+    "speaker": "Martha",
+    "scene": "B403_D07_Martha_sc08",
+    "en": "I know. It's punishable by death. ",
+    "ko": "알아. 사형감이지."
+  },
+  {
+    "key": "K13614",
+    "speaker": "Martha",
+    "scene": "B403_D07_Martha_sc08",
+    "en": "Jack never was one for rules and laws.",
+    "ko": "잭은 원래 규칙이나 법 따위는 신경 쓰는 애가 아니었잖아."
+  },
+  {
+    "key": "K13615",
+    "speaker": "Aliena",
+    "scene": "B403_D07_Martha_sc08",
+    "en": "He was always busy with something. Just not with what Tom asked him to do.",
+    "ko": "늘 뭔가에 바빴지. 다만 톰이 시킨 일이 아니었을 뿐."
+  },
+  {
+    "key": "K13616",
+    "speaker": "Martha",
+    "scene": "B403_D07_Martha_sc08",
+    "en": "Yes. Yes, he was. ",
+    "ko": "맞아. 그랬지."
+  },
+  {
+    "key": "K13617",
+    "speaker": "Aliena",
+    "scene": "B403_D07_Martha_sc08",
+    "en": "You will be an aunt soon.",
+    "ko": "넌 곧 고모가 될 거야."
+  },
+  {
+    "key": "K13618",
+    "speaker": "NPC",
+    "scene": "B403_D07_Martha_sc08",
+    "en": "What?! ",
+    "ko": "뭐라고?!"
+  },
+  {
+    "key": "K13619",
+    "speaker": "Aliena",
+    "scene": "B403_D07_Martha_sc08",
+    "en": "But don't tell Alfred. I haven't told him yet.",
+    "ko": "하지만 앨프리드한테는 말하지 마. 아직 얘기 안 했어."
+  },
+  {
+    "key": "K13620",
+    "speaker": "Martha",
+    "scene": "B403_D07_Martha_sc08",
+    "en": "You still think marrying him was a mistake?",
+    "ko": "아직도 오빠랑 결혼한 게 실수였다고 생각해?"
+  },
+  {
+    "key": "K13621",
+    "speaker": "Martha",
+    "scene": "B403_D07_Martha_sc08",
+    "en": "I do, too.",
+    "ko": "나도 그렇게 생각해."
+  },
+  {
+    "key": "K13622",
+    "speaker": "Martha",
+    "scene": "B403_D07_Martha_sc08",
+    "en": "But you did it for very good reasons.",
+    "ko": "하지만 다 그럴 만한 이유가 있어서 한 거잖아."
+  },
+  {
+    "key": "K13623",
+    "speaker": "Martha",
+    "scene": "B403_D07_Martha_sc08",
+    "en": "So, maybe it wasn't a mistake after all. Maybe it will work.",
+    "ko": "그러니까 어쩌면 실수가 아니었을지도 몰라. 잘 될 수도 있잖아."
+  },
+  {
+    "key": "K13624",
+    "speaker": "Martha",
+    "scene": "B403_D07_Martha_sc08",
+    "en": "Not in a loving way, but more like a partnership, you two seeing eye-to-eye to each other.",
+    "ko": "사랑하는 사이는 아니더라도 동반자처럼, 서로 뜻이 통하는 사이로 말이야."
+  },
+  {
+    "key": "K13625",
+    "speaker": "Aliena",
+    "scene": "B403_D07_Martha_sc08",
+    "en": "Maybe—",
+    "ko": "그럴지도—"
+  },
+  {
+    "key": "K13626",
+    "speaker": "Aliena",
+    "scene": "B403_D07_Martha_sc08",
+    "en": "But the baby is not—",
+    "ko": "하지만 이 아이는—"
+  },
+  {
+    "key": "K13627",
+    "speaker": "Remigius",
+    "scene": "B403_D08_Choir_sc09",
+    "en": "They built it too fast.",
+    "ko": "너무 빨리 지었소."
+  },
+  {
+    "key": "K13628",
+    "speaker": "Remigius",
+    "scene": "B403_D08_Choir_sc09",
+    "en": "Like the Babylonians they sought to be grander than God, and for this we all have to suffer.",
+    "ko": "바빌로니아인들처럼 하느님보다 더 위대해지려 했으니, 그 탓에 우리 모두가 고통받는 것이오."
+  },
+  {
+    "key": "K13629",
+    "speaker": "Martha",
+    "scene": "B403_D08_Choir_sc09",
+    "en": "A stone roof... Alfred tried to build a stone roof...without telling Papa!",
+    "ko": "돌 지붕... 앨프리드 오빠가 돌 지붕을 올리려 했어... 아빠한테 말도 안 하고!"
+  },
+  {
+    "key": "K13630",
+    "speaker": "Martha",
+    "scene": "B403_D08_Choir_sc09",
+    "en": "It was the stone roof... He started building a stone roof... If Papa had still been alive he would have stopped him.",
+    "ko": "돌 지붕 때문이야... 오빠가 돌 지붕을 짓기 시작했어... 아빠가 살아 계셨다면 막으셨을 텐데."
+  },
+  {
+    "key": "K13631",
+    "speaker": "Alfred",
+    "scene": "B403_D08_Choir_sc09",
+    "en": "You're with child.",
+    "ko": "아이를 가졌군."
+  },
+  {
+    "key": "K13632",
+    "speaker": "Alfred",
+    "scene": "B403_D08_Choir_sc09",
+    "en": "How can you be with child...if we never—",
+    "ko": "어떻게 아이를 가질 수가 있어... 우린 한 번도—"
+  },
+  {
+    "key": "K13633",
+    "speaker": "Ellen",
+    "scene": "B403_D08_Choir_sc09",
+    "en": "My cub is gone and will never return.",
+    "ko": "내 아가는 떠났고 다시는 돌아오지 않을 거야."
+  },
+  {
+    "key": "K13634",
+    "speaker": "Ellen",
+    "scene": "B403_D08_Choir_sc09",
+    "en": "You threw it all away for a life of lies and a kingdom of dust.",
+    "ko": "넌 거짓된 삶과 먼지뿐인 왕국 때문에 모든 걸 내던졌어."
+  },
+  {
+    "key": "K13635",
+    "speaker": "Alfred",
+    "scene": "B403_D08_Choir_sc09",
+    "en": "I can't stay. Not without work, and not like this.",
+    "ko": "여기 있을 수 없어. 일자리도 없이, 이런 꼴로는."
+  },
+  {
+    "key": "K13636",
+    "speaker": "Alfred",
+    "scene": "B403_D08_Choir_sc09",
+    "en": "I'm sorry.",
+    "ko": "미안해."
+  },
+  {
+    "key": "K13637",
+    "speaker": "Aliena",
+    "scene": "B403_D08_Choir_sc09",
+    "en": "Hush, hush.",
+    "ko": "쉬, 쉬."
+  },
+  {
+    "key": "K13638",
+    "speaker": "Aliena",
+    "scene": "B403_D08_Choir_sc09",
+    "en": "There's no need to cry, hm?",
+    "ko": "울 필요 없어, 응?"
+  },
+  {
+    "key": "K13639",
+    "speaker": "Aliena",
+    "scene": "B403_D08_Choir_sc09",
+    "en": "There, there.",
+    "ko": "옳지, 옳지."
+  },
+  {
+    "key": "K13640",
+    "speaker": "Aliena",
+    "scene": "B403_D08_Choir_sc09",
+    "en": "We've been crying for far too long now.",
+    "ko": "우린 이미 너무 오래 울었잖아."
+  },
+  {
+    "key": "K13641",
+    "speaker": "Aliena",
+    "scene": "B403_D08_Choir_sc09",
+    "en": "Ah, where do we go from here?",
+    "ko": "아, 이제 우린 어디로 가야 할까?"
+  },
+  {
+    "key": "K13642",
+    "speaker": "Alfred",
+    "scene": "B403_D08_Choir_sc09",
+    "en": "You said that you needed a child to be your father's heir.",
+    "ko": "네 아버지의 후계자가 될 아이가 필요하다고 했지."
+  },
+  {
+    "key": "K13643",
+    "speaker": "Alfred",
+    "scene": "B403_D08_Choir_sc09",
+    "en": "Now you can only hope that it'll be a boy or everything will have been for naught.",
+    "ko": "이제 아들이길 비는 수밖에 없겠군. 안 그러면 모든 게 허사가 될 테니."
+  },
+  {
+    "key": "K13644",
+    "speaker": "Alfred",
+    "scene": "B403_D08_Choir_sc09",
+    "en": "Without a cathedral my mother will spend an eternity in hell.",
+    "ko": "대성당이 없으면 우리 어머니는 영원히 지옥에서 고통받으실 거야."
+  },
+  {
+    "key": "K13645",
+    "speaker": "Alfred",
+    "scene": "B403_D08_Choir_sc09",
+    "en": "And by God, I pray so will you. For doing this to me.",
+    "ko": "하느님께 맹세컨대, 너도 그렇게 되길 빌겠다. 내게 이런 짓을 했으니."
+  },
+  {
+    "key": "K13646",
+    "speaker": "Alfred",
+    "scene": "B403_D08_Choir_sc09",
+    "en": "And by God, I hope you won't suffer the same fate for this.",
+    "ko": "그리고 제발, 이 일로 네가 같은 운명을 겪지 않길 바란다."
+  },
+  {
+    "key": "K13647",
+    "speaker": "Decision",
+    "scene": "B403_Decisions",
+    "en": "You were harsh when you broke up with Jack.",
+    "ko": "잭과 헤어질 때 모질게 굴었다."
+  },
+  {
+    "key": "K13648",
+    "speaker": "Decision",
+    "scene": "B403_Decisions",
+    "en": "You tried to be kind during the breakup with Jack.",
+    "ko": "잭과 헤어질 때 다정하게 대하려 애썼다."
+  },
+  {
+    "key": "K13649",
+    "speaker": "Decision",
+    "scene": "B403_Decisions",
+    "en": "You do not believe God exists.",
+    "ko": "하느님이 존재한다고 믿지 않는다."
+  },
+  {
+    "key": "K13650",
+    "speaker": "Decision",
+    "scene": "B403_Decisions",
+    "en": "You believe God is unjust.",
+    "ko": "하느님은 불공평하다고 믿는다."
+  },
+  {
+    "key": "K13651",
+    "speaker": "Decision",
+    "scene": "B403_Decisions",
+    "en": "You chose a lion for your coat-of-arms.",
+    "ko": "가문 문장으로 사자를 선택했다."
+  },
+  {
+    "key": "K13652",
+    "speaker": "Decision",
+    "scene": "B403_Decisions",
+    "en": "You chose a bear for your coat-of-arms.",
+    "ko": "가문 문장으로 곰을 선택했다."
+  },
+  {
+    "key": "K13653",
+    "speaker": "Decision",
+    "scene": "B403_Decisions",
+    "en": "You chose an eagle for your coat-of-arms.",
+    "ko": "가문 문장으로 독수리를 선택했다."
+  },
+  {
+    "key": "K13654",
+    "speaker": "Decision",
+    "scene": "B403_Decisions",
+    "en": "You chose a fox for your coat-of-arms.",
+    "ko": "가문 문장으로 여우를 선택했다."
+  },
+  {
+    "key": "K13655",
+    "speaker": "Decision",
+    "scene": "B403_Decisions",
+    "en": "You didn't support Alfred's idea to help the workers.",
+    "ko": "일꾼들을 돕자는 앨프리드의 생각을 지지하지 않았다."
+  },
+  {
+    "key": "K13656",
+    "speaker": "Decision",
+    "scene": "B403_Decisions",
+    "en": "You supported Alfred's idea to insure the workers.",
+    "ko": "일꾼들에게 보상을 보장하자는 앨프리드의 생각을 지지했다."
+  },
+  {
+    "key": "K13657",
+    "speaker": "Decision",
+    "scene": "B403_Decisions",
+    "en": "In your marriage with Alfred, you struggled not to lose hope.",
+    "ko": "앨프리드와의 결혼 생활에서 희망을 잃지 않으려 애썼다."
+  },
+  {
+    "key": "K13658",
+    "speaker": "Decision",
+    "scene": "B403_Decisions",
+    "en": "In your marriage with Alfred, you grew desperate.",
+    "ko": "앨프리드와의 결혼 생활에서 절망에 빠졌다."
+  },
+  {
+    "key": "K13659",
+    "speaker": "Decision",
+    "scene": "B403_Decisions",
+    "en": "You left Kingsbridge for good.",
+    "ko": "킹스브리지를 영영 떠났다."
+  },
+  {
+    "key": "K13660",
+    "speaker": "Decision",
+    "scene": "B403_Decisions",
+    "en": "You finished Book Two!",
+    "ko": "제2권을 마쳤다!"
+  },
+  {
+    "key": "K13661",
+    "speaker": "",
+    "scene": "B403_enjoymoment",
+    "en": "Enjoy the moment.",
+    "ko": "이 순간을 즐기기"
+  },
+  {
+    "key": "K13662",
+    "speaker": "",
+    "scene": "B403_finishemblem",
+    "en": "Finish the emblem.",
+    "ko": "문장 완성하기"
+  },
+  {
+    "key": "K13663",
+    "speaker": "",
+    "scene": "B403_getair",
+    "en": "Get some air.",
+    "ko": "바람 쐬기"
+  },
+  {
+    "key": "K13664",
+    "speaker": "Item",
+    "scene": "B403_i001_doc_coatofarms_1",
+    "en": "Aliena's coat-of-arms–<br/><br/>Aliena's design for a coat-of-arms serves as an emblem for her family—meant to be worn on a shield, surcoat, tabard or flag, and carried into battle. Each element on a coat-of-arms is meant to provide unique insight into the history and ideals of the carrier, which is why Aliena chose a bear: they are intimidating and not to be messed with.<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/><br/>",
+    "ko": "알리에나의 가문 문장–<br/><br/>알리에나가 도안한 가문 문장은 가문의 상징으로—방패나 서코트, 태버드, 깃발에 새겨 전장으로 들고 나가기 위한 것이다. 문장의 각 요소는 지닌 이의 역사와 이상을 고유하게 드러내는데, 알리에나가 곰을 고른 이유는 위압적이고 누구도 함부로 건드릴 수 없기 때문이다.<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/><br/>"
+  },
+  {
+    "key": "K13665",
+    "speaker": "Item",
+    "scene": "B403_i002_doc_coatofarms_2",
+    "en": "Aliena's coat-of-arms–<br/><br/>Aliena's design for a coat-of-arms serves as an emblem for her family—meant to be worn on a shield, surcoat, tabard or flag, and carried into battle. Each element on a coat-of-arms is meant to provide unique insight into the history and ideals of the carrier, which is why Aliena chose a fox: they are smart and will always find a solution.<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/><br/>",
+    "ko": "알리에나의 가문 문장–<br/><br/>알리에나가 도안한 가문 문장은 가문의 상징으로—방패나 서코트, 태버드, 깃발에 새겨 전장으로 들고 나가기 위한 것이다. 문장의 각 요소는 지닌 이의 역사와 이상을 고유하게 드러내는데, 알리에나가 여우를 고른 이유는 영리하고 언제나 해결책을 찾아내기 때문이다.<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/><br/>"
+  },
+  {
+    "key": "K13666",
+    "speaker": "Item",
+    "scene": "B403_i003_doc_coatofarms_3",
+    "en": "Aliena's coat-of-arms–<br/><br/>Aliena's design for a coat-of-arms serves as an emblem for her family—meant to be worn on a shield, surcoat, tabard or flag, and carried into battle. Each element on a coat-of-arms is meant to provide unique insight into the history and ideals of the carrier, which is why Aliena chose a lion: they are strong and will never stop fighting.<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/><br/>",
+    "ko": "알리에나의 가문 문장–<br/><br/>알리에나가 도안한 가문 문장은 가문의 상징으로—방패나 서코트, 태버드, 깃발에 새겨 전장으로 들고 나가기 위한 것이다. 문장의 각 요소는 지닌 이의 역사와 이상을 고유하게 드러내는데, 알리에나가 사자를 고른 이유는 강하고 결코 싸움을 멈추지 않기 때문이다.<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/><br/>"
+  },
+  {
+    "key": "K13667",
+    "speaker": "Item",
+    "scene": "B403_i004_doc_coatofarms_4",
+    "en": "Aliena's coat-of-arms–<br/><br/>Aliena's design for a coat-of-arms serves as an emblem for her family—meant to be worn on a shield, surcoat, tabard or flag, and carried into battle. Each element on a coat-of-arms is meant to provide unique insight into the history and ideals of the carrier, which is why Aliena chose an eagle: they fly free and will never give up.<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/><br/>",
+    "ko": "알리에나의 가문 문장–<br/><br/>알리에나가 도안한 가문 문장은 가문의 상징으로—방패나 서코트, 태버드, 깃발에 새겨 전장으로 들고 나가기 위한 것이다. 문장의 각 요소는 지닌 이의 역사와 이상을 고유하게 드러내는데, 알리에나가 독수리를 고른 이유는 자유롭게 날며 결코 포기하지 않기 때문이다.<br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/> <br/><br/><br/>"
+  },
+  {
+    "key": "K13668",
+    "speaker": "Item",
+    "scene": "B403_Items",
+    "en": "Martha brought them yesterday. Or the day before?",
+    "ko": "마사가 어제 가져다줬지. 아니면 그저께였나?"
+  },
+  {
+    "key": "K13669",
+    "speaker": "Item",
+    "scene": "B403_Items",
+    "en": "There are still a lot of spices left.",
+    "ko": "향신료가 아직 많이 남았네."
+  },
+  {
+    "key": "K13670",
+    "speaker": "Item",
+    "scene": "B403_Items",
+    "en": "It turned out better this time. I think.",
+    "ko": "이번엔 좀 더 잘 된 것 같아. 아마도."
+  },
+  {
+    "key": "K13671",
+    "speaker": "Item",
+    "scene": "B403_Items",
+    "en": "I don't even use it for cooking or crafting.",
+    "ko": "요리나 공예에 쓰지도 않는데."
+  },
+  {
+    "key": "K13672",
+    "speaker": "Item",
+    "scene": "B403_Items",
+    "en": "Martha brought them. And I have to cook. Again.",
+    "ko": "마사가 가져다줬어. 또 요리를 해야 하네."
+  },
+  {
+    "key": "K13673",
+    "speaker": "Item",
+    "scene": "B403_Items",
+    "en": "I have to make this work. One day at a time.",
+    "ko": "어떻게든 해내야 해. 하루하루 버텨 나가자."
+  },
+  {
+    "key": "K13674",
+    "speaker": "Item",
+    "scene": "B403_Items",
+    "en": "I have to cook. Again. Soon I need more spices.",
+    "ko": "또 요리해야 해. 곧 향신료가 더 필요하겠어."
+  },
+  {
+    "key": "K13675",
+    "speaker": "Item",
+    "scene": "B403_Items",
+    "en": "Another day. Another pottage... I have to make this work.",
+    "ko": "또 하루가 시작됐어. 또 죽을 끓여야 해... 어떻게든 해내야지."
+  },
+  {
+    "key": "K13676",
+    "speaker": "Item",
+    "scene": "B403_Items",
+    "en": "Aliena's coat-of-arms",
+    "ko": "알리에나의 가문 문장"
+  },
+  {
+    "key": "K13677",
+    "speaker": "",
+    "scene": "B403_knockingdoor",
+    "en": "Who's knocking?",
+    "ko": "누가 문을 두드리는 걸까?"
+  },
+  {
+    "key": "K13678",
+    "speaker": "",
+    "scene": "B403_leavekingsbridge",
+    "en": "Leave Kingsbridge.",
+    "ko": "킹스브리지 떠나기"
+  },
+  {
+    "key": "K13679",
+    "speaker": "",
+    "scene": "B403_makepottage",
+    "en": "Make first pottage for your husband.",
+    "ko": "남편을 위한 첫 죽 끓이기"
+  },
+  {
+    "key": "K13680",
+    "speaker": "",
+    "scene": "B403_makepottage_a",
+    "en": "Finish another pottage for him.",
+    "ko": "남편을 위해 또 죽 끓이기"
+  },
+  {
+    "key": "K13681",
+    "speaker": "",
+    "scene": "B403_makepottage_b",
+    "en": "Cook. Again.",
+    "ko": "요리하기. 또다시."
+  },
+  {
+    "key": "K13682",
+    "speaker": "NPC",
+    "scene": "B403_SCENE_2_philip_auto_event",
+    "en": "(Someone knocking on door)",
+    "ko": "(누군가 문을 두드리는 소리)"
+  },
+  {
+    "key": "K13683",
+    "speaker": "",
+    "scene": "B403_sitmartha",
+    "en": "Sit down with Martha.",
+    "ko": "마사와 함께 앉기"
+  },
+  {
+    "key": "K13684",
+    "speaker": "",
+    "scene": "B403_tendtopottage",
+    "en": "Tend to your pottage.",
+    "ko": "죽 돌보기"
+  },
+  {
+    "key": "K13685",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "only use it for myself",
+    "ko": "내 몫으로만 쓰고 있어"
+  },
+  {
+    "key": "K13686",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "why do I even keep them?",
+    "ko": "이걸 왜 아직도 가지고 있지?"
+  },
+  {
+    "key": "K13687",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "how much I miss having my own business",
+    "ko": "내 장사를 하던 때가 얼마나 그리운지"
+  },
+  {
+    "key": "K13688",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "did I hear something?",
+    "ko": "무슨 소리가 들렸나?"
+  },
+  {
+    "key": "K13689",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "I must be getting tired",
+    "ko": "피곤해졌나 봐"
+  },
+  {
+    "key": "K13690",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "a visitor?",
+    "ko": "손님인가?"
+  },
+  {
+    "key": "K13691",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "I don't feel like going out today",
+    "ko": "오늘은 나가고 싶지 않아"
+  },
+  {
+    "key": "K13692",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "there's not much outside anyway",
+    "ko": "어차피 밖에 별것도 없는데"
+  },
+  {
+    "key": "K13693",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "I wonder what Jack is doing?",
+    "ko": "잭은 지금 뭘 하고 있을까?"
+  },
+  {
+    "key": "K13694",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "when was the last time I took a walk?",
+    "ko": "마지막으로 산책한 게 언제였지?"
+  },
+  {
+    "key": "K13695",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "what a beautiful day!",
+    "ko": "정말 화창한 날이네!"
+  },
+  {
+    "key": "K13696",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "there is nothing left for me here",
+    "ko": "이제 여기엔 나를 위한 게 아무것도 없어"
+  },
+  {
+    "key": "K13697",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "they are barely making progress",
+    "ko": "공사가 거의 진척되지 않고 있어"
+  },
+  {
+    "key": "K13698",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "no wonder",
+    "ko": "그럴 만도 하지"
+  },
+  {
+    "key": "K13699",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "many lost friends and family in the attack",
+    "ko": "습격으로 많은 사람이 친구와 가족을 잃었으니"
+  },
+  {
+    "key": "K13700",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "it's growing again",
+    "ko": "다시 높아지고 있어"
+  },
+  {
+    "key": "K13701",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "Alfred is working day and night",
+    "ko": "앨프리드가 밤낮없이 일하고 있어"
+  },
+  {
+    "key": "K13702",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "it's done",
+    "ko": "완성됐어"
+  },
+  {
+    "key": "K13703",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "maybe this will save Kingsbridge",
+    "ko": "어쩌면 이게 킹스브리지를 구할지도 몰라"
+  },
+  {
+    "key": "K13704",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "it's in shambles",
+    "ko": "완전히 폐허가 됐어"
+  },
+  {
+    "key": "K13705",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "with no money to rebuild it",
+    "ko": "다시 지을 돈도 없는데"
+  },
+  {
+    "key": "K13706",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "my family needs an emblem",
+    "ko": "우리 가문에 상징이 필요해"
+  },
+  {
+    "key": "K13707",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "a coat-of-arms",
+    "ko": "가문 문장 말이야"
+  },
+  {
+    "key": "K13708",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "so we may never forget our purpose",
+    "ko": "우리가 목적을 절대 잊지 않도록"
+  },
+  {
+    "key": "K13709",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "I find it hard to focus these days",
+    "ko": "요즘엔 집중하기가 힘들어"
+  },
+  {
+    "key": "K13710",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "but little by little I am making progress",
+    "ko": "그래도 조금씩 해 나가고 있어"
+  },
+  {
+    "key": "K13711",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "soon it will be finished",
+    "ko": "곧 완성될 거야"
+  },
+  {
+    "key": "K13712",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "when was the last time I sat here?",
+    "ko": "마지막으로 여기 앉은 게 언제였지?"
+  },
+  {
+    "key": "K13713",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "must have been weeks",
+    "ko": "몇 주는 됐을 거야"
+  },
+  {
+    "key": "K13714",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "maybe even a month?",
+    "ko": "어쩌면 한 달도 넘었을까?"
+  },
+  {
+    "key": "K13715",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "Tom Builder made this house",
+    "ko": "톰 빌더가 이 집을 지어 줬지"
+  },
+  {
+    "key": "K13716",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "”you need a decent roof,” he said",
+    "ko": "“제대로 된 지붕이 있어야지,” 그가 말했어"
+  },
+  {
+    "key": "K13717",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "”with rock walls and a chimney”",
+    "ko": "“돌벽에 굴뚝도 달고”"
+  },
+  {
+    "key": "K13718",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "...as if I was still a noble",
+    "ko": "...마치 내가 아직도 귀족인 것처럼"
+  },
+  {
+    "key": "K13719",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "it died down",
+    "ko": "불이 꺼졌어"
+  },
+  {
+    "key": "K13720",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "has been cold for hours",
+    "ko": "몇 시간째 차갑게 식어 있네"
+  },
+  {
+    "key": "K13721",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "I really should get going",
+    "ko": "이제 정말 가야겠어"
+  },
+  {
+    "key": "K13722",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "tomorrow I will marry Alfred",
+    "ko": "내일이면 앨프리드와 결혼해"
+  },
+  {
+    "key": "K13723",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "he's still sleeping",
+    "ko": "아직 자고 있네"
+  },
+  {
+    "key": "K13724",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "I'm glad that he never touched me",
+    "ko": "내게 손대지 않아서 다행이야"
+  },
+  {
+    "key": "K13725",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "Alfred moved into the other room",
+    "ko": "앨프리드가 다른 방으로 옮겼어"
+  },
+  {
+    "key": "K13726",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "he argued I snore too much",
+    "ko": "내가 코를 너무 곤다고 우기면서"
+  },
+  {
+    "key": "K13727",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "we never slept with each other",
+    "ko": "우린 한 번도 같이 자지 않았어"
+  },
+  {
+    "key": "K13728",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "Alfred gave up a long time ago",
+    "ko": "앨프리드는 진작에 포기했어"
+  },
+  {
+    "key": "K13729",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "the house is all mine again",
+    "ko": "이 집이 다시 온전히 내 것이 됐어"
+  },
+  {
+    "key": "K13730",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "Alfred left Kingsbridge for good",
+    "ko": "앨프리드는 킹스브리지를 영영 떠났어"
+  },
+  {
+    "key": "K13731",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "it's finally done",
+    "ko": "드디어 끝났어"
+  },
+  {
+    "key": "K13732",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "why did it ever take so long?",
+    "ko": "왜 이렇게 오래 걸렸을까?"
+  },
+  {
+    "key": "K13733",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "now I need to find something new",
+    "ko": "이제 뭔가 새 일을 찾아야 해"
+  },
+  {
+    "key": "K13734",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "a bloated animal on an expensive canvas",
+    "ko": "비싼 천 위에 그려진 부풀어 오른 짐승이라니"
+  },
+  {
+    "key": "K13735",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "meaning nothing",
+    "ko": "아무 의미도 없어"
+  },
+  {
+    "key": "K13736",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "Richard is not a knight anymore",
+    "ko": "리처드는 이제 기사가 아니야"
+  },
+  {
+    "key": "K13737",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "Sir Catface is not a knight anymore",
+    "ko": "캣페이스 경은 이제 기사가 아니야"
+  },
+  {
+    "key": "K13738",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "I bought them with my own coin",
+    "ko": "내 돈으로 산 건데"
+  },
+  {
+    "key": "K13739",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "when I still had an income",
+    "ko": "아직 수입이 있을 때"
+  },
+  {
+    "key": "K13740",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "don't care if I use them up now",
+    "ko": "지금 다 써 버려도 상관없어"
+  },
+  {
+    "key": "K13741",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "Martha brought them over",
+    "ko": "마사가 가져다줬어"
+  },
+  {
+    "key": "K13742",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "yesterday? the day before?",
+    "ko": "어제였나? 그저께였나?"
+  },
+  {
+    "key": "K13743",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "time passes so fast",
+    "ko": "시간이 참 빠르네"
+  },
+  {
+    "key": "K13744",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "I already soaked the wheat and added milk",
+    "ko": "밀은 이미 불려서 우유를 부어 뒀어"
+  },
+  {
+    "key": "K13745",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "now I need to add the eggs and spices",
+    "ko": "이제 달걀이랑 향신료를 넣어야 해"
+  },
+  {
+    "key": "K13746",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "now I still need to season it",
+    "ko": "아직 간을 해야 해"
+  },
+  {
+    "key": "K13747",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "I can add the eggs now",
+    "ko": "이제 달걀을 넣으면 돼"
+  },
+  {
+    "key": "K13748",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "it's ready",
+    "ko": "다 됐어"
+  },
+  {
+    "key": "K13749",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "no",
+    "ko": "안 돼"
+  },
+  {
+    "key": "K13750",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "I won't brood about him",
+    "ko": "그 사람 생각에 잠기지 않을 거야"
+  },
+  {
+    "key": "K13751",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "not today",
+    "ko": "오늘은 안 돼"
+  },
+  {
+    "key": "K13752",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "he's looking paler than usual",
+    "ko": "평소보다 더 창백해 보여"
+  },
+  {
+    "key": "K13753",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "and thinner",
+    "ko": "더 야위었고"
+  },
+  {
+    "key": "K13754",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "even the novices started whispering about him",
+    "ko": "수련 수사들까지 그를 두고 수군거리기 시작했어"
+  },
+  {
+    "key": "K13755",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "we used to talk about business",
+    "ko": "예전엔 장사 얘기를 나누곤 했는데"
+  },
+  {
+    "key": "K13756",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "now everything is about Jack and Alfred",
+    "ko": "이젠 온통 잭과 앨프리드 얘기뿐이야"
+  },
+  {
+    "key": "K13757",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "how degrading",
+    "ko": "참 비참하네"
+  },
+  {
+    "key": "K13758",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "he's doing well",
+    "ko": "잘 지내고 있네"
+  },
+  {
+    "key": "K13759",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "we all are",
+    "ko": "우리 모두 그래"
+  },
+  {
+    "key": "K13760",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "who would have thought",
+    "ko": "누가 알았겠어"
+  },
+  {
+    "key": "K13761",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "they say more towns are growing out there",
+    "ko": "바깥에 더 많은 마을이 커 가고 있대"
+  },
+  {
+    "key": "K13762",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "towns like Kingsbridge",
+    "ko": "킹스브리지 같은 마을들이"
+  },
+  {
+    "key": "K13763",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "maybe one day I'll travel again",
+    "ko": "언젠가 나도 다시 여행을 떠날 수 있을까"
+  },
+  {
+    "key": "K13764",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "ever since Alfred talked to Philip—",
+    "ko": "앨프리드가 필립과 얘기한 뒤로—"
+  },
+  {
+    "key": "K13765",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "—they've been working hard",
+    "ko": "—다들 열심히 일하고 있어"
+  },
+  {
+    "key": "K13766",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "it's almost finished now",
+    "ko": "이제 거의 다 됐어"
+  },
+  {
+    "key": "K13767",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "it's getting warmer again",
+    "ko": "날이 다시 따뜻해지고 있어"
+  },
+  {
+    "key": "K13768",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "soon the sheep won't need their wool anymore",
+    "ko": "곧 양들도 양털이 필요 없어지겠네"
+  },
+  {
+    "key": "K13769",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "time to get back into business?",
+    "ko": "다시 장사를 시작할 때인가?"
+  },
+  {
+    "key": "K13770",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "the landing site is for logs and rocks",
+    "ko": "통나무와 돌을 부리는 선착장이지"
+  },
+  {
+    "key": "K13771",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "that's where Ellen and Jack came from",
+    "ko": "엘런과 잭이 저기서 왔지"
+  },
+  {
+    "key": "K13772",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "can't imagine a life like that",
+    "ko": "그런 삶은 상상도 안 돼"
+  },
+  {
+    "key": "K13773",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "but then—",
+    "ko": "하긴—"
+  },
+  {
+    "key": "K13774",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "—once I couldn't imagine this life, either",
+    "ko": "—예전엔 이런 삶도 상상 못 했었지"
+  },
+  {
+    "key": "K13775",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "Richard urged Alfred to raise a wall",
+    "ko": "리처드가 앨프리드에게 성벽을 쌓으라고 재촉했어"
+  },
+  {
+    "key": "K13776",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "Sir Catface urged Alfred to raise a wall",
+    "ko": "캣페이스 경이 앨프리드에게 성벽을 쌓으라고 재촉했어"
+  },
+  {
+    "key": "K13777",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "to protect us from the Hamleighs",
+    "ko": "햄리 가문으로부터 우리를 지키려고"
+  },
+  {
+    "key": "K13778",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "but first we need new coin to build it",
+    "ko": "하지만 그걸 지으려면 먼저 돈부터 벌어야 해"
+  },
+  {
+    "key": "K13779",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "there she is",
+    "ko": "저기 있네"
+  },
+  {
+    "key": "K13780",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "cheerful as a bell",
+    "ko": "종소리처럼 명랑하네"
+  },
+  {
+    "key": "K13781",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "as always",
+    "ko": "늘 그렇듯"
+  },
+  {
+    "key": "K13782",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "the first crown I ever earned",
+    "ko": "내가 처음으로 번 크라운"
+  },
+  {
+    "key": "K13783",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "I was so proud that day",
+    "ko": "그날 정말 뿌듯했는데"
+  },
+  {
+    "key": "K13784",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "the trade gave me self-sufficiency",
+    "ko": "장사 덕분에 스스로 설 수 있었지"
+  },
+  {
+    "key": "K13785",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "so glad he is alive",
+    "ko": "살아 있어서 정말 다행이야"
+  },
+  {
+    "key": "K13786",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "because Ellen forced the monk in black to lie",
+    "ko": "엘런이 검은 옷의 수도사에게 거짓말을 시킨 덕분에"
+  },
+  {
+    "key": "K13787",
+    "speaker": "Thought",
+    "scene": "B403_Thoughts",
+    "en": "and because Jack caught the monk",
+    "ko": "그리고 잭이 그 수도사를 붙잡은 덕분에"
+  },
+  {
+    "key": "K13788",
+    "speaker": "",
+    "scene": "description_31_B403_episodeTwoEnd",
+    "en": "You've completed Book Two.",
+    "ko": "제2권을 마쳤다."
+  },
+  {
+    "key": "K13789",
+    "speaker": "",
+    "scene": "teaserdescription_31_B403_episodeTwoEnd",
+    "en": "Complete Book Two.",
+    "ko": "제2권을 마친다."
+  },
+  {
+    "key": "K13790",
+    "speaker": "",
+    "scene": "title_31_B403_episodeTwoEnd",
+    "en": "End of Book Two",
+    "ko": "제2권 끝"
+  }
+]

@@ -1,0 +1,1500 @@
+[
+  {
+    "key": "K00001",
+    "speaker": "UI",
+    "scene": "UI_General",
+    "en": "Overwrite?",
+    "ko": "덮어쓸까요?"
+  },
+  {
+    "key": "K00002",
+    "speaker": "UI",
+    "scene": "UI_General",
+    "en": "Delete?",
+    "ko": "삭제할까요?"
+  },
+  {
+    "key": "K00003",
+    "speaker": "UI",
+    "scene": "UI_General",
+    "en": "Load?",
+    "ko": "불러올까요?"
+  },
+  {
+    "key": "K00004",
+    "speaker": "UI",
+    "scene": "UI_General",
+    "en": "Screenshot Saved.",
+    "ko": "스크린샷을 저장했어요."
+  },
+  {
+    "key": "K00005",
+    "speaker": "UI",
+    "scene": "UI_General",
+    "en": "Yes",
+    "ko": "예"
+  },
+  {
+    "key": "K00006",
+    "speaker": "UI",
+    "scene": "UI_General",
+    "en": "No",
+    "ko": "아니요"
+  },
+  {
+    "key": "K00007",
+    "speaker": "UI",
+    "scene": "UI_General",
+    "en": "Your inventory is displayed at the bottom of the screen on the left-hand side. Click your tools to equip them.",
+    "ko": "소지품은 화면 왼쪽 아래에 표시돼요. 도구를 클릭해 장착하세요."
+  },
+  {
+    "key": "K00008",
+    "speaker": "UI",
+    "scene": "UI_General",
+    "en": "Hold |tutorial_inventory| in any direction to open your inventory. Rotate to select items in your inventory and let go to equip them.",
+    "ko": "|tutorial_inventory| 입력을 아무 방향으로나 유지해 소지품을 여세요. 돌려 아이템을 고른 뒤 놓으면 장착돼요."
+  },
+  {
+    "key": "K00009",
+    "speaker": "UI",
+    "scene": "UI_General",
+    "en": "Item Inventory",
+    "ko": "소지품 목록"
+  },
+  {
+    "key": "K00010",
+    "speaker": "UI",
+    "scene": "UI_General",
+    "en": "You have been signed out.",
+    "ko": "로그아웃되었어요."
+  },
+  {
+    "key": "K00011",
+    "speaker": "UI",
+    "scene": "UI_General",
+    "en": "Window",
+    "ko": "창문"
+  },
+  {
+    "key": "K00012",
+    "speaker": "UI",
+    "scene": "UI_General",
+    "en": "Tools",
+    "ko": "도구"
+  },
+  {
+    "key": "K00013",
+    "speaker": "UI",
+    "scene": "UI_General",
+    "en": "Gargoyle",
+    "ko": "가고일"
+  },
+  {
+    "key": "K00014",
+    "speaker": "UI",
+    "scene": "UI_General",
+    "en": "Leave cathedral",
+    "ko": "대성당 나가기"
+  },
+  {
+    "key": "K00015",
+    "speaker": "UI",
+    "scene": "UI_General",
+    "en": "Locked",
+    "ko": "잠김"
+  },
+  {
+    "key": "K00016",
+    "speaker": "UI",
+    "scene": "UI_General",
+    "en": "Delete",
+    "ko": "삭제"
+  },
+  {
+    "key": "K00017",
+    "speaker": "UI",
+    "scene": "UI_General",
+    "en": "Do you want to overwrite your savegame? All previously saved progress will be lost.",
+    "ko": "저장 파일을 덮어쓸까요? 이전에 저장한 진행 내용은 모두 사라져요."
+  },
+  {
+    "key": "K00018",
+    "speaker": "UI",
+    "scene": "UI_General",
+    "en": "Are you sure you want to delete this savegame? The saved progress will be lost.",
+    "ko": "이 저장 파일을 정말 삭제할까요? 저장된 진행 내용이 사라져요."
+  },
+  {
+    "key": "K00019",
+    "speaker": "UI",
+    "scene": "UI_General",
+    "en": "Do you want to load this savegame? Your unsaved progress will be lost.",
+    "ko": "이 저장 파일을 불러올까요? 저장하지 않은 진행 내용은 사라져요."
+  },
+  {
+    "key": "K00020",
+    "speaker": "UI",
+    "scene": "UI_General",
+    "en": "Load Progress",
+    "ko": "진행 불러오기"
+  },
+  {
+    "key": "K00021",
+    "speaker": "UI",
+    "scene": "UI_General",
+    "en": "Save Progress",
+    "ko": "진행 저장"
+  },
+  {
+    "key": "K00022",
+    "speaker": "UI",
+    "scene": "UI_General",
+    "en": "Do you want to play the tutorial?",
+    "ko": "튜토리얼을 플레이할까요?"
+  },
+  {
+    "key": "K00023",
+    "speaker": "UI",
+    "scene": "UI_General",
+    "en": "The download for the scene you tried to open has not yet finished, please try again later.",
+    "ko": "열려는 장면의 다운로드가 아직 끝나지 않았어요. 잠시 후 다시 시도해 주세요."
+  },
+  {
+    "key": "K00024",
+    "speaker": "UI",
+    "scene": "UI_General",
+    "en": "An unknown error occured.",
+    "ko": "알 수 없는 오류가 발생했어요."
+  },
+  {
+    "key": "K00025",
+    "speaker": "UI",
+    "scene": "UI_General",
+    "en": "Savedata cannot be loaded.",
+    "ko": "저장 데이터를 불러올 수 없어요."
+  },
+  {
+    "key": "K00026",
+    "speaker": "UI",
+    "scene": "UI_General",
+    "en": "The savegame you tried to load was corrupted and will be overwritten.",
+    "ko": "불러오려던 저장 파일이 손상되어 덮어쓰게 돼요."
+  },
+  {
+    "key": "K00027",
+    "speaker": "UI",
+    "scene": "UI_General",
+    "en": "Controller disconnected.<br/>Please reconnect the controller.",
+    "ko": "컨트롤러 연결이 끊겼어요.<br/>컨트롤러를 다시 연결해 주세요."
+  },
+  {
+    "key": "K00028",
+    "speaker": "UI",
+    "scene": "UI_General",
+    "en": "Wireless controller disconnected.<br/>Please reconnect the controller.",
+    "ko": "무선 컨트롤러 연결이 끊겼어요.<br/>컨트롤러를 다시 연결해 주세요."
+  },
+  {
+    "key": "K00029",
+    "speaker": "UI",
+    "scene": "UI_General",
+    "en": "Unable to syncronise savedata from profile.",
+    "ko": "프로필의 저장 데이터를 동기화할 수 없어요."
+  },
+  {
+    "key": "K00030",
+    "speaker": "UI",
+    "scene": "UI_General",
+    "en": "ÄÖÜÀÁÂ",
+    "ko": "ÄÖÜÀÁÂ"
+  },
+  {
+    "key": "K00031",
+    "speaker": "UI",
+    "scene": "UI_General",
+    "en": "Load a Savegame",
+    "ko": "저장 파일 불러오기"
+  },
+  {
+    "key": "K00032",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Continue",
+    "ko": "이어하기"
+  },
+  {
+    "key": "K00033",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Save/Load",
+    "ko": "저장/불러오기"
+  },
+  {
+    "key": "K00034",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Options",
+    "ko": "옵션"
+  },
+  {
+    "key": "K00035",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Quit Game",
+    "ko": "게임 종료"
+  },
+  {
+    "key": "K00036",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Extras",
+    "ko": "추가 콘텐츠"
+  },
+  {
+    "key": "K00037",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Start Book",
+    "ko": "이 권 시작"
+  },
+  {
+    "key": "K00038",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Credits",
+    "ko": "제작진"
+  },
+  {
+    "key": "K00039",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Fullscreen",
+    "ko": "전체 화면"
+  },
+  {
+    "key": "K00040",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Back",
+    "ko": "뒤로"
+  },
+  {
+    "key": "K00041",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Additional Animations",
+    "ko": "추가 애니메이션"
+  },
+  {
+    "key": "K00042",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Show Inventory Bag",
+    "ko": "소지품 가방 표시"
+  },
+  {
+    "key": "K00043",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Resolution",
+    "ko": "해상도"
+  },
+  {
+    "key": "K00044",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Brightness",
+    "ko": "밝기"
+  },
+  {
+    "key": "K00045",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Global Volume",
+    "ko": "전체 음량"
+  },
+  {
+    "key": "K00046",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Music Volume",
+    "ko": "음악 음량"
+  },
+  {
+    "key": "K00047",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Graphics",
+    "ko": "그래픽"
+  },
+  {
+    "key": "K00048",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Audio",
+    "ko": "오디오"
+  },
+  {
+    "key": "K00049",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Controls",
+    "ko": "조작"
+  },
+  {
+    "key": "K00050",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Effect Volume",
+    "ko": "효과음 음량"
+  },
+  {
+    "key": "K00051",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Speech Volume",
+    "ko": "음성 음량"
+  },
+  {
+    "key": "K00052",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Apply Resolution",
+    "ko": "해상도 적용"
+  },
+  {
+    "key": "K00053",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Save",
+    "ko": "저장"
+  },
+  {
+    "key": "K00054",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Settings",
+    "ko": "설정"
+  },
+  {
+    "key": "K00055",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Load",
+    "ko": "불러오기"
+  },
+  {
+    "key": "K00056",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Achievements",
+    "ko": "도전 과제"
+  },
+  {
+    "key": "K00057",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Audio Book",
+    "ko": "오디오북"
+  },
+  {
+    "key": "K00058",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Play",
+    "ko": "재생"
+  },
+  {
+    "key": "K00059",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Stop",
+    "ko": "정지"
+  },
+  {
+    "key": "K00060",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Next Chapter",
+    "ko": "다음 장"
+  },
+  {
+    "key": "K00061",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Previous Chapter",
+    "ko": "이전 장"
+  },
+  {
+    "key": "K00062",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Reset",
+    "ko": "초기화"
+  },
+  {
+    "key": "K00063",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Back to Title Screen",
+    "ko": "타이틀 화면으로"
+  },
+  {
+    "key": "K00064",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Settings: Graphics",
+    "ko": "설정: 그래픽"
+  },
+  {
+    "key": "K00065",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "The Pillars of the Earth",
+    "ko": "대지의 기둥"
+  },
+  {
+    "key": "K00066",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Settings: Sounds",
+    "ko": "설정: 사운드"
+  },
+  {
+    "key": "K00067",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Settings: Controls",
+    "ko": "설정: 조작"
+  },
+  {
+    "key": "K00068",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Extras: Audio Book",
+    "ko": "추가 콘텐츠: 오디오북"
+  },
+  {
+    "key": "K00069",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Mute",
+    "ko": "음소거"
+  },
+  {
+    "key": "K00070",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Text Language",
+    "ko": "텍스트 언어"
+  },
+  {
+    "key": "K00071",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Mouse",
+    "ko": "마우스"
+  },
+  {
+    "key": "K00072",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Xbox One Controller",
+    "ko": "Xbox One 컨트롤러"
+  },
+  {
+    "key": "K00073",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Display Hints",
+    "ko": "힌트 표시"
+  },
+  {
+    "key": "K00074",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Switch Menu Tab",
+    "ko": "메뉴 탭 전환"
+  },
+  {
+    "key": "K00075",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Switch Items",
+    "ko": "아이템 전환"
+  },
+  {
+    "key": "K00076",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Move Character",
+    "ko": "캐릭터 이동"
+  },
+  {
+    "key": "K00077",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Walk Faster",
+    "ko": "빠르게 걷기"
+  },
+  {
+    "key": "K00078",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Open Menu",
+    "ko": "메뉴 열기"
+  },
+  {
+    "key": "K00079",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Use Item",
+    "ko": "아이템 사용"
+  },
+  {
+    "key": "K00080",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Cancel/Skip Text",
+    "ko": "취소/텍스트 건너뛰기"
+  },
+  {
+    "key": "K00081",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Think",
+    "ko": "생각하기"
+  },
+  {
+    "key": "K00082",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Interact",
+    "ko": "상호작용"
+  },
+  {
+    "key": "K00083",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Open Inventory",
+    "ko": "소지품 열기"
+  },
+  {
+    "key": "K00084",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Settings: Controller",
+    "ko": "설정: 컨트롤러"
+  },
+  {
+    "key": "K00085",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Settings: Mouse and Keyboard",
+    "ko": "설정: 마우스 및 키보드"
+  },
+  {
+    "key": "K00086",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "[F11]: Screenshot",
+    "ko": "[F11]: 스크린샷"
+  },
+  {
+    "key": "K00087",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "[m]: Mute",
+    "ko": "[m]: 음소거"
+  },
+  {
+    "key": "K00088",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "[t]: Speech/Subtitles On/Off",
+    "ko": "[t]: 음성/자막 켜기/끄기"
+  },
+  {
+    "key": "K00089",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "[+][-]: Volume Up/Down",
+    "ko": "[+][-]: 음량 높이기/낮추기"
+  },
+  {
+    "key": "K00090",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "[Space]: Display Hints",
+    "ko": "[Space]: 힌트 표시"
+  },
+  {
+    "key": "K00091",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "[Esc]: Cancel/Main Menu",
+    "ko": "[Esc]: 취소/메인 메뉴"
+  },
+  {
+    "key": "K00092",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Mouse:",
+    "ko": "마우스:"
+  },
+  {
+    "key": "K00093",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Keyboard:",
+    "ko": "키보드:"
+  },
+  {
+    "key": "K00094",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Maps",
+    "ko": "지도"
+  },
+  {
+    "key": "K00095",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Map of Kingsbridge Priory 1136",
+    "ko": "1136년 킹스브리지 수도원 지도"
+  },
+  {
+    "key": "K00096",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Map of Shiring, England",
+    "ko": "잉글랜드 샤이어링 지도"
+  },
+  {
+    "key": "K00097",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Map of the Kingdom of France",
+    "ko": "프랑스 왕국 지도"
+  },
+  {
+    "key": "K00098",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Map of the Camino de Santiago",
+    "ko": "산티아고 순례길 지도"
+  },
+  {
+    "key": "K00099",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "In-Game Interface",
+    "ko": "게임 내 인터페이스"
+  },
+  {
+    "key": "K00100",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Extras: Achievements",
+    "ko": "추가 콘텐츠: 도전 과제"
+  },
+  {
+    "key": "K00101",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Language",
+    "ko": "언어"
+  },
+  {
+    "key": "K00102",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Show Progress",
+    "ko": "진행도 표시"
+  },
+  {
+    "key": "K00103",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Show Questlog",
+    "ko": "퀘스트 기록 표시"
+  },
+  {
+    "key": "K00104",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Settings: Language",
+    "ko": "설정: 언어"
+  },
+  {
+    "key": "K00105",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Settings: Game Interface",
+    "ko": "설정: 게임 인터페이스"
+  },
+  {
+    "key": "K00106",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Pause",
+    "ko": "일시 정지"
+  },
+  {
+    "key": "K00107",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Settings: Brightness",
+    "ko": "설정: 밝기"
+  },
+  {
+    "key": "K00108",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "(No maps available)",
+    "ko": "(사용 가능한 지도 없음)"
+  },
+  {
+    "key": "K00109",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Steam Controller",
+    "ko": "Steam 컨트롤러"
+  },
+  {
+    "key": "K00110",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "PlayStation 4 Controller",
+    "ko": "PlayStation 4 컨트롤러"
+  },
+  {
+    "key": "K00111",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Documents",
+    "ko": "문서"
+  },
+  {
+    "key": "K00112",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Voices",
+    "ko": "음성"
+  },
+  {
+    "key": "K00113",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Subtitles",
+    "ko": "자막"
+  },
+  {
+    "key": "K00114",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "English",
+    "ko": "English"
+  },
+  {
+    "key": "K00115",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Change language settings?",
+    "ko": "언어 설정을 변경할까요?"
+  },
+  {
+    "key": "K00116",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Map of Kingsbridge Priory 1141",
+    "ko": "1141년 킹스브리지 수도원 지도"
+  },
+  {
+    "key": "K00117",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Show chapter progress during gameplay.",
+    "ko": "플레이 중에 장 진행도를 표시해요."
+  },
+  {
+    "key": "K00118",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Current quest and location are displayed during gameplay.",
+    "ko": "플레이 중에 현재 퀘스트와 위치가 표시돼요."
+  },
+  {
+    "key": "K00119",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Play in full screen or windowed mode.",
+    "ko": "전체 화면이나 창 모드로 플레이해요."
+  },
+  {
+    "key": "K00120",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Deactivate additional animations to boost performance.",
+    "ko": "추가 애니메이션을 꺼서 성능을 높여요."
+  },
+  {
+    "key": "K00121",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Mute all sounds.",
+    "ko": "모든 소리를 음소거해요."
+  },
+  {
+    "key": "K00122",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Activate in-game subtitles.",
+    "ko": "게임 내 자막을 켜요."
+  },
+  {
+    "key": "K00123",
+    "speaker": "UI",
+    "scene": "UI_MainMenu",
+    "en": "Book available on release!",
+    "ko": "출시 후 이 권을 이용할 수 있어요!"
+  },
+  {
+    "key": "K00124",
+    "speaker": "UI",
+    "scene": "UI_Map_0011_show_map_texts_Kingsbridge",
+    "en": "KINGSBRIDGE PRIORY",
+    "ko": "킹스브리지 수도원"
+  },
+  {
+    "key": "K00125",
+    "speaker": "UI",
+    "scene": "UI_Map_0011_show_map_texts_Kingsbridge",
+    "en": "Mill",
+    "ko": "방앗간"
+  },
+  {
+    "key": "K00126",
+    "speaker": "UI",
+    "scene": "UI_Map_0011_show_map_texts_Kingsbridge",
+    "en": "Bridge",
+    "ko": "다리"
+  },
+  {
+    "key": "K00127",
+    "speaker": "UI",
+    "scene": "UI_Map_0011_show_map_texts_Kingsbridge",
+    "en": "Kitchen",
+    "ko": "주방"
+  },
+  {
+    "key": "K00128",
+    "speaker": "UI",
+    "scene": "UI_Map_0011_show_map_texts_Kingsbridge",
+    "en": "Priory gate",
+    "ko": "수도원 정문"
+  },
+  {
+    "key": "K00129",
+    "speaker": "UI",
+    "scene": "UI_Map_0011_show_map_texts_Kingsbridge",
+    "en": "Toll hut",
+    "ko": "통행료 오두막"
+  },
+  {
+    "key": "K00130",
+    "speaker": "UI",
+    "scene": "UI_Map_0011_show_map_texts_Kingsbridge",
+    "en": "House of the prior",
+    "ko": "수도원장 관저"
+  },
+  {
+    "key": "K00131",
+    "speaker": "UI",
+    "scene": "UI_Map_0011_show_map_texts_Kingsbridge",
+    "en": "Cemetery",
+    "ko": "묘지"
+  },
+  {
+    "key": "K00132",
+    "speaker": "UI",
+    "scene": "UI_Map_0011_show_map_texts_Kingsbridge",
+    "en": "River",
+    "ko": "강"
+  },
+  {
+    "key": "K00133",
+    "speaker": "UI",
+    "scene": "UI_Map_0011_show_map_texts_Kingsbridge",
+    "en": "Chapter house",
+    "ko": "참사회당"
+  },
+  {
+    "key": "K00134",
+    "speaker": "UI",
+    "scene": "UI_Map_0011_show_map_texts_Kingsbridge",
+    "en": "Guesthouse",
+    "ko": "손님 숙소"
+  },
+  {
+    "key": "K00135",
+    "speaker": "UI",
+    "scene": "UI_Map_0011_show_map_texts_Kingsbridge",
+    "en": "Village of Kingsbridge",
+    "ko": "킹스브리지 마을"
+  },
+  {
+    "key": "K00136",
+    "speaker": "UI",
+    "scene": "UI_Map_0011_show_map_texts_Kingsbridge",
+    "en": "Stables",
+    "ko": "마구간"
+  },
+  {
+    "key": "K00137",
+    "speaker": "UI",
+    "scene": "UI_Map_0011_show_map_texts_Kingsbridge",
+    "en": "Forecourt",
+    "ko": "앞마당"
+  },
+  {
+    "key": "K00138",
+    "speaker": "UI",
+    "scene": "UI_Map_0011_show_map_texts_Kingsbridge2",
+    "en": "Aliena's house",
+    "ko": "알리에나의 집"
+  },
+  {
+    "key": "K00139",
+    "speaker": "UI",
+    "scene": "UI_Map_0021_bishops_palace_int",
+    "en": "Point out stone relief to William",
+    "ko": "윌리엄에게 석조 부조 가리키기"
+  },
+  {
+    "key": "K00140",
+    "speaker": "UI",
+    "scene": "UI_Map_0021_bishops_palace_int",
+    "en": "Have William look into the fire",
+    "ko": "윌리엄이 불을 보게 하기"
+  },
+  {
+    "key": "K00141",
+    "speaker": "UI",
+    "scene": "UI_Map_0021_bishops_palace_int",
+    "en": "Messy plate",
+    "ko": "지저분한 접시"
+  },
+  {
+    "key": "K00142",
+    "speaker": "UI",
+    "scene": "UI_Map_0021_bishops_palace_int",
+    "en": "Knife stuck in table",
+    "ko": "탁자에 꽂힌 칼"
+  },
+  {
+    "key": "K00143",
+    "speaker": "UI",
+    "scene": "UI_Map_0021_bishops_palace_int",
+    "en": "Toppled-over cup",
+    "ko": "쓰러진 잔"
+  },
+  {
+    "key": "K00144",
+    "speaker": "UI",
+    "scene": "UI_Map_0021_bishops_palace_int",
+    "en": "Plate",
+    "ko": "접시"
+  },
+  {
+    "key": "K00145",
+    "speaker": "UI",
+    "scene": "UI_Map_0021_bishops_palace_int",
+    "en": "Knife",
+    "ko": "칼"
+  },
+  {
+    "key": "K00146",
+    "speaker": "UI",
+    "scene": "UI_Map_0021_bishops_palace_int",
+    "en": "Cup",
+    "ko": "잔"
+  },
+  {
+    "key": "K00147",
+    "speaker": "UI",
+    "scene": "UI_Map_0021_bishops_palace_int",
+    "en": "Table",
+    "ko": "탁자"
+  },
+  {
+    "key": "K00148",
+    "speaker": "UI",
+    "scene": "UI_Map_0030_bishops_palace_ext",
+    "en": "Sunset",
+    "ko": "석양"
+  },
+  {
+    "key": "K00149",
+    "speaker": "UI",
+    "scene": "UI_Map_0030_bishops_palace_ext",
+    "en": "Palace",
+    "ko": "궁전"
+  },
+  {
+    "key": "K00150",
+    "speaker": "UI",
+    "scene": "UI_Map_0030_bishops_palace_ext",
+    "en": "Gate",
+    "ko": "대문"
+  },
+  {
+    "key": "K00151",
+    "speaker": "UI",
+    "scene": "UI_Map_0030_bishops_palace_ext",
+    "en": "Building",
+    "ko": "건물"
+  },
+  {
+    "key": "K00152",
+    "speaker": "UI",
+    "scene": "UI_Map_0030_bishops_palace_ext",
+    "en": "Door",
+    "ko": "문"
+  },
+  {
+    "key": "K00153",
+    "speaker": "UI",
+    "scene": "UI_Map_0030_bishops_palace_ext",
+    "en": "Path",
+    "ko": "길"
+  },
+  {
+    "key": "K00154",
+    "speaker": "UI",
+    "scene": "UI_Map_0030_bishops_palace_ext",
+    "en": "Barrels full of apples",
+    "ko": "사과가 가득한 통"
+  },
+  {
+    "key": "K00155",
+    "speaker": "UI",
+    "scene": "UI_Map_0030_bishops_palace_ext",
+    "en": "Stables full of hay",
+    "ko": "건초가 가득한 마구간"
+  },
+  {
+    "key": "K00156",
+    "speaker": "UI",
+    "scene": "UI_Map_0030_bishops_palace_ext",
+    "en": "Cut-down trees",
+    "ko": "베어진 나무들"
+  },
+  {
+    "key": "K00157",
+    "speaker": "UI",
+    "scene": "UI_Map_0032_bishops_palace_ext",
+    "en": "Shapes in the fog",
+    "ko": "안개 속 형체들"
+  },
+  {
+    "key": "K00158",
+    "speaker": "UI",
+    "scene": "UI_Map_0032_bishops_palace_ext",
+    "en": "Palace door",
+    "ko": "궁전 문"
+  },
+  {
+    "key": "K00159",
+    "speaker": "UI",
+    "scene": "UI_Map_0032_bishops_palace_ext",
+    "en": "Construction site",
+    "ko": "건축 현장"
+  },
+  {
+    "key": "K00160",
+    "speaker": "UI",
+    "scene": "UI_Map_0070_uncle_simon",
+    "en": "Shelf",
+    "ko": "선반"
+  },
+  {
+    "key": "K00161",
+    "speaker": "UI",
+    "scene": "UI_Map_0070_uncle_simon",
+    "en": "Fireplace",
+    "ko": "벽난로"
+  },
+  {
+    "key": "K00162",
+    "speaker": "UI",
+    "scene": "UI_Map_0070_uncle_simon",
+    "en": "Debris",
+    "ko": "잔해"
+  },
+  {
+    "key": "K00163",
+    "speaker": "UI",
+    "scene": "UI_Map_0070_uncle_simon",
+    "en": "Hole",
+    "ko": "구멍"
+  },
+  {
+    "key": "K00164",
+    "speaker": "UI",
+    "scene": "UI_Map_0070_uncle_simon",
+    "en": "Meat",
+    "ko": "고기"
+  },
+  {
+    "key": "K00165",
+    "speaker": "UI",
+    "scene": "UI_Map_0070_uncle_simon",
+    "en": "Go outside",
+    "ko": "밖으로 나가기"
+  },
+  {
+    "key": "K00166",
+    "speaker": "UI",
+    "scene": "UI_Map_0080_uncle_simon_ext",
+    "en": "Cart",
+    "ko": "수레"
+  },
+  {
+    "key": "K00167",
+    "speaker": "UI",
+    "scene": "UI_Map_0080_uncle_simon_ext",
+    "en": "Go back inside",
+    "ko": "안으로 돌아가기"
+  },
+  {
+    "key": "K00168",
+    "speaker": "UI",
+    "scene": "UI_Map_0080_uncle_simon_ext",
+    "en": "Go for a walk",
+    "ko": "산책하기"
+  },
+  {
+    "key": "K00169",
+    "speaker": "UI",
+    "scene": "UI_Map_0080_uncle_simon_ext",
+    "en": "Burnt down house",
+    "ko": "불탄 집"
+  },
+  {
+    "key": "K00170",
+    "speaker": "UI",
+    "scene": "UI_Map_0080_uncle_simon_ext",
+    "en": "Stable",
+    "ko": "마구간"
+  },
+  {
+    "key": "K00171",
+    "speaker": "UI",
+    "scene": "UI_Map_0080_uncle_simon_ext",
+    "en": "Fence",
+    "ko": "울타리"
+  },
+  {
+    "key": "K00172",
+    "speaker": "UI",
+    "scene": "UI_Map_0090_shiring_main",
+    "en": "North Gate",
+    "ko": "북문"
+  },
+  {
+    "key": "K00173",
+    "speaker": "UI",
+    "scene": "UI_Map_0090_shiring_main",
+    "en": "Tavern district",
+    "ko": "주점 구역"
+  },
+  {
+    "key": "K00174",
+    "speaker": "UI",
+    "scene": "UI_Map_0090_shiring_main",
+    "en": "Marketplace",
+    "ko": "시장"
+  },
+  {
+    "key": "K00175",
+    "speaker": "UI",
+    "scene": "UI_Map_0090_shiring_main",
+    "en": "East Gate",
+    "ko": "동문"
+  },
+  {
+    "key": "K00176",
+    "speaker": "UI",
+    "scene": "UI_Map_0090_shiring_main",
+    "en": "St. George",
+    "ko": "성 조지"
+  },
+  {
+    "key": "K00177",
+    "speaker": "UI",
+    "scene": "UI_Map_0090_shiring_main",
+    "en": "Distant stone structures",
+    "ko": "멀리 보이는 석조 건물들"
+  },
+  {
+    "key": "K00178",
+    "speaker": "UI",
+    "scene": "UI_Map_0090_shiring_main",
+    "en": "Bishop's palace",
+    "ko": "주교궁"
+  },
+  {
+    "key": "K00179",
+    "speaker": "UI",
+    "scene": "UI_Map_0090_shiring_main",
+    "en": "Monks",
+    "ko": "수도사들"
+  },
+  {
+    "key": "K00180",
+    "speaker": "UI",
+    "scene": "UI_Map_0090_shiring_main",
+    "en": "Girl carrying meat",
+    "ko": "고기를 나르는 소녀"
+  },
+  {
+    "key": "K00181",
+    "speaker": "UI",
+    "scene": "UI_Map_0090_shiring_main",
+    "en": "Bread vendor",
+    "ko": "빵 장수"
+  },
+  {
+    "key": "K00182",
+    "speaker": "UI",
+    "scene": "UI_Map_0090_shiring_main",
+    "en": "Flemish merchants",
+    "ko": "플랑드르 상인들"
+  },
+  {
+    "key": "K00183",
+    "speaker": "UI",
+    "scene": "UI_Map_0090_shiring_main",
+    "en": "Leave Shiring",
+    "ko": "샤이어링 떠나기"
+  },
+  {
+    "key": "K00184",
+    "speaker": "UI",
+    "scene": "UI_Map_0090_shiring_main",
+    "en": "Street",
+    "ko": "거리"
+  },
+  {
+    "key": "K00185",
+    "speaker": "UI",
+    "scene": "UI_Map_0090_shiring_main",
+    "en": "Road",
+    "ko": "큰길"
+  },
+  {
+    "key": "K00186",
+    "speaker": "UI",
+    "scene": "UI_Map_0090_shiring_main",
+    "en": "Alley",
+    "ko": "골목"
+  },
+  {
+    "key": "K00187",
+    "speaker": "UI",
+    "scene": "UI_Map_0092_shiring_main",
+    "en": "Pyre",
+    "ko": "화장더미"
+  },
+  {
+    "key": "K00188",
+    "speaker": "UI",
+    "scene": "UI_Map_0092_shiring_main",
+    "en": "Man with child",
+    "ko": "아이와 함께 있는 남자"
+  },
+  {
+    "key": "K00189",
+    "speaker": "UI",
+    "scene": "UI_Map_0092_shiring_main",
+    "en": "Mass of people at Shiring Cathedral",
+    "ko": "샤이어링 대성당 앞 군중"
+  },
+  {
+    "key": "K00190",
+    "speaker": "UI",
+    "scene": "UI_Map_0092_shiring_main",
+    "en": "Burning cart",
+    "ko": "불타는 수레"
+  },
+  {
+    "key": "K00191",
+    "speaker": "UI",
+    "scene": "UI_Map_0092_shiring_main",
+    "en": "Large house",
+    "ko": "큰 집"
+  },
+  {
+    "key": "K00192",
+    "speaker": "UI",
+    "scene": "UI_Map_0100_shiring_market",
+    "en": "Petitioners",
+    "ko": "청원자들"
+  },
+  {
+    "key": "K00193",
+    "speaker": "UI",
+    "scene": "UI_Map_0100_shiring_market",
+    "en": "Leave market",
+    "ko": "시장 나가기"
+  },
+  {
+    "key": "K00194",
+    "speaker": "UI",
+    "scene": "UI_Map_0100_shiring_market",
+    "en": "Gallows",
+    "ko": "교수대"
+  },
+  {
+    "key": "K00195",
+    "speaker": "UI",
+    "scene": "UI_Map_0100_shiring_market",
+    "en": "Wool stall",
+    "ko": "양모 가판대"
+  },
+  {
+    "key": "K00196",
+    "speaker": "UI",
+    "scene": "UI_Map_0100_shiring_market",
+    "en": "Cloth stall",
+    "ko": "옷감 가판대"
+  },
+  {
+    "key": "K00197",
+    "speaker": "UI",
+    "scene": "UI_Map_0110_shiring_tavern_district",
+    "en": "Tavern exit",
+    "ko": "주점 출구"
+  },
+  {
+    "key": "K00198",
+    "speaker": "UI",
+    "scene": "UI_Map_0110_shiring_tavern_district",
+    "en": "Stairs",
+    "ko": "계단"
+  },
+  {
+    "key": "K00199",
+    "speaker": "UI",
+    "scene": "UI_Map_0110_shiring_tavern_district",
+    "en": "Lavish shield",
+    "ko": "화려한 방패"
+  },
+  {
+    "key": "K00200",
+    "speaker": "UI",
+    "scene": "UI_Map_0110_shiring_tavern_district",
+    "en": "Barrels",
+    "ko": "나무통"
+  },
+  {
+    "key": "K00201",
+    "speaker": "UI",
+    "scene": "UI_Map_0110_shiring_tavern_district",
+    "en": "Mug",
+    "ko": "술잔"
+  },
+  {
+    "key": "K00202",
+    "speaker": "UI",
+    "scene": "UI_Map_0110_shiring_tavern_district",
+    "en": "Singing patrons",
+    "ko": "노래하는 손님들"
+  },
+  {
+    "key": "K00203",
+    "speaker": "UI",
+    "scene": "UI_Map_0110_shiring_tavern_district",
+    "en": "Quiet patrons",
+    "ko": "조용한 손님들"
+  },
+  {
+    "key": "K00204",
+    "speaker": "UI",
+    "scene": "UI_Map_0130_monksfield_int",
+    "en": "Fire",
+    "ko": "불"
+  },
+  {
+    "key": "K00205",
+    "speaker": "UI",
+    "scene": "UI_Map_0130_monksfield_int",
+    "en": "Smoke",
+    "ko": "연기"
+  },
+  {
+    "key": "K00206",
+    "speaker": "UI",
+    "scene": "UI_Map_0130_monksfield_int",
+    "en": "Blanket",
+    "ko": "담요"
+  },
+  {
+    "key": "K00207",
+    "speaker": "UI",
+    "scene": "UI_Map_0130_monksfield_int",
+    "en": "Bowl",
+    "ko": "그릇"
+  },
+  {
+    "key": "K00208",
+    "speaker": "UI",
+    "scene": "UI_Map_0130_monksfield_int",
+    "en": "Pot",
+    "ko": "솥"
+  },
+  {
+    "key": "K00209",
+    "speaker": "UI",
+    "scene": "UI_Map_0130_monksfield_int",
+    "en": "Peasants",
+    "ko": "농민들"
+  },
+  {
+    "key": "K00210",
+    "speaker": "UI",
+    "scene": "UI_Map_0131_monksfield_int",
+    "en": "Dishes",
+    "ko": "식기"
+  },
+  {
+    "key": "K00211",
+    "speaker": "UI",
+    "scene": "UI_Map_0140_monksfield_ext",
+    "en": "Enter hut",
+    "ko": "오두막 들어가기"
+  },
+  {
+    "key": "K00212",
+    "speaker": "UI",
+    "scene": "UI_Map_0150_uncle_simon_pastures",
+    "en": "Walk back to Huntleigh",
+    "ko": "헌틀리로 돌아가기"
+  },
+  {
+    "key": "K00213",
+    "speaker": "UI",
+    "scene": "UI_Map_0150_uncle_simon_pastures",
+    "en": "Sack",
+    "ko": "자루"
+  },
+  {
+    "key": "K00214",
+    "speaker": "UI",
+    "scene": "UI_Map_0150_uncle_simon_pastures",
+    "en": "Sheep",
+    "ko": "양"
+  }
+]

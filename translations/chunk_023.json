@@ -1,0 +1,1780 @@
+[
+  {
+    "key": "K04853",
+    "speaker": "Item",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Quick, put it away.",
+    "ko": "얼른 숨겨."
+  },
+  {
+    "key": "K04854",
+    "speaker": "Item",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Oh. Thank you so much!",
+    "ko": "아. 정말 고마워!"
+  },
+  {
+    "key": "K04855",
+    "speaker": "Item",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Hey, what's with the whispering?",
+    "ko": "이봐, 뭘 그렇게 속닥거려?"
+  },
+  {
+    "key": "K04856",
+    "speaker": "Item",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "What do I give William now?",
+    "ko": "이제 윌리엄한테는 뭘 주지?"
+  },
+  {
+    "key": "K04857",
+    "speaker": "Clue/Note",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Are you hungry?",
+    "ko": "배고파?"
+  },
+  {
+    "key": "K04858",
+    "speaker": "Clue/Note",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Very!",
+    "ko": "엄청!"
+  },
+  {
+    "key": "K04859",
+    "speaker": "Clue/Note",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "They haven't given me anything to eat since yesterday!",
+    "ko": "어제부터 아무것도 안 줬어!"
+  },
+  {
+    "key": "K04860",
+    "speaker": "Clue/Note",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "I'm fine. For now.",
+    "ko": "괜찮아. 지금은."
+  },
+  {
+    "key": "K04861",
+    "speaker": "Item",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "I'd rather save that for William.",
+    "ko": "이건 윌리엄한테 남겨 둘래."
+  },
+  {
+    "key": "K04862",
+    "speaker": "Item",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Nothing. You'll see.",
+    "ko": "아무것도. 보면 알아."
+  },
+  {
+    "key": "K04863",
+    "speaker": "Item",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "If you try to harm my master, you're dead. You hear?",
+    "ko": "내 주군을 해치려 들면 넌 죽은 목숨이야. 알았어?"
+  },
+  {
+    "key": "K04864",
+    "speaker": "Clue/Note",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "You're good with horses. Do you think you can ride this one?",
+    "ko": "넌 말을 잘 다루잖아. 저 말 탈 수 있겠어?"
+  },
+  {
+    "key": "K04865",
+    "speaker": "Clue/Note",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "I'm not sure. It's quite jumpy from the storm.",
+    "ko": "글쎄. 폭풍 때문에 꽤 예민해져 있어서."
+  },
+  {
+    "key": "K04866",
+    "speaker": "Item",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "What do you need the horseshoe for?",
+    "ko": "편자는 어디에 쓰려고?"
+  },
+  {
+    "key": "K04867",
+    "speaker": "Item",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Shhh. You'll see.",
+    "ko": "쉿. 보면 알아."
+  },
+  {
+    "key": "K04868",
+    "speaker": "Richard",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Richard! Richard, wake up!",
+    "ko": "리처드! 리처드, 일어나!"
+  },
+  {
+    "key": "K04869",
+    "speaker": "Richard",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Come on! I need you to wake up!",
+    "ko": "어서! 제발 좀 일어나!"
+  },
+  {
+    "key": "K04870",
+    "speaker": "Richard",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Hey!!",
+    "ko": "야!!"
+  },
+  {
+    "key": "K04871",
+    "speaker": "Richard",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Allie?",
+    "ko": "앨리?"
+  },
+  {
+    "key": "K04872",
+    "speaker": "Richard",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Allie, my ear—",
+    "ko": "앨리, 내 귀가—"
+  },
+  {
+    "key": "K04873",
+    "speaker": "Richard",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Try to stay sharp!",
+    "ko": "정신 바짝 차려!"
+  },
+  {
+    "key": "K04874",
+    "speaker": "Richard",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "If he wakes up, shout and run as fast as you can, do you hear?",
+    "ko": "저놈이 깨어나면 소리 지르고 힘껏 도망쳐, 알았지?"
+  },
+  {
+    "key": "K04875",
+    "speaker": "Item",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Here, eat this.",
+    "ko": "자, 이거 먹어."
+  },
+  {
+    "key": "K04876",
+    "speaker": "Item",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "I'm not a horse, Allie!",
+    "ko": "난 말이 아니야, 앨리!"
+  },
+  {
+    "key": "K04877",
+    "speaker": "Walter",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Is this all you could find?",
+    "ko": "겨우 이것밖에 못 찾았어?"
+  },
+  {
+    "key": "K04878",
+    "speaker": "Walter",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Well, it's your head, not mine.",
+    "ko": "뭐, 내 목이 아니라 네 목이 날아갈 테니."
+  },
+  {
+    "key": "K04879",
+    "speaker": "Walter",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "You better not plan on giving this to William.",
+    "ko": "설마 그걸 윌리엄한테 갖다 줄 생각은 아니겠지."
+  },
+  {
+    "key": "K04880",
+    "speaker": "Richard young poor chained",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Allie, what are you doing here?",
+    "ko": "앨리, 여기서 뭐 하는 거야?"
+  },
+  {
+    "key": "K04881",
+    "speaker": "Walter",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Shut up.",
+    "ko": "입 닥쳐."
+  },
+  {
+    "key": "K04882",
+    "speaker": "Walter",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "And you, get the food.",
+    "ko": "그리고 넌 어서 음식이나 구해 와."
+  },
+  {
+    "key": "K04883",
+    "speaker": "Walter",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Did you get what he asked for?",
+    "ko": "그분이 시킨 건 구해 왔어?"
+  },
+  {
+    "key": "K04884",
+    "speaker": "Walter",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Good. Don't waste his time then.",
+    "ko": "좋아. 그럼 그분 시간 낭비하지 마."
+  },
+  {
+    "key": "K04885",
+    "speaker": "Walter",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Did you get something to eat?",
+    "ko": "먹을 건 구했어?"
+  },
+  {
+    "key": "K04886",
+    "speaker": "Walter",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Then go find something!",
+    "ko": "그럼 가서 뭐라도 찾아와!"
+  },
+  {
+    "key": "K04887",
+    "speaker": "Walter",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Found anything?",
+    "ko": "뭐라도 찾았어?"
+  },
+  {
+    "key": "K04888",
+    "speaker": "Walter",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Then where do you think you're going? Hurry up!",
+    "ko": "그럼 대체 어디로 가는 거야? 서둘러!"
+  },
+  {
+    "key": "K04889",
+    "speaker": "Walter",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "I wouldn't go in there without something to eat.",
+    "ko": "먹을 것 없이 저 안에 들어가지 않는 게 좋을걸."
+  },
+  {
+    "key": "K04890",
+    "speaker": "Aliena",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "I'll find something.",
+    "ko": "뭐든 찾아볼게."
+  },
+  {
+    "key": "K04891",
+    "speaker": "Walter",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Did you just try to sneak up on me?",
+    "ko": "지금 나한테 몰래 다가오려던 거야?"
+  },
+  {
+    "key": "K04892",
+    "speaker": "Walter",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Oh, I...I...",
+    "ko": "아, 난... 난..."
+  },
+  {
+    "key": "K04893",
+    "speaker": "Walter",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "And you freed yourself.",
+    "ko": "게다가 사슬까지 풀었군."
+  },
+  {
+    "key": "K04894",
+    "speaker": "Walter",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "You leave me no choice.",
+    "ko": "어쩔 수 없게 만드는군."
+  },
+  {
+    "key": "K04895",
+    "speaker": "Walter",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "You stay down here with me, do you hear?",
+    "ko": "넌 여기 아래에서 나랑 있어, 알았어?"
+  },
+  {
+    "key": "K04896",
+    "speaker": "Walter",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "You heard me. Stay where I can see you.",
+    "ko": "내 말 들었잖아. 내 눈앞에서 벗어나지 마."
+  },
+  {
+    "key": "K04897",
+    "speaker": "Walter",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "The store room is to your left, not down the yard.",
+    "ko": "창고는 네 왼쪽에 있어, 안뜰 아래쪽이 아니라."
+  },
+  {
+    "key": "K04898",
+    "speaker": "Walter",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "One more step and I'll assume you've got a death wish.",
+    "ko": "한 발짝만 더 움직이면 죽고 싶어 환장한 걸로 알겠어."
+  },
+  {
+    "key": "K04899",
+    "speaker": "Walter",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Well! Even if you leave, we've still got your brother.",
+    "ko": "어디 가 봐! 네가 도망쳐도 네 동생은 여전히 우리 손에 있으니까."
+  },
+  {
+    "key": "K04900",
+    "speaker": "Aliena",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "I can't leave him...",
+    "ko": "동생을 두고 갈 순 없어..."
+  },
+  {
+    "key": "K04901",
+    "speaker": "Clue/Note",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Please, take us away from here.",
+    "ko": "부탁이야, 우릴 여기서 데리고 나가 줘."
+  },
+  {
+    "key": "K04902",
+    "speaker": "Item",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "I'm sorry—you don't need another shoe.",
+    "ko": "미안해—넌 편자가 더 필요 없잖아."
+  },
+  {
+    "key": "K04903",
+    "speaker": "Item",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Your master would protest quite violently.",
+    "ko": "네 주인이 아주 난폭하게 날뛸 거야."
+  },
+  {
+    "key": "K04904",
+    "speaker": "Clue/Note",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Richard, mount the horse!",
+    "ko": "리처드, 말에 올라타!"
+  },
+  {
+    "key": "K04905",
+    "speaker": "Clue/Note",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "I don't think it likes me.",
+    "ko": "이 말, 내가 마음에 안 드나 봐."
+  },
+  {
+    "key": "K04906",
+    "speaker": "Clue/Note",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Maybe we should calm it first.",
+    "ko": "먼저 말을 진정시켜야 할 것 같아."
+  },
+  {
+    "key": "K04907",
+    "speaker": "Clue/Note",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Try mounting it again.",
+    "ko": "다시 올라타 봐."
+  },
+  {
+    "key": "K04908",
+    "speaker": "Clue/Note",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Ballsy, but stupid.",
+    "ko": "배짱은 좋군, 멍청하지만."
+  },
+  {
+    "key": "K04909",
+    "speaker": "Item",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Poor girl, you must be starving.",
+    "ko": "불쌍한 녀석, 배가 엄청 고팠겠구나."
+  },
+  {
+    "key": "K04910",
+    "speaker": "Item",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "I know, you prefer meat, but that's all I can give you.",
+    "ko": "고기를 더 좋아하는 건 알지만, 줄 수 있는 건 이것뿐이야."
+  },
+  {
+    "key": "K04911",
+    "speaker": "Item",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "But... What am I supposed to give William now?",
+    "ko": "하지만... 이제 윌리엄한테는 뭘 주지?"
+  },
+  {
+    "key": "K04912",
+    "speaker": "Clue/Note",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "She looks starved.",
+    "ko": "몹시 굶주린 것 같아."
+  },
+  {
+    "key": "K04913",
+    "speaker": "Item",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "I wonder what William would say, if someone were to drop this on his plate.",
+    "ko": "누가 이걸 접시에 올려 주면 윌리엄이 뭐라고 할지 궁금하네."
+  },
+  {
+    "key": "K04914",
+    "speaker": "Aliena",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Flemish! Here girl!",
+    "ko": "플레미시! 이리 와!"
+  },
+  {
+    "key": "K04915",
+    "speaker": "Aliena",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Don't you recognise me?",
+    "ko": "나 못 알아보겠어?"
+  },
+  {
+    "key": "K04916",
+    "speaker": "Aliena",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Ah, good girl!",
+    "ko": "아, 착하지!"
+  },
+  {
+    "key": "K04917",
+    "speaker": "Aliena",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "It must be hard to catch my scent in this rain.",
+    "ko": "비가 와서 내 냄새를 맡기 힘들었나 보구나."
+  },
+  {
+    "key": "K04918",
+    "speaker": "Aliena",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Good girl!",
+    "ko": "착하지!"
+  },
+  {
+    "key": "K04919",
+    "speaker": "Aliena young poor chained",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "It's just out of reach.",
+    "ko": "손이 조금 모자라."
+  },
+  {
+    "key": "K04920",
+    "speaker": "Aliena young poor chained",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Richard, throw me that horseshoe.",
+    "ko": "리처드, 그 편자 좀 던져 줘."
+  },
+  {
+    "key": "K04921",
+    "speaker": "Item",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "It's not hard enough to break the chain. I already tried.",
+    "ko": "사슬을 부술 만큼 단단하지 않아. 이미 해 봤어."
+  },
+  {
+    "key": "K04922",
+    "speaker": "Aliena young poor chained",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "I'll think of something. Just give it to me.",
+    "ko": "방법을 생각해 볼게. 일단 이리 줘."
+  },
+  {
+    "key": "K04923",
+    "speaker": "Clue/Note",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "I tell you. That horseshoe won't get us out.",
+    "ko": "말했잖아. 그 편자로는 못 빠져나가."
+  },
+  {
+    "key": "K04924",
+    "speaker": "Walter",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "If I hear one more thing, you're dead.",
+    "ko": "한 마디만 더 들리면 둘 다 죽여 버린다."
+  },
+  {
+    "key": "K04925",
+    "speaker": "Aliena young poor chained",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "It's too high.",
+    "ko": "너무 높아."
+  },
+  {
+    "key": "K04926",
+    "speaker": "Aliena young poor chained",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "I'm chained to a post. I can't reach it.",
+    "ko": "기둥에 묶여 있어서 손이 닿지 않아."
+  },
+  {
+    "key": "K04927",
+    "speaker": "Aliena young poor chained",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "If only it was closer.",
+    "ko": "조금만 더 가까웠어도."
+  },
+  {
+    "key": "K04928",
+    "speaker": "Aliena young poor chained",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Can you see the hammer?",
+    "ko": "망치 보여?"
+  },
+  {
+    "key": "K04929",
+    "speaker": "Richard young poor chained",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "It belongs to William's man. He used it to replace a horseshoe.",
+    "ko": "윌리엄 부하 거야. 편자를 갈아 끼울 때 쓰던 거야."
+  },
+  {
+    "key": "K04930",
+    "speaker": "Aliena young poor chained",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Maybe we can use it to break the chains.",
+    "ko": "그걸로 사슬을 부술 수 있을지도 몰라."
+  },
+  {
+    "key": "K04931",
+    "speaker": "Richard young poor chained",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "No, Allie! They'd hear! They'd kill us!",
+    "ko": "안 돼, 앨리! 소리가 들릴 거야! 우릴 죽일 거라고!"
+  },
+  {
+    "key": "K04932",
+    "speaker": "Aliena young poor chained",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "They might do worse if we stay!",
+    "ko": "여기 그대로 있으면 더 끔찍한 짓을 당할지도 몰라!"
+  },
+  {
+    "key": "K04933",
+    "speaker": "Richard young poor chained",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "What are you doing? You heard what he said!",
+    "ko": "뭐 하는 거야? 저놈이 한 말 들었잖아!"
+  },
+  {
+    "key": "K04934",
+    "speaker": "Item",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Do you think it might break like this?",
+    "ko": "이렇게 하면 부서질까?"
+  },
+  {
+    "key": "K04935",
+    "speaker": "Item",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "First I have to free myself. Then I can help Richard.",
+    "ko": "먼저 내 사슬부터 풀어야 해. 그다음에 리처드를 도울 수 있어."
+  },
+  {
+    "key": "K04936",
+    "speaker": "Aliena",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Maybe Matthew meant the other gate.",
+    "ko": "매슈가 말한 건 다른 문이었나 봐."
+  },
+  {
+    "key": "K04937",
+    "speaker": "Aliena",
+    "scene": "B201_3032_Earlscastle_Yard2",
+    "en": "Nothing in there but filthy water.",
+    "ko": "더러운 물밖에 아무것도 없어."
+  },
+  {
+    "key": "K04938",
+    "speaker": "Aliena",
+    "scene": "B201_3032_Earlscastle_Yard2_CU",
+    "en": "Urgh.",
+    "ko": "으윽."
+  },
+  {
+    "key": "K04939",
+    "speaker": "Aliena",
+    "scene": "B201_3032_Earlscastle_Yard2_CU",
+    "en": "It smells horrible in here.",
+    "ko": "여긴 냄새가 끔찍하네."
+  },
+  {
+    "key": "K04940",
+    "speaker": "Clue/Note",
+    "scene": "B201_3032_Earlscastle_Yard2_CU",
+    "en": "No. I won't touch that. It smells horrible.",
+    "ko": "아니. 저건 못 만지겠어. 냄새가 끔찍해."
+  },
+  {
+    "key": "K04941",
+    "speaker": "Alfred",
+    "scene": "B201_3032_Earlscastle_Yard2_CU",
+    "en": "Urgh!",
+    "ko": "으윽!"
+  },
+  {
+    "key": "K04942",
+    "speaker": "Aliena",
+    "scene": "B201_3032_Earlscastle_Yard2_CU",
+    "en": "A dead chicken...",
+    "ko": "죽은 닭이잖아..."
+  },
+  {
+    "key": "K04943",
+    "speaker": "Aliena",
+    "scene": "B201_3032_Earlscastle_Yard2_CU",
+    "en": "What a horrible smell...",
+    "ko": "냄새가 어쩜 이렇게 끔찍하지..."
+  },
+  {
+    "key": "K04944",
+    "speaker": "Aliena",
+    "scene": "B201_3032_Earlscastle_Yard2_CU",
+    "en": "Someone must have trapped it in here for fun...",
+    "ko": "누군가 재미로 여기 가둬 둔 모양이야..."
+  },
+  {
+    "key": "K04945",
+    "speaker": "Aliena",
+    "scene": "B201_3032_Earlscastle_Yard2_CU",
+    "en": "What a waste.",
+    "ko": "아까워라."
+  },
+  {
+    "key": "K04946",
+    "speaker": "Aliena",
+    "scene": "B201_3032_Earlscastle_Yard2_CU",
+    "en": "This is neither good enough nor bad enough to shove into William's face.",
+    "ko": "윌리엄 면상에 처박기엔 그리 괜찮지도, 충분히 끔찍하지도 않아."
+  },
+  {
+    "key": "K04947",
+    "speaker": "Aliena",
+    "scene": "B201_3032_Earlscastle_Yard2_CU",
+    "en": "These are all rotten.",
+    "ko": "다 썩었네."
+  },
+  {
+    "key": "K04948",
+    "speaker": "Aliena",
+    "scene": "B201_3032_Earlscastle_Yard2_CU",
+    "en": "(Scoffs)",
+    "ko": "(코웃음을 친다)"
+  },
+  {
+    "key": "K04949",
+    "speaker": "Aliena",
+    "scene": "B201_3032_Earlscastle_Yard2_CU",
+    "en": "They just let it go to waste.",
+    "ko": "그냥 썩게 내버려 뒀군."
+  },
+  {
+    "key": "K04950",
+    "speaker": "Object",
+    "scene": "B201_3032_Earlscastle_Yard2_CU",
+    "en": "Eww!",
+    "ko": "우웩!"
+  },
+  {
+    "key": "K04951",
+    "speaker": "Aliena",
+    "scene": "B201_3032_Earlscastle_Yard2_CU",
+    "en": "Mealworms.",
+    "ko": "밀벌레."
+  },
+  {
+    "key": "K04952",
+    "speaker": "Aliena",
+    "scene": "B201_3032_Earlscastle_Yard2_CU",
+    "en": "Disgusting.",
+    "ko": "역겨워."
+  },
+  {
+    "key": "K04953",
+    "speaker": "Aliena",
+    "scene": "B201_3032_Earlscastle_Yard2_CU",
+    "en": "No. Not worth the effort... The onions are rotten.",
+    "ko": "아니. 애쓸 가치도 없어... 양파가 다 썩었어."
+  },
+  {
+    "key": "K04954",
+    "speaker": "Aliena",
+    "scene": "B201_3032_Earlscastle_Yard2_CU",
+    "en": "Not even worth trying.",
+    "ko": "시도할 가치도 없어."
+  },
+  {
+    "key": "K04955",
+    "speaker": "Aliena",
+    "scene": "B201_3032_Earlscastle_Yard2_CU",
+    "en": "It's obvious these are inedible.",
+    "ko": "먹을 수 없다는 게 뻔해."
+  },
+  {
+    "key": "K04956",
+    "speaker": "Aliena / Jonathan seventeen",
+    "scene": "B201_3032_Earlscastle_Yard2_CU",
+    "en": "Let's see.",
+    "ko": "어디 보자."
+  },
+  {
+    "key": "K04957",
+    "speaker": "Aliena",
+    "scene": "B201_3032_Earlscastle_Yard2_CU",
+    "en": "A loaf of bread.",
+    "ko": "빵 한 덩어리네."
+  },
+  {
+    "key": "K04958",
+    "speaker": "Aliena",
+    "scene": "B201_3032_Earlscastle_Yard2_CU",
+    "en": "And it doesn't look as bad as everything else in here.",
+    "ko": "게다가 여기 있는 다른 것들만큼 나빠 보이진 않아."
+  },
+  {
+    "key": "K04959",
+    "speaker": "Clue/Note",
+    "scene": "B201_3032_Earlscastle_Yard2_CU",
+    "en": "I don't want to get rotting mush all over my hands...",
+    "ko": "썩은 물컹한 걸 손에 묻히고 싶진 않아..."
+  },
+  {
+    "key": "K04960",
+    "speaker": "Aliena",
+    "scene": "B201_3032_Earlscastle_Yard2_CU",
+    "en": "I'm not putting my hand in there.",
+    "ko": "저 안에 손을 집어넣진 않을 거야."
+  },
+  {
+    "key": "K04961",
+    "speaker": "Clue/Note",
+    "scene": "B201_3042_Earlscastle_Keep1",
+    "en": "What kind of food do you want?",
+    "ko": "어떤 음식을 원하는 거야?"
+  },
+  {
+    "key": "K04962",
+    "speaker": "Clue/Note",
+    "scene": "B201_3042_Earlscastle_Keep1",
+    "en": "You can start by bringing me some meat.",
+    "ko": "일단 고기부터 좀 가져와."
+  },
+  {
+    "key": "K04963",
+    "speaker": "William / William stand 94",
+    "scene": "B201_3042_Earlscastle_Keep1",
+    "en": "I told you, get me something to eat!",
+    "ko": "먹을 걸 가져오라고 했잖아!"
+  },
+  {
+    "key": "K04964",
+    "speaker": "Clue/Note",
+    "scene": "B201_3042_Earlscastle_Keep1",
+    "en": "Hurry up, will you? I'm starving!",
+    "ko": "서둘러, 안 들려? 배고파 죽겠다고!"
+  },
+  {
+    "key": "K04965",
+    "speaker": "Clue/Note",
+    "scene": "B201_3042_Earlscastle_Keep1",
+    "en": "Is there any food left?",
+    "ko": "먹을 게 좀 남아 있나?"
+  },
+  {
+    "key": "K04966",
+    "speaker": "Clue/Note",
+    "scene": "B201_3042_Earlscastle_Keep1",
+    "en": "Look around the kitchen in the lower yard.",
+    "ko": "아래쪽 안뜰 부엌 근처를 찾아보십시오."
+  },
+  {
+    "key": "K04967",
+    "speaker": "Item",
+    "scene": "B201_3042_Earlscastle_Keep1",
+    "en": "No! Don't!",
+    "ko": "안 됩니다! 하지 마십시오!"
+  },
+  {
+    "key": "K04968",
+    "speaker": "Item",
+    "scene": "B201_3042_Earlscastle_Keep1",
+    "en": "He would kill you!",
+    "ko": "저놈이 아가씨를 죽일 겁니다!"
+  },
+  {
+    "key": "K04969",
+    "speaker": "Aliena",
+    "scene": "B201_3042_Earlscastle_Keep1",
+    "en": "Matthew—",
+    "ko": "매슈—"
+  },
+  {
+    "key": "K04970",
+    "speaker": "William",
+    "scene": "B201_3042_Earlscastle_Keep1",
+    "en": "He's all right! ",
+    "ko": "그 영감은 멀쩡해!"
+  },
+  {
+    "key": "K04971",
+    "speaker": "William",
+    "scene": "B201_3042_Earlscastle_Keep1",
+    "en": "Now get some food, will you!",
+    "ko": "당장 먹을 거나 가져와!"
+  },
+  {
+    "key": "K04972",
+    "speaker": "Aliena",
+    "scene": "B201_3042_Earlscastle_Keep1",
+    "en": "You know, there is no more food. You raided our cellars after the attack.",
+    "ko": "음식이 더는 없다는 거 알잖아. 공격한 뒤에 우리 저장고를 다 털어 갔으니까."
+  },
+  {
+    "key": "K04973",
+    "speaker": "Walter",
+    "scene": "B201_3042_Earlscastle_Keep1",
+    "en": "You'll find something.",
+    "ko": "뭐라도 찾겠지."
+  },
+  {
+    "key": "K04974",
+    "speaker": "Walter",
+    "scene": "B201_3042_Earlscastle_Keep1",
+    "en": "Don't try to run.",
+    "ko": "도망칠 생각 마."
+  },
+  {
+    "key": "K04975",
+    "speaker": "William",
+    "scene": "B201_3042_Earlscastle_Keep1",
+    "en": "If you're cold, come sit on my lap.",
+    "ko": "추우면 이리 와서 내 무릎에 앉아."
+  },
+  {
+    "key": "K04976",
+    "speaker": "Clue/Note",
+    "scene": "B201_3042_Earlscastle_Keep1",
+    "en": "Even the mould has started rotting.",
+    "ko": "곰팡이마저 썩기 시작했어."
+  },
+  {
+    "key": "K04977",
+    "speaker": "Aliena",
+    "scene": "B201_3042_Earlscastle_Keep1",
+    "en": "Eww.",
+    "ko": "우웩."
+  },
+  {
+    "key": "K04978",
+    "speaker": "William",
+    "scene": "B201_3051_Earlscastle_Keep2",
+    "en": "Where's the girl?",
+    "ko": "그 계집애 어디 있어?"
+  },
+  {
+    "key": "K04979",
+    "speaker": "Matthew",
+    "scene": "B201_3051_Earlscastle_Keep2",
+    "en": "She is where you put her, you fiend!",
+    "ko": "당신이 가둬 둔 곳에 있소, 이 악마 같은 놈!"
+  },
+  {
+    "key": "K04980",
+    "speaker": "Walter",
+    "scene": "B201_3051_Earlscastle_Keep2",
+    "en": "(laughter)",
+    "ko": "(웃음소리)"
+  },
+  {
+    "key": "K04981",
+    "speaker": "Matthew",
+    "scene": "B201_3051_Earlscastle_Keep2",
+    "en": "Once the king finds out—",
+    "ko": "왕께서 이 일을 아시면—"
+  },
+  {
+    "key": "K04982",
+    "speaker": "Matthew",
+    "scene": "B201_3051_Earlscastle_Keep2",
+    "en": "Ahh!",
+    "ko": "으악!"
+  },
+  {
+    "key": "K04983",
+    "speaker": "William",
+    "scene": "B201_3051_Earlscastle_Keep2",
+    "en": "Here's the key.",
+    "ko": "여기 열쇠다."
+  },
+  {
+    "key": "K04984",
+    "speaker": "William",
+    "scene": "B201_3051_Earlscastle_Keep2",
+    "en": "Now, go get her! I'm starving!",
+    "ko": "당장 가서 데려와! 배고파 죽겠다고!"
+  },
+  {
+    "key": "K04985",
+    "speaker": "Matthew",
+    "scene": "B201_3051_Earlscastle_Keep2",
+    "en": "Milady? Are you awake?",
+    "ko": "아가씨? 깨어 계십니까?"
+  },
+  {
+    "key": "K04986",
+    "speaker": "Matthew",
+    "scene": "B201_3051_Earlscastle_Keep2",
+    "en": "William Hamleigh is back. He wants to see you.",
+    "ko": "윌리엄 햄리가 돌아왔습니다. 아가씨를 보자고 합니다."
+  },
+  {
+    "key": "K04987",
+    "speaker": "Matthew",
+    "scene": "B201_3051_Earlscastle_Keep2",
+    "en": "May I enter?",
+    "ko": "들어가도 되겠습니까?"
+  },
+  {
+    "key": "K04988",
+    "speaker": "Matthew",
+    "scene": "B201_3051_Earlscastle_Keep2",
+    "en": "Please, you mustn't make him wait.",
+    "ko": "부디, 그자를 기다리게 해선 안 됩니다."
+  },
+  {
+    "key": "K04989",
+    "speaker": "William",
+    "scene": "B201_3051_Earlscastle_Keep2",
+    "en": "WHAT'S TAKING SO LONG?!",
+    "ko": "뭐가 그렇게 오래 걸려?!"
+  },
+  {
+    "key": "K04990",
+    "speaker": "Matthew",
+    "scene": "B201_3051_Earlscastle_Keep2",
+    "en": "I'm sorry, but I have to come in.",
+    "ko": "죄송합니다만, 들어가야겠습니다."
+  },
+  {
+    "key": "K04991",
+    "speaker": "Aliena",
+    "scene": "B201_3051_Earlscastle_Keep2",
+    "en": "Let me out!",
+    "ko": "내보내 줘!"
+  },
+  {
+    "key": "K04992",
+    "speaker": "Aliena",
+    "scene": "B201_3051_Earlscastle_Keep2",
+    "en": "Why am I fooling myself?",
+    "ko": "왜 스스로를 속이고 있는 거지?"
+  },
+  {
+    "key": "K04993",
+    "speaker": "Aliena",
+    "scene": "B201_3051_Earlscastle_Keep2",
+    "en": "There is nothing left.",
+    "ko": "남은 건 아무것도 없어."
+  },
+  {
+    "key": "K04994",
+    "speaker": "Hugh",
+    "scene": "B201_3062_Earlscastle_Well",
+    "en": "Oi! Who goes there?",
+    "ko": "어이! 거기 누구야?"
+  },
+  {
+    "key": "K04995",
+    "speaker": "Ugly",
+    "scene": "B201_3062_Earlscastle_Well",
+    "en": "It's the girl! He said we should stop her at all cost...",
+    "ko": "그 계집애다! 무슨 수를 써서라도 막으라고 했는데..."
+  },
+  {
+    "key": "K04996",
+    "speaker": "Hugh",
+    "scene": "B201_3062_Earlscastle_Well",
+    "en": "Come here!",
+    "ko": "이리 와!"
+  },
+  {
+    "key": "K04997",
+    "speaker": "Ugly",
+    "scene": "B201_3062_Earlscastle_Well",
+    "en": "Did you hear that?",
+    "ko": "방금 소리 들었어?"
+  },
+  {
+    "key": "K04998",
+    "speaker": "Hugh",
+    "scene": "B201_3062_Earlscastle_Well",
+    "en": "Look, the girl!",
+    "ko": "봐, 그 계집애다!"
+  },
+  {
+    "key": "K04999",
+    "speaker": "Ugly",
+    "scene": "B201_3062_Earlscastle_Well",
+    "en": "He said if she was too much trouble, then...",
+    "ko": "너무 골치 아프게 굴면 그때는..."
+  },
+  {
+    "key": "K05000",
+    "speaker": "Ugly",
+    "scene": "B201_3062_Earlscastle_Well",
+    "en": "It's the girl!",
+    "ko": "그 계집애다!"
+  },
+  {
+    "key": "K05001",
+    "speaker": "Hugh",
+    "scene": "B201_3062_Earlscastle_Well",
+    "en": "Let's get her!",
+    "ko": "잡아!"
+  },
+  {
+    "key": "K05002",
+    "speaker": "Aliena",
+    "scene": "B201_3062_Earlscastle_Well",
+    "en": "Maybe we can dive out.",
+    "ko": "잠수해서 빠져나갈 수 있을지도 몰라."
+  },
+  {
+    "key": "K05003",
+    "speaker": "Aliena",
+    "scene": "B201_3062_Earlscastle_Well",
+    "en": "No, it's too dark and Richard's ear is bleeding.",
+    "ko": "아니, 너무 어둡고 리처드 귀에서 피가 나고 있어."
+  },
+  {
+    "key": "K05004",
+    "speaker": "Aliena",
+    "scene": "B201_3062_Earlscastle_Well",
+    "en": "It has to be the gate.",
+    "ko": "성문으로 나가는 수밖에 없어."
+  },
+  {
+    "key": "K05005",
+    "speaker": "Aliena",
+    "scene": "B201_3062_Earlscastle_Well",
+    "en": "No, the weapons are not in there, either.",
+    "ko": "아니, 무기는 거기에도 없어."
+  },
+  {
+    "key": "K05006",
+    "speaker": "Clue/Note",
+    "scene": "B201_Clues",
+    "en": "Matthew hid some weapons next to a piece of red cloth.",
+    "ko": "매슈가 빨간 천 조각 옆에 무기를 좀 숨겨 뒀어."
+  },
+  {
+    "key": "K05007",
+    "speaker": "Clue/Note",
+    "scene": "B201_Clues",
+    "en": "If we calmed William's horse, we could flee.",
+    "ko": "윌리엄의 말을 진정시키면 도망칠 수 있을 거야."
+  },
+  {
+    "key": "K05008",
+    "speaker": "Clue/Note",
+    "scene": "B201_Clues",
+    "en": "Thank the Lord! Richard is alive.",
+    "ko": "주님 감사합니다! 리처드가 살아 있어."
+  },
+  {
+    "key": "K05009",
+    "speaker": "Clue/Note",
+    "scene": "B201_Clues",
+    "en": "Hamleigh wants me to get him some food.",
+    "ko": "햄리가 자기 먹을 걸 구해 오래."
+  },
+  {
+    "key": "K05010",
+    "speaker": "Aliena",
+    "scene": "B201_Cutscenes",
+    "en": "My name is Aliena of Shiring.",
+    "ko": "내 이름은 샤이어링의 알리에나다."
+  },
+  {
+    "key": "K05011",
+    "speaker": "Aliena",
+    "scene": "B201_Cutscenes",
+    "en": "I am the daughter of the Earl Bartholomew of Shiring.",
+    "ko": "나는 샤이어링의 바살러뮤 백작의 딸이다."
+  },
+  {
+    "key": "K05012",
+    "speaker": "Aliena",
+    "scene": "B201_Cutscenes",
+    "en": "At least I used to be, before my father was arrested for conspiring against the king.",
+    "ko": "적어도 아버지가 왕을 상대로 모반을 꾀한 죄로 체포되기 전까지는 그랬다."
+  },
+  {
+    "key": "K05013",
+    "speaker": "Aliena",
+    "scene": "B201_Cutscenes",
+    "en": "And a man I had once refused to marry took control of everything my family had ever owned.",
+    "ko": "그리고 내가 한때 청혼을 거절했던 사내가 우리 가문이 소유했던 모든 것을 차지했다."
+  },
+  {
+    "key": "K05014",
+    "speaker": "Aliena",
+    "scene": "B201_Cutscenes",
+    "en": "Including ourselves.",
+    "ko": "우리 자신까지도."
+  },
+  {
+    "key": "K05015",
+    "speaker": "Regan",
+    "scene": "B201_Cutscenes",
+    "en": "I always told you, your stubbornness would be your end.",
+    "ko": "네 고집 때문에 결국 이렇게 될 거라고 내가 늘 말했지."
+  },
+  {
+    "key": "K05016",
+    "speaker": "Aliena young poor chained",
+    "scene": "B201_Cutscenes",
+    "en": "Hush! I'll open yours next.",
+    "ko": "쉿! 다음엔 네 것도 풀어 줄게."
+  },
+  {
+    "key": "K05017",
+    "speaker": "Aliena young poor chained",
+    "scene": "B201_Cutscenes",
+    "en": "Can you stand?",
+    "ko": "일어설 수 있어?"
+  },
+  {
+    "key": "K05018",
+    "speaker": "Richard young poor chained",
+    "scene": "B201_Cutscenes",
+    "en": "I'll try.",
+    "ko": "해 볼게."
+  },
+  {
+    "key": "K05019",
+    "speaker": "Aliena",
+    "scene": "B201_Cutscenes",
+    "en": "Good. Then wait here. I'll find us a way to get out of here.",
+    "ko": "좋아. 그럼 여기서 기다려. 내가 빠져나갈 길을 찾아볼게."
+  },
+  {
+    "key": "K05020",
+    "speaker": "Richard young poor chained",
+    "scene": "B201_Cutscenes",
+    "en": "Let's take his horse!",
+    "ko": "저놈의 말을 훔쳐 타자!"
+  },
+  {
+    "key": "K05021",
+    "speaker": "Aliena",
+    "scene": "B201_Cutscenes",
+    "en": "Yes. Good idea. But first we need the weapons Matthew hid for us.",
+    "ko": "그래, 좋은 생각이야. 하지만 먼저 매슈가 숨겨 둔 무기가 필요해."
+  },
+  {
+    "key": "K05022",
+    "speaker": "Hugh",
+    "scene": "B201_Cutscenes",
+    "en": "Oi! You there! Stop!",
+    "ko": "어이! 거기 너희! 멈춰!"
+  },
+  {
+    "key": "K05023",
+    "speaker": "Ugly",
+    "scene": "B201_Cutscenes",
+    "en": "Cut 'em off!",
+    "ko": "길을 막아!"
+  },
+  {
+    "key": "K05024",
+    "speaker": "Choice",
+    "scene": "B201_D1",
+    "en": "”I didn't sleep well.”",
+    "ko": "“잠을 잘 못 잤어.”"
+  },
+  {
+    "key": "K05025",
+    "speaker": "Choice",
+    "scene": "B201_D1",
+    "en": "”You reap what you sow.”",
+    "ko": "“뿌린 대로 거두는 법이야.”"
+  },
+  {
+    "key": "K05026",
+    "speaker": "Choice",
+    "scene": "B201_D1",
+    "en": "”I can speak for myself, Matthew.”",
+    "ko": "“내 말은 내가 할 수 있네, 매슈.”"
+  },
+  {
+    "key": "K05027",
+    "speaker": "Choice",
+    "scene": "B201_D1",
+    "en": "”Your words cannot hurt me.”",
+    "ko": "“네 말 따윈 날 상처 입히지 못해.”"
+  },
+  {
+    "key": "K05028",
+    "speaker": "Choice",
+    "scene": "B201_D1",
+    "en": "”As if Maud would ever marry you.”",
+    "ko": "“모드가 너 따위와 결혼할 리가.”"
+  },
+  {
+    "key": "K05029",
+    "speaker": "Choice",
+    "scene": "B201_D1",
+    "en": "”I should walk it off?”",
+    "ko": "“나가서 바람 좀 쐬라고?”"
+  },
+  {
+    "key": "K05030",
+    "speaker": "Choice",
+    "scene": "B201_D1",
+    "en": "”But it's raining!”",
+    "ko": "“비가 오는데!”"
+  },
+  {
+    "key": "K05031",
+    "speaker": "Choice",
+    "scene": "B201_D1",
+    "en": "”All right.”",
+    "ko": "“알았어.”"
+  },
+  {
+    "key": "K05032",
+    "speaker": "Choice",
+    "scene": "B201_D1",
+    "en": "”Save your words. He won't listen.”",
+    "ko": "“말을 아끼게. 저놈은 듣지 않을 거야.”"
+  },
+  {
+    "key": "K05033",
+    "speaker": "William",
+    "scene": "B201_D01_William",
+    "en": "Eww! What's with your face?",
+    "ko": "우웩! 네 얼굴이 왜 그래?"
+  },
+  {
+    "key": "K05034",
+    "speaker": "William",
+    "scene": "B201_D01_William",
+    "en": "Your arrogance makes you ugly, did you know that?",
+    "ko": "오만함 때문에 네가 못생겨 보인다는 거 알고 있었어?"
+  },
+  {
+    "key": "K05035",
+    "speaker": "William",
+    "scene": "B201_D01_William",
+    "en": "Finally!",
+    "ko": "드디어!"
+  },
+  {
+    "key": "K05036",
+    "speaker": "William",
+    "scene": "B201_D01_William",
+    "en": "Just because I allowed you to sleep in my room doesn't mean you can make yourself cozy in there.",
+    "ko": "내 방에서 자게 해 줬다고 거기서 편하게 굴어도 된다는 뜻은 아니야."
+  },
+  {
+    "key": "K05037",
+    "speaker": "William",
+    "scene": "B201_D01_William",
+    "en": "That was quick. You certainly do know your place, don't you?",
+    "ko": "꽤 빠르군. 이제 네 분수를 제대로 아는 모양이지?"
+  },
+  {
+    "key": "K05038",
+    "speaker": "Aliena",
+    "scene": "B201_D01_William",
+    "en": "I didn't sleep well.",
+    "ko": "잠을 잘 못 잤어."
+  },
+  {
+    "key": "K05039",
+    "speaker": "William",
+    "scene": "B201_D01_William",
+    "en": "Were you lonely?",
+    "ko": "외로웠어?"
+  },
+  {
+    "key": "K05040",
+    "speaker": "Matthew",
+    "scene": "B201_D01_William",
+    "en": "We've all been sleeping poorly the last few weeks.",
+    "ko": "지난 몇 주간 저희 모두 잠을 설쳤습니다."
+  },
+  {
+    "key": "K05041",
+    "speaker": "Aliena",
+    "scene": "B201_D01_William",
+    "en": "You reap what you sow.",
+    "ko": "뿌린 대로 거두는 법이야."
+  },
+  {
+    "key": "K05042",
+    "speaker": "William",
+    "scene": "B201_D01_William",
+    "en": "Oh, there are a few things I would like to sow with you.",
+    "ko": "오, 너한테 씨 좀 뿌려 보고 싶은 게 몇 가지 있긴 한데."
+  },
+  {
+    "key": "K05043",
+    "speaker": "Matthew",
+    "scene": "B201_D01_William",
+    "en": "She didn't mean it. ",
+    "ko": "그런 뜻으로 하신 말씀이 아닙니다."
+  },
+  {
+    "key": "K05044",
+    "speaker": "Choice",
+    "scene": "B201_D01_William",
+    "en": "Your father will be the new earl soon. This castle will be yours.",
+    "ko": "아버님께서 곧 새 백작이 되실 겁니다. 이 성도 곧 차지하시게 될 겁니다."
+  },
+  {
+    "key": "K05045",
+    "speaker": "Choice",
+    "scene": "B201_D01_William",
+    "en": "There is no need to keep the lady and her brother hostage.",
+    "ko": "아가씨와 동생분을 인질로 붙잡아 두실 필요는 없습니다."
+  },
+  {
+    "key": "K05046",
+    "speaker": "Choice",
+    "scene": "B201_D01_William",
+    "en": "Maybe you should consider letting us go.",
+    "ko": "저희를 풀어 주시는 걸 고려해 보심이 어떻겠습니까."
+  },
+  {
+    "key": "K05047",
+    "speaker": "Aliena",
+    "scene": "B201_D01_William",
+    "en": "Matthew.",
+    "ko": "매슈."
+  },
+  {
+    "key": "K05048",
+    "speaker": "Aliena",
+    "scene": "B201_D01_William",
+    "en": "It's all right. I can speak for myself.",
+    "ko": "괜찮네. 내 말은 내가 할 수 있어."
+  },
+  {
+    "key": "K05049",
+    "speaker": "Aliena",
+    "scene": "B201_D01_William",
+    "en": "Save your words. He won't listen.",
+    "ko": "말을 아끼게. 저놈은 듣지 않을 거야."
+  },
+  {
+    "key": "K05050",
+    "speaker": "William",
+    "scene": "B201_D01_William",
+    "en": "Oi Walter!",
+    "ko": "어이, 월터!"
+  },
+  {
+    "key": "K05051",
+    "speaker": "William",
+    "scene": "B201_D01_William",
+    "en": "Looks like the princess needs a servant to do her talking.",
+    "ko": "공주님께서 대신 말해 줄 하인이 필요하신 모양이야."
+  },
+  {
+    "key": "K05052",
+    "speaker": "William",
+    "scene": "B201_D01_William",
+    "en": "Can't imagine why I ever wanted to marry that ugly bore.",
+    "ko": "저 못생긴 지루한 계집이랑 내가 왜 결혼하려 했는지 모르겠네."
+  },
+  {
+    "key": "K05053",
+    "speaker": "William",
+    "scene": "B201_D01_William",
+    "en": "A real lady—that's what I deserve. Maybe even Empress Maud.",
+    "ko": "진정한 귀부인—내게 걸맞은 건 그런 여자지. 어쩌면 모드 황후일지도 몰라."
+  },
+  {
+    "key": "K05054",
+    "speaker": "Choice",
+    "scene": "B201_D01_William",
+    "en": "Yes, I'll marry the empress, but I will keep on fucking her.",
+    "ko": "그래, 황후와 결혼은 하겠지만, 이년은 계속 따먹어 줄 거야."
+  },
+  {
+    "key": "K05055",
+    "speaker": "Aliena",
+    "scene": "B201_D01_William",
+    "en": "Your words cannot hurt me.",
+    "ko": "네 말 따윈 날 상처 입히지 못해."
+  },
+  {
+    "key": "K05056",
+    "speaker": "Aliena",
+    "scene": "B201_D01_William",
+    "en": "As if Maud would ever marry you.",
+    "ko": "모드가 너 따위와 결혼할 리가."
+  },
+  {
+    "key": "K05057",
+    "speaker": "William",
+    "scene": "B201_D01_William",
+    "en": "Shut up!",
+    "ko": "입 닥쳐!"
+  },
+  {
+    "key": "K05058",
+    "speaker": "Aliena",
+    "scene": "B201_D01_William",
+    "en": "I won't!",
+    "ko": "싫어!"
+  },
+  {
+    "key": "K05059",
+    "speaker": "William",
+    "scene": "B201_D01_William",
+    "en": "You have no say around here anymore.",
+    "ko": "넌 이제 여기서 말할 권리 따위 없어."
+  },
+  {
+    "key": "K05060",
+    "speaker": "Aliena",
+    "scene": "B201_D01_William",
+    "en": "I am still the daughter of your earl!",
+    "ko": "난 여전히 네 백작의 딸이야!"
+  },
+  {
+    "key": "K05061",
+    "speaker": "William",
+    "scene": "B201_D01_William",
+    "en": "You're a common whore, that's what you are.",
+    "ko": "넌 그저 천한 창녀일 뿐이야, 그게 네 정체라고."
+  },
+  {
+    "key": "K05062",
+    "speaker": "Aliena",
+    "scene": "B201_D01_William",
+    "en": "Oh, how you must enjoy your revenge.",
+    "ko": "아, 복수하는 기분이 아주 좋겠구나."
+  },
+  {
+    "key": "K05063",
+    "speaker": "William",
+    "scene": "B201_D01_William",
+    "en": "You're just getting what you deserve.",
+    "ko": "넌 네가 자초한 대가를 치르는 것뿐이야."
+  },
+  {
+    "key": "K05064",
+    "speaker": "Aliena",
+    "scene": "B201_D01_William",
+    "en": "All this just because I wouldn't marry you.",
+    "ko": "겨우 너와 결혼하지 않겠다고 해서 이 모든 짓을 벌이는 거야."
+  },
+  {
+    "key": "K05065",
+    "speaker": "William",
+    "scene": "B201_D01_William",
+    "en": "SHUT UP!",
+    "ko": "입 닥치라고!"
+  },
+  {
+    "key": "K05066",
+    "speaker": "Aliena",
+    "scene": "B201_D01_William",
+    "en": "You are a sad man, who knows nothing but cruelty.",
+    "ko": "넌 잔혹함밖에는 모르는 한심한 사내야."
+  },
+  {
+    "key": "K05067",
+    "speaker": "Aliena",
+    "scene": "B201_D01_William",
+    "en": "God shall punish you for this.",
+    "ko": "하느님께서 이 일로 너에게 벌을 내리실 거야."
+  },
+  {
+    "key": "K05068",
+    "speaker": "William",
+    "scene": "B201_D01_William",
+    "en": "I am the cruel one?",
+    "ko": "내가 잔혹하다고?"
+  },
+  {
+    "key": "K05069",
+    "speaker": "William",
+    "scene": "B201_D01_William",
+    "en": "You renounced our wedding and made me the laughing stock of the entire shire!",
+    "ko": "네가 우리 혼인을 물리고 날 온 백작령의 웃음거리로 만들었잖아!"
+  },
+  {
+    "key": "K05070",
+    "speaker": "Walter",
+    "scene": "B201_D01_William",
+    "en": "Stop! Both of you.",
+    "ko": "그만! 둘 다 멈춰."
+  },
+  {
+    "key": "K05071",
+    "speaker": "Walter",
+    "scene": "B201_D01_William",
+    "en": "Go outside, girl. Walk it off.",
+    "ko": "밖에 나가 있어, 아가씨. 바람 좀 쐬고 와."
+  },
+  {
+    "key": "K05072",
+    "speaker": "William",
+    "scene": "B201_D01_William",
+    "en": "Why don't we start right here on your father's table?",
+    "ko": "당장 여기 네 애비 식탁 위에서 시작해 볼까?"
+  },
+  {
+    "key": "K05073",
+    "speaker": "Walter",
+    "scene": "B201_D01_William",
+    "en": "Don't. ",
+    "ko": "그만해."
+  },
+  {
+    "key": "K05074",
+    "speaker": "Walter",
+    "scene": "B201_D01_William",
+    "en": "Not until your father has spoken to the king.",
+    "ko": "아버님이 왕과 이야기를 나누기 전까진 안 돼."
+  },
+  {
+    "key": "K05075",
+    "speaker": "Walter",
+    "scene": "B201_D01_William",
+    "en": "You, girl, go outside. Get some air.",
+    "ko": "너, 아가씨, 밖으로 나가. 바람 좀 쐬고 와."
+  },
+  {
+    "key": "K05076",
+    "speaker": "Aliena",
+    "scene": "B201_D01_William",
+    "en": "I should walk it off?",
+    "ko": "나가서 바람 좀 쐬라고?"
+  },
+  {
+    "key": "K05077",
+    "speaker": "Aliena",
+    "scene": "B201_D01_William",
+    "en": "But it's raining!",
+    "ko": "비가 오는데!"
+  },
+  {
+    "key": "K05078",
+    "speaker": "Aliena",
+    "scene": "B201_D01_William",
+    "en": "All right. I shall do so gladly.",
+    "ko": "알았어. 기꺼이 그래 주지."
+  },
+  {
+    "key": "K05079",
+    "speaker": "Walter",
+    "scene": "B201_D01_William",
+    "en": "Anything you need, William?",
+    "ko": "필요한 거 있어, 윌리엄?"
+  },
+  {
+    "key": "K05080",
+    "speaker": "William",
+    "scene": "B201_D01_William",
+    "en": "Tell the bitch to get me something to eat. I'm starving.",
+    "ko": "저 년한테 먹을 걸 좀 가져오라고 해. 배고파 죽겠어."
+  },
+  {
+    "key": "K05081",
+    "speaker": "Walter",
+    "scene": "B201_D01_William",
+    "en": "You heard him. Go. Now.",
+    "ko": "들었지. 어서 가."
+  },
+  {
+    "key": "K05082",
+    "speaker": "Choice",
+    "scene": "B201_D2",
+    "en": "”There isn't.”",
+    "ko": "“없어.”"
+  },
+  {
+    "key": "K05083",
+    "speaker": "Choice",
+    "scene": "B201_D2",
+    "en": "”Would you rather have some meat?”",
+    "ko": "“차라리 고기가 나을까?”"
+  },
+  {
+    "key": "K05084",
+    "speaker": "Choice",
+    "scene": "B201_D2",
+    "en": "”Does it matter what you choke on?”",
+    "ko": "“뭘 먹다 목이 막혀 죽든 상관있어?”"
+  },
+  {
+    "key": "K05085",
+    "speaker": "Choice",
+    "scene": "B201_D2",
+    "en": "”This is all I've found.”",
+    "ko": "“찾은 건 이게 전부야.”"
+  },
+  {
+    "key": "K05086",
+    "speaker": "Choice",
+    "scene": "B201_D2",
+    "en": "”This is all you'll ever get from me.”",
+    "ko": "“네가 나한테서 얻을 수 있는 건 이게 전부야.”"
+  },
+  {
+    "key": "K05087",
+    "speaker": "Aliena",
+    "scene": "B201_D02_William",
+    "en": "Your food.",
+    "ko": "네 음식이야."
+  },
+  {
+    "key": "K05088",
+    "speaker": "William",
+    "scene": "B201_D02_William",
+    "en": "Is that all?",
+    "ko": "이게 다야?"
+  },
+  {
+    "key": "K05089",
+    "speaker": "Aliena",
+    "scene": "B201_D02_William",
+    "en": "After your knights raided the castle, this is all they left.",
+    "ko": "네 기사들이 성을 약탈한 뒤로 남은 건 이것뿐이야."
+  },
+  {
+    "key": "K05090",
+    "speaker": "William",
+    "scene": "B201_D02_William",
+    "en": "There must be more!",
+    "ko": "더 있을 거 아니야!"
+  },
+  {
+    "key": "K05091",
+    "speaker": "William",
+    "scene": "B201_D02_William",
+    "en": "Eww! What is this?!",
+    "ko": "우웩! 이게 뭐야?!"
+  },
+  {
+    "key": "K05092",
+    "speaker": "Aliena",
+    "scene": "B201_D02_William",
+    "en": "There isn't.",
+    "ko": "없어."
+  },
+  {
+    "key": "K05093",
+    "speaker": "Aliena",
+    "scene": "B201_D02_William",
+    "en": "If you don't believe me, then go on and look for yourself.",
+    "ko": "못 믿겠으면 직접 가서 찾아보든가."
+  },
+  {
+    "key": "K05094",
+    "speaker": "Aliena",
+    "scene": "B201_D02_William",
+    "en": "Would you rather have some meat?",
+    "ko": "차라리 고기가 나을까?"
+  },
+  {
+    "key": "K05095",
+    "speaker": "William",
+    "scene": "B201_D02_William",
+    "en": "Eww! You—",
+    "ko": "우웩! 이—"
+  },
+  {
+    "key": "K05096",
+    "speaker": "Aliena",
+    "scene": "B201_D02_William",
+    "en": "Does it matter what you choke on?",
+    "ko": "뭘 먹다 목이 막혀 죽든 상관있어?"
+  },
+  {
+    "key": "K05097",
+    "speaker": "William",
+    "scene": "B201_D02_William",
+    "en": "Don't you dare!",
+    "ko": "감히 그러기만 해 봐!"
+  },
+  {
+    "key": "K05098",
+    "speaker": "William",
+    "scene": "B201_D02_William",
+    "en": "Hey! I'm talking to you!",
+    "ko": "야! 너한테 말하고 있잖아!"
+  },
+  {
+    "key": "K05099",
+    "speaker": "Aliena",
+    "scene": "B201_D02_William",
+    "en": "This is all I've found.",
+    "ko": "찾은 건 이게 전부야."
+  },
+  {
+    "key": "K05100",
+    "speaker": "Aliena",
+    "scene": "B201_D02_William",
+    "en": "This is all you'll ever get from me.",
+    "ko": "네가 나한테서 얻을 수 있는 건 이게 전부야."
+  },
+  {
+    "key": "K05101",
+    "speaker": "William",
+    "scene": "B201_D02_William",
+    "en": "Oh, we will see about that!",
+    "ko": "오, 어디 두고 보자고!"
+  },
+  {
+    "key": "K05102",
+    "speaker": "Choice",
+    "scene": "B201_D3",
+    "en": "”How are you managing?”",
+    "ko": "“어떻게 버티고 있어?”"
+  },
+  {
+    "key": "K05103",
+    "speaker": "Choice",
+    "scene": "B201_D3",
+    "en": "”I will get us out.”",
+    "ko": "“우릴 여기서 꺼내 줄게.”"
+  },
+  {
+    "key": "K05104",
+    "speaker": "Choice",
+    "scene": "B201_D3",
+    "en": "”Don't do anything stupid.”",
+    "ko": "“어리석은 짓은 하지 마.”"
+  },
+  {
+    "key": "K05105",
+    "speaker": "Choice",
+    "scene": "B201_D3",
+    "en": "”Have you seen my red scarf?”",
+    "ko": "“내 빨간 목도리 못 봤어?”"
+  },
+  {
+    "key": "K05106",
+    "speaker": "Choice",
+    "scene": "B201_D3",
+    "en": "”You really haven't seen my scarf?”",
+    "ko": "“내 목도리 정말 못 봤어?”"
+  }
+]

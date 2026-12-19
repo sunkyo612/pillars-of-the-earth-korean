@@ -1,0 +1,1815 @@
+[
+  {
+    "key": "K06215",
+    "speaker": "Aliena",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Do you know the stable boy working at ”The Boar”?",
+    "ko": "“멧돼지 여관”에서 일하는 마구간 소년을 아세요?"
+  },
+  {
+    "key": "K06216",
+    "speaker": "bubble winchestermonk1",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Of course not. This so-called ”Boar” is a place of sin. ",
+    "ko": "알 리가 있나. 그 “멧돼지”라는 곳은 죄악의 소굴이다."
+  },
+  {
+    "key": "K06217",
+    "speaker": "Aliena",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "He said he doesn't know the boy.",
+    "ko": "그 아이는 모른대."
+  },
+  {
+    "key": "K06218",
+    "speaker": "Aliena",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "We are looking for a priest.",
+    "ko": "사제를 한 분 찾고 있어요."
+  },
+  {
+    "key": "K06219",
+    "speaker": "bubble winchestermonk1",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Well, you have found one.",
+    "ko": "그럼 찾았구나."
+  },
+  {
+    "key": "K06220",
+    "speaker": "Richard 401",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "No, you don't understand—",
+    "ko": "아니, 그게 아니라—"
+  },
+  {
+    "key": "K06221",
+    "speaker": "Richard 401",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Our father, Earl Bartholomew, gave a priest money to keep for us.",
+    "ko": "저희 아버지 바살러뮤 백작께서 사제에게 저희 몫의 돈을 맡기셨어요."
+  },
+  {
+    "key": "K06222",
+    "speaker": "bubble winchestermonk1",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "If he gave it to a priest, then your money is undoubtedly in safe hands.",
+    "ko": "사제에게 맡겼다면 그 돈은 틀림없이 안전할 게다."
+  },
+  {
+    "key": "K06223",
+    "speaker": "bubble winchestermonk1",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Where was this?",
+    "ko": "어디서 맡겼느냐?"
+  },
+  {
+    "key": "K06224",
+    "speaker": "Aliena",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Near the West Gate.",
+    "ko": "서문 근처에서요."
+  },
+  {
+    "key": "K06225",
+    "speaker": "bubble winchestermonk1",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "You should ask someone there, then.",
+    "ko": "그럼 거기 있는 사람에게 물어보거라."
+  },
+  {
+    "key": "K06226",
+    "speaker": "Richard 401",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "We will. Thank you, Father.",
+    "ko": "그럴게요. 감사합니다, 신부님."
+  },
+  {
+    "key": "K06227",
+    "speaker": "Aliena",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "The monk advised us to ask someone near the West Gate.",
+    "ko": "수도사님이 서문 근처에서 물어보래."
+  },
+  {
+    "key": "K06228",
+    "speaker": "Aliena",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "He looks friendly enough...",
+    "ko": "꽤 친절해 보이는데..."
+  },
+  {
+    "key": "K06229",
+    "speaker": "Aliena",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Maybe he can help.",
+    "ko": "도와줄지도 몰라."
+  },
+  {
+    "key": "K06230",
+    "speaker": "bubble winchestermonk1",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "A donation?",
+    "ko": "헌금이냐?"
+  },
+  {
+    "key": "K06231",
+    "speaker": "bubble winchestermonk1",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "I gladly accept.",
+    "ko": "기꺼이 받으마."
+  },
+  {
+    "key": "K06232",
+    "speaker": "bubble winchestermonk1",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "But one penny will do.",
+    "ko": "하지만 한 푼이면 충분하다."
+  },
+  {
+    "key": "K06233",
+    "speaker": "bubble winchestermonk1",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Here is the other.",
+    "ko": "나머지는 돌려주마."
+  },
+  {
+    "key": "K06234",
+    "speaker": "Aliena",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Do you know ”The Boar”?",
+    "ko": "“멧돼지 여관”을 아세요?"
+  },
+  {
+    "key": "K06235",
+    "speaker": "Richard 401",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "A priest we're looking for might be there.",
+    "ko": "저희가 찾는 사제가 거기 있을지도 몰라요."
+  },
+  {
+    "key": "K06236",
+    "speaker": "bubble winchestermonk1",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "A man of God would not set foot in a place like that.",
+    "ko": "하느님의 사람이라면 그런 곳에 발을 들이지 않는다."
+  },
+  {
+    "key": "K06237",
+    "speaker": "bubble winchestermonk1",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "And neither should you, children.",
+    "ko": "너희도 마찬가지다, 얘들아."
+  },
+  {
+    "key": "K06238",
+    "speaker": "Aliena",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "I'm afraid the monk won't be much help here.",
+    "ko": "이 일엔 수도사님이 별 도움이 안 되겠어."
+  },
+  {
+    "key": "K06239",
+    "speaker": "Aliena",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Do you know where we can find Father Ralph of St. Michael?",
+    "ko": "성 미카엘 교회의 랠프 신부님을 어디서 뵐 수 있을까요?"
+  },
+  {
+    "key": "K06240",
+    "speaker": "bubble winchestermonk1",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Father Ralph?",
+    "ko": "랠프 신부?"
+  },
+  {
+    "key": "K06241",
+    "speaker": "bubble winchestermonk1",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Yes, well...",
+    "ko": "음, 그래..."
+  },
+  {
+    "key": "K06242",
+    "speaker": "bubble winchestermonk1",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "You need to follow the High Street toward the East Gate, but turn left and then right into Fleshmonger Street.",
+    "ko": "하이 스트리트를 따라 동문 쪽으로 가다가, 왼쪽으로 꺾은 다음 오른쪽 플레시몽거 거리로 들어가거라."
+  },
+  {
+    "key": "K06243",
+    "speaker": "bubble winchestermonk1",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Cross the small bridge toward the eastern city wall.",
+    "ko": "작은 다리를 건너 동쪽 성벽 쪽으로 가면 된다."
+  },
+  {
+    "key": "K06244",
+    "speaker": "bubble winchestermonk1",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "And that's where you'll find St. Michael. And Father Ralph.",
+    "ko": "거기에 성 미카엘 교회가 있다. 랠프 신부도 거기 있고."
+  },
+  {
+    "key": "K06245",
+    "speaker": "bubble winchestermonk1",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Godspeed to you. I hope you'll find what you're looking for.",
+    "ko": "주께서 함께하시길. 찾는 것을 꼭 찾기 바란다."
+  },
+  {
+    "key": "K06246",
+    "speaker": "Aliena",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Can you tell us again how to find Father Ralph?",
+    "ko": "랠프 신부님 계신 곳을 한 번만 더 알려 주시겠어요?"
+  },
+  {
+    "key": "K06247",
+    "speaker": "Aliena",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Have you seen a young man with a green cap?",
+    "ko": "초록색 모자를 쓴 소년을 보셨어요?"
+  },
+  {
+    "key": "K06248",
+    "speaker": "bubble winchestermonk3",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "I think I have!",
+    "ko": "본 것 같구나!"
+  },
+  {
+    "key": "K06249",
+    "speaker": "bubble winchestermonk3",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "I don't know. I'm sorry.",
+    "ko": "모르겠구나. 미안하다."
+  },
+  {
+    "key": "K06250",
+    "speaker": "Aliena",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "They said the boy came by—that's all they know.",
+    "ko": "소년이 지나가긴 했대—아는 건 그게 다래."
+  },
+  {
+    "key": "K06251",
+    "speaker": "bubble winchestermonk2",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Oh, more pilgrims?",
+    "ko": "오, 순례자가 더 왔나?"
+  },
+  {
+    "key": "K06252",
+    "speaker": "bubble winchestermonk3",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "How wonderful, Brother Bernardus!",
+    "ko": "잘됐습니다, 베르나르두스 형제님!"
+  },
+  {
+    "key": "K06253",
+    "speaker": "bubble winchestermonk3",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Does that mean we can now depart for the cathedral of St. Swithun?",
+    "ko": "그럼 이제 성 스위딘 대성당으로 떠나는 겁니까?"
+  },
+  {
+    "key": "K06254",
+    "speaker": "bubble winchestermonk4",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Praise be! St. Swithun will heal my foot... Ow.",
+    "ko": "주를 찬미하라! 성 스위딘께서 내 발을 고쳐 주실 거야... 아야."
+  },
+  {
+    "key": "K06255",
+    "speaker": "bubble winchestermonk3",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "And my eyes, Brother Bernardus! Praise be!",
+    "ko": "제 눈도요, 베르나르두스 형제님! 주를 찬미하라!"
+  },
+  {
+    "key": "K06256",
+    "speaker": "Richard 401",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "But we're not pilgrims...",
+    "ko": "저희는 순례자가 아닌데요..."
+  },
+  {
+    "key": "K06257",
+    "speaker": "Aliena",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "We are looking for a priest our father met right here at the West Gate.",
+    "ko": "저희 아버지가 바로 이 서문에서 만난 사제를 찾고 있어요."
+  },
+  {
+    "key": "K06258",
+    "speaker": "Richard 401",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "It was about three weeks ago.",
+    "ko": "한 3주쯤 전이었어요."
+  },
+  {
+    "key": "K06259",
+    "speaker": "bubble winchestermonk2",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Sorry, my children. We only just arrived here.",
+    "ko": "미안하구나, 얘들아. 우리는 막 도착했단다."
+  },
+  {
+    "key": "K06260",
+    "speaker": "bubble winchestermonk2",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "We are here to visit the shrine of St. Swithun.",
+    "ko": "성 스위딘의 성물함을 참배하러 왔거든."
+  },
+  {
+    "key": "K06261",
+    "speaker": "bubble winchestermonk4",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Surely St. Swithun will help you with your ear my boy.",
+    "ko": "성 스위딘께서 네 귀도 분명 고쳐 주실 게다, 얘야."
+  },
+  {
+    "key": "K06262",
+    "speaker": "bubble winchestermonk4",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Praise be!",
+    "ko": "주를 찬미하라!"
+  },
+  {
+    "key": "K06263",
+    "speaker": "bubble winchestermonk4",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Oh—ow!—I'm so happy my foot is going to be all right!",
+    "ko": "오—아야!—내 발이 나을 생각을 하니 너무 기쁘구나!"
+  },
+  {
+    "key": "K06264",
+    "speaker": "bubble winchestermonk3",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Can you see the other pilgrims already, Brother Bernardus?",
+    "ko": "다른 순례자들이 벌써 보입니까, 베르나르두스 형제님?"
+  },
+  {
+    "key": "K06265",
+    "speaker": "bubble winchestermonk2",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Not yet, Brother Peter. Not yet.",
+    "ko": "아직이네, 피터 형제. 아직."
+  },
+  {
+    "key": "K06266",
+    "speaker": "Aliena",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "They don't know—they're not from around here.",
+    "ko": "모른대—이 동네 분들이 아니래."
+  },
+  {
+    "key": "K06267",
+    "speaker": "Aliena",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "We're looking for an inn called ”The Boar.”",
+    "ko": "“멧돼지 여관”을 찾고 있어요."
+  },
+  {
+    "key": "K06268",
+    "speaker": "bubble winchestermonk3",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Oh, can you recommend it?",
+    "ko": "오, 거기 괜찮은 곳이냐?"
+  },
+  {
+    "key": "K06269",
+    "speaker": "bubble winchestermonk2",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "That's not what we came here for, brothers.",
+    "ko": "우리가 그러려고 온 게 아니잖나, 형제들."
+  },
+  {
+    "key": "K06270",
+    "speaker": "bubble winchestermonk2",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "I'm sorry, children. We are not from around here.",
+    "ko": "미안하구나, 얘들아. 우리는 이곳 사람이 아니란다."
+  },
+  {
+    "key": "K06271",
+    "speaker": "Aliena",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "They don't know where ”The Boar” is.",
+    "ko": "“멧돼지 여관”이 어딘지 모른대."
+  },
+  {
+    "key": "K06272",
+    "speaker": "Aliena",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Have you run into a priest named Father Ralph?",
+    "ko": "랠프 신부라는 사제를 만나신 적 있어요?"
+  },
+  {
+    "key": "K06273",
+    "speaker": "bubble winchestermonk2",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "I think I know at least three priests named Ralph.",
+    "ko": "랠프라는 사제라면 적어도 셋은 아는 것 같은데."
+  },
+  {
+    "key": "K06274",
+    "speaker": "Richard 401",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "He's from St. Michael's—a church here in Winchester.",
+    "ko": "성 미카엘 교회 분이에요—여기 윈체스터에 있는 교회요."
+  },
+  {
+    "key": "K06275",
+    "speaker": "bubble winchestermonk2",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Ah, no. Then we don't know.",
+    "ko": "아, 그럼 모르겠구나."
+  },
+  {
+    "key": "K06276",
+    "speaker": "bubble winchestermonk2",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "We are not from Winchester, you see?",
+    "ko": "우리는 윈체스터 사람이 아니거든, 알겠니?"
+  },
+  {
+    "key": "K06277",
+    "speaker": "Aliena",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "The monks don't know anything.",
+    "ko": "수도사님들은 아무것도 몰라."
+  },
+  {
+    "key": "K06278",
+    "speaker": "Aliena",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Do you know a stable boy with a green cap?",
+    "ko": "초록색 모자를 쓴 마구간 소년 아세요?"
+  },
+  {
+    "key": "K06279",
+    "speaker": "bubble winchesterwhore1",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "The little piglet working at ”The Boar”?",
+    "ko": "“멧돼지 여관”에서 일하는 그 꼬마 돼지 새끼?"
+  },
+  {
+    "key": "K06280",
+    "speaker": "bubble winchesterwhore1",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Of course, he earns a little on the side just down the road.",
+    "ko": "알지, 저 길 아래서 부업으로 푼돈도 벌어."
+  },
+  {
+    "key": "K06281",
+    "speaker": "bubble winchesterwhore2",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "On the High Street. East end of the cathedral.",
+    "ko": "하이 스트리트야. 대성당 동쪽 끝."
+  },
+  {
+    "key": "K06282",
+    "speaker": "bubble winchesterwhore1",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "But don't get your hopes up!",
+    "ko": "근데 너무 기대하진 마!"
+  },
+  {
+    "key": "K06283",
+    "speaker": "bubble winchesterwhore1",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Mary already has an eye on him!",
+    "ko": "메리가 벌써 찜해 놨거든!"
+  },
+  {
+    "key": "K06284",
+    "speaker": "bubble winchesterwhore2",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Oh, you're horrible! (laughs)",
+    "ko": "어머, 너 진짜 못됐다! (웃음)"
+  },
+  {
+    "key": "K06285",
+    "speaker": "Aliena",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "They said we can find the boy near the High Street—at the east end of the cathedral.",
+    "ko": "소년은 하이 스트리트 근처—대성당 동쪽 끝에 있대."
+  },
+  {
+    "key": "K06286",
+    "speaker": "bubble winchesterwhore1",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Ah, look at that handsome young man!",
+    "ko": "어머, 저 잘생긴 도련님 좀 봐!"
+  },
+  {
+    "key": "K06287",
+    "speaker": "Richard 401",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Ah...ergh. Good day, my ladies.",
+    "ko": "아...어흠. 안녕하세요, 숙녀분들."
+  },
+  {
+    "key": "K06288",
+    "speaker": "bubble winchesterwhore1",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "So well-spoken! And look—he even has a battle scar.",
+    "ko": "말씨도 곱네! 저것 봐—전투 흉터까지 있어."
+  },
+  {
+    "key": "K06289",
+    "speaker": "bubble winchesterwhore1",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Like what you see, handsome?",
+    "ko": "마음에 들어, 잘생긴 도련님?"
+  },
+  {
+    "key": "K06290",
+    "speaker": "bubble winchesterwhore2",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "You can ride two of us, young lord—if you can pay!",
+    "ko": "돈만 내면 우리 둘 다 올라타도 돼, 젊은 나리!"
+  },
+  {
+    "key": "K06291",
+    "speaker": "Aliena",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Have you seen a priest?",
+    "ko": "사제를 보셨나요?"
+  },
+  {
+    "key": "K06292",
+    "speaker": "Aliena",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Our father met him here at the West Gate. He owes us money.",
+    "ko": "저희 아버지가 여기 서문에서 만난 분이에요. 저희한테 돈을 빚졌어요."
+  },
+  {
+    "key": "K06293",
+    "speaker": "bubble winchesterwhore2",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Oh, you're talking about him!",
+    "ko": "어머, 그 사람 얘기구나!"
+  },
+  {
+    "key": "K06294",
+    "speaker": "bubble winchesterwhore1",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "That's where he got all that money!",
+    "ko": "그 돈이 다 거기서 난 거였네!"
+  },
+  {
+    "key": "K06295",
+    "speaker": "bubble winchesterwhore2",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "He even paid for Mary's dress. He didn't want to at first!",
+    "ko": "메리 드레스값까지 내줬잖아. 처음엔 안 내려고 하더니!"
+  },
+  {
+    "key": "K06296",
+    "speaker": "bubble winchesterwhore1",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "All she had to do was stroke his bald head.",
+    "ko": "걔가 대머리 한 번 쓰다듬어 주니까 바로 내더라."
+  },
+  {
+    "key": "K06297",
+    "speaker": "Aliena",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Where is the priest? What's his name?",
+    "ko": "그 사제는 어디 있어요? 이름이 뭐예요?"
+  },
+  {
+    "key": "K06298",
+    "speaker": "bubble winchesterwhore2",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Dunno his name. But he's a regular at that one inn.",
+    "ko": "이름은 몰라. 근데 어떤 여관 단골이야."
+  },
+  {
+    "key": "K06299",
+    "speaker": "bubble winchesterwhore1",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "The Boar, close by the North Gate. Smells like piss there.",
+    "ko": "“멧돼지 여관”, 북문 근처. 거기 오줌 냄새 나."
+  },
+  {
+    "key": "K06300",
+    "speaker": "bubble winchesterwhore1",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Shall I teach you, love? How to fuck a man? ...Or a woman?",
+    "ko": "가르쳐 줄까, 아가씨? 남자랑 씹하는 법? ...아니면 여자랑?"
+  },
+  {
+    "key": "K06301",
+    "speaker": "bubble winchesterwhore2",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "You could make a fortune with that little mouth of yours!",
+    "ko": "그 조그만 입이면 한밑천 잡겠는데!"
+  },
+  {
+    "key": "K06302",
+    "speaker": "bubble winchesterwhore1",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "But in a year you'll look like me!",
+    "ko": "근데 1년 지나면 나처럼 될걸!"
+  },
+  {
+    "key": "K06303",
+    "speaker": "Aliena",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "She said we should look for the priest at ”The Boar.”",
+    "ko": "“멧돼지 여관”에서 사제를 찾아보래."
+  },
+  {
+    "key": "K06304",
+    "speaker": "Aliena",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "I doubt the whores know more—they didn't even know the priest's name.",
+    "ko": "창녀들이 더 아는 건 없을 거야—사제 이름도 몰랐잖아."
+  },
+  {
+    "key": "K06305",
+    "speaker": "Clue/Note",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "The man said we should ask the stable boy.",
+    "ko": "그 아저씨가 마구간 소년한테 물어보래."
+  },
+  {
+    "key": "K06306",
+    "speaker": "Clue/Note",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "I don't know. Monks don't frequent taverns, do they?",
+    "ko": "모르겠어. 수도사가 술집에 드나들진 않잖아, 그렇지?"
+  },
+  {
+    "key": "K06307",
+    "speaker": "Clue/Note",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Absolutely not! Not if he was to earn Father's trust.",
+    "ko": "절대 아니지! 아버지의 신임을 얻으려면 그럴 리가 없어."
+  },
+  {
+    "key": "K06308",
+    "speaker": "Clue/Note",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Allie, this is stupid! Let's look for the monk!",
+    "ko": "앨리, 이건 바보짓이야! 수도사를 찾자!"
+  },
+  {
+    "key": "K06309",
+    "speaker": "Clue/Note",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "This is the place, but it looks closed.",
+    "ko": "여기가 맞는데, 문을 닫은 것 같아."
+  },
+  {
+    "key": "K06310",
+    "speaker": "Clue/Note",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Erm...excuse me. We're looking for a priest who stole our money.",
+    "ko": "저기...실례합니다. 저희 돈을 훔쳐 간 사제를 찾고 있어요."
+  },
+  {
+    "key": "K06311",
+    "speaker": "Clue/Note",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Word is he comes to this place regularly.",
+    "ko": "이곳에 자주 온다고 들었어요."
+  },
+  {
+    "key": "K06312",
+    "speaker": "Clue/Note",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "A priest? Sorry, dear children, I don't seem to be able to recall anyone—",
+    "ko": "사제라? 미안하다, 얘들아, 아무리 생각해도 떠오르는 사람이—"
+  },
+  {
+    "key": "K06313",
+    "speaker": "Clue/Note",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "(he burps)",
+    "ko": "(트림한다)"
+  },
+  {
+    "key": "K06314",
+    "speaker": "Clue/Note",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "—anyone who fits that description.",
+    "ko": "—그런 사람은 없구나."
+  },
+  {
+    "key": "K06315",
+    "speaker": "Clue/Note",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "That little stable boy might know. He knows everyone who comes and goes.",
+    "ko": "그 꼬마 마구간 녀석은 알지도 모르지. 드나드는 사람은 다 알거든."
+  },
+  {
+    "key": "K06316",
+    "speaker": "Clue/Note",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Where can we find him?",
+    "ko": "그 애는 어디 있어요?"
+  },
+  {
+    "key": "K06317",
+    "speaker": "Clue/Note",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "When he's not workin' at ”The Boar” he's doin' small chores 'round town.",
+    "ko": "“멧돼지 여관”에서 일 안 할 땐 동네에서 자잘한 심부름을 하지."
+  },
+  {
+    "key": "K06318",
+    "speaker": "Clue/Note",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Always busy, the little chap. Wears a green cap. Adorable, I tell you.",
+    "ko": "늘 바쁜 꼬맹이야. 초록색 모자를 써. 아주 귀엽다니까."
+  },
+  {
+    "key": "K06319",
+    "speaker": "Clue/Note",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "The priest was here, but he isn't now.",
+    "ko": "사제가 여기 왔었는데, 지금은 없어."
+  },
+  {
+    "key": "K06320",
+    "speaker": "bubble stableboy",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "That's what you get when you work with half-wits.",
+    "ko": "멍청이들이랑 일하면 꼭 이렇게 된다니까."
+  },
+  {
+    "key": "K06321",
+    "speaker": "bubble stableboy",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "How am I supposed to move this barrel, if it's twice as heavy as me?",
+    "ko": "나보다 두 배는 무거운 통을 나더러 어떻게 옮기라는 거야?"
+  },
+  {
+    "key": "K06322",
+    "speaker": "bubble stableboy",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "(moans trying to lift the barrel)",
+    "ko": "(통을 들어 올리려고 끙끙댄다)"
+  },
+  {
+    "key": "K06323",
+    "speaker": "Richard 401",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Let me help.",
+    "ko": "내가 도와줄게."
+  },
+  {
+    "key": "K06324",
+    "speaker": "bubble stableboy",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Very impressive. Thank you for that!",
+    "ko": "대단한데요. 고마워요!"
+  },
+  {
+    "key": "K06325",
+    "speaker": "bubble stableboy",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "I'm always telling them, if you want me to restock your kitchen, don't let them cram the barrels to the brim.",
+    "ko": "부엌 채워 달라고 할 거면 통을 꽉꽉 채우지 말라고 늘 말하는데."
+  },
+  {
+    "key": "K06326",
+    "speaker": "bubble stableboy",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "So, what was it you wanted to know?",
+    "ko": "그래서, 뭘 알고 싶다고 했죠?"
+  },
+  {
+    "key": "K06327",
+    "speaker": "Aliena",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Can you help us? We are looking for a priest. ",
+    "ko": "도와줄 수 있니? 사제를 한 분 찾고 있어."
+  },
+  {
+    "key": "K06328",
+    "speaker": "Aliena",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "He talked to our father near the West Gate.",
+    "ko": "서문 근처에서 우리 아버지랑 얘기했던 분이야."
+  },
+  {
+    "key": "K06329",
+    "speaker": "bubble stableboy",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Is that all you've got? ",
+    "ko": "그게 다예요?"
+  },
+  {
+    "key": "K06330",
+    "speaker": "bubble stableboy",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "I'm sorry. But come back if you learn more. I know quite a few monks in this city.",
+    "ko": "미안해요. 그래도 뭘 더 알게 되면 다시 와요. 이 도시 수도사라면 꽤 많이 아니까."
+  },
+  {
+    "key": "K06331",
+    "speaker": "Aliena",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "The boy told us to come back, as soon as we learned more.",
+    "ko": "뭘 더 알게 되면 바로 다시 오래."
+  },
+  {
+    "key": "K06332",
+    "speaker": "Aliena",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Do you know a monk who frequents ”The Boar” a lot?",
+    "ko": "“멧돼지 여관”에 자주 드나드는 수도사 알아?"
+  },
+  {
+    "key": "K06333",
+    "speaker": "bubble stableboy",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "”The Boar”? I used to work there. ”The Boar,” ”The Lazy Mare” and two private kitchens.",
+    "ko": "“멧돼지 여관”이요? 거기서 일했었죠. “멧돼지 여관”, “게으른 암말 여관”, 개인 부엌 두 군데까지."
+  },
+  {
+    "key": "K06334",
+    "speaker": "bubble stableboy",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "You're talking 'bout Father Ralph.",
+    "ko": "랠프 신부 얘기군요."
+  },
+  {
+    "key": "K06335",
+    "speaker": "bubble stableboy",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Thought the women had sucked him dry, but he always comes back with more money.",
+    "ko": "여자들한테 다 털린 줄 알았는데, 올 때마다 돈이 더 많더라고요."
+  },
+  {
+    "key": "K06336",
+    "speaker": "bubble stableboy",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "But he only spends it on beer and ladies. Never has a tip for me.",
+    "ko": "근데 맨날 술이랑 여자한테만 써요. 나한테 팁 한 번 준 적이 없어요."
+  },
+  {
+    "key": "K06337",
+    "speaker": "bubble stableboy",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "He's a priest at St. Michael. One of them churches 'round here.",
+    "ko": "성 미카엘 교회 사제예요. 이 근처에 있는 교회 중 하나죠."
+  },
+  {
+    "key": "K06338",
+    "speaker": "Richard 401",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Which one is it?",
+    "ko": "어느 교회야?"
+  },
+  {
+    "key": "K06339",
+    "speaker": "bubble stableboy",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "It's close to the East Gate. But don't look for him inside. He likes to loiter around in his back alley.",
+    "ko": "동문 근처예요. 근데 안에서 찾지는 마요. 교회 뒷골목에서 어슬렁거리는 걸 좋아하거든요."
+  },
+  {
+    "key": "K06340",
+    "speaker": "Aliena",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Thank you! You've been very helpful!",
+    "ko": "고마워! 정말 큰 도움이 됐어!"
+  },
+  {
+    "key": "K06341",
+    "speaker": "bubble stableboy",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Pleasure. See you around.",
+    "ko": "천만에요. 또 봐요."
+  },
+  {
+    "key": "K06342",
+    "speaker": "Aliena",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Father Ralph of St. Michael—that's all we need to know.",
+    "ko": "성 미카엘 교회의 랠프 신부—알아야 할 건 그게 다야."
+  },
+  {
+    "key": "K06343",
+    "speaker": "Clue/Note",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Allie, this can't be it.",
+    "ko": "앨리, 여긴 아닐 거야."
+  },
+  {
+    "key": "K06344",
+    "speaker": "Clue/Note",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "It's not even close to the Eastern Gate.",
+    "ko": "동문 근처도 아니잖아."
+  },
+  {
+    "key": "K06345",
+    "speaker": "Richard 401",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Go on, Allie, ask that man.",
+    "ko": "어서, 앨리, 저분한테 물어봐."
+  },
+  {
+    "key": "K06346",
+    "speaker": "Aliena",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "I shouldn't. He's praying.",
+    "ko": "안 돼. 기도하고 계시잖아."
+  },
+  {
+    "key": "K06347",
+    "speaker": "bubble prayingman",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "May I help you?",
+    "ko": "무엇을 도와드릴까요?"
+  },
+  {
+    "key": "K06348",
+    "speaker": "Aliena",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Maybe. Do you know the priest of this church?",
+    "ko": "어쩌면요. 이 교회 사제님을 아세요?"
+  },
+  {
+    "key": "K06349",
+    "speaker": "bubble prayingman",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Father Geroldus? Of course. He asked me to take care of his church, while he is in Rome with his bishop.",
+    "ko": "게롤두스 신부님요? 물론이죠. 주교님과 로마에 가 계신 동안 저한테 교회를 돌봐 달라고 하셨어요."
+  },
+  {
+    "key": "K06350",
+    "speaker": "Richard 401",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Has he been gone long?",
+    "ko": "떠나신 지 오래됐나요?"
+  },
+  {
+    "key": "K06351",
+    "speaker": "bubble prayingman",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "They left at the end of winter and were praying to be back before Whitsun.",
+    "ko": "겨울 끝 무렵에 떠나셨는데, 성령 강림절 전에는 돌아오시길 기도하셨죠."
+  },
+  {
+    "key": "K06352",
+    "speaker": "Richard 401",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "It can't be him. He's been out of town for too long.",
+    "ko": "그 사람일 리 없어. 너무 오래 자리를 비웠어."
+  },
+  {
+    "key": "K06353",
+    "speaker": "Aliena",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Chin up! We will find the right man eventually. I am sure of it.",
+    "ko": "힘내! 결국엔 제대로 된 사람을 찾을 거야. 분명해."
+  },
+  {
+    "key": "K06354",
+    "speaker": "Aliena",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "The priest is not from this church.",
+    "ko": "이 교회 사제가 아니야."
+  },
+  {
+    "key": "K06355",
+    "speaker": "Clue/Note",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Could this be it?",
+    "ko": "여기일까?"
+  },
+  {
+    "key": "K06356",
+    "speaker": "Clue/Note",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "It doesn't fit the boy's description. ",
+    "ko": "그 소년이 말한 거랑 안 맞아."
+  },
+  {
+    "key": "K06357",
+    "speaker": "Clue/Note",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "We should look for a place closer to the Eastern Gate.",
+    "ko": "동문에 더 가까운 곳을 찾아봐야겠어."
+  },
+  {
+    "key": "K06358",
+    "speaker": "Clue/Note",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "There is no one around.",
+    "ko": "아무도 없네."
+  },
+  {
+    "key": "K06359",
+    "speaker": "Clue/Note",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "Have you had a look in the back alley?",
+    "ko": "뒷골목도 봤어?"
+  },
+  {
+    "key": "K06360",
+    "speaker": "Clue/Note",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "I have. Maybe it's a different church, then.",
+    "ko": "봤어. 그럼 다른 교회인가 봐."
+  },
+  {
+    "key": "K06361",
+    "speaker": "Clue/Note",
+    "scene": "B202_D09_Winchester_Day",
+    "en": "This is not it.",
+    "ko": "여긴 아니야."
+  },
+  {
+    "key": "K06362",
+    "speaker": "Aliena",
+    "scene": "B202_D10_Uncle_Simon",
+    "en": "It's all burned and rotting.",
+    "ko": "다 불타고 썩어 버렸네."
+  },
+  {
+    "key": "K06363",
+    "speaker": "Aliena",
+    "scene": "B202_D10_Uncle_Simon",
+    "en": "Auntie and Uncle must have left some time ago. ",
+    "ko": "숙모랑 삼촌은 떠난 지 한참 됐나 봐."
+  },
+  {
+    "key": "K06364",
+    "speaker": "Aliena",
+    "scene": "B202_D10_Uncle_Simon",
+    "en": "Maybe they built their new home nearby—a proper one made of stone.",
+    "ko": "근처에 새집을 지었을지도 몰라—제대로 된 돌집으로."
+  },
+  {
+    "key": "K06365",
+    "speaker": "Aliena",
+    "scene": "B202_D10_Uncle_Simon",
+    "en": "They always had coin enough for a stone house anyway.",
+    "ko": "어차피 돌집 지을 돈은 늘 있었으니까."
+  },
+  {
+    "key": "K06366",
+    "speaker": "Aliena",
+    "scene": "B202_D10_Uncle_Simon",
+    "en": "Maybe this is not even the right house.",
+    "ko": "어쩌면 여기가 그 집이 아닐지도 몰라."
+  },
+  {
+    "key": "K06367",
+    "speaker": "Aliena",
+    "scene": "B202_D10_Uncle_Simon",
+    "en": "How would you know? It's been a long time since we came here with Father.",
+    "ko": "어떻게 알겠어? 아버지랑 여기 온 지도 한참 됐는데."
+  },
+  {
+    "key": "K06368",
+    "speaker": "Aliena",
+    "scene": "B202_D10_Uncle_Simon",
+    "en": "These houses all look alike.",
+    "ko": "이 집들이 다 비슷비슷하잖아."
+  },
+  {
+    "key": "K06369",
+    "speaker": "Richard",
+    "scene": "B202_D10_Uncle_Simon",
+    "en": "Shut up, Allie! Please!",
+    "ko": "입 좀 다물어, 앨리! 제발!"
+  },
+  {
+    "key": "K06370",
+    "speaker": "Richard",
+    "scene": "B202_D10_Uncle_Simon",
+    "en": "They're gone—",
+    "ko": "다들 없어졌어—"
+  },
+  {
+    "key": "K06371",
+    "speaker": "Richard",
+    "scene": "B202_D10_Uncle_Simon",
+    "en": "—probably killed—",
+    "ko": "—아마 죽었겠지—"
+  },
+  {
+    "key": "K06372",
+    "speaker": "Richard",
+    "scene": "B202_D10_Uncle_Simon",
+    "en": "Whatever happened to them, we will never find out. It's over.",
+    "ko": "무슨 일이 있었든 우린 절대 모를 거야. 끝났어."
+  },
+  {
+    "key": "K06373",
+    "speaker": "Richard",
+    "scene": "B202_D10_Uncle_Simon",
+    "en": "There's no place for us to go.",
+    "ko": "우리가 갈 데는 아무 데도 없어."
+  },
+  {
+    "key": "K06374",
+    "speaker": "Aliena",
+    "scene": "B202_D10_Uncle_Simon",
+    "en": "Don't give up.",
+    "ko": "포기하지 마."
+  },
+  {
+    "key": "K06375",
+    "speaker": "Aliena",
+    "scene": "B202_D10_Uncle_Simon",
+    "en": "We will get through this.",
+    "ko": "우린 이겨 낼 거야."
+  },
+  {
+    "key": "K06376",
+    "speaker": "Aliena",
+    "scene": "B202_D10_Uncle_Simon",
+    "en": "Come on. Pull yourself together.",
+    "ko": "자, 정신 차려."
+  },
+  {
+    "key": "K06377",
+    "speaker": "Richard",
+    "scene": "B202_D10_Uncle_Simon",
+    "en": "Leave me alone, Allie!",
+    "ko": "날 좀 내버려 둬, 앨리!"
+  },
+  {
+    "key": "K06378",
+    "speaker": "Richard",
+    "scene": "B202_D10_Uncle_Simon",
+    "en": "Why don't you go for a walk or something...",
+    "ko": "산책이라도 하고 오든가..."
+  },
+  {
+    "key": "K06379",
+    "speaker": "Aliena",
+    "scene": "B202_D10_Uncle_Simon",
+    "en": "I should leave him alone for a moment.",
+    "ko": "잠깐 혼자 있게 해 줘야겠어."
+  },
+  {
+    "key": "K06380",
+    "speaker": "Aliena",
+    "scene": "B202_D11_Countingwool",
+    "en": "Please count again.",
+    "ko": "다시 세어 봐."
+  },
+  {
+    "key": "K06381",
+    "speaker": "Aliena",
+    "scene": "B202_D11_Countingwool",
+    "en": "To make sure you were right the first time.",
+    "ko": "처음에 맞게 셌는지 확인하게."
+  },
+  {
+    "key": "K06382",
+    "speaker": "Richard",
+    "scene": "B202_D11_Countingwool",
+    "en": "Only if you do that, too, Allie!",
+    "ko": "누나도 다시 세면 할게, 앨리!"
+  },
+  {
+    "key": "K06383",
+    "speaker": "Richard",
+    "scene": "B202_D11_Countingwool",
+    "en": "Again?!",
+    "ko": "또?!"
+  },
+  {
+    "key": "K06384",
+    "speaker": "Aliena",
+    "scene": "B202_D11_Countingwool",
+    "en": "Just to be certain.",
+    "ko": "확실히 하려고."
+  },
+  {
+    "key": "K06385",
+    "speaker": "Aliena",
+    "scene": "B202_D11_Countingwool",
+    "en": "Let's tell them then.",
+    "ko": "그럼 가서 말하자."
+  },
+  {
+    "key": "K06386",
+    "speaker": "bubble innkeep",
+    "scene": "B202_D11_Winchester_Night_Taver",
+    "en": "Good Lord, what happened to your ear, lad?",
+    "ko": "세상에, 귀가 왜 그 모양이냐, 꼬마야?"
+  },
+  {
+    "key": "K06387",
+    "speaker": "bubble innkeep",
+    "scene": "B202_D11_Winchester_Night_Taver",
+    "en": "Did yer hook make a wrong turn this morning?",
+    "ko": "오늘 아침에 훅을 잘못 날렸나?"
+  },
+  {
+    "key": "K06388",
+    "speaker": "Aliena",
+    "scene": "B202_D11_Winchester_Night_Taver",
+    "en": "We were hoping we could stay for the night.",
+    "ko": "오늘 밤 묵을 수 있을까 해서요."
+  },
+  {
+    "key": "K06389",
+    "speaker": "Aliena",
+    "scene": "B202_D11_Winchester_Night_Taver",
+    "en": "We've travelled a long way and we're exhausted.",
+    "ko": "먼 길을 와서 너무 지쳤어요."
+  },
+  {
+    "key": "K06390",
+    "speaker": "bubble innkeep",
+    "scene": "B202_D11_Winchester_Night_Taver",
+    "en": "Sorry, rooms are all gone. The king's in town. Everything's teeming with nobles.",
+    "ko": "미안하다, 방이 다 찼어. 왕께서 와 계시거든. 사방이 귀족 천지야."
+  },
+  {
+    "key": "K06391",
+    "speaker": "bubble innkeep",
+    "scene": "B202_D11_Winchester_Night_Taver",
+    "en": "Come back next week when the big fish have jumped the pond. I might find a cozy little corner for you.",
+    "ko": "다음 주에 거물들이 다 빠져나가면 다시 와. 아늑한 구석 자리 하나쯤은 찾아 줄 수도 있으니."
+  },
+  {
+    "key": "K06392",
+    "speaker": "Richard 401",
+    "scene": "B202_D11_Winchester_Night_Taver",
+    "en": "Allie, he was talking to me!",
+    "ko": "앨리, 저 사람은 나한테 말한 거였어!"
+  },
+  {
+    "key": "K06393",
+    "speaker": "Aliena",
+    "scene": "B202_D11_Winchester_Night_Taver",
+    "en": "Well, then next time say something!",
+    "ko": "그럼 다음엔 뭐라고 좀 해!"
+  },
+  {
+    "key": "K06394",
+    "speaker": "Richard 401",
+    "scene": "B202_D11_Winchester_Night_Taver",
+    "en": "Fine...",
+    "ko": "알았어..."
+  },
+  {
+    "key": "K06395",
+    "speaker": "Aliena",
+    "scene": "B202_D11_Winchester_Night_Taver",
+    "en": "Don't speak to him like that! He's the son of the earl of Shiring.",
+    "ko": "그런 식으로 말하지 마세요! 이 애는 샤이어링 백작의 아들이에요."
+  },
+  {
+    "key": "K06396",
+    "speaker": "bubble innkeep",
+    "scene": "B202_D11_Winchester_Night_Taver",
+    "en": "Well, I'll be! You're Richard, right?",
+    "ko": "이거 놀랍군! 네가 리처드지?"
+  },
+  {
+    "key": "K06397",
+    "speaker": "bubble innkeep",
+    "scene": "B202_D11_Winchester_Night_Taver",
+    "en": "If you want, there's a room you can have tonight—the best there is!",
+    "ko": "원한다면 오늘 밤 묵을 방이 있다—제일 좋은 방으로!"
+  },
+  {
+    "key": "K06398",
+    "speaker": "bubble innkeep",
+    "scene": "B202_D11_Winchester_Night_Taver",
+    "en": "Nice smell, fresh straw—makes that swelling feel like a blessing.",
+    "ko": "냄새 좋고, 짚도 새것이라—그 부기마저 축복처럼 느껴질 게다."
+  },
+  {
+    "key": "K06399",
+    "speaker": "Aliena",
+    "scene": "B202_D11_Winchester_Night_Taver",
+    "en": "How much is it?",
+    "ko": "얼마예요?"
+  },
+  {
+    "key": "K06400",
+    "speaker": "bubble innkeep",
+    "scene": "B202_D11_Winchester_Night_Taver",
+    "en": "Well, it's a pretty penny, but nothing that you couldn't afford. How long will you stay?",
+    "ko": "글쎄, 꽤 비싸긴 해도 너희가 못 낼 정도는 아니야. 얼마나 묵을 거냐?"
+  },
+  {
+    "key": "K06401",
+    "speaker": "Richard 401",
+    "scene": "B202_D11_Winchester_Night_Taver",
+    "en": "Only one night.",
+    "ko": "하룻밤만요."
+  },
+  {
+    "key": "K06402",
+    "speaker": "Aliena",
+    "scene": "B202_D11_Winchester_Night_Taver",
+    "en": "May we pay later? ",
+    "ko": "나중에 내도 될까요?"
+  },
+  {
+    "key": "K06403",
+    "speaker": "bubble innkeep",
+    "scene": "B202_D11_Winchester_Night_Taver",
+    "en": "I'll need it now. And no haggling!",
+    "ko": "지금 내야 해. 그리고 값 깎을 생각은 마!"
+  },
+  {
+    "key": "K06404",
+    "speaker": "Aliena",
+    "scene": "B202_D11_Winchester_Night_Taver",
+    "en": "Then we have to refuse. Come on, Richard!",
+    "ko": "그럼 사양할게요. 가자, 리처드!"
+  },
+  {
+    "key": "K06405",
+    "speaker": "Richard 401",
+    "scene": "B202_D11_Winchester_Night_Taver",
+    "en": "I had a falling-out with Percy Hamleigh's son.",
+    "ko": "퍼시 햄리의 아들이랑 한판 붙었어요."
+  },
+  {
+    "key": "K06406",
+    "speaker": "bubble innkeep",
+    "scene": "B202_D11_Winchester_Night_Taver",
+    "en": "And how does he look?",
+    "ko": "그래서 그놈 꼴은 어떻더냐?"
+  },
+  {
+    "key": "K06407",
+    "speaker": "Richard 401",
+    "scene": "B202_D11_Winchester_Night_Taver",
+    "en": "Worse?",
+    "ko": "더 심하지 않을까요?"
+  },
+  {
+    "key": "K06408",
+    "speaker": "bubble innkeep",
+    "scene": "B202_D11_Winchester_Night_Taver",
+    "en": "Well done, boy. Well done.",
+    "ko": "잘했다, 꼬마야. 잘했어."
+  },
+  {
+    "key": "K06409",
+    "speaker": "Richard 401",
+    "scene": "B202_D11_Winchester_Night_Taver",
+    "en": "Erm—can we sleep here?",
+    "ko": "저—여기서 자도 돼요?"
+  },
+  {
+    "key": "K06410",
+    "speaker": "Aliena",
+    "scene": "B202_D11_Winchester_Night_Taver",
+    "en": "Don't fret. Just try to be more resolute next time.",
+    "ko": "걱정 마. 다음엔 좀 더 단호하게 해 봐."
+  },
+  {
+    "key": "K06411",
+    "speaker": "Richard",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "I'm not feeling very well.",
+    "ko": "몸이 안 좋아."
+  },
+  {
+    "key": "K06412",
+    "speaker": "Aliena",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "Let me see your ear.",
+    "ko": "귀 좀 보자."
+  },
+  {
+    "key": "K06413",
+    "speaker": "Richard",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "Don't touch it!",
+    "ko": "만지지 마!"
+  },
+  {
+    "key": "K06414",
+    "speaker": "Richard",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "I feel weak. My face hurts so much.",
+    "ko": "기운이 없어. 얼굴이 너무 아파."
+  },
+  {
+    "key": "K06415",
+    "speaker": "Aliena",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "Have you still got some water?",
+    "ko": "물은 아직 남았어?"
+  },
+  {
+    "key": "K06416",
+    "speaker": "Richard",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "Some. But it hurts when I swallow.",
+    "ko": "조금. 근데 삼킬 때 아파."
+  },
+  {
+    "key": "K06417",
+    "speaker": "Richard",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "What did we do wrong, Allie? Why is God punishing us?",
+    "ko": "우리가 뭘 잘못했어, 앨리? 하느님은 왜 우리한테 벌을 주시는 거야?"
+  },
+  {
+    "key": "K06418",
+    "speaker": "Aliena",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "We did nothing wrong, little brother.",
+    "ko": "우린 잘못한 거 없어, 동생아."
+  },
+  {
+    "key": "K06419",
+    "speaker": "Aliena",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "It's just the first time we are facing difficulties that other people go through their entire lives.",
+    "ko": "다른 사람들은 평생 겪는 고생을 우린 이제 처음 겪는 것뿐이야."
+  },
+  {
+    "key": "K06420",
+    "speaker": "Aliena",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "If we came this far, we will get even farther. We just need to stay strong and be patient.",
+    "ko": "여기까지 왔으면 더 멀리도 갈 수 있어. 강하게 버티면서 참기만 하면 돼."
+  },
+  {
+    "key": "K06421",
+    "speaker": "Aliena",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "Moping will get us nowhere.",
+    "ko": "울적해해 봤자 아무 소용 없어."
+  },
+  {
+    "key": "K06422",
+    "speaker": "Aliena",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "We need to keep going or we'll die.",
+    "ko": "계속 나아가지 않으면 우린 죽어."
+  },
+  {
+    "key": "K06423",
+    "speaker": "Richard",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "But there is nowhere for us to go.",
+    "ko": "하지만 우리가 갈 데는 아무 데도 없잖아."
+  },
+  {
+    "key": "K06424",
+    "speaker": "Richard",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "We're commoners now—commoners who never learned to do common work. And...",
+    "ko": "우린 이제 평민이야—평민 일은 배운 적도 없는 평민. 게다가..."
+  },
+  {
+    "key": "K06425",
+    "speaker": "Richard",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "We both swore an oath to Father.",
+    "ko": "우리 둘 다 아버지께 맹세했잖아."
+  },
+  {
+    "key": "K06426",
+    "speaker": "Richard",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "If we don't get the earldom back, we will go to hell!",
+    "ko": "백작령을 되찾지 못하면 우린 지옥에 갈 거야!"
+  },
+  {
+    "key": "K06427",
+    "speaker": "Aliena",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "We've still got Father's money.",
+    "ko": "아버지 돈이 아직 남았잖아."
+  },
+  {
+    "key": "K06428",
+    "speaker": "Richard",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "What money? That monk used it all up on beer and whores!",
+    "ko": "무슨 돈? 그 수도사가 술이랑 창녀한테 다 써 버렸잖아!"
+  },
+  {
+    "key": "K06429",
+    "speaker": "Aliena",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "Not everything.",
+    "ko": "다는 아니야."
+  },
+  {
+    "key": "K06430",
+    "speaker": "Richard",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "Oh, come on, Allie. You know it's not enough.",
+    "ko": "아, 그만해, 앨리. 그걸론 모자란 거 알잖아."
+  },
+  {
+    "key": "K06431",
+    "speaker": "Richard",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "With that little, what kind of knight would seriously take me as his squire?",
+    "ko": "그 정도 돈으로 어느 기사가 진지하게 날 종자로 받아 주겠어?"
+  },
+  {
+    "key": "K06432",
+    "speaker": "Aliena",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "We could become wool merchants.",
+    "ko": "우리가 양모 상인이 되면 돼."
+  },
+  {
+    "key": "K06433",
+    "speaker": "Richard",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "What do we know about wool?",
+    "ko": "우리가 양모에 대해 뭘 아는데?"
+  },
+  {
+    "key": "K06434",
+    "speaker": "Aliena",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "We know from Meg that a lot of shepherds complain about their walk to Winchester.",
+    "ko": "메그 아주머니 말로는 양치기들이 윈체스터까지 걸어오는 걸 많이들 불평한대."
+  },
+  {
+    "key": "K06435",
+    "speaker": "Aliena",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "What if we did that for them?",
+    "ko": "그걸 우리가 대신 해 주면 어떨까?"
+  },
+  {
+    "key": "K06436",
+    "speaker": "Richard",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "And what about me becoming a knight?",
+    "ko": "그럼 내가 기사가 되는 건?"
+  },
+  {
+    "key": "K06437",
+    "speaker": "Aliena",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "Uncle Simon is not the only one who would take you as a squire.",
+    "ko": "널 종자로 받아 줄 사람이 사이먼 삼촌만 있는 건 아니야."
+  },
+  {
+    "key": "K06438",
+    "speaker": "Aliena",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "If we collected enough money, we could pay another knight to teach you.",
+    "ko": "돈을 충분히 모으면 다른 기사한테 돈을 내고 가르쳐 달라고 할 수 있어."
+  },
+  {
+    "key": "K06439",
+    "speaker": "Richard",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "It might work.",
+    "ko": "그거 될지도 모르겠다."
+  },
+  {
+    "key": "K06440",
+    "speaker": "Aliena",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "Right?",
+    "ko": "그렇지?"
+  },
+  {
+    "key": "K06441",
+    "speaker": "Aliena",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "We've had some bad luck till now, but surely not everyone is a fiend.",
+    "ko": "지금까진 운이 나빴지만, 세상 사람이 다 악당은 아닐 거야."
+  },
+  {
+    "key": "K06442",
+    "speaker": "Aliena",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "It will take some time, but we should be able to gradually increase our income.",
+    "ko": "시간은 좀 걸리겠지만, 벌이를 조금씩 늘려 갈 수 있을 거야."
+  },
+  {
+    "key": "K06443",
+    "speaker": "Aliena",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "All we need to do is to have a lot of patience and pray to God.",
+    "ko": "그저 끈기 있게 참으면서 하느님께 기도하기만 하면 돼."
+  },
+  {
+    "key": "K06444",
+    "speaker": "Aliena",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "Richard!",
+    "ko": "리처드!"
+  },
+  {
+    "key": "K06445",
+    "speaker": "Aliena",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "Get away from him!",
+    "ko": "그 애한테서 떨어져!"
+  },
+  {
+    "key": "K06446",
+    "speaker": "Aliena",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "Richard! Richard, are you all right?",
+    "ko": "리처드! 리처드, 괜찮아?"
+  },
+  {
+    "key": "K06447",
+    "speaker": "Aliena",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "You're alive! ",
+    "ko": "살았구나!"
+  },
+  {
+    "key": "K06448",
+    "speaker": "Aliena",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "You're alive!",
+    "ko": "살았어!"
+  },
+  {
+    "key": "K06449",
+    "speaker": "Aliena",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "Why are you crying?",
+    "ko": "왜 울어?"
+  },
+  {
+    "key": "K06450",
+    "speaker": "Aliena",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "Because... ",
+    "ko": "왜냐하면..."
+  },
+  {
+    "key": "K06451",
+    "speaker": "Aliena",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "...because we are both alive.",
+    "ko": "...우리 둘 다 살아 있으니까."
+  },
+  {
+    "key": "K06452",
+    "speaker": "Aliena",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "Richard, Richard!",
+    "ko": "리처드, 리처드!"
+  },
+  {
+    "key": "K06453",
+    "speaker": "Verderer",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "Lord Hamleigh caught me riding the horse you stole from him!",
+    "ko": "햄리 경이 네가 훔친 말을 내가 타고 있는 걸 봤어!"
+  },
+  {
+    "key": "K06454",
+    "speaker": "Verderer",
+    "scene": "B202_D12_Uncle_Simon2",
+    "en": "He told me before I take you back, I can have some fun with you!",
+    "ko": "널 데려가기 전에 너랑 좀 놀아도 된다고 하더군!"
+  },
+  {
+    "key": "K06455",
+    "speaker": "bubble guest",
+    "scene": "B202_D12_Winchester_Night_Taver",
+    "en": "(laughs) Now, look at that! A cripple with a sword and his beggar girl!",
+    "ko": "(웃음) 이것 좀 봐라! 칼 찬 병신이랑 거지 계집애로군!"
+  },
+  {
+    "key": "K06456",
+    "speaker": "bubble guest",
+    "scene": "B202_D12_Winchester_Night_Taver",
+    "en": "If you're looking for some privacy, there's a barn just down the street!",
+    "ko": "둘이 오붓하게 있고 싶으면 길 아래 헛간이 있어!"
+  },
+  {
+    "key": "K06457",
+    "speaker": "Choice",
+    "scene": "B202_D12_Winchester_Night_Taver",
+    "en": "(laughing)",
+    "ko": "(웃음)"
+  },
+  {
+    "key": "K06458",
+    "speaker": "Aliena",
+    "scene": "B202_D12_Winchester_Night_Taver",
+    "en": "It's not like that. I'm his sister!",
+    "ko": "그런 거 아니에요. 전 이 애 누나예요!"
+  },
+  {
+    "key": "K06459",
+    "speaker": "bubble guest",
+    "scene": "B202_D12_Winchester_Night_Taver",
+    "en": "(laughs) Well, what do you know! They're siblings!",
+    "ko": "(웃음) 이것 봐라! 남매란다!"
+  },
+  {
+    "key": "K06460",
+    "speaker": "bubble guest",
+    "scene": "B202_D12_Winchester_Night_Taver",
+    "en": "Let's keep it in the family and give them two a room.",
+    "ko": "집안일은 집안에서 해결하게 저 둘한테 방 하나 내줘라."
+  },
+  {
+    "key": "K06461",
+    "speaker": "Aliena",
+    "scene": "B202_D12_Winchester_Night_Taver",
+    "en": "We are looking for a place to rest.",
+    "ko": "쉴 곳을 찾고 있어요."
+  },
+  {
+    "key": "K06462",
+    "speaker": "bubble guest",
+    "scene": "B202_D12_Winchester_Night_Taver",
+    "en": "Tell you what, you can have my room till I finished my beer.",
+    "ko": "이러면 어때, 내가 맥주 다 마실 때까지 내 방 써도 돼."
+  },
+  {
+    "key": "K06463",
+    "speaker": "bubble guest",
+    "scene": "B202_D12_Winchester_Night_Taver",
+    "en": "Should be time enough for you, squirt!",
+    "ko": "그 정도면 너한텐 충분하겠지, 꼬맹아!"
+  },
+  {
+    "key": "K06464",
+    "speaker": "Richard 401",
+    "scene": "B202_D12_Winchester_Night_Taver",
+    "en": "We don't sleep in barns. We're nobles.",
+    "ko": "우린 헛간에서 안 자요. 귀족이에요."
+  },
+  {
+    "key": "K06465",
+    "speaker": "bubble guest",
+    "scene": "B202_D12_Winchester_Night_Taver",
+    "en": "Whatever makes them moan, boy. ",
+    "ko": "계집이 신음만 하면 아무 데면 어떠냐, 꼬마야."
+  },
+  {
+    "key": "K06466",
+    "speaker": "Aliena",
+    "scene": "B202_D12_Winchester_Night_Taver",
+    "en": "I've had enough of this.",
+    "ko": "이제 질렸어."
+  },
+  {
+    "key": "K06467",
+    "speaker": "Richard 401",
+    "scene": "B202_D12_Winchester_Night_Taver",
+    "en": "What is it? Why are we leaving?",
+    "ko": "왜 그래? 왜 나가?"
+  },
+  {
+    "key": "K06468",
+    "speaker": "Aliena",
+    "scene": "B202_D12_Winchester_Night_Taver",
+    "en": "This is childish. Father wouldn't want us to stay in a house with those people!",
+    "ko": "유치해서 못 참겠어. 아버지라면 저런 사람들이랑 한 지붕 아래 있는 걸 원치 않으셨을 거야!"
+  },
+  {
+    "key": "K06469",
+    "speaker": "Richard 401",
+    "scene": "B202_D12_Winchester_Night_Taver",
+    "en": "But, Allie, they were just fooling around.",
+    "ko": "하지만, 앨리, 그냥 장난친 거잖아."
+  },
+  {
+    "key": "K06470",
+    "speaker": "Aliena",
+    "scene": "B202_D12_Winchester_Night_Taver",
+    "en": "Right. Let's keep looking.",
+    "ko": "그래. 계속 찾아보자."
+  },
+  {
+    "key": "K06471",
+    "speaker": "Choice",
+    "scene": "B202_D13",
+    "en": "(Accept)",
+    "ko": "(수락한다)"
+  },
+  {
+    "key": "K06472",
+    "speaker": "Choice",
+    "scene": "B202_D13",
+    "en": "”Is your wife all right with this?”",
+    "ko": "“부인께서도 괜찮으시대요?”"
+  },
+  {
+    "key": "K06473",
+    "speaker": "Choice (Exit)",
+    "scene": "B202_D13",
+    "en": "(Decline)",
+    "ko": "(거절한다)"
+  }
+]

@@ -1,0 +1,1598 @@
+[
+  {
+    "key": "K15614",
+    "speaker": "",
+    "scene": "2021_kingsbridge_cathedral_front_night",
+    "en": "Cloister",
+    "ko": "회랑"
+  },
+  {
+    "key": "K15615",
+    "speaker": "Object",
+    "scene": "6010_lincoln_castle_square",
+    "en": "Lincoln Castle",
+    "ko": "링컨 성"
+  },
+  {
+    "key": "K15616",
+    "speaker": "Object",
+    "scene": "6020_lincoln_cathedral",
+    "en": "Congregation",
+    "ko": "신도들"
+  },
+  {
+    "key": "K15617",
+    "speaker": "Object",
+    "scene": "6020_lincoln_cathedral",
+    "en": "William and his men",
+    "ko": "윌리엄과 그의 부하들"
+  },
+  {
+    "key": "K15618",
+    "speaker": "Object",
+    "scene": "6020_lincoln_cathedral",
+    "en": "Horses",
+    "ko": "말들"
+  },
+  {
+    "key": "K15619",
+    "speaker": "Object",
+    "scene": "6020_lincoln_cathedral",
+    "en": "Shields",
+    "ko": "방패들"
+  },
+  {
+    "key": "K15620",
+    "speaker": "Object",
+    "scene": "6040_lincoln_cage",
+    "en": "Clouds",
+    "ko": "구름"
+  },
+  {
+    "key": "K15621",
+    "speaker": "Object",
+    "scene": "6040_lincoln_cage",
+    "en": "Captured knights",
+    "ko": "붙잡힌 기사들"
+  },
+  {
+    "key": "K15622",
+    "speaker": "Object",
+    "scene": "6040_lincoln_cage",
+    "en": "People by the fire",
+    "ko": "모닥불 곁의 사람들"
+  },
+  {
+    "key": "K15623",
+    "speaker": "Location",
+    "scene": "B600_TravelHeaders",
+    "en": "On the Road to Gloucester",
+    "ko": "글로스터로 가는 길"
+  },
+  {
+    "key": "K15624",
+    "speaker": "Location",
+    "scene": "B600_TravelHeaders",
+    "en": "Crossroad",
+    "ko": "갈림길"
+  },
+  {
+    "key": "K15625",
+    "speaker": "Aliena",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "I am sorry for intruding. But I must ask you for shelter.",
+    "ko": "불쑥 들어와서 죄송해요. 하지만 하룻밤 묵을 곳을 부탁드려야겠어요."
+  },
+  {
+    "key": "K15626",
+    "speaker": "Aliena",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "I was on my way from the fleece fair in Winchester to Kingsbridge and got caught in the storm.",
+    "ko": "윈체스터 양모 시장에서 킹스브리지로 가던 길에 폭풍을 만났어요."
+  },
+  {
+    "key": "K15627",
+    "speaker": "Stock Peasant1",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "Nasty, isn't it?",
+    "ko": "고약한 날씨지요?"
+  },
+  {
+    "key": "K15628",
+    "speaker": "Aliena",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "Yes. And it's getting worse and worse.",
+    "ko": "네. 점점 더 심해지고 있어요."
+  },
+  {
+    "key": "K15629",
+    "speaker": "Aliena",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "Thank you for your hospitality.",
+    "ko": "머물게 해 주셔서 감사해요."
+  },
+  {
+    "key": "K15630",
+    "speaker": "Elizabeth",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "(screams in fear)",
+    "ko": "(겁에 질려 비명을 지른다)"
+  },
+  {
+    "key": "K15631",
+    "speaker": "Aliena",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "Go on, take a seat. You need to rest.",
+    "ko": "자, 앉아. 좀 쉬어야 해."
+  },
+  {
+    "key": "K15632",
+    "speaker": "Elizabeth",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "Mh-hm.",
+    "ko": "으응."
+  },
+  {
+    "key": "K15633",
+    "speaker": "Aliena",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "I'm Aliena. What's your name?",
+    "ko": "나는 알리에나야. 넌 이름이 뭐니?"
+  },
+  {
+    "key": "K15634",
+    "speaker": "Elizabeth",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "Elizabeth.",
+    "ko": "엘리자베스요."
+  },
+  {
+    "key": "K15635",
+    "speaker": "Aliena",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "Breathe, Elizabeth. You're safe now.",
+    "ko": "숨 쉬어, 엘리자베스. 이제 안전해."
+  },
+  {
+    "key": "K15636",
+    "speaker": "Aliena",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "We'll only be here until it's safe to leave.",
+    "ko": "떠나도 될 때까지만 여기 있을게요."
+  },
+  {
+    "key": "K15637",
+    "speaker": "Aliena",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "We won't bother you.",
+    "ko": "폐 끼치지 않을게요."
+  },
+  {
+    "key": "K15638",
+    "speaker": "NPC",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "Please, I need help!",
+    "ko": "제발, 도와주세요!"
+  },
+  {
+    "key": "K15639",
+    "speaker": "NPC",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "I am hurt!",
+    "ko": "다쳤어요!"
+  },
+  {
+    "key": "K15640",
+    "speaker": "NPC",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "Here! I am out here!",
+    "ko": "여기요! 밖에 있어요!"
+  },
+  {
+    "key": "K15641",
+    "speaker": "NPC",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "Can't anyone hear me?",
+    "ko": "아무도 안 들려요?"
+  },
+  {
+    "key": "K15642",
+    "speaker": "",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "She took her in.",
+    "ko": "저 여자가 걔를 들였어."
+  },
+  {
+    "key": "K15643",
+    "speaker": "",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "Should have let her die.",
+    "ko": "그냥 죽게 내버려 둘 것이지."
+  },
+  {
+    "key": "K15644",
+    "speaker": "Stock Peasant female2 df",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "We would all be better off without someone like her.",
+    "ko": "저런 계집은 없는 게 우리 모두한테 나아."
+  },
+  {
+    "key": "K15645",
+    "speaker": "Old Woman",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "Hold your horses. We'll see what happens.",
+    "ko": "진정들 해. 어떻게 되는지 두고 보자고."
+  },
+  {
+    "key": "K15646",
+    "speaker": "",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "What is she doing now?",
+    "ko": "저 여자 이제 뭐 하는 거야?"
+  },
+  {
+    "key": "K15647",
+    "speaker": "",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "Don't know. I think she's freezing.",
+    "ko": "몰라. 추워서 떠는 것 같은데."
+  },
+  {
+    "key": "K15648",
+    "speaker": "",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "Maybe we should be kinder to them.",
+    "ko": "저 사람들한테 좀 더 잘해 줘야 하지 않을까."
+  },
+  {
+    "key": "K15649",
+    "speaker": "",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "No, they don't deserve our kindness.",
+    "ko": "아니, 저것들은 친절을 베풀 가치도 없어."
+  },
+  {
+    "key": "K15650",
+    "speaker": "",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "Just try to ignore them.",
+    "ko": "그냥 신경 쓰지 마."
+  },
+  {
+    "key": "K15651",
+    "speaker": "Aliena",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "It's safer in here.",
+    "ko": "여기가 더 안전해."
+  },
+  {
+    "key": "K15652",
+    "speaker": "Stock Peasant1",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "Ey, that's our blanket!",
+    "ko": "이봐요, 그건 우리 담요라고요!"
+  },
+  {
+    "key": "K15653",
+    "speaker": "Aliena",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "Can't you see she's freezing?",
+    "ko": "얘가 얼어 죽게 생긴 게 안 보여요?"
+  },
+  {
+    "key": "K15654",
+    "speaker": "Old Woman",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "It's all right. It's just a blanket.",
+    "ko": "괜찮아. 그냥 담요일 뿐인걸."
+  },
+  {
+    "key": "K15655",
+    "speaker": "Aliena",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "Eat this. You must be hungry.",
+    "ko": "이거 먹어. 배고프지?"
+  },
+  {
+    "key": "K15656",
+    "speaker": "Elizabeth",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "Thank you. That's nice of you.",
+    "ko": "고마워요. 친절하시네요."
+  },
+  {
+    "key": "K15657",
+    "speaker": "Stock Peasant1",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "Why are you giving her soup?",
+    "ko": "그 애한테 왜 수프를 줘요?"
+  },
+  {
+    "key": "K15658",
+    "speaker": "Stock Peasant1",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "Dirt. That's what she deserves for dinner.",
+    "ko": "흙. 저년 저녁은 그거면 충분해요."
+  },
+  {
+    "key": "K15659",
+    "speaker": "Aliena",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "What?! Do you want her to starve?",
+    "ko": "뭐라고요?! 굶어 죽으라는 거예요?"
+  },
+  {
+    "key": "K15660",
+    "speaker": "Old Woman",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "Please don't start a fight.",
+    "ko": "제발 싸우지들 마."
+  },
+  {
+    "key": "K15661",
+    "speaker": "Elizabeth",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "Brrr...",
+    "ko": "부르르..."
+  },
+  {
+    "key": "K15662",
+    "speaker": "Item",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "I'm not going to burn anything!",
+    "ko": "아무것도 태울 생각 없어!"
+  },
+  {
+    "key": "K15663",
+    "speaker": "Item",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "The soup is hot enough.",
+    "ko": "수프는 충분히 뜨거워."
+  },
+  {
+    "key": "K15664",
+    "speaker": "Item",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "I would rather not soil it.",
+    "ko": "더럽히고 싶지 않아."
+  },
+  {
+    "key": "K15665",
+    "speaker": "Item",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "I already have soup.",
+    "ko": "수프는 이미 있어."
+  },
+  {
+    "key": "K15666",
+    "speaker": "Item",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "I don't want to attract attention. I should keep the money hidden.",
+    "ko": "눈에 띄면 안 돼. 돈은 숨겨 둬야지."
+  },
+  {
+    "key": "K15667",
+    "speaker": "Item",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "The soup may be thin, but we mustn't be greedy.",
+    "ko": "수프가 묽긴 해도 욕심을 부려선 안 돼."
+  },
+  {
+    "key": "K15668",
+    "speaker": "Item",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "I should be careful with the bowl!",
+    "ko": "그릇을 조심해야지!"
+  },
+  {
+    "key": "K15669",
+    "speaker": "Stock Peasant male1 db",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "What are you going to do with that?",
+    "ko": "그걸로 뭘 하려고요?"
+  },
+  {
+    "key": "K15670",
+    "speaker": "Aliena",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "I'm just going to borrow it.",
+    "ko": "잠깐 빌리려는 것뿐이에요."
+  },
+  {
+    "key": "K15671",
+    "speaker": "Old Woman",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "Let's try to get along until the storm passes.",
+    "ko": "폭풍이 지나갈 때까지 사이좋게 지내 보자고."
+  },
+  {
+    "key": "K15672",
+    "speaker": "Old Woman",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "Shh. Let her eat.",
+    "ko": "쉿. 먹게 내버려 둬."
+  },
+  {
+    "key": "K15673",
+    "speaker": "Old Woman",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "We don't have much, but always enough for a lost soul.",
+    "ko": "가진 건 많지 않아도 길 잃은 사람한테 줄 건 늘 있지."
+  },
+  {
+    "key": "K15674",
+    "speaker": "Object",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "She doesn't deserve anything.",
+    "ko": "저년은 아무것도 받을 자격 없어."
+  },
+  {
+    "key": "K15675",
+    "speaker": "Old Woman",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "Take a bowl and go ahead.",
+    "ko": "그릇 하나 들고 가져가."
+  },
+  {
+    "key": "K15676",
+    "speaker": "Aliena",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "I can't carry it in my bare hands.",
+    "ko": "맨손으로는 들고 갈 수 없어."
+  },
+  {
+    "key": "K15677",
+    "speaker": "Item",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "Here, for your hospitality.",
+    "ko": "여기요, 재워 주신 값이에요."
+  },
+  {
+    "key": "K15678",
+    "speaker": "Item",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "There's a storm outside. You can stay.",
+    "ko": "밖에 폭풍이 치잖아. 있어도 돼."
+  },
+  {
+    "key": "K15679",
+    "speaker": "Item",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "That's very kind of you.",
+    "ko": "정말 친절하시네요."
+  },
+  {
+    "key": "K15680",
+    "speaker": "Aliena",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "Be assured I will leave as soon as the storm ceases.",
+    "ko": "폭풍이 그치는 대로 바로 떠날 테니 걱정 마세요."
+  },
+  {
+    "key": "K15681",
+    "speaker": "Stock Peasant1",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "You should get out of this place as soon as you can.",
+    "ko": "여기서 빨리 떠나는 게 좋을 거요."
+  },
+  {
+    "key": "K15682",
+    "speaker": "Aliena",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "Didn't you hear that?",
+    "ko": "방금 그 소리 못 들었어요?"
+  },
+  {
+    "key": "K15683",
+    "speaker": "Item",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "Can I offer you some soup?",
+    "ko": "수프 좀 드릴까요?"
+  },
+  {
+    "key": "K15684",
+    "speaker": "Item",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "If I wanted some, I could've got it myself.",
+    "ko": "먹고 싶었으면 내가 알아서 떠 먹었지."
+  },
+  {
+    "key": "K15685",
+    "speaker": "Item",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "Are you cold?",
+    "ko": "추우세요?"
+  },
+  {
+    "key": "K15686",
+    "speaker": "Item",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "Oh I'm fine, my dear.",
+    "ko": "아이고, 난 괜찮아요, 아가씨."
+  },
+  {
+    "key": "K15687",
+    "speaker": "Item",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "You can keep the blanket.",
+    "ko": "담요는 가지셔도 돼요."
+  },
+  {
+    "key": "K15688",
+    "speaker": "Item",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "Would you accept this for a bowl of soup?",
+    "ko": "이걸 드릴 테니 수프 한 그릇 주시겠어요?"
+  },
+  {
+    "key": "K15689",
+    "speaker": "Item",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "Oh, I didn't make it.",
+    "ko": "아, 그건 내가 만든 게 아닌데."
+  },
+  {
+    "key": "K15690",
+    "speaker": "Item",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "I did, but it doesn't matter!",
+    "ko": "내가 만들었지만 상관없어!"
+  },
+  {
+    "key": "K15691",
+    "speaker": "Item",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "Just take the rotten soup.",
+    "ko": "그냥 그 썩은 수프 가져가요."
+  },
+  {
+    "key": "K15692",
+    "speaker": "Item",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "We can't use another starved body in this hut.",
+    "ko": "이 오두막에 굶어 죽는 사람이 또 생기면 곤란하니까."
+  },
+  {
+    "key": "K15693",
+    "speaker": "Aliena",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "She's avoiding eye contact.",
+    "ko": "눈을 마주치지 않으려 하네."
+  },
+  {
+    "key": "K15694",
+    "speaker": "Aliena",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "Excuse me, haven't you heard it, too?",
+    "ko": "저기요, 그쪽도 들으셨죠?"
+  },
+  {
+    "key": "K15695",
+    "speaker": "Item",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "Oh it's fine. You go ahead.",
+    "ko": "아이고 괜찮아요. 먼저 드세요."
+  },
+  {
+    "key": "K15696",
+    "speaker": "Item",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "They may take it as an insult.",
+    "ko": "모욕으로 받아들일지도 몰라."
+  },
+  {
+    "key": "K15697",
+    "speaker": "Aliena",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "I hope the storm spares your homes and fields.",
+    "ko": "폭풍이 여러분의 집과 밭은 비켜 가길 바라요."
+  },
+  {
+    "key": "K15698",
+    "speaker": "",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "If only we had that much left.",
+    "ko": "그만큼이라도 남아 있으면 좋으련만."
+  },
+  {
+    "key": "K15699",
+    "speaker": "",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "We still have our lives.",
+    "ko": "목숨은 아직 붙어 있잖아."
+  },
+  {
+    "key": "K15700",
+    "speaker": "",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "And our dignity.",
+    "ko": "자존심도."
+  },
+  {
+    "key": "K15701",
+    "speaker": "",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "You still have yours?",
+    "ko": "너한텐 아직 자존심이 남아 있어?"
+  },
+  {
+    "key": "K15702",
+    "speaker": "Aliena",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "Doesn't anyone want to go and see what that was?",
+    "ko": "아무도 무슨 소린지 보러 안 갈 거예요?"
+  },
+  {
+    "key": "K15703",
+    "speaker": "Aliena",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "Don't you hear it?",
+    "ko": "안 들려요?"
+  },
+  {
+    "key": "K15704",
+    "speaker": "Item",
+    "scene": "B601_0130_Monksfield_Int",
+    "en": "I'm sure they've eaten already.",
+    "ko": "분명 벌써 먹었을 거야."
+  },
+  {
+    "key": "K15705",
+    "speaker": "Elizabeth",
+    "scene": "B601_0140_Monksfield_Ext",
+    "en": "(wails in fear)",
+    "ko": "(겁에 질려 울부짖는다)"
+  },
+  {
+    "key": "K15706",
+    "speaker": "Elizabeth",
+    "scene": "B601_0140_Monksfield_Ext",
+    "en": "Help!",
+    "ko": "도와주세요!"
+  },
+  {
+    "key": "K15707",
+    "speaker": "Elizabeth",
+    "scene": "B601_0140_Monksfield_Ext",
+    "en": "Can anyone hear me?",
+    "ko": "아무도 안 들려요?"
+  },
+  {
+    "key": "K15708",
+    "speaker": "Elizabeth",
+    "scene": "B601_0140_Monksfield_Ext",
+    "en": "HELP!",
+    "ko": "도와주세요!"
+  },
+  {
+    "key": "K15709",
+    "speaker": "Elizabeth",
+    "scene": "B601_0140_Monksfield_Ext",
+    "en": "I am over here!",
+    "ko": "저 여기 있어요!"
+  },
+  {
+    "key": "K15710",
+    "speaker": "Elizabeth",
+    "scene": "B601_0140_Monksfield_Ext",
+    "en": "Please...anyone...",
+    "ko": "제발... 누구라도..."
+  },
+  {
+    "key": "K15711",
+    "speaker": "Aliena B6 Storm",
+    "scene": "B601_Cutscenes",
+    "en": "Oh dear, are you hurt?",
+    "ko": "저런, 다쳤니?"
+  },
+  {
+    "key": "K15712",
+    "speaker": "Elizabeth",
+    "scene": "B601_Cutscenes",
+    "en": "My horse... It fell!",
+    "ko": "제 말이... 쓰러졌어요!"
+  },
+  {
+    "key": "K15713",
+    "speaker": "Elizabeth",
+    "scene": "B601_Cutscenes",
+    "en": "I can't move!",
+    "ko": "움직일 수가 없어요!"
+  },
+  {
+    "key": "K15714",
+    "speaker": "Aliena B6 Storm",
+    "scene": "B601_Cutscenes",
+    "en": "Take my hand! We'll get you inside!",
+    "ko": "내 손 잡아! 안으로 데려가 줄게!"
+  },
+  {
+    "key": "K15715",
+    "speaker": "Choice",
+    "scene": "B601_D1",
+    "en": "(Find something to warm her)",
+    "ko": "(몸 녹일 것을 찾는다)"
+  },
+  {
+    "key": "K15716",
+    "speaker": "Choice",
+    "scene": "B601_D1",
+    "en": "(Talk to her immediately)",
+    "ko": "(바로 말을 건다)"
+  },
+  {
+    "key": "K15717",
+    "speaker": "Choice",
+    "scene": "B601_D1",
+    "en": "”What office does he hold?”",
+    "ko": "“남편이 무슨 직위에 있는데?”"
+  },
+  {
+    "key": "K15718",
+    "speaker": "Choice",
+    "scene": "B601_D1",
+    "en": "”Is your husband the earl of Shiring?”",
+    "ko": "“네 남편이 샤이어링 백작이야?”"
+  },
+  {
+    "key": "K15719",
+    "speaker": "Choice",
+    "scene": "B601_D1",
+    "en": "”What's he like now?”",
+    "ko": "“그 사람 지금은 어때?”"
+  },
+  {
+    "key": "K15720",
+    "speaker": "Choice",
+    "scene": "B601_D1",
+    "en": "”Why did you marry him?”",
+    "ko": "“왜 그 사람하고 결혼했어?”"
+  },
+  {
+    "key": "K15721",
+    "speaker": "Choice",
+    "scene": "B601_D1",
+    "en": "(Be blunt)",
+    "ko": "(직설적으로 말한다)"
+  },
+  {
+    "key": "K15722",
+    "speaker": "Choice",
+    "scene": "B601_D1",
+    "en": "(Find her something to eat)",
+    "ko": "(먹을 것을 찾아 준다)"
+  },
+  {
+    "key": "K15723",
+    "speaker": "Elizabeth",
+    "scene": "B601_D01_Elizabeth",
+    "en": "You're so kind.",
+    "ko": "정말 친절하세요."
+  },
+  {
+    "key": "K15724",
+    "speaker": "Elizabeth",
+    "scene": "B601_D01_Elizabeth",
+    "en": "Many people would have let me die.",
+    "ko": "다른 사람들 같았으면 절 죽게 내버려 뒀을 거예요."
+  },
+  {
+    "key": "K15725",
+    "speaker": "Elizabeth",
+    "scene": "B601_D01_Elizabeth",
+    "en": "People don't listen to me...",
+    "ko": "사람들이 제 말을 안 들어요..."
+  },
+  {
+    "key": "K15726",
+    "speaker": "Elizabeth",
+    "scene": "B601_D01_Elizabeth",
+    "en": "My entourage didn't even notice they lost me.",
+    "ko": "수행원들은 저를 잃어버린 것도 몰랐어요."
+  },
+  {
+    "key": "K15727",
+    "speaker": "Elizabeth",
+    "scene": "B601_D01_Elizabeth",
+    "en": "My husband and his entourage.",
+    "ko": "제 남편과 그이 수행원들이요."
+  },
+  {
+    "key": "K15728",
+    "speaker": "Aliena",
+    "scene": "B601_D01_Elizabeth",
+    "en": "A fine husband you have. I divorced my last one for less than that!",
+    "ko": "남편 한번 훌륭하네. 난 그보다 덜한 일로도 전남편이랑 갈라섰어!"
+  },
+  {
+    "key": "K15729",
+    "speaker": "Elizabeth",
+    "scene": "B601_D01_Elizabeth",
+    "en": "Divorced?",
+    "ko": "갈라섰다고요?"
+  },
+  {
+    "key": "K15730",
+    "speaker": "Elizabeth",
+    "scene": "B601_D01_Elizabeth",
+    "en": "Oh, he's just been beside himself ever since his mother...",
+    "ko": "아, 그이는 어머니가... 그 뒤로 줄곧 제정신이 아니에요."
+  },
+  {
+    "key": "K15731",
+    "speaker": "Stock Peasant1",
+    "scene": "B601_D01_Elizabeth",
+    "en": "Maybe now you'll understand what loss feels like.",
+    "ko": "이제야 잃는 게 어떤 건지 알겠지."
+  },
+  {
+    "key": "K15732",
+    "speaker": "Stock Peasant1",
+    "scene": "B601_D01_Elizabeth",
+    "en": "And what you people are doing to us!",
+    "ko": "그리고 너희 같은 것들이 우리한테 무슨 짓을 하는지도!"
+  },
+  {
+    "key": "K15733",
+    "speaker": "Aliena",
+    "scene": "B601_D01_Elizabeth",
+    "en": "Stop bullying her! Can't you see she's upset!",
+    "ko": "그만 괴롭혀요! 얘가 상처받은 거 안 보여요?"
+  },
+  {
+    "key": "K15734",
+    "speaker": "Aliena",
+    "scene": "B601_D01_Elizabeth",
+    "en": "How do they know you? This isn't right.",
+    "ko": "저 사람들이 널 어떻게 알지? 이건 옳지 않아."
+  },
+  {
+    "key": "K15735",
+    "speaker": "Elizabeth",
+    "scene": "B601_D01_Elizabeth",
+    "en": "I'm used to it. I guess that's how it is when your husband holds an office like that.",
+    "ko": "익숙해요. 남편이 그런 직위에 있으면 원래 그런가 봐요."
+  },
+  {
+    "key": "K15736",
+    "speaker": "Elizabeth",
+    "scene": "B601_D01_Elizabeth",
+    "en": "He has to do a lot of things people don't like.",
+    "ko": "사람들이 싫어하는 일을 많이 해야 하거든요."
+  },
+  {
+    "key": "K15737",
+    "speaker": "Elizabeth",
+    "scene": "B601_D01_Elizabeth",
+    "en": "And sometimes they recognise me, too.",
+    "ko": "그래서 가끔 저를 알아보는 사람도 있어요."
+  },
+  {
+    "key": "K15738",
+    "speaker": "Aliena",
+    "scene": "B601_D01_Elizabeth",
+    "en": "Wait...",
+    "ko": "잠깐..."
+  },
+  {
+    "key": "K15739",
+    "speaker": "Aliena",
+    "scene": "B601_D01_Elizabeth",
+    "en": "What office does he hold?",
+    "ko": "남편이 무슨 직위에 있는데?"
+  },
+  {
+    "key": "K15740",
+    "speaker": "Elizabeth",
+    "scene": "B601_D01_Elizabeth",
+    "en": "I thought you knew?",
+    "ko": "알고 계신 줄 알았는데요?"
+  },
+  {
+    "key": "K15741",
+    "speaker": "Elizabeth",
+    "scene": "B601_D01_Elizabeth",
+    "en": "My husband is the earl of Shiring.",
+    "ko": "제 남편은 샤이어링 백작이에요."
+  },
+  {
+    "key": "K15742",
+    "speaker": "Elizabeth",
+    "scene": "B601_D01_Elizabeth",
+    "en": "Oh please don't abandon me, too.",
+    "ko": "제발 언니까지 저를 버리지 마세요."
+  },
+  {
+    "key": "K15743",
+    "speaker": "Elizabeth",
+    "scene": "B601_D01_Elizabeth",
+    "en": "I swear, I'm not... I can't...",
+    "ko": "맹세해요, 저는 그런... 저는 못..."
+  },
+  {
+    "key": "K15744",
+    "speaker": "Aliena",
+    "scene": "B601_D01_Elizabeth",
+    "en": "Is your husband the earl of Shiring?",
+    "ko": "네 남편이 샤이어링 백작이야?"
+  },
+  {
+    "key": "K15745",
+    "speaker": "Aliena",
+    "scene": "B601_D01_Elizabeth",
+    "en": "I used to know him when I was a girl.",
+    "ko": "내가 어렸을 때 그 사람을 알았거든."
+  },
+  {
+    "key": "K15746",
+    "speaker": "Aliena",
+    "scene": "B601_D01_Elizabeth",
+    "en": "What's he like now?",
+    "ko": "그 사람 지금은 어때?"
+  },
+  {
+    "key": "K15747",
+    "speaker": "Elizabeth",
+    "scene": "B601_D01_Elizabeth",
+    "en": "I loathe him with all my heart.",
+    "ko": "진심으로 증오해요."
+  },
+  {
+    "key": "K15748",
+    "speaker": "Elizabeth",
+    "scene": "B601_D01_Elizabeth",
+    "en": "I had accepted the arrangement with good will!",
+    "ko": "저는 기꺼이 그 혼사를 받아들였어요!"
+  },
+  {
+    "key": "K15749",
+    "speaker": "Elizabeth",
+    "scene": "B601_D01_Elizabeth",
+    "en": "But he had other plans.",
+    "ko": "그런데 그이는 다른 속셈이 있었어요."
+  },
+  {
+    "key": "K15750",
+    "speaker": "Elizabeth",
+    "scene": "B601_D01_Elizabeth",
+    "en": "How did you know him?",
+    "ko": "그이를 어떻게 아세요?"
+  },
+  {
+    "key": "K15751",
+    "speaker": "Aliena",
+    "scene": "B601_D01_Elizabeth",
+    "en": "Why did you marry him?",
+    "ko": "왜 그 사람하고 결혼했어?"
+  },
+  {
+    "key": "K15752",
+    "speaker": "Elizabeth",
+    "scene": "B601_D01_Elizabeth",
+    "en": "My parents arranged it.",
+    "ko": "부모님이 정하셨어요."
+  },
+  {
+    "key": "K15753",
+    "speaker": "Elizabeth",
+    "scene": "B601_D01_Elizabeth",
+    "en": "And it was an honour to be picked.",
+    "ko": "간택된 건 영광이었고요."
+  },
+  {
+    "key": "K15754",
+    "speaker": "Aliena",
+    "scene": "B601_D01_Elizabeth",
+    "en": "He wanted to marry me when I was your age.",
+    "ko": "내가 네 나이였을 때 그 사람이 나랑 결혼하려 했어."
+  },
+  {
+    "key": "K15755",
+    "speaker": "Aliena",
+    "scene": "B601_D01_Elizabeth",
+    "en": "Apparently he likes young girls, no matter how old he gets.",
+    "ko": "나이를 아무리 먹어도 어린 여자애가 좋은가 보지."
+  },
+  {
+    "key": "K15756",
+    "speaker": "Elizabeth",
+    "scene": "B601_D01_Elizabeth",
+    "en": "You, too, were supposed to marry him?",
+    "ko": "언니도 그이랑 결혼할 뻔했어요?"
+  },
+  {
+    "key": "K15757",
+    "speaker": "Elizabeth",
+    "scene": "B601_D01_Elizabeth",
+    "en": "How come you didn't?",
+    "ko": "어떻게 안 하게 됐어요?"
+  },
+  {
+    "key": "K15758",
+    "speaker": "Aliena",
+    "scene": "B601_D01_Elizabeth",
+    "en": "He was a beast.",
+    "ko": "짐승 같은 놈이었거든."
+  },
+  {
+    "key": "K15759",
+    "speaker": "Aliena",
+    "scene": "B601_D01_Elizabeth",
+    "en": "So I refused.",
+    "ko": "그래서 거절했어."
+  },
+  {
+    "key": "K15760",
+    "speaker": "Elizabeth",
+    "scene": "B601_D01_Elizabeth",
+    "en": "You refused him!",
+    "ko": "그이를 거절했다고요!"
+  },
+  {
+    "key": "K15761",
+    "speaker": "Aliena",
+    "scene": "B601_D01_Elizabeth",
+    "en": "We came from noble families.",
+    "ko": "우리 둘 다 귀족 집안이었어."
+  },
+  {
+    "key": "K15762",
+    "speaker": "Aliena",
+    "scene": "B601_D01_Elizabeth",
+    "en": "In fact, I was supposed to marry him at one point.",
+    "ko": "사실 한때 그 사람이랑 결혼할 뻔했어."
+  },
+  {
+    "key": "K15763",
+    "speaker": "Aliena",
+    "scene": "B601_D01_Elizabeth",
+    "en": "I found him unbearable.",
+    "ko": "도저히 견딜 수 없는 사람이었어."
+  },
+  {
+    "key": "K15764",
+    "speaker": "Aliena",
+    "scene": "B601_D01_Elizabeth",
+    "en": "It caused a lot of misery.",
+    "ko": "그 일로 많은 불행이 생겼지."
+  },
+  {
+    "key": "K15765",
+    "speaker": "Elizabeth",
+    "scene": "B601_D01_Elizabeth",
+    "en": "You're so courageous. I wish I was like you!",
+    "ko": "정말 용감하세요. 저도 언니 같았으면 좋겠어요!"
+  },
+  {
+    "key": "K15766",
+    "speaker": "Elizabeth",
+    "scene": "B601_D01_Elizabeth",
+    "en": "I can't even stand up to the servants.",
+    "ko": "저는 하인들한테도 맞서지 못하는걸요."
+  },
+  {
+    "key": "K15767",
+    "speaker": "Stock Peasant1",
+    "scene": "B601_D01_Elizabeth",
+    "en": "Don't act like you didn't have a hand in the downfall of this land!",
+    "ko": "이 땅이 망한 데 네 손은 안 묻은 척하지 마!"
+  },
+  {
+    "key": "K15768",
+    "speaker": "Elizabeth",
+    "scene": "B601_D01_Elizabeth",
+    "en": "I'm sorry...",
+    "ko": "죄송해요..."
+  },
+  {
+    "key": "K15769",
+    "speaker": "Stock Peasant1",
+    "scene": "B601_D01_Elizabeth",
+    "en": "For years, he roamed across the country to raid, rape and kill.",
+    "ko": "그놈은 몇 년 동안 온 나라를 돌아다니며 약탈하고 겁탈하고 죽였어."
+  },
+  {
+    "key": "K15770",
+    "speaker": "Stock Peasant1",
+    "scene": "B601_D01_Elizabeth",
+    "en": "He is no earl.",
+    "ko": "그놈은 백작도 아니야."
+  },
+  {
+    "key": "K15771",
+    "speaker": "Stock Peasant1",
+    "scene": "B601_D01_Elizabeth",
+    "en": "After all that he's taken from us...we should take something from him, too!",
+    "ko": "그놈이 우리한테서 빼앗아 간 걸 생각하면... 우리도 그놈한테서 뭘 좀 빼앗아야지!"
+  },
+  {
+    "key": "K15772",
+    "speaker": "Elizabeth",
+    "scene": "B601_D01_Elizabeth",
+    "en": "(whines)",
+    "ko": "(훌쩍인다)"
+  },
+  {
+    "key": "K15773",
+    "speaker": "Aliena",
+    "scene": "B601_D01_Elizabeth",
+    "en": "She has nothing to do with this!",
+    "ko": "얘는 이 일과 아무 상관 없어요!"
+  },
+  {
+    "key": "K15774",
+    "speaker": "Aliena",
+    "scene": "B601_D01_Elizabeth",
+    "en": "Don't you dare touch her!",
+    "ko": "얘한테 손대기만 해 봐요!"
+  },
+  {
+    "key": "K15775",
+    "speaker": "Aliena",
+    "scene": "B601_D01_Elizabeth",
+    "en": "Can't you see she's another one of his victims?",
+    "ko": "얘도 그자의 피해자라는 게 안 보여요?"
+  },
+  {
+    "key": "K15776",
+    "speaker": "Stock Peasant1",
+    "scene": "B601_D01_Elizabeth",
+    "en": "Oh, give over. She's in on it, too.",
+    "ko": "아, 집어치워. 저년도 한통속이야."
+  },
+  {
+    "key": "K15777",
+    "speaker": "Aliena",
+    "scene": "B601_D01_Elizabeth",
+    "en": "Can you even imagine how it must be to be a child married to Hamleigh?",
+    "ko": "어린애가 햄리한테 시집가면 어떨지 상상이라도 돼요?"
+  },
+  {
+    "key": "K15778",
+    "speaker": "Aliena",
+    "scene": "B601_D01_Elizabeth",
+    "en": "The abuse.",
+    "ko": "학대."
+  },
+  {
+    "key": "K15779",
+    "speaker": "Aliena",
+    "scene": "B601_D01_Elizabeth",
+    "en": "And the humiliation.",
+    "ko": "그리고 모욕."
+  },
+  {
+    "key": "K15780",
+    "speaker": "Aliena",
+    "scene": "B601_D01_Elizabeth",
+    "en": "Every single day.",
+    "ko": "하루도 빠짐없이."
+  },
+  {
+    "key": "K15781",
+    "speaker": "Elizabeth",
+    "scene": "B601_D01_Elizabeth",
+    "en": "(sobs loudly)",
+    "ko": "(크게 흐느낀다)"
+  },
+  {
+    "key": "K15782",
+    "speaker": "Elizabeth",
+    "scene": "B601_D01_Elizabeth",
+    "en": "I'm crying because you know, too.",
+    "ko": "언니도 알고 있어서 우는 거예요."
+  },
+  {
+    "key": "K15783",
+    "speaker": "Aliena",
+    "scene": "B601_D01_Elizabeth",
+    "en": "Enough to know your pain.",
+    "ko": "네 고통을 알 만큼은 알지."
+  },
+  {
+    "key": "K15784",
+    "speaker": "Elizabeth",
+    "scene": "B601_D01_Elizabeth",
+    "en": "I just don't know what to do anymore...",
+    "ko": "이제 어떻게 해야 할지 모르겠어요..."
+  },
+  {
+    "key": "K15785",
+    "speaker": "walter",
+    "scene": "B601_D01_Elizabeth",
+    "en": "Damn, where the hell am I supposed to tether this horse?",
+    "ko": "젠장, 이 말을 대체 어디다 매어 두라는 거야?"
+  },
+  {
+    "key": "K15786",
+    "speaker": "Elizabeth",
+    "scene": "B601_D01_Elizabeth",
+    "en": "It's Walter. He's looking for me.",
+    "ko": "월터예요. 저를 찾고 있어요."
+  },
+  {
+    "key": "K15787",
+    "speaker": "Choice",
+    "scene": "B601_D2",
+    "en": "(Give advice)",
+    "ko": "(조언한다)"
+  },
+  {
+    "key": "K15788",
+    "speaker": "Choice",
+    "scene": "B601_D2",
+    "en": "(Give her the dagger)",
+    "ko": "(단검을 건넨다)"
+  },
+  {
+    "key": "K15789",
+    "speaker": "Choice",
+    "scene": "B601_D2",
+    "en": "”Come with me to Kingsbridge.”",
+    "ko": "“나랑 킹스브리지로 가자.”"
+  },
+  {
+    "key": "K15790",
+    "speaker": "Choice",
+    "scene": "B601_D2",
+    "en": "(Do nothing)",
+    "ko": "(아무것도 하지 않는다)"
+  },
+  {
+    "key": "K15791",
+    "speaker": "Choice",
+    "scene": "B601_D2",
+    "en": "”The girl stays with me.”",
+    "ko": "“이 애는 나랑 있을 거야.”"
+  },
+  {
+    "key": "K15792",
+    "speaker": "Choice",
+    "scene": "B601_D2",
+    "en": "”I won't let her go back!”",
+    "ko": "“얘를 돌려보내지 않겠어!”"
+  },
+  {
+    "key": "K15793",
+    "speaker": "Aliena",
+    "scene": "B601_D02_Elizabeth",
+    "en": "Use your status. It gives you power—people will get used to doing what you say.",
+    "ko": "네 지위를 이용해. 그게 힘이 되거든—사람들은 네 말을 따르는 데 익숙해질 거야."
+  },
+  {
+    "key": "K15794",
+    "speaker": "Aliena",
+    "scene": "B601_D02_Elizabeth",
+    "en": "Favour those who help. So people will recognise that it pays to oblige the lady of Shiring.",
+    "ko": "도와주는 사람은 챙겨 줘. 그러면 샤이어링 부인을 도우면 득이 된다는 걸 사람들이 알게 될 거야."
+  },
+  {
+    "key": "K15795",
+    "speaker": "Aliena",
+    "scene": "B601_D02_Elizabeth",
+    "en": "And since Hamleigh is hated...",
+    "ko": "게다가 햄리는 미움받고 있으니까..."
+  },
+  {
+    "key": "K15796",
+    "speaker": "Aliena",
+    "scene": "B601_D02_Elizabeth",
+    "en": "They'll soon love you more than him.",
+    "ko": "곧 사람들이 그자보다 너를 더 좋아하게 될 거야."
+  },
+  {
+    "key": "K15797",
+    "speaker": "Elizabeth",
+    "scene": "B601_D02_Elizabeth",
+    "en": "You make it sound so easy!",
+    "ko": "말씀만 들으면 정말 쉬워 보여요!"
+  },
+  {
+    "key": "K15798",
+    "speaker": "Aliena",
+    "scene": "B601_D02_Elizabeth",
+    "en": "Quick. Take this.",
+    "ko": "어서. 이거 받아."
+  },
+  {
+    "key": "K15799",
+    "speaker": "Aliena",
+    "scene": "B601_D02_Elizabeth",
+    "en": "Come with me to Kingsbridge.",
+    "ko": "나랑 킹스브리지로 가자."
+  },
+  {
+    "key": "K15800",
+    "speaker": "Aliena",
+    "scene": "B601_D02_Elizabeth",
+    "en": "People will take care of you there.",
+    "ko": "거기 사람들이 널 돌봐 줄 거야."
+  },
+  {
+    "key": "K15801",
+    "speaker": "walter",
+    "scene": "B601_D02_Elizabeth",
+    "en": "That should do it.",
+    "ko": "이 정도면 됐군."
+  },
+  {
+    "key": "K15802",
+    "speaker": "Aliena",
+    "scene": "B601_D02_Elizabeth",
+    "en": "Walter.",
+    "ko": "월터."
+  },
+  {
+    "key": "K15803",
+    "speaker": "walter",
+    "scene": "B601_D02_Elizabeth",
+    "en": "You. I have not seen you in a long time.",
+    "ko": "너로군. 오랜만이야."
+  },
+  {
+    "key": "K15804",
+    "speaker": "walter",
+    "scene": "B601_D02_Elizabeth",
+    "en": "William would be very pleased if I brought him your head.",
+    "ko": "네 목을 가져가면 윌리엄 님이 아주 기뻐하시겠지."
+  },
+  {
+    "key": "K15805",
+    "speaker": "Elizabeth",
+    "scene": "B601_D02_Elizabeth",
+    "en": "No! Don't harm her!",
+    "ko": "안 돼요! 그분을 해치지 마세요!"
+  },
+  {
+    "key": "K15806",
+    "speaker": "Elizabeth",
+    "scene": "B601_D02_Elizabeth",
+    "en": "If it wasn't for her I'd be dead.",
+    "ko": "이분이 아니었으면 저는 죽었을 거예요."
+  },
+  {
+    "key": "K15807",
+    "speaker": "Elizabeth",
+    "scene": "B601_D02_Elizabeth",
+    "en": "She saved me from the storm.",
+    "ko": "폭풍에서 저를 구해 줬어요."
+  },
+  {
+    "key": "K15808",
+    "speaker": "walter",
+    "scene": "B601_D02_Elizabeth",
+    "en": "Did she now?",
+    "ko": "그랬단 말입니까?"
+  },
+  {
+    "key": "K15809",
+    "speaker": "walter",
+    "scene": "B601_D02_Elizabeth",
+    "en": "Come on! We have to get back to the castle... We have lost too much time already.",
+    "ko": "어서 가시죠! 성으로 돌아가야 합니다... 벌써 시간을 너무 많이 허비했어요."
+  },
+  {
+    "key": "K15810",
+    "speaker": "Elizabeth",
+    "scene": "B601_D02_Elizabeth",
+    "en": "It's all right. You don't need to sacrifice yourself for me.",
+    "ko": "괜찮아요. 저 때문에 언니가 희생할 필요 없어요."
+  },
+  {
+    "key": "K15811",
+    "speaker": "Aliena",
+    "scene": "B601_D02_Elizabeth",
+    "en": "Elizabeth stays with me.",
+    "ko": "엘리자베스는 나랑 있을 거야."
+  },
+  {
+    "key": "K15812",
+    "speaker": "walter",
+    "scene": "B601_D02_Elizabeth",
+    "en": "No, she doesn't.",
+    "ko": "아니, 안 돼."
+  },
+  {
+    "key": "K15813",
+    "speaker": "Aliena",
+    "scene": "B601_D02_Elizabeth",
+    "en": "I won't let her go back!",
+    "ko": "얘를 돌려보내지 않겠어!"
+  },
+  {
+    "key": "K15814",
+    "speaker": "Elizabeth",
+    "scene": "B601_D02_Elizabeth",
+    "en": "Thank you for saving me and protecting me from these people.",
+    "ko": "저를 구해 주고 이 사람들한테서 지켜 줘서 고마워요."
+  },
+  {
+    "key": "K15815",
+    "speaker": "walter",
+    "scene": "B601_D02_Elizabeth",
+    "en": "Come on now. We need to get going.",
+    "ko": "자, 갑시다. 이제 출발해야 해요."
+  },
+  {
+    "key": "K15816",
+    "speaker": "walter",
+    "scene": "B601_D02_Elizabeth",
+    "en": "William is waiting.",
+    "ko": "윌리엄 님이 기다리십니다."
+  },
+  {
+    "key": "K15817",
+    "speaker": "Decision",
+    "scene": "B601_Decisions",
+    "en": "You found a secret chamber underneath Kingsbridge Cathedral.",
+    "ko": "킹스브리지 대성당 아래에서 비밀 방을 찾았다."
+  },
+  {
+    "key": "K15818",
+    "speaker": "Decision",
+    "scene": "B601_Decisions",
+    "en": "You confessed to Philip that you burned down the cathedral.",
+    "ko": "대성당에 불을 지른 사실을 필립에게 고백했다."
+  },
+  {
+    "key": "K15819",
+    "speaker": "Decision",
+    "scene": "B601_Decisions",
+    "en": "Philip's book is strongly criticised by the church.",
+    "ko": "필립의 책이 교회로부터 거센 비판을 받았다."
+  },
+  {
+    "key": "K15820",
+    "speaker": "Decision",
+    "scene": "B601_Decisions",
+    "en": "The war between Empress Maud and King Stephen has ended!",
+    "ko": "모드 황후와 스티븐 왕의 전쟁이 끝났다!"
+  },
+  {
+    "key": "K15821",
+    "speaker": "Decision",
+    "scene": "B601_Decisions",
+    "en": "You found Elizabeth only after you entered the hut.",
+    "ko": "오두막에 들어간 뒤에야 엘리자베스를 발견했다."
+  },
+  {
+    "key": "K15822",
+    "speaker": "Decision",
+    "scene": "B601_Decisions",
+    "en": "You brought her some soup.",
+    "ko": "엘리자베스에게 수프를 가져다주었다."
+  },
+  {
+    "key": "K15823",
+    "speaker": "Decision",
+    "scene": "B601_Decisions",
+    "en": "You did not confess to Philip about burning down the cathedral.",
+    "ko": "대성당에 불을 지른 사실을 필립에게 고백하지 않았다."
+  },
+  {
+    "key": "K15824",
+    "speaker": "Decision",
+    "scene": "B601_Decisions",
+    "en": "You helped Elizabeth right away.",
+    "ko": "곧바로 엘리자베스를 도왔다."
+  },
+  {
+    "key": "K15825",
+    "speaker": "Decision",
+    "scene": "B601_Decisions",
+    "en": "You helped her warm up with a blanket.",
+    "ko": "담요로 엘리자베스의 몸을 녹여 주었다."
+  },
+  {
+    "key": "K15826",
+    "speaker": "Decision",
+    "scene": "B601_Decisions",
+    "en": "You gave her your dagger before Walter could notice.",
+    "ko": "월터가 알아채기 전에 엘리자베스에게 단검을 건넸다."
+  },
+  {
+    "key": "K15827",
+    "speaker": "Decision",
+    "scene": "B601_Decisions",
+    "en": "You gave her advice on how to deal with her horrible fate.",
+    "ko": "끔찍한 처지를 견뎌 낼 방법을 엘리자베스에게 조언했다."
+  },
+  {
+    "key": "K15828",
+    "speaker": "Decision",
+    "scene": "B601_Decisions",
+    "en": "You kept quiet when Walter entered the hut.",
+    "ko": "월터가 오두막에 들어왔을 때 가만히 있었다."
+  },
+  {
+    "key": "K15829",
+    "speaker": "Item",
+    "scene": "B601_Items",
+    "en": "Coin for the road.",
+    "ko": "노잣돈."
+  },
+  {
+    "key": "K15830",
+    "speaker": "Item",
+    "scene": "B601_Items",
+    "en": "A rugged blanket. Smells like horse.",
+    "ko": "거친 담요. 말 냄새가 난다."
+  },
+  {
+    "key": "K15831",
+    "speaker": "Item",
+    "scene": "B601_Items",
+    "en": "A small bowl.",
+    "ko": "작은 그릇."
+  },
+  {
+    "key": "K15832",
+    "speaker": "Item",
+    "scene": "B601_Items",
+    "en": "A small bowl of soup.",
+    "ko": "수프 한 그릇."
+  },
+  {
+    "key": "K15833",
+    "speaker": "Item",
+    "scene": "B601_Items",
+    "en": "William's wife",
+    "ko": "윌리엄의 아내"
+  },
+  {
+    "key": "K15834",
+    "speaker": "",
+    "scene": "B601_someoneoutside",
+    "en": "Is there someone still outside?",
+    "ko": "아직 밖에 누가 있나?"
+  },
+  {
+    "key": "K15835",
+    "speaker": "",
+    "scene": "B601_takecare",
+    "en": "Take care of the traveller.",
+    "ko": "나그네를 돌본다."
+  },
+  {
+    "key": "K15836",
+    "speaker": "",
+    "scene": "B601_takecare",
+    "en": "Take a walk.",
+    "ko": "산책한다."
+  },
+  {
+    "key": "K15837",
+    "speaker": "",
+    "scene": "B601_takecare",
+    "en": "What was that noise?!",
+    "ko": "방금 그 소리는 뭐지?!"
+  },
+  {
+    "key": "K15838",
+    "speaker": "",
+    "scene": "B601_takecare",
+    "en": "Find out why the wall is unstable.",
+    "ko": "벽이 왜 불안정한지 알아낸다."
+  },
+  {
+    "key": "K15839",
+    "speaker": "",
+    "scene": "B601_takecare",
+    "en": "Find problem in the crypt.",
+    "ko": "지하 묘소의 문제를 찾는다."
+  },
+  {
+    "key": "K15840",
+    "speaker": "",
+    "scene": "B601_takecare",
+    "en": "What is in that chamber?",
+    "ko": "저 방 안에는 뭐가 있지?"
+  },
+  {
+    "key": "K15841",
+    "speaker": "",
+    "scene": "B601_takecare",
+    "en": "Learn more about ”The Butcher.”",
+    "ko": "“도살자”에 대해 더 알아본다."
+  }
+]

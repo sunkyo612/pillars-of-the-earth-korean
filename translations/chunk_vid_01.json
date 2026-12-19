@@ -1,0 +1,1885 @@
+[
+  {
+    "key": "VID_0001",
+    "speaker": "Cutscene (0:00:19~0:00:20)",
+    "scene": "video.vv233 (B001_01_HD)",
+    "en": "TOM!",
+    "ko": "톰!"
+  },
+  {
+    "key": "VID_0002",
+    "speaker": "Cutscene (0:00:20~0:00:22)",
+    "scene": "video.vv233 (B001_01_HD)",
+    "en": "WHAT'S KEEPING YOU?",
+    "ko": "뭘 그렇게 꾸물거려요?"
+  },
+  {
+    "key": "VID_0003",
+    "speaker": "Cutscene (0:00:02~0:00:09)",
+    "scene": "video.vv234 (B001_04_HD)",
+    "en": "(groans)",
+    "ko": "(신음한다)"
+  },
+  {
+    "key": "VID_0004",
+    "speaker": "Cutscene (0:00:01~0:00:03)",
+    "scene": "video.vv235 (B001_05_HD)",
+    "en": "It looks horrible!",
+    "ko": "끔찍하게 생겼어!"
+  },
+  {
+    "key": "VID_0005",
+    "speaker": "Cutscene (0:00:04~0:00:07)",
+    "scene": "video.vv235 (B001_05_HD)",
+    "en": "He's perfect. A perfect boy.",
+    "ko": "완벽해요. 완벽한 사내아이예요."
+  },
+  {
+    "key": "VID_0006",
+    "speaker": "Cutscene (0:00:05~0:00:08)",
+    "scene": "video.vv238 (B101_sc01_01_HD)",
+    "en": "The devil has come to Kingsbridge?",
+    "ko": "악마가 킹스브리지에 왔다고요?"
+  },
+  {
+    "key": "VID_0007",
+    "speaker": "Cutscene (0:00:00~0:00:02)",
+    "scene": "video.vv239 (B102_02_a_HD)",
+    "en": "Good, he hasn't seen you.",
+    "ko": "다행이야, 널 못 봤어."
+  },
+  {
+    "key": "VID_0008",
+    "speaker": "Cutscene (0:00:03~0:00:04)",
+    "scene": "video.vv239 (B102_02_a_HD)",
+    "en": "Who is he?",
+    "ko": "누구야?"
+  },
+  {
+    "key": "VID_0009",
+    "speaker": "Cutscene (0:00:04~0:00:07)",
+    "scene": "video.vv239 (B102_02_a_HD)",
+    "en": "A whip, that's what he is.",
+    "ko": "채찍이지, 저 자는 채찍 같은 놈이야."
+  },
+  {
+    "key": "VID_0010",
+    "speaker": "Cutscene (0:00:04~0:00:05)",
+    "scene": "video.vv240 (B102_02_b_HD)",
+    "en": "I'm going to follow him.",
+    "ko": "내가 뒤쫓아 갈게."
+  },
+  {
+    "key": "VID_0011",
+    "speaker": "Cutscene (0:00:05~0:00:08)",
+    "scene": "video.vv240 (B102_02_b_HD)",
+    "en": "You go home and wait for me, little cub.",
+    "ko": "넌 집에 가서 날 기다려, 우리 아가."
+  },
+  {
+    "key": "VID_0012",
+    "speaker": "Cutscene (0:00:05~0:00:07)",
+    "scene": "video.vv241 (B104_01_HD)",
+    "en": "Watch your step, you little twit.",
+    "ko": "발밑 조심해, 이 멍청아."
+  },
+  {
+    "key": "VID_0013",
+    "speaker": "Cutscene (0:00:00~0:00:01)",
+    "scene": "video.vv242 (B105_01_02_HD)",
+    "en": "What was my father's name?",
+    "ko": "내 아버지 이름이 뭐였어?"
+  },
+  {
+    "key": "VID_0014",
+    "speaker": "Cutscene (0:00:01~0:00:07)",
+    "scene": "video.vv242 (B105_01_02_HD)",
+    "en": "Jack, the same as you. They called him Jack Shareburg.",
+    "ko": "잭, 너랑 같아. 사람들은 그를 잭 셰어버그라고 불렀지."
+  },
+  {
+    "key": "VID_0015",
+    "speaker": "Cutscene (0:00:07~0:00:11)",
+    "scene": "video.vv242 (B105_01_02_HD)",
+    "en": "So, if there's another Jack, I can tell people that I'm Jack Jackson.",
+    "ko": "그럼 다른 잭이 있으면, 사람들에게 난 잭 잭슨이라고 하면 되겠네."
+  },
+  {
+    "key": "VID_0016",
+    "speaker": "Cutscene (0:00:11~0:00:17)",
+    "scene": "video.vv242 (B105_01_02_HD)",
+    "en": "You can. People don't always call you what you want them to, but you can try.",
+    "ko": "그래도 돼. 사람들이 늘 네가 원하는 대로 불러 주진 않겠지만, 해 볼 순 있지."
+  },
+  {
+    "key": "VID_0017",
+    "speaker": "Cutscene (0:00:18~0:00:20)",
+    "scene": "video.vv242 (B105_01_02_HD)",
+    "en": "What is that?",
+    "ko": "저게 뭐야?"
+  },
+  {
+    "key": "VID_0018",
+    "speaker": "Cutscene (0:00:22~0:00:26)",
+    "scene": "video.vv242 (B105_01_02_HD)",
+    "en": "Jack. Find the others. Then hide and don't come out 'til I tell you.",
+    "ko": "잭. 다른 사람들을 찾아. 그리고 숨어서 내가 말할 때까지 나오지 마."
+  },
+  {
+    "key": "VID_0019",
+    "speaker": "Cutscene (0:00:00~0:00:03)",
+    "scene": "video.vv243 (B105_03_HD)",
+    "en": "In humbleness I stand before you.",
+    "ko": "겸허한 마음으로 여러분 앞에 섰습니다."
+  },
+  {
+    "key": "VID_0020",
+    "speaker": "Cutscene (0:00:03~0:00:06)",
+    "scene": "video.vv243 (B105_03_HD)",
+    "en": "Most humbled by your trust.",
+    "ko": "여러분의 신뢰에 깊이 감사드립니다."
+  },
+  {
+    "key": "VID_0021",
+    "speaker": "Cutscene (0:00:06~0:00:09)",
+    "scene": "video.vv243 (B105_03_HD)",
+    "en": "And humbled by the great tasks ahead of us.",
+    "ko": "우리 앞에 놓인 큰 과업 앞에서도 겸손해집니다."
+  },
+  {
+    "key": "VID_0022",
+    "speaker": "Cutscene (0:00:09~0:00:15)",
+    "scene": "video.vv243 (B105_03_HD)",
+    "en": "We must restore Kingsbridge to do justice to the glory of God and to his mercy.",
+    "ko": "하느님의 영광과 자비에 걸맞게 킹스브리지를 다시 세워야 합니다."
+  },
+  {
+    "key": "VID_0023",
+    "speaker": "Cutscene (0:00:15~0:00:20)",
+    "scene": "video.vv243 (B105_03_HD)",
+    "en": "The desperate and the hopeless everywhere shall hear our bells.",
+    "ko": "도처의 절망하고 희망을 잃은 이들이 우리의 종소리를 듣게 될 것입니다."
+  },
+  {
+    "key": "VID_0024",
+    "speaker": "Cutscene (0:00:20~0:00:27)",
+    "scene": "video.vv243 (B105_03_HD)",
+    "en": "They shall see our towering cathedral. Our great church will become a guiding light.",
+    "ko": "그들은 우뚝 솟은 우리 대성당을 보게 될 것입니다. 우리의 위대한 성당은 길잡이 빛이 될 것입니다."
+  },
+  {
+    "key": "VID_0025",
+    "speaker": "Cutscene (0:00:27~0:00:34)",
+    "scene": "video.vv243 (B105_03_HD)",
+    "en": "But first and foremost through our actions and our faith we ourselves shall be such a light.",
+    "ko": "그러나 무엇보다 우리의 행동과 믿음을 통해 우리 스스로가 그런 빛이 되어야 합니다."
+  },
+  {
+    "key": "VID_0026",
+    "speaker": "Cutscene (0:00:34~0:00:43)",
+    "scene": "video.vv243 (B105_03_HD)",
+    "en": "A light to the lost, the hurt and the suffering on their path to God.",
+    "ko": "하느님께로 가는 길에서 방황하고 상처받고 고통받는 이들을 비추는 빛 말입니다."
+  },
+  {
+    "key": "VID_0027",
+    "speaker": "Cutscene (0:00:43~0:00:46)",
+    "scene": "video.vv243 (B105_03_HD)",
+    "en": "The earl of Shiring is not in attendance, it seems?",
+    "ko": "샤이어링 백작은 참석하지 않은 모양이군요?"
+  },
+  {
+    "key": "VID_0028",
+    "speaker": "Cutscene (0:00:47~0:00:48)",
+    "scene": "video.vv243 (B105_03_HD)",
+    "en": "He is not.",
+    "ko": "그렇습니다."
+  },
+  {
+    "key": "VID_0029",
+    "speaker": "Cutscene (0:00:48~0:00:53)",
+    "scene": "video.vv243 (B105_03_HD)",
+    "en": "Shameful. He is busy preparing his siege on Winchester.",
+    "ko": "부끄러운 일이군요. 윈체스터 포위전을 준비하느라 바쁘다니."
+  },
+  {
+    "key": "VID_0030",
+    "speaker": "Cutscene (0:00:53~0:00:58)",
+    "scene": "video.vv243 (B105_03_HD)",
+    "en": "I trust he does not know we are about to foil his plans, Percy?",
+    "ko": "우리가 그의 계획을 망쳐 놓으려 한다는 걸 눈치채진 못했겠지요, 퍼시?"
+  },
+  {
+    "key": "VID_0031",
+    "speaker": "Cutscene (0:00:59~0:01:01)",
+    "scene": "video.vv243 (B105_03_HD)",
+    "en": "Answer the bishop, my husband.",
+    "ko": "주교님께 대답해요, 여보."
+  },
+  {
+    "key": "VID_0032",
+    "speaker": "Cutscene (0:01:01~0:01:04)",
+    "scene": "video.vv243 (B105_03_HD)",
+    "en": "No! No, he does not expect us. Not at all.",
+    "ko": "아닙니다! 아뇨, 전혀 예상 못 하고 있습니다. 전혀요."
+  },
+  {
+    "key": "VID_0033",
+    "speaker": "Cutscene (0:01:05~0:01:06)",
+    "scene": "video.vv243 (B105_03_HD)",
+    "en": "My men are ready.",
+    "ko": "제 병사들은 준비됐습니다."
+  },
+  {
+    "key": "VID_0034",
+    "speaker": "Cutscene (0:01:07~0:01:08)",
+    "scene": "video.vv243 (B105_03_HD)",
+    "en": "So is our son.",
+    "ko": "우리 아들도요."
+  },
+  {
+    "key": "VID_0035",
+    "speaker": "Cutscene (0:01:09~0:01:10)",
+    "scene": "video.vv243 (B105_03_HD)",
+    "en": "Excellent.",
+    "ko": "훌륭하군요."
+  },
+  {
+    "key": "VID_0036",
+    "speaker": "Cutscene (0:01:15~0:01:16)",
+    "scene": "video.vv243 (B105_03_HD)",
+    "en": "Excellent.",
+    "ko": "훌륭하군요."
+  },
+  {
+    "key": "VID_0037",
+    "speaker": "Cutscene (0:00:01~0:00:07)",
+    "scene": "video.vv277 (B107_10_HD)",
+    "en": "A lark, caught in a hunter’s net",
+    "ko": "사냥꾼의 그물에 걸린 종달새는"
+  },
+  {
+    "key": "VID_0038",
+    "speaker": "Cutscene (0:00:07~0:00:13)",
+    "scene": "video.vv277 (B107_10_HD)",
+    "en": "Sang sweeter then than ever,",
+    "ko": "어느 때보다 달콤히 노래했네,"
+  },
+  {
+    "key": "VID_0039",
+    "speaker": "Cutscene (0:00:14~0:00:21)",
+    "scene": "video.vv277 (B107_10_HD)",
+    "en": "As if the falling melody",
+    "ko": "마치 흘러내리는 선율이"
+  },
+  {
+    "key": "VID_0040",
+    "speaker": "Cutscene (0:00:21~0:00:27)",
+    "scene": "video.vv277 (B107_10_HD)",
+    "en": "Might wing and net dissever.",
+    "ko": "날개와 그물을 끊어 줄 것처럼."
+  },
+  {
+    "key": "VID_0041",
+    "speaker": "Cutscene (0:00:27~0:00:34)",
+    "scene": "video.vv277 (B107_10_HD)",
+    "en": "At dusk the hunter took his prey,",
+    "ko": "황혼에 사냥꾼은 사냥감을 거두었으나,"
+  },
+  {
+    "key": "VID_0042",
+    "speaker": "Cutscene (0:00:34~0:00:41)",
+    "scene": "video.vv277 (B107_10_HD)",
+    "en": "The lark his freedom never.",
+    "ko": "종달새는 끝내 자유를 얻지 못했네."
+  },
+  {
+    "key": "VID_0043",
+    "speaker": "Cutscene (0:00:41~0:00:48)",
+    "scene": "video.vv277 (B107_10_HD)",
+    "en": "All birds and men are sure to die",
+    "ko": "모든 새와 인간은 반드시 죽지만"
+  },
+  {
+    "key": "VID_0044",
+    "speaker": "Cutscene (0:00:48~0:00:54)",
+    "scene": "video.vv277 (B107_10_HD)",
+    "en": "But songs may live forever.",
+    "ko": "노래만은 영원히 살리라."
+  },
+  {
+    "key": "VID_0045",
+    "speaker": "Cutscene (0:00:00~0:00:04)",
+    "scene": "video.vv244 (B107_sc03_a_01_HD)",
+    "en": "Peccavi in cogitatione, in locutione, in opere.",
+    "ko": "생각과 말과 행위로 죄를 지었나이다."
+  },
+  {
+    "key": "VID_0046",
+    "speaker": "Cutscene (0:00:04~0:00:07)",
+    "scene": "video.vv244 (B107_sc03_a_01_HD)",
+    "en": "You! I know you!",
+    "ko": "당신! 난 당신을 알아!"
+  },
+  {
+    "key": "VID_0047",
+    "speaker": "Cutscene (0:00:08~0:00:10)",
+    "scene": "video.vv244 (B107_sc03_a_01_HD)",
+    "en": "Mea maxima culpa-",
+    "ko": "제 큰 탓이오니-"
+  },
+  {
+    "key": "VID_0048",
+    "speaker": "Cutscene (0:00:10~0:00:16)",
+    "scene": "video.vv244 (B107_sc03_a_01_HD)",
+    "en": "It is you! By God and the devil!",
+    "ko": "당신이군! 하느님과 악마에 맹세코!"
+  },
+  {
+    "key": "VID_0049",
+    "speaker": "Cutscene (0:00:16~0:00:19)",
+    "scene": "video.vv244 (B107_sc03_a_01_HD)",
+    "en": "(laughs)",
+    "ko": "(웃는다)"
+  },
+  {
+    "key": "VID_0050",
+    "speaker": "Cutscene (0:00:19~0:00:23)",
+    "scene": "video.vv244 (B107_sc03_a_01_HD)",
+    "en": "They sent you back. To punish me.",
+    "ko": "그들이 당신을 돌려보냈어. 날 벌하려고."
+  },
+  {
+    "key": "VID_0051",
+    "speaker": "Cutscene (0:00:23~0:00:25)",
+    "scene": "video.vv244 (B107_sc03_a_01_HD)",
+    "en": "I told them we must repent-",
+    "ko": "회개해야 한다고 말했는데-"
+  },
+  {
+    "key": "VID_0052",
+    "speaker": "Cutscene (0:00:26~0:00:31)",
+    "scene": "video.vv244 (B107_sc03_a_01_HD)",
+    "en": "For what we did to you. To all of them.",
+    "ko": "당신에게 한 짓을. 그 모두에게 한 짓을."
+  },
+  {
+    "key": "VID_0053",
+    "speaker": "Cutscene (0:00:31~0:00:36)",
+    "scene": "video.vv244 (B107_sc03_a_01_HD)",
+    "en": "For my sins...cast me into the lake of fire.",
+    "ko": "내 죄 때문에... 날 불못에 던져 버려."
+  },
+  {
+    "key": "VID_0054",
+    "speaker": "Cutscene (0:00:05~0:00:07)",
+    "scene": "video.vv245 (B107_sc06_02_HD)",
+    "en": "I see it.",
+    "ko": "보여."
+  },
+  {
+    "key": "VID_0055",
+    "speaker": "Cutscene (0:00:09~0:00:11)",
+    "scene": "video.vv245 (B107_sc06_02_HD)",
+    "en": "I see now.",
+    "ko": "이제 보여."
+  },
+  {
+    "key": "VID_0056",
+    "speaker": "Cutscene (0:00:02~0:00:06)",
+    "scene": "video.vv003 (B201_sc01_03_HD)",
+    "en": "You really think you can play your silly games with me?",
+    "ko": "네가 감히 나한테 이런 어리석은 장난을 칠 수 있을 것 같아?"
+  },
+  {
+    "key": "VID_0057",
+    "speaker": "Cutscene (0:00:07~0:00:12)",
+    "scene": "video.vv003 (B201_sc01_03_HD)",
+    "en": "I am still the daughter of the earl, and by the law of the king you are my subject.",
+    "ko": "난 여전히 백작의 딸이고, 왕의 법에 따라 넌 내 신하야."
+  },
+  {
+    "key": "VID_0058",
+    "speaker": "Cutscene (0:00:13~0:00:14)",
+    "scene": "video.vv003 (B201_sc01_03_HD)",
+    "en": "Oh my!",
+    "ko": "어머나!"
+  },
+  {
+    "key": "VID_0059",
+    "speaker": "Cutscene (0:00:14~0:00:17)",
+    "scene": "video.vv003 (B201_sc01_03_HD)",
+    "en": "Forget what I said about your arrogance.",
+    "ko": "네 오만함에 대해 한 말은 잊어."
+  },
+  {
+    "key": "VID_0060",
+    "speaker": "Cutscene (0:00:17~0:00:19)",
+    "scene": "video.vv003 (B201_sc01_03_HD)",
+    "en": "It actually makes you quite pretty!",
+    "ko": "오히려 꽤 예뻐 보이거든!"
+  },
+  {
+    "key": "VID_0061",
+    "speaker": "Cutscene (0:00:21~0:00:22)",
+    "scene": "video.vv003 (B201_sc01_03_HD)",
+    "en": "Huh?",
+    "ko": "어?"
+  },
+  {
+    "key": "VID_0062",
+    "speaker": "Cutscene (0:00:22~0:00:25)",
+    "scene": "video.vv003 (B201_sc01_03_HD)",
+    "en": "In the name of my father you will die for this!",
+    "ko": "아버지의 이름으로, 넌 이 대가로 죽게 될 거야!"
+  },
+  {
+    "key": "VID_0063",
+    "speaker": "Cutscene (0:00:27~0:00:29)",
+    "scene": "video.vv003 (B201_sc01_03_HD)",
+    "en": "Master Richard, don't!",
+    "ko": "리처드 도련님, 안 됩니다!"
+  },
+  {
+    "key": "VID_0064",
+    "speaker": "Cutscene (0:00:29~0:00:31)",
+    "scene": "video.vv003 (B201_sc01_03_HD)",
+    "en": "Ahh! (gurgles)",
+    "ko": "아악! (컥컥거린다)"
+  },
+  {
+    "key": "VID_0065",
+    "speaker": "Cutscene (0:00:36~0:00:38)",
+    "scene": "video.vv003 (B201_sc01_03_HD)",
+    "en": "Stupid boy.",
+    "ko": "멍청한 녀석."
+  },
+  {
+    "key": "VID_0066",
+    "speaker": "Cutscene (0:00:39~0:00:42)",
+    "scene": "video.vv003 (B201_sc01_03_HD)",
+    "en": "Almost as stupid as his sister.",
+    "ko": "누나만큼이나 멍청하군."
+  },
+  {
+    "key": "VID_0067",
+    "speaker": "Cutscene (0:00:42~0:00:49)",
+    "scene": "video.vv003 (B201_sc01_03_HD)",
+    "en": "I'd rape you, if I could. But you're not my kind of lass.",
+    "ko": "할 수만 있다면 널 겁탈해 버렸을 텐데. 내 취향의 계집이 아니란 말이지."
+  },
+  {
+    "key": "VID_0068",
+    "speaker": "Cutscene (0:00:50~0:00:53)",
+    "scene": "video.vv003 (B201_sc01_03_HD)",
+    "en": "What's with her? She dead?",
+    "ko": "저 여자는 어때? 죽었나?"
+  },
+  {
+    "key": "VID_0069",
+    "speaker": "Cutscene (0:00:53~0:00:54)",
+    "scene": "video.vv003 (B201_sc01_03_HD)",
+    "en": "Leave her.",
+    "ko": "내버려 둬."
+  },
+  {
+    "key": "VID_0070",
+    "speaker": "Cutscene (0:00:55~0:00:56)",
+    "scene": "video.vv003 (B201_sc01_03_HD)",
+    "en": "The king has not yet spoken.",
+    "ko": "왕께서 아직 뜻을 밝히지 않으셨어."
+  },
+  {
+    "key": "VID_0071",
+    "speaker": "Cutscene (0:00:57~0:01:02)",
+    "scene": "video.vv003 (B201_sc01_03_HD)",
+    "en": "Wait till your father is an earl proper, then you can do with her whatever you want.",
+    "ko": "네 아버지가 정식으로 백작이 될 때까지 기다려. 그다음엔 저 애를 네 마음대로 해도 돼."
+  },
+  {
+    "key": "VID_0072",
+    "speaker": "Cutscene (0:01:02~0:01:02)",
+    "scene": "video.vv003 (B201_sc01_03_HD)",
+    "en": "DAMN!",
+    "ko": "젠장!"
+  },
+  {
+    "key": "VID_0073",
+    "speaker": "Cutscene (0:01:02~0:01:04)",
+    "scene": "video.vv003 (B201_sc01_03_HD)",
+    "en": "To hell with it!",
+    "ko": "빌어먹을!"
+  },
+  {
+    "key": "VID_0074",
+    "speaker": "Cutscene (0:01:04~0:01:09)",
+    "scene": "video.vv003 (B201_sc01_03_HD)",
+    "en": "She's so ugly, no one would ever want to take her anyway.",
+    "ko": "어차피 너무 못생겨서 아무도 건드리고 싶어 하지 않을 거야."
+  },
+  {
+    "key": "VID_0075",
+    "speaker": "Cutscene (0:01:09~0:01:11)",
+    "scene": "video.vv003 (B201_sc01_03_HD)",
+    "en": "Put them with the animals, until the king has decided.",
+    "ko": "왕이 결정할 때까지 저놈들을 가축들과 함께 가둬 둬."
+  },
+  {
+    "key": "VID_0076",
+    "speaker": "Cutscene (0:00:00~0:00:01)",
+    "scene": "video.vv248 (B202_sc07_02_HD)",
+    "en": "(shouts furiously)",
+    "ko": "(격렬하게 소리친다)"
+  },
+  {
+    "key": "VID_0077",
+    "speaker": "Cutscene (0:00:01~0:00:01)",
+    "scene": "video.vv248 (B202_sc07_02_HD)",
+    "en": "Ugh!",
+    "ko": "윽!"
+  },
+  {
+    "key": "VID_0078",
+    "speaker": "Cutscene (0:00:03~0:00:05)",
+    "scene": "video.vv248 (B202_sc07_02_HD)",
+    "en": "(life leaving his body)",
+    "ko": "(숨이 끊어진다)"
+  },
+  {
+    "key": "VID_0079",
+    "speaker": "Cutscene (0:00:00~0:00:02)",
+    "scene": "video.vv249 (B203_sc01_HD)",
+    "en": "You must be very proud, Lady Hamleigh.",
+    "ko": "매우 자랑스러우시겠군요, 햄리 부인."
+  },
+  {
+    "key": "VID_0080",
+    "speaker": "Cutscene (0:00:02~0:00:03)",
+    "scene": "video.vv249 (B203_sc01_HD)",
+    "en": "Of course.",
+    "ko": "물론이죠."
+  },
+  {
+    "key": "VID_0081",
+    "speaker": "Cutscene (0:00:03~0:00:07)",
+    "scene": "video.vv249 (B203_sc01_HD)",
+    "en": "Father Philip has been very understanding in all this.",
+    "ko": "필립 신부님이 이 모든 일에 매우 너그럽게 이해해 주셨거든요."
+  },
+  {
+    "key": "VID_0082",
+    "speaker": "Cutscene (0:00:07~0:00:11)",
+    "scene": "video.vv249 (B203_sc01_HD)",
+    "en": "Yes. He is remarkable - very remarkable.",
+    "ko": "예. 참으로 대단한 분이죠 - 정말 대단해요."
+  },
+  {
+    "key": "VID_0083",
+    "speaker": "Cutscene (0:00:11~0:00:15)",
+    "scene": "video.vv249 (B203_sc01_HD)",
+    "en": "My husband and I were terrified when we heard about the fire in Kingsbridge.",
+    "ko": "남편과 저는 킹스브리지 화재 소식을 듣고 몹시 놀랐답니다."
+  },
+  {
+    "key": "VID_0084",
+    "speaker": "Cutscene (0:00:15~0:00:19)",
+    "scene": "video.vv249 (B203_sc01_HD)",
+    "en": "It is a blessing that we can help him and his priory now.",
+    "ko": "이제 그분과 수도원을 도울 수 있게 되어 축복이죠."
+  },
+  {
+    "key": "VID_0085",
+    "speaker": "Cutscene (0:00:19~0:00:22)",
+    "scene": "video.vv249 (B203_sc01_HD)",
+    "en": "You sowed the wind, Philip.",
+    "ko": "네가 바람을 심었구나, 필립."
+  },
+  {
+    "key": "VID_0086",
+    "speaker": "Cutscene (0:00:00~0:00:02)",
+    "scene": "video.vv193 (B205_04_preview_Ep2_HD)",
+    "en": "Next time on 'The Pillars of the Earth':",
+    "ko": "‘대지의 기둥’ 다음 이야기:"
+  },
+  {
+    "key": "VID_0087",
+    "speaker": "Cutscene (0:00:03~0:00:08)",
+    "scene": "video.vv193 (B205_04_preview_Ep2_HD)",
+    "en": "Find out what happened to me and my brother Richard after the siege of our father's castle.",
+    "ko": "아버지의 성이 포위당한 뒤 나와 동생 리처드에게 무슨 일이 벌어졌는지 확인하세요."
+  },
+  {
+    "key": "VID_0088",
+    "speaker": "Cutscene (0:00:08~0:00:11)",
+    "scene": "video.vv193 (B205_04_preview_Ep2_HD)",
+    "en": "What does the future hold for Kingsbridge?!",
+    "ko": "킹스브리지의 미래는 어떻게 될까요?!"
+  },
+  {
+    "key": "VID_0089",
+    "speaker": "Cutscene (0:00:11~0:00:13)",
+    "scene": "video.vv193 (B205_04_preview_Ep2_HD)",
+    "en": "The Pillars of the Earth.",
+    "ko": "대지의 기둥."
+  },
+  {
+    "key": "VID_0090",
+    "speaker": "Cutscene (0:00:14~0:00:16)",
+    "scene": "video.vv193 (B205_04_preview_Ep2_HD)",
+    "en": "Sowing the Wind.",
+    "ko": "바람을 심다."
+  },
+  {
+    "key": "VID_0091",
+    "speaker": "Cutscene (0:00:15~0:00:17)",
+    "scene": "video.vv194 (B205_sc02_Waleran_Fire_HD)",
+    "en": "My bishop...",
+    "ko": "주교님..."
+  },
+  {
+    "key": "VID_0092",
+    "speaker": "Cutscene (0:00:17~0:00:19)",
+    "scene": "video.vv194 (B205_sc02_Waleran_Fire_HD)",
+    "en": "William Hamleigh has returned.",
+    "ko": "윌리엄 햄리가 돌아왔습니다."
+  },
+  {
+    "key": "VID_0093",
+    "speaker": "Cutscene (0:00:19~0:00:21)",
+    "scene": "video.vv194 (B205_sc02_Waleran_Fire_HD)",
+    "en": "To see you.",
+    "ko": "주교님을 뵈러 왔습니다."
+  },
+  {
+    "key": "VID_0094",
+    "speaker": "Cutscene (0:00:22~0:00:24)",
+    "scene": "video.vv194 (B205_sc02_Waleran_Fire_HD)",
+    "en": "Send him in, Timothy.",
+    "ko": "들여보내게, 티머시."
+  },
+  {
+    "key": "VID_0095",
+    "speaker": "Cutscene (0:00:24~0:00:27)",
+    "scene": "video.vv194 (B205_sc02_Waleran_Fire_HD)",
+    "en": "We have much to discuss.",
+    "ko": "나눌 이야기가 많으니."
+  },
+  {
+    "key": "VID_0096",
+    "speaker": "Cutscene (0:00:00~0:00:03)",
+    "scene": "video.vv292 (B301_01_02_HD)",
+    "en": "So you have returned from Rome, Bishop Waleran!",
+    "ko": "로마에서 돌아오셨군요, 월러런 주교님!"
+  },
+  {
+    "key": "VID_0097",
+    "speaker": "Cutscene (0:00:03~0:00:06)",
+    "scene": "video.vv292 (B301_01_02_HD)",
+    "en": "Yes... It was a very—illuminating time.",
+    "ko": "예... 매우—깨달음이 큰 시간이었죠."
+  },
+  {
+    "key": "VID_0098",
+    "speaker": "Cutscene (0:00:07~0:00:08)",
+    "scene": "video.vv292 (B301_01_02_HD)",
+    "en": "What do you want?",
+    "ko": "무엇을 원하시죠?"
+  },
+  {
+    "key": "VID_0099",
+    "speaker": "Cutscene (0:00:08~0:00:14)",
+    "scene": "video.vv292 (B301_01_02_HD)",
+    "en": "The Pope was very pleased to hear how I—and you—have worked together in the past to support our king.",
+    "ko": "교황께서는 과거에 저와—그리고 부인께서—왕을 지지하기 위해 함께 힘썼다는 소식을 듣고 매우 기뻐하셨죠."
+  },
+  {
+    "key": "VID_0100",
+    "speaker": "Cutscene (0:00:16~0:00:18)",
+    "scene": "video.vv292 (B301_01_02_HD)",
+    "en": "We did not do it for your church!",
+    "ko": "당신 교회를 위해 한 일이 아니에요!"
+  },
+  {
+    "key": "VID_0101",
+    "speaker": "Cutscene (0:00:18~0:00:23)",
+    "scene": "video.vv292 (B301_01_02_HD)",
+    "en": "He was less pleased, however, to hear about the bargain you struck with the prior of Kingsbridge.",
+    "ko": "하지만 부인께서 킹스브리지 수도원장과 맺은 거래에 대해서는 그다지 달가워하지 않으셨죠."
+  },
+  {
+    "key": "VID_0102",
+    "speaker": "Cutscene (0:00:24~0:00:25)",
+    "scene": "video.vv292 (B301_01_02_HD)",
+    "en": "Why should he care?!",
+    "ko": "그분이 왜 신경을 쓰시죠?!"
+  },
+  {
+    "key": "VID_0103",
+    "speaker": "Cutscene (0:00:25~0:00:30)",
+    "scene": "video.vv292 (B301_01_02_HD)",
+    "en": "Once and for all: We will not support you in your personal quarrels.",
+    "ko": "확실히 말해 두죠: 우리는 당신의 개인적인 다툼까지 지지하진 않을 거예요."
+  },
+  {
+    "key": "VID_0104",
+    "speaker": "Cutscene (0:00:30~0:00:34)",
+    "scene": "video.vv292 (B301_01_02_HD)",
+    "en": "The deal we made with the priory of Kingsbridge has the blessing of the King!",
+    "ko": "킹스브리지 수도원과 맺은 거래는 왕의 축복을 받은 일이에요!"
+  },
+  {
+    "key": "VID_0105",
+    "speaker": "Cutscene (0:00:35~0:00:36)",
+    "scene": "video.vv292 (B301_01_02_HD)",
+    "en": "Of course.",
+    "ko": "물론이죠."
+  },
+  {
+    "key": "VID_0106",
+    "speaker": "Cutscene (0:00:36~0:00:39)",
+    "scene": "video.vv292 (B301_01_02_HD)",
+    "en": "And you would never change your mind on that matter.",
+    "ko": "그리고 그 일에 대해선 절대 마음을 바꾸지 않으시겠지요."
+  },
+  {
+    "key": "VID_0107",
+    "speaker": "Cutscene (0:00:40~0:00:44)",
+    "scene": "video.vv292 (B301_01_02_HD)",
+    "en": "Tell me, has your son returned from the Holy Land yet?",
+    "ko": "말씀해 보시죠, 아드님은 성지에서 아직 돌아오지 않았나요?"
+  },
+  {
+    "key": "VID_0108",
+    "speaker": "Cutscene (0:00:44~0:00:49)",
+    "scene": "video.vv292 (B301_01_02_HD)",
+    "en": "We have not heard from him, ever since he set out to join that crusade of yours!",
+    "ko": "당신네 십자군에 합류하러 떠난 뒤로 소식이 끊겼어요!"
+  },
+  {
+    "key": "VID_0109",
+    "speaker": "Cutscene (0:00:50~0:00:53)",
+    "scene": "video.vv292 (B301_01_02_HD)",
+    "en": "If he dies, your church will be responsible!",
+    "ko": "아들이 죽기라도 하면, 당신 교회가 책임져야 할 거예요!"
+  },
+  {
+    "key": "VID_0110",
+    "speaker": "Cutscene (0:00:53~0:00:56)",
+    "scene": "video.vv292 (B301_01_02_HD)",
+    "en": "Do not underestimate your son, Lady Hamleigh.",
+    "ko": "아드님을 과소평가하지 마세요, 햄리 부인."
+  },
+  {
+    "key": "VID_0111",
+    "speaker": "Cutscene (0:00:57~0:01:00)",
+    "scene": "video.vv292 (B301_01_02_HD)",
+    "en": "That would be a great mistake.",
+    "ko": "큰 실수가 될 테니까요."
+  },
+  {
+    "key": "VID_0112",
+    "speaker": "Cutscene (0:00:00~0:00:03)",
+    "scene": "video.vv402 (B301_08_HD)",
+    "en": "Don't you know how close we are to shutting down the construction?",
+    "ko": "공사가 중단되기 직전인 걸 모르겠어?"
+  },
+  {
+    "key": "VID_0113",
+    "speaker": "Cutscene (0:00:06~0:00:09)",
+    "scene": "video.vv402 (B301_08_HD)",
+    "en": "If I had not planned ahead it would all be over now.",
+    "ko": "내가 미리 대비하지 않았으면 지금쯤 다 끝장났을 거야."
+  },
+  {
+    "key": "VID_0114",
+    "speaker": "Cutscene (0:00:10~0:00:13)",
+    "scene": "video.vv402 (B301_08_HD)",
+    "en": "But how am I to plan ahead if I cannot rely on you, Jack?",
+    "ko": "그런데 널 믿을 수가 없는데 내가 어떻게 미리 대비하겠어, 잭?"
+  },
+  {
+    "key": "VID_0115",
+    "speaker": "Cutscene (0:00:13~0:00:14)",
+    "scene": "video.vv402 (B301_08_HD)",
+    "en": "What...",
+    "ko": "뭐..."
+  },
+  {
+    "key": "VID_0116",
+    "speaker": "Cutscene (0:00:14~0:00:15)",
+    "scene": "video.vv402 (B301_08_HD)",
+    "en": "Watch out!!",
+    "ko": "조심해!!"
+  },
+  {
+    "key": "VID_0117",
+    "speaker": "Cutscene (0:00:16~0:00:16)",
+    "scene": "video.vv402 (B301_08_HD)",
+    "en": "Whoa!",
+    "ko": "으악!"
+  },
+  {
+    "key": "VID_0118",
+    "speaker": "Cutscene (0:00:16~0:00:18)",
+    "scene": "video.vv402 (B301_08_HD)",
+    "en": "(grunts)",
+    "ko": "(신음한다)"
+  },
+  {
+    "key": "VID_0119",
+    "speaker": "Cutscene (0:00:18~0:00:19)",
+    "scene": "video.vv402 (B301_08_HD)",
+    "en": "Are you all right?",
+    "ko": "괜찮아?"
+  },
+  {
+    "key": "VID_0120",
+    "speaker": "Cutscene (0:00:19~0:00:20)",
+    "scene": "video.vv402 (B301_08_HD)",
+    "en": "Yes.",
+    "ko": "응."
+  },
+  {
+    "key": "VID_0121",
+    "speaker": "Cutscene (0:00:20~0:00:21)",
+    "scene": "video.vv402 (B301_08_HD)",
+    "en": "Up here!",
+    "ko": "여기 위야!"
+  },
+  {
+    "key": "VID_0122",
+    "speaker": "Cutscene (0:00:21~0:00:22)",
+    "scene": "video.vv402 (B301_08_HD)",
+    "en": "Hey, hurry up! Quick!",
+    "ko": "이봐, 서둘러! 빨리!"
+  },
+  {
+    "key": "VID_0123",
+    "speaker": "Cutscene (0:00:01~0:00:03)",
+    "scene": "video.vv012 (B302_01_a_HD)",
+    "en": "No, don't do it.",
+    "ko": "안 돼요, 하지 마세요."
+  },
+  {
+    "key": "VID_0124",
+    "speaker": "Cutscene (0:00:04~0:00:09)",
+    "scene": "video.vv012 (B302_01_a_HD)",
+    "en": "Please, have mercy. By God, please.",
+    "ko": "제발, 자비를 베풀어 주세요. 하느님 맙소사, 제발."
+  },
+  {
+    "key": "VID_0125",
+    "speaker": "Cutscene (0:00:09~0:00:10)",
+    "scene": "video.vv012 (B302_01_a_HD)",
+    "en": "Shhhhh.",
+    "ko": "쉬잇."
+  },
+  {
+    "key": "VID_0126",
+    "speaker": "Cutscene (0:00:10~0:00:11)",
+    "scene": "video.vv012 (B302_01_a_HD)",
+    "en": "Don't—",
+    "ko": "하지 마—"
+  },
+  {
+    "key": "VID_0127",
+    "speaker": "Cutscene (0:00:11~0:00:14)",
+    "scene": "video.vv012 (B302_01_a_HD)",
+    "en": "(chokes)",
+    "ko": "(숨이 막힌다)"
+  },
+  {
+    "key": "VID_0128",
+    "speaker": "Cutscene (0:00:15~0:00:18)",
+    "scene": "video.vv012 (B302_01_a_HD)",
+    "en": "And then King Stephen called out his name.",
+    "ko": "그때 스티븐 왕이 그의 이름을 불렀다."
+  },
+  {
+    "key": "VID_0129",
+    "speaker": "Cutscene (0:00:18~0:00:19)",
+    "scene": "video.vv012 (B302_01_a_HD)",
+    "en": "William Hamleigh!",
+    "ko": "윌리엄 햄리!"
+  },
+  {
+    "key": "VID_0130",
+    "speaker": "Cutscene (0:00:20~0:00:21)",
+    "scene": "video.vv012 (B302_01_a_HD)",
+    "en": "Join me!",
+    "ko": "나와 함께하라!"
+  },
+  {
+    "key": "VID_0131",
+    "speaker": "Cutscene (0:00:21~0:00:22)",
+    "scene": "video.vv012 (B302_01_a_HD)",
+    "en": "We ride!",
+    "ko": "출진한다!"
+  },
+  {
+    "key": "VID_0132",
+    "speaker": "Cutscene (0:00:01~0:00:03)",
+    "scene": "video.vv013 (B302_01_b_HD)",
+    "en": "No, don't do it.",
+    "ko": "안 돼요, 하지 마세요."
+  },
+  {
+    "key": "VID_0133",
+    "speaker": "Cutscene (0:00:04~0:00:09)",
+    "scene": "video.vv013 (B302_01_b_HD)",
+    "en": "Please, have mercy. By God, please.",
+    "ko": "제발, 자비를 베풀어 주세요. 하느님 맙소사, 제발."
+  },
+  {
+    "key": "VID_0134",
+    "speaker": "Cutscene (0:00:09~0:00:10)",
+    "scene": "video.vv013 (B302_01_b_HD)",
+    "en": "Shhhhh.",
+    "ko": "쉬잇."
+  },
+  {
+    "key": "VID_0135",
+    "speaker": "Cutscene (0:00:10~0:00:11)",
+    "scene": "video.vv013 (B302_01_b_HD)",
+    "en": "Don't—",
+    "ko": "하지 마—"
+  },
+  {
+    "key": "VID_0136",
+    "speaker": "Cutscene (0:00:11~0:00:14)",
+    "scene": "video.vv013 (B302_01_b_HD)",
+    "en": "(chokes)",
+    "ko": "(숨이 막힌다)"
+  },
+  {
+    "key": "VID_0137",
+    "speaker": "Cutscene (0:00:15~0:00:18)",
+    "scene": "video.vv013 (B302_01_b_HD)",
+    "en": "Then I heard our king calling out his name.",
+    "ko": "그때 우리 왕께서 그의 이름을 부르는 소리가 들렸다."
+  },
+  {
+    "key": "VID_0138",
+    "speaker": "Cutscene (0:00:18~0:00:19)",
+    "scene": "video.vv013 (B302_01_b_HD)",
+    "en": "William Hamleigh!",
+    "ko": "윌리엄 햄리!"
+  },
+  {
+    "key": "VID_0139",
+    "speaker": "Cutscene (0:00:20~0:00:21)",
+    "scene": "video.vv013 (B302_01_b_HD)",
+    "en": "Join me!",
+    "ko": "나와 함께하라!"
+  },
+  {
+    "key": "VID_0140",
+    "speaker": "Cutscene (0:00:21~0:00:22)",
+    "scene": "video.vv013 (B302_01_b_HD)",
+    "en": "We ride!",
+    "ko": "출진한다!"
+  },
+  {
+    "key": "VID_0141",
+    "speaker": "Cutscene (0:00:01~0:00:02)",
+    "scene": "video.vv251 (B303_03_a_HD)",
+    "en": "Mother!",
+    "ko": "어머니!"
+  },
+  {
+    "key": "VID_0142",
+    "speaker": "Cutscene (0:00:01~0:00:02)",
+    "scene": "video.vv253 (B304_auto2_06a_HD)",
+    "en": "Look at that.",
+    "ko": "저것 좀 봐."
+  },
+  {
+    "key": "VID_0143",
+    "speaker": "Cutscene (0:00:03~0:00:03)",
+    "scene": "video.vv253 (B304_auto2_06a_HD)",
+    "en": "Told you.",
+    "ko": "내가 말했잖아."
+  },
+  {
+    "key": "VID_0144",
+    "speaker": "Cutscene (0:00:08~0:00:11)",
+    "scene": "video.vv253 (B304_auto2_06a_HD)",
+    "en": "I hope Philip and Catface are all right.",
+    "ko": "필립과 캣페이스가 무사했으면 좋겠어."
+  },
+  {
+    "key": "VID_0145",
+    "speaker": "Cutscene (0:00:11~0:00:12)",
+    "scene": "video.vv253 (B304_auto2_06a_HD)",
+    "en": "Me too.",
+    "ko": "나도."
+  },
+  {
+    "key": "VID_0146",
+    "speaker": "Cutscene (0:00:18~0:00:19)",
+    "scene": "video.vv253 (B304_auto2_06a_HD)",
+    "en": "Say, Jack.",
+    "ko": "저기, 잭."
+  },
+  {
+    "key": "VID_0147",
+    "speaker": "Cutscene (0:00:19~0:00:21)",
+    "scene": "video.vv253 (B304_auto2_06a_HD)",
+    "en": "Have you read our book?",
+    "ko": "우리 책 읽어 봤어?"
+  },
+  {
+    "key": "VID_0148",
+    "speaker": "Cutscene (0:00:24~0:00:27)",
+    "scene": "video.vv253 (B304_auto2_06a_HD)",
+    "en": "What about you? What did you think?",
+    "ko": "넌? 어땠어?"
+  },
+  {
+    "key": "VID_0149",
+    "speaker": "Cutscene (0:00:30~0:00:35)",
+    "scene": "video.vv253 (B304_auto2_06a_HD)",
+    "en": "(whispers)",
+    "ko": "(속삭인다)"
+  },
+  {
+    "key": "VID_0150",
+    "speaker": "Cutscene (0:00:01~0:00:02)",
+    "scene": "video.vv254 (B304_auto2_06b_HD)",
+    "en": "Look at that.",
+    "ko": "저것 좀 봐."
+  },
+  {
+    "key": "VID_0151",
+    "speaker": "Cutscene (0:00:03~0:00:03)",
+    "scene": "video.vv254 (B304_auto2_06b_HD)",
+    "en": "Told you.",
+    "ko": "내가 말했잖아."
+  },
+  {
+    "key": "VID_0152",
+    "speaker": "Cutscene (0:00:08~0:00:11)",
+    "scene": "video.vv254 (B304_auto2_06b_HD)",
+    "en": "I hope Philip and Richard are all right.",
+    "ko": "필립과 리처드가 무사했으면 좋겠어."
+  },
+  {
+    "key": "VID_0153",
+    "speaker": "Cutscene (0:00:11~0:00:12)",
+    "scene": "video.vv254 (B304_auto2_06b_HD)",
+    "en": "Me too.",
+    "ko": "나도."
+  },
+  {
+    "key": "VID_0154",
+    "speaker": "Cutscene (0:00:18~0:00:19)",
+    "scene": "video.vv254 (B304_auto2_06b_HD)",
+    "en": "Say, Jack.",
+    "ko": "저기, 잭."
+  },
+  {
+    "key": "VID_0155",
+    "speaker": "Cutscene (0:00:19~0:00:21)",
+    "scene": "video.vv254 (B304_auto2_06b_HD)",
+    "en": "Have you read our book?",
+    "ko": "우리 책 읽어 봤어?"
+  },
+  {
+    "key": "VID_0156",
+    "speaker": "Cutscene (0:00:24~0:00:27)",
+    "scene": "video.vv254 (B304_auto2_06b_HD)",
+    "en": "What about you? What did you think?",
+    "ko": "넌? 어땠어?"
+  },
+  {
+    "key": "VID_0157",
+    "speaker": "Cutscene (0:00:30~0:00:35)",
+    "scene": "video.vv254 (B304_auto2_06b_HD)",
+    "en": "(whispers)",
+    "ko": "(속삭인다)"
+  },
+  {
+    "key": "VID_0158",
+    "speaker": "Cutscene (0:00:00~0:00:01)",
+    "scene": "video.vv255 (B304_auto3_0708_HD)",
+    "en": "(sighs)",
+    "ko": "(한숨을 쉰다)"
+  },
+  {
+    "key": "VID_0159",
+    "speaker": "Cutscene (0:00:01~0:00:02)",
+    "scene": "video.vv255 (B304_auto3_0708_HD)",
+    "en": "(breathes)",
+    "ko": "(숨을 내쉰다)"
+  },
+  {
+    "key": "VID_0160",
+    "speaker": "Cutscene (0:00:02~0:00:04)",
+    "scene": "video.vv255 (B304_auto3_0708_HD)",
+    "en": "(sighs)",
+    "ko": "(한숨을 쉰다)"
+  },
+  {
+    "key": "VID_0161",
+    "speaker": "Cutscene (0:00:04~0:00:05)",
+    "scene": "video.vv255 (B304_auto3_0708_HD)",
+    "en": "(laughs)",
+    "ko": "(웃는다)"
+  },
+  {
+    "key": "VID_0162",
+    "speaker": "Cutscene (0:00:05~0:00:06)",
+    "scene": "video.vv255 (B304_auto3_0708_HD)",
+    "en": "(laughs)",
+    "ko": "(웃는다)"
+  },
+  {
+    "key": "VID_0163",
+    "speaker": "Cutscene (0:00:13~0:00:16)",
+    "scene": "video.vv255 (B304_auto3_0708_HD)",
+    "en": "Did you hear something?",
+    "ko": "방금 무슨 소리 들었어?"
+  },
+  {
+    "key": "VID_0164",
+    "speaker": "Cutscene (0:00:17~0:00:18)",
+    "scene": "video.vv255 (B304_auto3_0708_HD)",
+    "en": "No.",
+    "ko": "아니."
+  },
+  {
+    "key": "VID_0165",
+    "speaker": "Cutscene (0:00:27~0:00:28)",
+    "scene": "video.vv255 (B304_auto3_0708_HD)",
+    "en": "It's only us, Jack.",
+    "ko": "우리 둘뿐이야, 잭."
+  },
+  {
+    "key": "VID_0166",
+    "speaker": "Cutscene (0:00:29~0:00:30)",
+    "scene": "video.vv255 (B304_auto3_0708_HD)",
+    "en": "You and me.",
+    "ko": "너랑 나."
+  },
+  {
+    "key": "VID_0167",
+    "speaker": "Cutscene (0:00:00~0:00:03)",
+    "scene": "video.vv256 (B304_auto4_01a_HD)",
+    "en": "Of course, that's why all those archers are up there!",
+    "ko": "그렇군, 그래서 궁수들이 다 저 위에 있었던 거야!"
+  },
+  {
+    "key": "VID_0168",
+    "speaker": "Cutscene (0:00:03~0:00:09)",
+    "scene": "video.vv256 (B304_auto4_01a_HD)",
+    "en": "Robert of Gloucester is not attacking in two days! He's attacking today!",
+    "ko": "글로스터의 로버트는 이틀 뒤가 아니라 오늘 공격하는 거야!"
+  },
+  {
+    "key": "VID_0169",
+    "speaker": "Cutscene (0:00:09~0:00:10)",
+    "scene": "video.vv256 (B304_auto4_01a_HD)",
+    "en": "To arms!",
+    "ko": "무기를 들어라!"
+  },
+  {
+    "key": "VID_0170",
+    "speaker": "Cutscene (0:00:10~0:00:14)",
+    "scene": "video.vv256 (B304_auto4_01a_HD)",
+    "en": "It's an ambush! Do not use the front entrance!",
+    "ko": "매복이다! 정문으로 나가지 마라!"
+  },
+  {
+    "key": "VID_0171",
+    "speaker": "Cutscene (0:00:14~0:00:14)",
+    "scene": "video.vv256 (B304_auto4_01a_HD)",
+    "en": "Urgh!",
+    "ko": "으윽!"
+  },
+  {
+    "key": "VID_0172",
+    "speaker": "Cutscene (0:00:15~0:00:15)",
+    "scene": "video.vv256 (B304_auto4_01a_HD)",
+    "en": "Argh!",
+    "ko": "으악!"
+  },
+  {
+    "key": "VID_0173",
+    "speaker": "Cutscene (0:00:15~0:00:16)",
+    "scene": "video.vv256 (B304_auto4_01a_HD)",
+    "en": "They knew that would draw us out.",
+    "ko": "그걸로 우리를 끌어낼 줄 알고 있었군."
+  },
+  {
+    "key": "VID_0174",
+    "speaker": "Cutscene (0:00:16~0:00:18)",
+    "scene": "video.vv256 (B304_auto4_01a_HD)",
+    "en": "I need my horse!",
+    "ko": "내 말을 가져와!"
+  },
+  {
+    "key": "VID_0175",
+    "speaker": "Cutscene (0:00:00~0:00:03)",
+    "scene": "video.vv257 (B304_auto5_01b_HD)",
+    "en": "Of course, that's why all those archers are up there!",
+    "ko": "그렇군, 그래서 궁수들이 다 저 위에 있었던 거야!"
+  },
+  {
+    "key": "VID_0176",
+    "speaker": "Cutscene (0:00:03~0:00:09)",
+    "scene": "video.vv257 (B304_auto5_01b_HD)",
+    "en": "Robert of Gloucester is not attacking in two days! He's attacking today!",
+    "ko": "글로스터의 로버트는 이틀 뒤가 아니라 오늘 공격하는 거야!"
+  },
+  {
+    "key": "VID_0177",
+    "speaker": "Cutscene (0:00:09~0:00:10)",
+    "scene": "video.vv257 (B304_auto5_01b_HD)",
+    "en": "To arms!",
+    "ko": "무기를 들어라!"
+  },
+  {
+    "key": "VID_0178",
+    "speaker": "Cutscene (0:00:10~0:00:13)",
+    "scene": "video.vv257 (B304_auto5_01b_HD)",
+    "en": "It's an ambush! Do not use the front entrance!",
+    "ko": "매복이다! 정문으로 나가지 마라!"
+  },
+  {
+    "key": "VID_0179",
+    "speaker": "Cutscene (0:00:13~0:00:14)",
+    "scene": "video.vv257 (B304_auto5_01b_HD)",
+    "en": "Urgh!",
+    "ko": "으윽!"
+  },
+  {
+    "key": "VID_0180",
+    "speaker": "Cutscene (0:00:14~0:00:15)",
+    "scene": "video.vv257 (B304_auto5_01b_HD)",
+    "en": "Argh!",
+    "ko": "으악!"
+  },
+  {
+    "key": "VID_0181",
+    "speaker": "Cutscene (0:00:15~0:00:16)",
+    "scene": "video.vv257 (B304_auto5_01b_HD)",
+    "en": "They knew that would draw us out.",
+    "ko": "그걸로 우리를 끌어낼 줄 알고 있었군."
+  },
+  {
+    "key": "VID_0182",
+    "speaker": "Cutscene (0:00:16~0:00:17)",
+    "scene": "video.vv257 (B304_auto5_01b_HD)",
+    "en": "Get my clothes!",
+    "ko": "내 옷을 가져와!"
+  },
+  {
+    "key": "VID_0183",
+    "speaker": "Cutscene (0:00:17~0:00:18)",
+    "scene": "video.vv257 (B304_auto5_01b_HD)",
+    "en": "I need my horse!",
+    "ko": "내 말을 가져와!"
+  },
+  {
+    "key": "VID_0184",
+    "speaker": "Cutscene (0:00:00~0:00:01)",
+    "scene": "video.vv007 (B305_01_HD)",
+    "en": "(giggles)",
+    "ko": "(키득거린다)"
+  },
+  {
+    "key": "VID_0185",
+    "speaker": "Cutscene (0:00:03~0:00:04)",
+    "scene": "video.vv007 (B305_01_HD)",
+    "en": "(giggles)",
+    "ko": "(키득거린다)"
+  },
+  {
+    "key": "VID_0186",
+    "speaker": "Cutscene (0:00:04~0:00:06)",
+    "scene": "video.vv007 (B305_01_HD)",
+    "en": "So, this is it then.",
+    "ko": "자, 드디어 때가 왔군."
+  },
+  {
+    "key": "VID_0187",
+    "speaker": "Cutscene (0:00:00~0:00:03)",
+    "scene": "video.vv006 (B305_02_HD)",
+    "en": "I am the earl of Shiring, boy.",
+    "ko": "내가 바로 샤이어링 백작이다, 애송아."
+  },
+  {
+    "key": "VID_0188",
+    "speaker": "Cutscene (0:00:26~0:00:28)",
+    "scene": "video.vv293 (B305_03a_HD)",
+    "en": "I am sorry, my love.",
+    "ko": "미안해, 내 사랑."
+  },
+  {
+    "key": "VID_0189",
+    "speaker": "Cutscene (0:00:28~0:00:30)",
+    "scene": "video.vv293 (B305_03a_HD)",
+    "en": "I am so sorry.",
+    "ko": "정말 미안해."
+  },
+  {
+    "key": "VID_0190",
+    "speaker": "Cutscene (0:00:32~0:00:34)",
+    "scene": "video.vv293 (B305_03a_HD)",
+    "en": "All is well, my husband.",
+    "ko": "괜찮아, 여보."
+  },
+  {
+    "key": "VID_0191",
+    "speaker": "Cutscene (0:00:35~0:00:36)",
+    "scene": "video.vv293 (B305_03a_HD)",
+    "en": "Rest now.",
+    "ko": "이제 쉬어."
+  },
+  {
+    "key": "VID_0192",
+    "speaker": "Cutscene (0:00:37~0:00:38)",
+    "scene": "video.vv293 (B305_03a_HD)",
+    "en": "Rest.",
+    "ko": "편히 쉬어."
+  },
+  {
+    "key": "VID_0193",
+    "speaker": "Cutscene (0:00:03~0:00:04)",
+    "scene": "video.vv008 (B401_01_02_HD)",
+    "en": "Return our saint...",
+    "ko": "우리 성인을 돌려놓으시오..."
+  },
+  {
+    "key": "VID_0194",
+    "speaker": "Cutscene (0:00:05~0:00:07)",
+    "scene": "video.vv008 (B401_01_02_HD)",
+    "en": "...or you will go to hell.",
+    "ko": "...안 그러면 지옥에 갈 것이오."
+  },
+  {
+    "key": "VID_0195",
+    "speaker": "Cutscene (0:00:09~0:00:10)",
+    "scene": "video.vv008 (B401_01_02_HD)",
+    "en": "No.",
+    "ko": "아니."
+  },
+  {
+    "key": "VID_0196",
+    "speaker": "Cutscene (0:00:10~0:00:11)",
+    "scene": "video.vv008 (B401_01_02_HD)",
+    "en": "You go.",
+    "ko": "네가 가."
+  },
+  {
+    "key": "VID_0197",
+    "speaker": "Cutscene (0:00:00~0:00:01)",
+    "scene": "video.vv390 (B401_03a_HD)",
+    "en": "Tom.",
+    "ko": "톰."
+  },
+  {
+    "key": "VID_0198",
+    "speaker": "Cutscene (0:00:02~0:00:03)",
+    "scene": "video.vv390 (B401_03a_HD)",
+    "en": "Oh God.",
+    "ko": "오, 하느님."
+  },
+  {
+    "key": "VID_0199",
+    "speaker": "Cutscene (0:00:03~0:00:05)",
+    "scene": "video.vv390 (B401_03a_HD)",
+    "en": "(sobs)",
+    "ko": "(흐느낀다)"
+  },
+  {
+    "key": "VID_0200",
+    "speaker": "Cutscene (0:00:07~0:00:08)",
+    "scene": "video.vv390 (B401_03a_HD)",
+    "en": "No.",
+    "ko": "안 돼."
+  },
+  {
+    "key": "VID_0201",
+    "speaker": "Cutscene (0:00:00~0:00:01)",
+    "scene": "video.vv391 (B401_03b_HD)",
+    "en": "Tom.",
+    "ko": "톰."
+  },
+  {
+    "key": "VID_0202",
+    "speaker": "Cutscene (0:00:01~0:00:03)",
+    "scene": "video.vv391 (B401_03b_HD)",
+    "en": "(sobs)",
+    "ko": "(흐느낀다)"
+  },
+  {
+    "key": "VID_0203",
+    "speaker": "Cutscene (0:00:03~0:00:04)",
+    "scene": "video.vv391 (B401_03b_HD)",
+    "en": "You are alive.",
+    "ko": "살아 있구나."
+  },
+  {
+    "key": "VID_0204",
+    "speaker": "Cutscene (0:00:04~0:00:06)",
+    "scene": "video.vv391 (B401_03b_HD)",
+    "en": "Thank God.",
+    "ko": "하느님, 감사합니다."
+  },
+  {
+    "key": "VID_0205",
+    "speaker": "Cutscene (0:00:00~0:00:08)",
+    "scene": "video.vv260 (B401_04_fail1_HD)",
+    "en": "(wails)",
+    "ko": "(울부짖는다)"
+  },
+  {
+    "key": "VID_0206",
+    "speaker": "Cutscene (0:00:00~0:00:05)",
+    "scene": "video.vv261 (B401_04_fail2_HD)",
+    "en": "Sounds like there's a little birdie sitting in the bushes...",
+    "ko": "덤불 속에 작은 새 한 마리가 숨어 있는 소리가 들리는데..."
+  },
+  {
+    "key": "VID_0207",
+    "speaker": "Cutscene (0:00:06~0:00:08)",
+    "scene": "video.vv261 (B401_04_fail2_HD)",
+    "en": "There you are.",
+    "ko": "여기 있었구나."
+  },
+  {
+    "key": "VID_0208",
+    "speaker": "Cutscene (0:00:00~0:00:03)",
+    "scene": "video.vv262 (B401_04_QTE_HD)",
+    "en": "(whines)",
+    "ko": "(훌쩍거린다)"
+  },
+  {
+    "key": "VID_0209",
+    "speaker": "Cutscene (0:00:00~0:00:01)",
+    "scene": "video.vv259 (B401_04_start_HD)",
+    "en": "It makes no sense.",
+    "ko": "말이 안 돼."
+  },
+  {
+    "key": "VID_0210",
+    "speaker": "Cutscene (0:00:02~0:00:04)",
+    "scene": "video.vv259 (B401_04_start_HD)",
+    "en": "Why would the earl of Shiring do this?",
+    "ko": "샤이어링 백작이 왜 이런 짓을 하는 거야?"
+  },
+  {
+    "key": "VID_0211",
+    "speaker": "Cutscene (0:00:04~0:00:07)",
+    "scene": "video.vv259 (B401_04_start_HD)",
+    "en": "Shut up, or they will kill us all!",
+    "ko": "입 다물어, 안 그러면 우리 다 죽어!"
+  },
+  {
+    "key": "VID_0212",
+    "speaker": "Cutscene (0:00:08~0:00:08)",
+    "scene": "video.vv259 (B401_04_start_HD)",
+    "en": "It's them...",
+    "ko": "그놈들이야..."
+  },
+  {
+    "key": "VID_0213",
+    "speaker": "Cutscene (0:00:08~0:00:09)",
+    "scene": "video.vv259 (B401_04_start_HD)",
+    "en": "(whines)",
+    "ko": "(훌쩍거린다)"
+  },
+  {
+    "key": "VID_0214",
+    "speaker": "Cutscene (0:00:09~0:00:10)",
+    "scene": "video.vv259 (B401_04_start_HD)",
+    "en": "Shhh!",
+    "ko": "쉿!"
+  },
+  {
+    "key": "VID_0215",
+    "speaker": "Cutscene (0:00:10~0:00:12)",
+    "scene": "video.vv259 (B401_04_start_HD)",
+    "en": "(whines)",
+    "ko": "(훌쩍거린다)"
+  },
+  {
+    "key": "VID_0216",
+    "speaker": "Cutscene (0:00:12~0:00:13)",
+    "scene": "video.vv259 (B401_04_start_HD)",
+    "en": "Shhh!",
+    "ko": "쉿!"
+  },
+  {
+    "key": "VID_0217",
+    "speaker": "Cutscene (0:00:13~0:00:15)",
+    "scene": "video.vv259 (B401_04_start_HD)",
+    "en": "(whines)",
+    "ko": "(훌쩍거린다)"
+  },
+  {
+    "key": "VID_0218",
+    "speaker": "Cutscene (0:00:15~0:00:16)",
+    "scene": "video.vv259 (B401_04_start_HD)",
+    "en": "Shhh!",
+    "ko": "쉿!"
+  },
+  {
+    "key": "VID_0219",
+    "speaker": "Cutscene (0:00:16~0:00:19)",
+    "scene": "video.vv259 (B401_04_start_HD)",
+    "en": "(whines)",
+    "ko": "(훌쩍거린다)"
+  },
+  {
+    "key": "VID_0220",
+    "speaker": "Cutscene (0:00:20~0:00:21)",
+    "scene": "video.vv259 (B401_04_start_HD)",
+    "en": "Be quiet. Please.",
+    "ko": "조용히 해. 제발."
+  },
+  {
+    "key": "VID_0221",
+    "speaker": "Cutscene (0:00:00~0:00:03)",
+    "scene": "video.vv263 (B401_04_win_HD)",
+    "en": "Walter, why do I get the feeling you are upset?",
+    "ko": "월터, 네가 언짢아 보인다는 기분이 드는 건 왜지?"
+  },
+  {
+    "key": "VID_0222",
+    "speaker": "Cutscene (0:00:03~0:00:06)",
+    "scene": "video.vv263 (B401_04_win_HD)",
+    "en": "We didn't have to do this. We came for the saint.",
+    "ko": "이럴 필요는 없었습니다. 성인을 찾으러 온 거잖습니까."
+  },
+  {
+    "key": "VID_0223",
+    "speaker": "Cutscene (0:00:06~0:00:10)",
+    "scene": "video.vv263 (B401_04_win_HD)",
+    "en": "They deserved it. Like this ugly bastard.",
+    "ko": "당해도 싸. 이 못생긴 개자식처럼 말이야."
+  },
+  {
+    "key": "VID_0224",
+    "speaker": "Cutscene (0:00:00~0:00:03)",
+    "scene": "video.vv011 (B401_05_HD)",
+    "en": "You will burn in hell for this!",
+    "ko": "이 짓 때문에 지옥 불에 타 죽을 거야!"
+  },
+  {
+    "key": "VID_0225",
+    "speaker": "Cutscene (0:00:03~0:00:03)",
+    "scene": "video.vv011 (B401_05_HD)",
+    "en": "What?",
+    "ko": "뭐라고요?"
+  },
+  {
+    "key": "VID_0226",
+    "speaker": "Cutscene (0:00:03~0:00:07)",
+    "scene": "video.vv011 (B401_05_HD)",
+    "en": "I defeated your greatest enemy! It was a holy mission!",
+    "ko": "주교님의 가장 큰 적을 무찔렀습니다! 성스러운 임무였단 말입니다!"
+  },
+  {
+    "key": "VID_0227",
+    "speaker": "Cutscene (0:00:07~0:00:09)",
+    "scene": "video.vv011 (B401_05_HD)",
+    "en": "It's not up to you to decide that.",
+    "ko": "그건 네가 결정할 일이 아니야."
+  },
+  {
+    "key": "VID_0228",
+    "speaker": "Cutscene (0:00:09~0:00:13)",
+    "scene": "video.vv011 (B401_05_HD)",
+    "en": "Even your father would not have been that foolish!",
+    "ko": "네 아버지조차 그토록 어리석진 않았을 거다!"
+  },
+  {
+    "key": "VID_0229",
+    "speaker": "Cutscene (0:00:13~0:00:15)",
+    "scene": "video.vv011 (B401_05_HD)",
+    "en": "I am not my father!",
+    "ko": "전 아버지가 아닙니다!"
+  },
+  {
+    "key": "VID_0230",
+    "speaker": "Cutscene (0:00:15~0:00:16)",
+    "scene": "video.vv011 (B401_05_HD)",
+    "en": "They saw you.",
+    "ko": "사람들이 널 봤어."
+  },
+  {
+    "key": "VID_0231",
+    "speaker": "Cutscene (0:00:17~0:00:20)",
+    "scene": "video.vv011 (B401_05_HD)",
+    "en": "They know that the earl of Shiring is a murderer!",
+    "ko": "샤이어링 백작이 살인자라는 걸 다 알아버렸다고!"
+  },
+  {
+    "key": "VID_0232",
+    "speaker": "Cutscene (0:00:20~0:00:24)",
+    "scene": "video.vv011 (B401_05_HD)",
+    "en": "What if my allies in Kingsbridge were hurt? What then?",
+    "ko": "킹스브리지에 있는 내 아군들이 다쳤으면 어쩔 뻔했어? 그럼 어쩔 거야?"
+  },
+  {
+    "key": "VID_0233",
+    "speaker": "Cutscene (0:00:24~0:00:26)",
+    "scene": "video.vv011 (B401_05_HD)",
+    "en": "Absolve my sins.",
+    "ko": "제 죄를 사해 주십시오."
+  },
+  {
+    "key": "VID_0234",
+    "speaker": "Cutscene (0:00:26~0:00:27)",
+    "scene": "video.vv011 (B401_05_HD)",
+    "en": "(scoffs)",
+    "ko": "(코웃음을 친다)"
+  },
+  {
+    "key": "VID_0235",
+    "speaker": "Cutscene (0:00:27~0:00:31)",
+    "scene": "video.vv011 (B401_05_HD)",
+    "en": "Only if you announce your loyalty to King Stephen.",
+    "ko": "스티븐 왕에게 충성을 맹세한다면 모를까."
+  },
+  {
+    "key": "VID_0236",
+    "speaker": "Cutscene (0:00:31~0:00:34)",
+    "scene": "video.vv011 (B401_05_HD)",
+    "en": "No! Stephen lost. He is weak.",
+    "ko": "싫습니다! 스티븐은 졌습니다. 그는 나약해요."
+  },
+  {
+    "key": "VID_0237",
+    "speaker": "Cutscene (0:00:35~0:00:41)",
+    "scene": "video.vv011 (B401_05_HD)",
+    "en": "Bishop Henry will not approve of me giving absolution to a supporter of Empress Maud.",
+    "ko": "헨리 주교는 내가 모드 황후의 지지자에게 사면을 내리는 걸 허락하지 않을 거야."
+  },
+  {
+    "key": "VID_0238",
+    "speaker": "Cutscene (0:00:41~0:00:43)",
+    "scene": "video.vv011 (B401_05_HD)",
+    "en": "Are you a man of the church, or not?",
+    "ko": "당신은 교회의 사람입니까, 아닙니까?"
+  },
+  {
+    "key": "VID_0239",
+    "speaker": "Cutscene (0:00:43~0:00:44)",
+    "scene": "video.vv011 (B401_05_HD)",
+    "en": "I am.",
+    "ko": "그렇지."
+  },
+  {
+    "key": "VID_0240",
+    "speaker": "Cutscene (0:00:45~0:00:46)",
+    "scene": "video.vv011 (B401_05_HD)",
+    "en": "Then do as you are told.",
+    "ko": "그럼 시키는 대로 해."
+  },
+  {
+    "key": "VID_0241",
+    "speaker": "Cutscene (0:00:47~0:00:50)",
+    "scene": "video.vv011 (B401_05_HD)",
+    "en": "And never defy me again.",
+    "ko": "다시는 내게 맞서지 마."
+  },
+  {
+    "key": "VID_0242",
+    "speaker": "Cutscene (0:00:50~0:00:52)",
+    "scene": "video.vv011 (B401_05_HD)",
+    "en": "Is that understood?",
+    "ko": "알아들었나?"
+  },
+  {
+    "key": "VID_0243",
+    "speaker": "Cutscene (0:00:52~0:00:54)",
+    "scene": "video.vv011 (B401_05_HD)",
+    "en": "Yes, my bishop.",
+    "ko": "예, 주교님."
+  },
+  {
+    "key": "VID_0244",
+    "speaker": "Cutscene (0:00:00~0:00:02)",
+    "scene": "video.vv394 (B401_06_HD)",
+    "en": "Mother hasn't moved from his side for days.",
+    "ko": "어머니가 며칠째 곁을 떠나지 않고 있어."
+  },
+  {
+    "key": "VID_0245",
+    "speaker": "Cutscene (0:00:03~0:00:05)",
+    "scene": "video.vv394 (B401_06_HD)",
+    "en": "It will take time for him to heal.",
+    "ko": "회복되려면 시간이 걸릴 거야."
+  },
+  {
+    "key": "VID_0246",
+    "speaker": "Cutscene (0:00:05~0:00:09)",
+    "scene": "video.vv394 (B401_06_HD)",
+    "en": "You know, this wasn't the first time someone wanted to kill him—",
+    "ko": "있잖아, 누군가 그분을 죽이려 한 게 이번이 처음이 아니야—"
+  },
+  {
+    "key": "VID_0247",
+    "speaker": "Cutscene (0:00:10~0:00:14)",
+    "scene": "video.vv394 (B401_06_HD)",
+    "en": "If we hadn't scared off that monk in black, I'm sure Tom wouldn't be with us anymore.",
+    "ko": "우리가 검은 옷을 입은 그 수도사를 쫓아내지 않았더라면, 톰은 벌써 우리 곁에 없었을 거야."
+  },
+  {
+    "key": "VID_0248",
+    "speaker": "Cutscene (0:00:15~0:00:18)",
+    "scene": "video.vv394 (B401_06_HD)",
+    "en": "Did you ever find out who he was?",
+    "ko": "그자가 누군지 알아냈어?"
+  },
+  {
+    "key": "VID_0249",
+    "speaker": "Cutscene (0:00:20~0:00:21)",
+    "scene": "video.vv394 (B401_06_HD)",
+    "en": "I have no idea.",
+    "ko": "전혀 모르겠어."
+  },
+  {
+    "key": "VID_0250",
+    "speaker": "Cutscene (0:00:21~0:00:24)",
+    "scene": "video.vv394 (B401_06_HD)",
+    "en": "It was Bishop Waleran's servant.",
+    "ko": "월러런 주교의 하인이었어."
+  },
+  {
+    "key": "VID_0251",
+    "speaker": "Cutscene (0:00:24~0:00:25)",
+    "scene": "video.vv394 (B401_06_HD)",
+    "en": "What?",
+    "ko": "뭐라고?"
+  },
+  {
+    "key": "VID_0252",
+    "speaker": "Cutscene (0:00:25~0:00:26)",
+    "scene": "video.vv394 (B401_06_HD)",
+    "en": "Waleran—",
+    "ko": "월러런—"
+  },
+  {
+    "key": "VID_0253",
+    "speaker": "Cutscene (0:00:00~0:00:00)",
+    "scene": "video.vv321 (B402_04_05_HD)",
+    "en": "Jack!",
+    "ko": "잭!"
+  },
+  {
+    "key": "VID_0254",
+    "speaker": "Cutscene (0:00:00~0:00:01)",
+    "scene": "video.vv321 (B402_04_05_HD)",
+    "en": "Jack, no!",
+    "ko": "잭, 안 돼!"
+  },
+  {
+    "key": "VID_0255",
+    "speaker": "Cutscene (0:00:01~0:00:02)",
+    "scene": "video.vv321 (B402_04_05_HD)",
+    "en": "This is not what we do!",
+    "ko": "우리가 이러면 안 돼!"
+  },
+  {
+    "key": "VID_0256",
+    "speaker": "Cutscene (0:00:02~0:00:03)",
+    "scene": "video.vv321 (B402_04_05_HD)",
+    "en": "(struggles)",
+    "ko": "(몸부림친다)"
+  },
+  {
+    "key": "VID_0257",
+    "speaker": "Cutscene (0:00:03~0:00:05)",
+    "scene": "video.vv321 (B402_04_05_HD)",
+    "en": "Get off of me, you freak.",
+    "ko": "떨어져, 이 괴물 같은 놈아."
+  },
+  {
+    "key": "VID_0258",
+    "speaker": "Cutscene (0:00:05~0:00:05)",
+    "scene": "video.vv321 (B402_04_05_HD)",
+    "en": "Argh!",
+    "ko": "으악!"
+  },
+  {
+    "key": "VID_0259",
+    "speaker": "Cutscene (0:00:05~0:00:06)",
+    "scene": "video.vv321 (B402_04_05_HD)",
+    "en": "No!",
+    "ko": "안 돼!"
+  },
+  {
+    "key": "VID_0260",
+    "speaker": "Cutscene (0:00:07~0:00:08)",
+    "scene": "video.vv321 (B402_04_05_HD)",
+    "en": "Urgh.",
+    "ko": "으윽."
+  },
+  {
+    "key": "VID_0261",
+    "speaker": "Cutscene (0:00:08~0:00:11)",
+    "scene": "video.vv321 (B402_04_05_HD)",
+    "en": "(breathes)",
+    "ko": "(숨을 내쉰다)"
+  },
+  {
+    "key": "VID_0262",
+    "speaker": "Cutscene (0:00:11~0:00:14)",
+    "scene": "video.vv321 (B402_04_05_HD)",
+    "en": "(sobs)",
+    "ko": "(흐느낀다)"
+  },
+  {
+    "key": "VID_0263",
+    "speaker": "Cutscene (0:00:14~0:00:15)",
+    "scene": "video.vv321 (B402_04_05_HD)",
+    "en": "Jack!",
+    "ko": "잭!"
+  },
+  {
+    "key": "VID_0264",
+    "speaker": "Cutscene (0:00:15~0:00:16)",
+    "scene": "video.vv321 (B402_04_05_HD)",
+    "en": "Take him away!",
+    "ko": "데려가라!"
+  },
+  {
+    "key": "VID_0265",
+    "speaker": "Cutscene (0:00:17~0:00:17)",
+    "scene": "video.vv321 (B402_04_05_HD)",
+    "en": "Lock him up!",
+    "ko": "가둬라!"
+  },
+  {
+    "key": "VID_0266",
+    "speaker": "Cutscene (0:00:01~0:00:03)",
+    "scene": "video.vv453 (B402_06_HD)",
+    "en": "I heard the story and had to find out what he looked like.",
+    "ko": "그 이야기를 듣고 그 사람이 어떻게 생겼는지 꼭 보고 싶었어."
+  },
+  {
+    "key": "VID_0267",
+    "speaker": "Cutscene (0:00:04~0:00:05)",
+    "scene": "video.vv453 (B402_06_HD)",
+    "en": "He told me his name.",
+    "ko": "그는 내게 자기 이름을 말해 줬지."
+  },
+  {
+    "key": "VID_0268",
+    "speaker": "Cutscene (0:00:06~0:00:07)",
+    "scene": "video.vv453 (B402_06_HD)",
+    "en": "I fell in love.",
+    "ko": "난 사랑에 빠졌어."
+  },
+  {
+    "key": "VID_0269",
+    "speaker": "Cutscene (0:00:07~0:00:09)",
+    "scene": "video.vv453 (B402_06_HD)",
+    "en": "I helped him escape.",
+    "ko": "그가 탈출하도록 도왔지."
+  }
+]

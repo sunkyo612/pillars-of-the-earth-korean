@@ -1,0 +1,1857 @@
+[
+  {
+    "key": "K14781",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "another cathedral",
+    "ko": "또 다른 대성당이네"
+  },
+  {
+    "key": "K14782",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "Jack may have been there",
+    "ko": "잭이 여기 왔을지도 몰라"
+  },
+  {
+    "key": "K14783",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "he never gets tired of them",
+    "ko": "대성당이라면 질리지도 않는 사람이니까"
+  },
+  {
+    "key": "K14784",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "another inn for pilgrims",
+    "ko": "순례자들을 위한 또 다른 여관"
+  },
+  {
+    "key": "K14785",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "just as I taught him the value of wool and cloth",
+    "ko": "내가 잭에게 양모와 옷감의 가치를 가르쳐 준 것처럼"
+  },
+  {
+    "key": "K14786",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "I was told Jack stayed here",
+    "ko": "잭이 여기 머물렀다고 들었는데"
+  },
+  {
+    "key": "K14787",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "but where did he go then?",
+    "ko": "그다음엔 어디로 간 거지?"
+  },
+  {
+    "key": "K14788",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "a resting pilgrim",
+    "ko": "쉬고 있는 순례자"
+  },
+  {
+    "key": "K14789",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "night air is mild",
+    "ko": "밤공기가 온화해"
+  },
+  {
+    "key": "K14790",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "sun will go up soon",
+    "ko": "곧 해가 뜨겠네"
+  },
+  {
+    "key": "K14791",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "a crackling fire",
+    "ko": "타닥타닥 타오르는 불"
+  },
+  {
+    "key": "K14792",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "cozy and warm",
+    "ko": "아늑하고 따뜻해"
+  },
+  {
+    "key": "K14793",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "some of the wood was already here",
+    "ko": "장작 일부는 이미 여기 있었어"
+  },
+  {
+    "key": "K14794",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "for all the pilgrims who pass through",
+    "ko": "지나가는 모든 순례자들을 위해"
+  },
+  {
+    "key": "K14795",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "I don't understand them",
+    "ko": "무슨 말인지 못 알아듣겠어"
+  },
+  {
+    "key": "K14796",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "is that a German tongue?",
+    "ko": "독일어인가?"
+  },
+  {
+    "key": "K14797",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "most pilgrims stay near the spring in town",
+    "ko": "대부분의 순례자는 마을 샘 근처에 머물러"
+  },
+  {
+    "key": "K14798",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "I thought the river would be quieter",
+    "ko": "강가가 더 조용할 줄 알았는데"
+  },
+  {
+    "key": "K14799",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "now I am the one making all the noise",
+    "ko": "이제 내가 온통 시끄럽게 만들고 있네"
+  },
+  {
+    "key": "K14800",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "the town was granted bridge privileges",
+    "ko": "이 마을은 다리 통행 특권을 받았어"
+  },
+  {
+    "key": "K14801",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "so all pilgrims must pass through here",
+    "ko": "그래서 모든 순례자가 여기를 지나가야 해"
+  },
+  {
+    "key": "K14802",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "the town's merchants profit greatly",
+    "ko": "마을 상인들이 큰돈을 벌겠네"
+  },
+  {
+    "key": "K14803",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "crossing the Pyrenees was hard",
+    "ko": "피레네산맥을 넘는 건 힘들었어"
+  },
+  {
+    "key": "K14804",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "now it's all the way west",
+    "ko": "이제 줄곧 서쪽으로 가야 해"
+  },
+  {
+    "key": "K14805",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "till I reach Santiago de Compostela",
+    "ko": "산티아고 데 콤포스텔라에 닿을 때까지"
+  },
+  {
+    "key": "K14806",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "is this it?",
+    "ko": "이건가?"
+  },
+  {
+    "key": "K14807",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "just a patch of grass",
+    "ko": "그냥 풀밭이네"
+  },
+  {
+    "key": "K14808",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "I already looked here",
+    "ko": "여긴 이미 찾아봤어"
+  },
+  {
+    "key": "K14809",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "can't see anything here",
+    "ko": "여기엔 아무것도 안 보여"
+  },
+  {
+    "key": "K14810",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "there's nothing",
+    "ko": "아무것도 없어"
+  },
+  {
+    "key": "K14811",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "thick grass",
+    "ko": "무성한 풀"
+  },
+  {
+    "key": "K14812",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "nothing",
+    "ko": "아무것도 없어"
+  },
+  {
+    "key": "K14813",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "maybe it fell into the bush",
+    "ko": "덤불 속에 떨어졌을지도 몰라"
+  },
+  {
+    "key": "K14814",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "did I miss something?",
+    "ko": "내가 뭘 놓쳤나?"
+  },
+  {
+    "key": "K14815",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "a very small bush",
+    "ko": "아주 작은 덤불"
+  },
+  {
+    "key": "K14816",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "there's nothing in there",
+    "ko": "저 안에는 아무것도 없어"
+  },
+  {
+    "key": "K14817",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "too dark to see anything",
+    "ko": "너무 어두워서 아무것도 안 보여"
+  },
+  {
+    "key": "K14818",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "it could be anywhere",
+    "ko": "어디에나 있을 수 있어"
+  },
+  {
+    "key": "K14819",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "doesn't look like it dropped here",
+    "ko": "여기에 떨어진 것 같진 않아"
+  },
+  {
+    "key": "K14820",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "it's definitely not here",
+    "ko": "여긴 확실히 아니야"
+  },
+  {
+    "key": "K14821",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "downtrodden dirt",
+    "ko": "짓밟힌 흙"
+  },
+  {
+    "key": "K14822",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "don't see it here",
+    "ko": "여기엔 안 보여"
+  },
+  {
+    "key": "K14823",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "moist soil",
+    "ko": "축축한 흙"
+  },
+  {
+    "key": "K14824",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "must be somewhere else",
+    "ko": "다른 어딘가에 있을 거야"
+  },
+  {
+    "key": "K14825",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "that poor soul",
+    "ko": "가여운 사람"
+  },
+  {
+    "key": "K14826",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "maybe I can help her somehow",
+    "ko": "어떻게든 도와줄 수 있을지도 몰라"
+  },
+  {
+    "key": "K14827",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "another pointed arch",
+    "ko": "또 첨두아치네"
+  },
+  {
+    "key": "K14828",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "seen a few since I left England",
+    "ko": "잉글랜드를 떠난 뒤로 몇 번 봤어"
+  },
+  {
+    "key": "K14829",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "please, let Jack be here",
+    "ko": "제발, 잭이 여기 있기를"
+  },
+  {
+    "key": "K14830",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "what a wondrous fountain",
+    "ko": "정말 경이로운 분수야"
+  },
+  {
+    "key": "K14831",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "almost like a real spring",
+    "ko": "거의 진짜 샘 같아"
+  },
+  {
+    "key": "K14832",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "so big and light",
+    "ko": "정말 크고 밝아"
+  },
+  {
+    "key": "K14833",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "nothing like the houses at home",
+    "ko": "고향 집들과는 전혀 달라"
+  },
+  {
+    "key": "K14834",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "what is taking that servant so long?",
+    "ko": "저 하인은 왜 이렇게 오래 걸리지?"
+  },
+  {
+    "key": "K14835",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "Jack must love them",
+    "ko": "잭이 분명 좋아할 거야"
+  },
+  {
+    "key": "K14836",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "what if he doesn't want to leave?",
+    "ko": "떠나고 싶어 하지 않으면 어쩌지?"
+  },
+  {
+    "key": "K14837",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "what if he's happier without me?",
+    "ko": "나 없이 더 행복하면 어쩌지?"
+  },
+  {
+    "key": "K14838",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "they remind me of the cloister in Kingsbridge",
+    "ko": "킹스브리지의 회랑이 떠올라"
+  },
+  {
+    "key": "K14839",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "only that these keep away the good and not the bad weather",
+    "ko": "다만 여기는 궂은 날씨가 아니라 좋은 날씨를 가려 주네"
+  },
+  {
+    "key": "K14840",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "good handiwork",
+    "ko": "솜씨가 좋아"
+  },
+  {
+    "key": "K14841",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "Jack made me appreciate these things",
+    "ko": "잭 덕분에 이런 걸 알아보는 눈이 생겼어"
+  },
+  {
+    "key": "K14842",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "someone left them here",
+    "ko": "누군가 여기 두고 갔나 봐"
+  },
+  {
+    "key": "K14843",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "or forgot them",
+    "ko": "아니면 깜빡했거나"
+  },
+  {
+    "key": "K14844",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "another group of drunk pilgrims?",
+    "ko": "또 술 취한 순례자 무리인가?"
+  },
+  {
+    "key": "K14845",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "she must see many people passing by",
+    "ko": "지나가는 사람을 많이 보겠지"
+  },
+  {
+    "key": "K14846",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "I'm getting closer",
+    "ko": "점점 가까워지고 있어"
+  },
+  {
+    "key": "K14847",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "I wish I could speak her language",
+    "ko": "저 사람 말을 할 수 있으면 좋을 텐데"
+  },
+  {
+    "key": "K14848",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "the landlord's daughter?",
+    "ko": "여관 주인의 딸인가?"
+  },
+  {
+    "key": "K14849",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "she's pretty",
+    "ko": "예쁘네"
+  },
+  {
+    "key": "K14850",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "...",
+    "ko": "..."
+  },
+  {
+    "key": "K14851",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "beautiful craftsmanship",
+    "ko": "아름다운 공예 솜씨야"
+  },
+  {
+    "key": "K14852",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "it's neither Spanish, nor Portuguese",
+    "ko": "스페인어도, 포르투갈어도 아니야"
+  },
+  {
+    "key": "K14853",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "no, tomorrow I'll leave",
+    "ko": "아니, 내일은 떠날 거야"
+  },
+  {
+    "key": "K14854",
+    "speaker": "Thought",
+    "scene": "B503_Thoughts",
+    "en": "across the bridge",
+    "ko": "다리를 건너서"
+  },
+  {
+    "key": "K14855",
+    "speaker": "Jack",
+    "scene": "B504_5030_Cherbourg",
+    "en": "We need to hurry. The ship to England will leave soon.",
+    "ko": "서둘러야 해. 잉글랜드로 가는 배가 곧 떠나."
+  },
+  {
+    "key": "K14856",
+    "speaker": "Jack",
+    "scene": "B504_5030_Cherbourg",
+    "en": "Whatever it is—",
+    "ko": "무슨 일이든—"
+  },
+  {
+    "key": "K14857",
+    "speaker": "Jack",
+    "scene": "B504_5030_Cherbourg",
+    "en": "If the crowd doesn't clear up we'll miss our ship.",
+    "ko": "사람들이 흩어지지 않으면 배를 놓칠 거야."
+  },
+  {
+    "key": "K14858",
+    "speaker": "B504 mob b",
+    "scene": "B504_5030_Cherbourg",
+    "en": "Thief! Liar!",
+    "ko": "도둑놈! 거짓말쟁이!"
+  },
+  {
+    "key": "K14859",
+    "speaker": "B504 mob b",
+    "scene": "B504_5030_Cherbourg",
+    "en": "Stone him!",
+    "ko": "돌로 쳐라!"
+  },
+  {
+    "key": "K14860",
+    "speaker": "B504 mob a",
+    "scene": "B504_5030_Cherbourg",
+    "en": "Throw him into the sea!",
+    "ko": "바다에 던져 버려!"
+  },
+  {
+    "key": "K14861",
+    "speaker": "B504 mob a",
+    "scene": "B504_5030_Cherbourg",
+    "en": "I want my money back!",
+    "ko": "내 돈 돌려내!"
+  },
+  {
+    "key": "K14862",
+    "speaker": "B504 mob a",
+    "scene": "B504_5030_Cherbourg",
+    "en": "I can barely feed my family!",
+    "ko": "우리 식구 먹여 살리기도 빠듯하다고!"
+  },
+  {
+    "key": "K14863",
+    "speaker": "B504 mob d",
+    "scene": "B504_5030_Cherbourg",
+    "en": "He's a thief!",
+    "ko": "저놈은 도둑이야!"
+  },
+  {
+    "key": "K14864",
+    "speaker": "B504 mob d",
+    "scene": "B504_5030_Cherbourg",
+    "en": "Don't listen to a word he says!",
+    "ko": "저놈 말은 한마디도 듣지 마!"
+  },
+  {
+    "key": "K14865",
+    "speaker": "B504 mob d",
+    "scene": "B504_5030_Cherbourg",
+    "en": "What shall we do with him?",
+    "ko": "저놈을 어떻게 할까?"
+  },
+  {
+    "key": "K14866",
+    "speaker": "Item",
+    "scene": "B504_5030_Cherbourg",
+    "en": "Do you see? It's working.",
+    "ko": "보여? 통하고 있어."
+  },
+  {
+    "key": "K14867",
+    "speaker": "Item",
+    "scene": "B504_5030_Cherbourg",
+    "en": "Your friend Raschid must be quite the miracle worker.",
+    "ko": "네 친구 라시드는 정말 기적을 일으키는 사람인가 보네."
+  },
+  {
+    "key": "K14868",
+    "speaker": "Item",
+    "scene": "B504_5030_Cherbourg",
+    "en": "She's weeping already.",
+    "ko": "벌써 눈물을 흘리고 있어."
+  },
+  {
+    "key": "K14869",
+    "speaker": "Jack",
+    "scene": "B504_5030_Cherbourg",
+    "en": "Behold the Madonna!",
+    "ko": "성모상을 보십시오!"
+  },
+  {
+    "key": "K14870",
+    "speaker": "Aliena",
+    "scene": "B504_5030_Cherbourg",
+    "en": "If it takes a miracle to make these fools stop, then give them one.",
+    "ko": "저 바보들을 멈추는 데 기적이 필요하다면, 기적을 보여 줘."
+  },
+  {
+    "key": "K14871",
+    "speaker": "Jack",
+    "scene": "B504_5030_Cherbourg",
+    "en": "Behold the Holy Virgin!",
+    "ko": "성모 마리아를 보십시오!"
+  },
+  {
+    "key": "K14872",
+    "speaker": "Jack",
+    "scene": "B504_5030_Cherbourg",
+    "en": "You're right. I have to make her weep. It's the only way.",
+    "ko": "네 말이 맞아. 성모상이 울게 만들어야 해. 그게 유일한 방법이야."
+  },
+  {
+    "key": "K14873",
+    "speaker": "2027CU1 philip / Jack",
+    "scene": "B504_5030_Cherbourg",
+    "en": "Excuse me—",
+    "ko": "실례지만—"
+  },
+  {
+    "key": "K14874",
+    "speaker": "B504 mob f",
+    "scene": "B504_5030_Cherbourg",
+    "en": "He's a thief! He told us lies and stole our money!",
+    "ko": "저놈은 도둑이에요! 거짓말로 우리 돈을 훔쳤다고요!"
+  },
+  {
+    "key": "K14875",
+    "speaker": "Jack",
+    "scene": "B504_5030_Cherbourg",
+    "en": "But isn't that just a simple jongleur?",
+    "ko": "하지만 그냥 평범한 유랑 예인 아니야?"
+  },
+  {
+    "key": "K14876",
+    "speaker": "Aliena",
+    "scene": "B504_5030_Cherbourg",
+    "en": "That poor man. We need to help him.",
+    "ko": "가여운 사람. 우리가 도와줘야 해."
+  },
+  {
+    "key": "K14877",
+    "speaker": "Aliena",
+    "scene": "B504_5030_Cherbourg",
+    "en": "He doesn't like it...",
+    "ko": "마음에 안 드나 봐..."
+  },
+  {
+    "key": "K14878",
+    "speaker": "B6 Philip / Jack",
+    "scene": "B504_5030_Cherbourg",
+    "en": "Neither do I.",
+    "ko": "나도 그래."
+  },
+  {
+    "key": "K14879",
+    "speaker": "Aliena",
+    "scene": "B504_5030_Cherbourg",
+    "en": "We can't possibly push through. Not with the baby.",
+    "ko": "도저히 뚫고 갈 수 없어. 아기를 안고서는."
+  },
+  {
+    "key": "K14880",
+    "speaker": "Aliena",
+    "scene": "B504_5030_Cherbourg",
+    "en": "It's not impressed.",
+    "ko": "별로 감흥이 없네."
+  },
+  {
+    "key": "K14881",
+    "speaker": "Aliena",
+    "scene": "B504_5030_Cherbourg",
+    "en": "No, it's not impressed.",
+    "ko": "아니, 감흥이 없어."
+  },
+  {
+    "key": "K14882",
+    "speaker": "Aliena",
+    "scene": "B504_5030_Cherbourg",
+    "en": "Not impressed.",
+    "ko": "감흥이 없네."
+  },
+  {
+    "key": "K14883",
+    "speaker": "Jack",
+    "scene": "B504_5030_Cherbourg",
+    "en": "It's a horse. It wouldn't be impressed if this lump of wood grew wings and flew away.",
+    "ko": "말이잖아. 이 나무토막에 날개가 돋아 날아가도 감흥이 없을 거야."
+  },
+  {
+    "key": "K14884",
+    "speaker": "Jack",
+    "scene": "B504_5030_Cherbourg",
+    "en": "We could make the horse get their attention.",
+    "ko": "말을 이용해 저 사람들 시선을 끌 수도 있겠어."
+  },
+  {
+    "key": "K14885",
+    "speaker": "Aliena",
+    "scene": "B504_5030_Cherbourg",
+    "en": "Or ride it through the crowd.",
+    "ko": "아니면 타고 군중을 뚫고 가든지."
+  },
+  {
+    "key": "K14886",
+    "speaker": "Jack",
+    "scene": "B504_5030_Cherbourg",
+    "en": "That sounds a bit dangerous, doesn't it?",
+    "ko": "그건 좀 위험하지 않을까?"
+  },
+  {
+    "key": "K14887",
+    "speaker": "Aliena",
+    "scene": "B504_5030_Cherbourg",
+    "en": "You think?",
+    "ko": "그럴까?"
+  },
+  {
+    "key": "K14888",
+    "speaker": "B504 reynold",
+    "scene": "B504_5030_Cherbourg",
+    "en": "Oh, what a remarkably foreign-looking likeness of the Holy Virgin!",
+    "ko": "오, 정말 이국적으로 생긴 성모님 상이군요!"
+  },
+  {
+    "key": "K14889",
+    "speaker": "Jack",
+    "scene": "B504_5030_Cherbourg",
+    "en": "Do you think this might calm them down?",
+    "ko": "이게 저 사람들을 진정시킬 수 있을까요?"
+  },
+  {
+    "key": "K14890",
+    "speaker": "B504 reynold",
+    "scene": "B504_5030_Cherbourg",
+    "en": "I've already tried appealing to their faith.",
+    "ko": "이미 신앙에 호소해 봤어요."
+  },
+  {
+    "key": "K14891",
+    "speaker": "B504 reynold",
+    "scene": "B504_5030_Cherbourg",
+    "en": "It would require a direct word from God to calm them down.",
+    "ko": "저 사람들을 진정시키려면 하느님의 직접적인 말씀이라도 필요할 거예요."
+  },
+  {
+    "key": "K14892",
+    "speaker": "B504 reynold",
+    "scene": "B504_5030_Cherbourg",
+    "en": "It looks like...she's crying!",
+    "ko": "마치... 울고 계신 것 같아요!"
+  },
+  {
+    "key": "K14893",
+    "speaker": "B504 reynold",
+    "scene": "B504_5030_Cherbourg",
+    "en": "Good Lord!",
+    "ko": "세상에!"
+  },
+  {
+    "key": "K14894",
+    "speaker": "B504 reynold",
+    "scene": "B504_5030_Cherbourg",
+    "en": "How does that work?",
+    "ko": "어떻게 된 일인가요?"
+  },
+  {
+    "key": "K14895",
+    "speaker": "Jack",
+    "scene": "B504_5030_Cherbourg",
+    "en": "Do you know what's going on?",
+    "ko": "무슨 일인지 아시나요?"
+  },
+  {
+    "key": "K14896",
+    "speaker": "B504CU4 reynold",
+    "scene": "B504_5030_Cherbourg",
+    "en": "Chaos. I can't get these people to calm down! God knows I tried.",
+    "ko": "난장판이에요. 저 사람들을 진정시킬 수가 없어요! 하느님도 아시겠지만 애써 봤다고요."
+  },
+  {
+    "key": "K14897",
+    "speaker": "B504CU4 reynold",
+    "scene": "B504_5030_Cherbourg",
+    "en": "The jongleur told the crowd a few stories.",
+    "ko": "유랑 예인이 군중에게 이야기를 몇 가지 들려줬어요."
+  },
+  {
+    "key": "K14898",
+    "speaker": "B504CU4 reynold",
+    "scene": "B504_5030_Cherbourg",
+    "en": "Then he sold people some miracle charms.",
+    "ko": "그러고는 기적의 부적이라며 사람들에게 팔았죠."
+  },
+  {
+    "key": "K14899",
+    "speaker": "B504CU4 reynold",
+    "scene": "B504_5030_Cherbourg",
+    "en": "But it was just fairytales and painted stones.",
+    "ko": "하지만 그저 지어낸 이야기와 색칠한 돌멩이뿐이었어요."
+  },
+  {
+    "key": "K14900",
+    "speaker": "Aliena",
+    "scene": "B504_5030_Cherbourg",
+    "en": "It always is.",
+    "ko": "늘 그렇죠."
+  },
+  {
+    "key": "K14901",
+    "speaker": "B504CU4 reynold",
+    "scene": "B504_5030_Cherbourg",
+    "en": "I know. But I'd need a real miracle to calm them down now.",
+    "ko": "알아요. 하지만 지금 저 사람들을 진정시키려면 진짜 기적이 필요해요."
+  },
+  {
+    "key": "K14902",
+    "speaker": "B504CU4 reynold",
+    "scene": "B504_5030_Cherbourg",
+    "en": "Otherwise they'll rip him apart!",
+    "ko": "안 그러면 저 사람을 갈기갈기 찢어 놓을 거예요!"
+  },
+  {
+    "key": "K14903",
+    "speaker": "Jack",
+    "scene": "B504_5030_Cherbourg",
+    "en": "Have you tried calming them down?",
+    "ko": "진정시켜 보셨나요?"
+  },
+  {
+    "key": "K14904",
+    "speaker": "B504 reynold",
+    "scene": "B504_5030_Cherbourg",
+    "en": "I did, but a single priest just wasn't enough.",
+    "ko": "해 봤죠, 하지만 사제 혼자서는 역부족이었어요."
+  },
+  {
+    "key": "K14905",
+    "speaker": "NPC",
+    "scene": "B504_5110_Paris_Cathedral_Int",
+    "en": "(coos)",
+    "ko": "(옹알거린다)"
+  },
+  {
+    "key": "K14906",
+    "speaker": "Aliena",
+    "scene": "B504_5110_Paris_Cathedral_Int",
+    "en": "Are we awake, then?",
+    "ko": "깼구나?"
+  },
+  {
+    "key": "K14907",
+    "speaker": "Aliena B5 5110",
+    "scene": "B504_5110_Paris_Cathedral_Int",
+    "en": "You almost missed this.",
+    "ko": "이걸 놓칠 뻔했네."
+  },
+  {
+    "key": "K14908",
+    "speaker": "Aliena B5 5110",
+    "scene": "B504_5110_Paris_Cathedral_Int",
+    "en": "Look at these colourful windows. Look at the light.",
+    "ko": "이 알록달록한 창문 좀 봐. 저 빛 좀 봐."
+  },
+  {
+    "key": "K14909",
+    "speaker": "NPC",
+    "scene": "B504_5110_Paris_Cathedral_Int",
+    "en": "(laughs again)",
+    "ko": "(다시 웃는다)"
+  },
+  {
+    "key": "K14910",
+    "speaker": "Clue/Note",
+    "scene": "B504_5110_Paris_Cathedral_Int",
+    "en": "He would love it here.",
+    "ko": "그가 여기 있으면 정말 좋아할 텐데."
+  },
+  {
+    "key": "K14911",
+    "speaker": "Clue/Note",
+    "scene": "B504_5110_Paris_Cathedral_Int",
+    "en": "There is no doubt about that.",
+    "ko": "그건 의심할 여지가 없어."
+  },
+  {
+    "key": "K14912",
+    "speaker": "Clue/Note",
+    "scene": "B504_5110_Paris_Cathedral_Int",
+    "en": "Maybe he already left.",
+    "ko": "어쩌면 이미 떠났을지도 몰라."
+  },
+  {
+    "key": "K14913",
+    "speaker": "Clue/Note",
+    "scene": "B504_5110_Paris_Cathedral_Int",
+    "en": "But maybe not.",
+    "ko": "하지만 아닐 수도 있지."
+  },
+  {
+    "key": "K14914",
+    "speaker": "Clue/Note",
+    "scene": "B504_5110_Paris_Cathedral_Int",
+    "en": "I have to know for sure, before I leave.",
+    "ko": "떠나기 전에 확실히 알아야 해."
+  },
+  {
+    "key": "K14915",
+    "speaker": "Aliena / bubble Jonathan seventeen",
+    "scene": "B504_5110_Paris_Cathedral_Int",
+    "en": "I can't just leave.",
+    "ko": "그냥 떠날 수는 없어."
+  },
+  {
+    "key": "K14916",
+    "speaker": "Aliena",
+    "scene": "B504_5110_Paris_Cathedral_Int",
+    "en": "Even if he doesn't want to see me.",
+    "ko": "그가 나를 보고 싶어 하지 않더라도."
+  },
+  {
+    "key": "K14917",
+    "speaker": "Aliena",
+    "scene": "B504_5110_Paris_Cathedral_Int",
+    "en": "He deserves to see his son.",
+    "ko": "자기 아들을 볼 권리는 있어."
+  },
+  {
+    "key": "K14918",
+    "speaker": "Aliena",
+    "scene": "B504_5110_Paris_Cathedral_Int",
+    "en": "No, I'll find him myself.",
+    "ko": "아니, 내가 직접 찾을 거야."
+  },
+  {
+    "key": "K14919",
+    "speaker": "Aliena",
+    "scene": "B504_5110_Paris_Cathedral_Int",
+    "en": "They'll only tell me to leave.",
+    "ko": "저 사람들은 그저 나가라고만 할 테니까."
+  },
+  {
+    "key": "K14920",
+    "speaker": "Aliena",
+    "scene": "B504_5110_Paris_Cathedral_Int",
+    "en": "They always do.",
+    "ko": "항상 그러니까."
+  },
+  {
+    "key": "K14921",
+    "speaker": "Aliena",
+    "scene": "B504_5110_Paris_Cathedral_Int",
+    "en": "If he's here, I'll find him on my own.",
+    "ko": "그가 여기 있다면 내가 직접 찾아낼 거야."
+  },
+  {
+    "key": "K14922",
+    "speaker": "",
+    "scene": "B504_calmcrowd",
+    "en": "Calm the crowd.",
+    "ko": "군중 진정시키기."
+  },
+  {
+    "key": "K14923",
+    "speaker": "Clue/Note",
+    "scene": "B504_Clues",
+    "en": "What if I don't recognise Jack? What if he doesn't want to see me?",
+    "ko": "잭을 못 알아보면 어쩌지? 그가 나를 보고 싶어 하지 않으면 어쩌지?"
+  },
+  {
+    "key": "K14924",
+    "speaker": "Clue/Note",
+    "scene": "B504_Clues",
+    "en": "We were told there's a ship about to leave for Wareham.",
+    "ko": "웨어럼으로 곧 떠나는 배가 있다고 들었다."
+  },
+  {
+    "key": "K14925",
+    "speaker": "Aliena",
+    "scene": "B504_Cutscenes",
+    "en": "We stayed in Paris. As husband and wife.",
+    "ko": "우리는 파리에 머물렀다. 부부로서."
+  },
+  {
+    "key": "K14926",
+    "speaker": "Aliena",
+    "scene": "B504_Cutscenes",
+    "en": "And our son. Tommy.",
+    "ko": "그리고 우리 아들, 토미와 함께."
+  },
+  {
+    "key": "K14927",
+    "speaker": "Aliena",
+    "scene": "B504_Cutscenes",
+    "en": "The days went by quickly.",
+    "ko": "나날은 빠르게 흘러갔다."
+  },
+  {
+    "key": "K14928",
+    "speaker": "Aliena",
+    "scene": "B504_Cutscenes",
+    "en": "Jack had learned much working as a builder in Saint Denis.",
+    "ko": "잭은 생드니에서 건축 일꾼으로 일하며 많은 것을 배웠다."
+  },
+  {
+    "key": "K14929",
+    "speaker": "Aliena",
+    "scene": "B504_Cutscenes",
+    "en": "Days became months.",
+    "ko": "하루하루가 쌓여 몇 달이 되었다."
+  },
+  {
+    "key": "K14930",
+    "speaker": "Aliena",
+    "scene": "B504_Cutscenes",
+    "en": "Then after a year we both grew restless—",
+    "ko": "그러고 일 년이 지나자 우리 둘 다 초조해졌다—"
+  },
+  {
+    "key": "K14931",
+    "speaker": "Aliena",
+    "scene": "B504_Cutscenes",
+    "en": "Where can we go from here, we asked ourselves again.",
+    "ko": "여기서 어디로 가야 할까, 우리는 다시 스스로에게 물었다."
+  },
+  {
+    "key": "K14932",
+    "speaker": "Aliena",
+    "scene": "B504_Cutscenes",
+    "en": "We both confessed that we wanted to see our families. Our friends.",
+    "ko": "우리는 둘 다 가족들과 친구들을 보고 싶다고 털어놓았다."
+  },
+  {
+    "key": "K14933",
+    "speaker": "Aliena",
+    "scene": "B504_Cutscenes",
+    "en": "And then we knew where we wanted to go.",
+    "ko": "그제야 우리는 어디로 가고 싶은지 깨달았다."
+  },
+  {
+    "key": "K14934",
+    "speaker": "Aliena",
+    "scene": "B504_Cutscenes",
+    "en": "Home.",
+    "ko": "고향."
+  },
+  {
+    "key": "K14935",
+    "speaker": "Aliena",
+    "scene": "B504_Cutscenes",
+    "en": "Even if it was in shambles.",
+    "ko": "비록 폐허가 되었을지라도."
+  },
+  {
+    "key": "K14936",
+    "speaker": "Choice",
+    "scene": "B504_D2",
+    "en": "”Out of the way!”",
+    "ko": "“비키십시오!”"
+  },
+  {
+    "key": "K14937",
+    "speaker": "Choice",
+    "scene": "B504_D2",
+    "en": "”Look at her!”",
+    "ko": "“성모님을 보십시오!”"
+  },
+  {
+    "key": "K14938",
+    "speaker": "Choice",
+    "scene": "B504_D2",
+    "en": "”Because of your actions.”",
+    "ko": "“당신들의 행동 때문입니다.”"
+  },
+  {
+    "key": "K14939",
+    "speaker": "Choice",
+    "scene": "B504_D2",
+    "en": "”Because we need to take the ship.”",
+    "ko": "“배를 타야 하기 때문입니다.”"
+  },
+  {
+    "key": "K14940",
+    "speaker": "Choice",
+    "scene": "B504_D2",
+    "en": "(Come up with a story)",
+    "ko": "(이야기를 지어낸다)"
+  },
+  {
+    "key": "K14941",
+    "speaker": "B504CU4 mob c",
+    "scene": "B504_D02_Miracle",
+    "en": "Look!",
+    "ko": "보세요!"
+  },
+  {
+    "key": "K14942",
+    "speaker": "B504CU4 mob g",
+    "scene": "B504_D02_Miracle",
+    "en": "What's going on?",
+    "ko": "무슨 일이야?"
+  },
+  {
+    "key": "K14943",
+    "speaker": "B504CU4 mob h",
+    "scene": "B504_D02_Miracle",
+    "en": "The Holy Mother! She's crying!",
+    "ko": "성모님이야! 울고 계셔!"
+  },
+  {
+    "key": "K14944",
+    "speaker": "Jack",
+    "scene": "B504_D02_Miracle",
+    "en": "Touch not the Holy Mother!",
+    "ko": "성모님께 손대지 마십시오!"
+  },
+  {
+    "key": "K14945",
+    "speaker": "Jack",
+    "scene": "B504_D02_Miracle",
+    "en": "It is a sin to desecrate the image of the Virgin!",
+    "ko": "성모 마리아의 형상을 더럽히는 것은 죄입니다!"
+  },
+  {
+    "key": "K14946",
+    "speaker": "Jack",
+    "scene": "B504_D02_Miracle",
+    "en": "Revere the Holy Mother!",
+    "ko": "성모님을 경배하십시오!"
+  },
+  {
+    "key": "K14947",
+    "speaker": "Jack",
+    "scene": "B504_D02_Miracle",
+    "en": "For she has blessed us with a sign from the heavens!",
+    "ko": "성모님께서 하늘의 징표로 우리를 축복하셨습니다!"
+  },
+  {
+    "key": "K14948",
+    "speaker": "Jack",
+    "scene": "B504_D02_Miracle",
+    "en": "Cease your doings right now and witness the miracle!",
+    "ko": "당장 하던 짓을 멈추고 기적을 지켜보십시오!"
+  },
+  {
+    "key": "K14949",
+    "speaker": "B504CU4 mob g",
+    "scene": "B504_D02_Miracle",
+    "en": "It's true!",
+    "ko": "진짜야!"
+  },
+  {
+    "key": "K14950",
+    "speaker": "B504CU4 mob a",
+    "scene": "B504_D02_Miracle",
+    "en": "Lord in Heaven...",
+    "ko": "하늘에 계신 주여..."
+  },
+  {
+    "key": "K14951",
+    "speaker": "B504 mob a",
+    "scene": "B504_D02_Miracle",
+    "en": "Why is she crying?!",
+    "ko": "왜 울고 계신 거지?!"
+  },
+  {
+    "key": "K14952",
+    "speaker": "Jack",
+    "scene": "B504_D02_Miracle",
+    "en": "She weeps for your sins.",
+    "ko": "당신들의 죄 때문에 우시는 것입니다."
+  },
+  {
+    "key": "K14953",
+    "speaker": "Jack",
+    "scene": "B504_D02_Miracle",
+    "en": "What has this man done to you, that you would treat him like a wild animal?",
+    "ko": "이 사람이 무슨 짓을 했기에 짐승처럼 다루는 것입니까?"
+  },
+  {
+    "key": "K14954",
+    "speaker": "B504CU4 mob c",
+    "scene": "B504_D02_Miracle",
+    "en": "He tricked us and took our coin.",
+    "ko": "우리를 속이고 돈을 빼앗았어요."
+  },
+  {
+    "key": "K14955",
+    "speaker": "Jack",
+    "scene": "B504_D02_Miracle",
+    "en": "And you would kill him for your own foolishness?",
+    "ko": "자신들의 어리석음 때문에 이 사람을 죽이려 하십니까?"
+  },
+  {
+    "key": "K14956",
+    "speaker": "Jack",
+    "scene": "B504_D02_Miracle",
+    "en": "The Holy Virgin weeps, for you are not living by the word of God.",
+    "ko": "당신들이 하느님의 말씀대로 살지 않기에 성모 마리아께서 우시는 것입니다."
+  },
+  {
+    "key": "K14957",
+    "speaker": "Jack",
+    "scene": "B504_D02_Miracle",
+    "en": "She weeps for she is lost.",
+    "ko": "길을 잃으셨기에 우시는 것입니다."
+  },
+  {
+    "key": "K14958",
+    "speaker": "Jack",
+    "scene": "B504_D02_Miracle",
+    "en": "She seeks her true home, and we have travelled the world to find it.",
+    "ko": "진정한 안식처를 찾고 계시며, 우리는 그곳을 찾기 위해 온 세상을 떠돌았습니다."
+  },
+  {
+    "key": "K14959",
+    "speaker": "Jack",
+    "scene": "B504_D02_Miracle",
+    "en": "She weeps, for she will miss her ship if you continue to block the path.",
+    "ko": "당신들이 계속 길을 막아 배를 놓치게 되었기에 우시는 것입니다."
+  },
+  {
+    "key": "K14960",
+    "speaker": "B504CU4 mob f",
+    "scene": "B504_D02_Miracle",
+    "en": "It is the Mother of God...",
+    "ko": "하느님의 어머니시여..."
+  },
+  {
+    "key": "K14961",
+    "speaker": "B504CU4 mob a",
+    "scene": "B504_D02_Miracle",
+    "en": "Forgive us, Holy Mother!",
+    "ko": "용서해 주소서, 성모님!"
+  },
+  {
+    "key": "K14962",
+    "speaker": "B504CU4 mob h",
+    "scene": "B504_D02_Miracle",
+    "en": "Where did she come from?",
+    "ko": "어디서 오신 분입니까?"
+  },
+  {
+    "key": "K14963",
+    "speaker": "Jack",
+    "scene": "B504_D02_Miracle",
+    "en": "For hundreds of years, she languished in the land of the Saracens.",
+    "ko": "수백 년 동안, 성모님은 사라센인의 땅에서 시들어 계셨습니다."
+  },
+  {
+    "key": "K14964",
+    "speaker": "Jack",
+    "scene": "B504_D02_Miracle",
+    "en": "Dormant, she has been waiting for the one to bring her home.",
+    "ko": "잠든 채로, 당신을 고향으로 모셔 갈 이를 기다려 오셨습니다."
+  },
+  {
+    "key": "K14965",
+    "speaker": "Jack",
+    "scene": "B504_D02_Miracle",
+    "en": "She was given to me by a scholar in Toledo.",
+    "ko": "톨레도의 한 학자가 저에게 맡겨 주었습니다."
+  },
+  {
+    "key": "K14966",
+    "speaker": "Jack",
+    "scene": "B504_D02_Miracle",
+    "en": "We think she cries, because—",
+    "ko": "성모님께서 우시는 이유는—"
+  },
+  {
+    "key": "K14967",
+    "speaker": "Aliena",
+    "scene": "B504_D02_Miracle",
+    "en": "Jack! Don't—!",
+    "ko": "잭! 그러지 마—!"
+  },
+  {
+    "key": "K14968",
+    "speaker": "B504CU4 mob e",
+    "scene": "B504_D02_Miracle",
+    "en": "It's a miracle!",
+    "ko": "기적이야!"
+  },
+  {
+    "key": "K14969",
+    "speaker": "B504CU4 mob d",
+    "scene": "B504_D02_Miracle",
+    "en": "A miracle. A miracle!",
+    "ko": "기적이야. 기적이야!"
+  },
+  {
+    "key": "K14970",
+    "speaker": "Jack",
+    "scene": "B504_D02_Miracle",
+    "en": "...yes.",
+    "ko": "...그렇습니다."
+  },
+  {
+    "key": "K14971",
+    "speaker": "Reynold",
+    "scene": "B504_D02_Miracle",
+    "en": "Listen to what he has to say! The Holy Virgin has chosen this young family to protect her!",
+    "ko": "이분의 말씀을 들으십시오! 성모 마리아께서 이 젊은 가족을 택해 당신을 지키게 하셨습니다!"
+  },
+  {
+    "key": "K14972",
+    "speaker": "Reynold",
+    "scene": "B504_D02_Miracle",
+    "en": "Tell us all where you are headed!",
+    "ko": "어디로 가시는지 모두에게 말씀해 주십시오!"
+  },
+  {
+    "key": "K14973",
+    "speaker": "Jack",
+    "scene": "B504_D02_Miracle",
+    "en": "Her destination is beyond these waters. In the small town of Kingsbridge, in the earldom of Shiring!",
+    "ko": "성모님이 향하시는 곳은 이 바다 너머입니다. 샤이어링 백작령의 작은 마을, 킹스브리지입니다!"
+  },
+  {
+    "key": "K14974",
+    "speaker": "Jack",
+    "scene": "B504_D02_Miracle",
+    "en": "There she wants to rest.",
+    "ko": "성모님은 그곳에서 쉬고자 하십니다."
+  },
+  {
+    "key": "K14975",
+    "speaker": "B504CU4 mob d",
+    "scene": "B504_D02_Miracle",
+    "en": "Kingsbridge...",
+    "ko": "킹스브리지..."
+  },
+  {
+    "key": "K14976",
+    "speaker": "B504CU4 mob g",
+    "scene": "B504_D02_Miracle",
+    "en": "Where is that?",
+    "ko": "거기가 어디지?"
+  },
+  {
+    "key": "K14977",
+    "speaker": "B504CU4 mob c",
+    "scene": "B504_D02_Miracle",
+    "en": "Hail, Mary!",
+    "ko": "성모 마리아여, 만세!"
+  },
+  {
+    "key": "K14978",
+    "speaker": "B504CU4 mob d",
+    "scene": "B504_D02_Miracle",
+    "en": "Make way for the Holy Virgin!",
+    "ko": "성모 마리아께 길을 비켜라!"
+  },
+  {
+    "key": "K14979",
+    "speaker": "B504CU4 mob c",
+    "scene": "B504_D02_Miracle",
+    "en": "Hallelujah!",
+    "ko": "할렐루야!"
+  },
+  {
+    "key": "K14980",
+    "speaker": "B504CU4 mob f",
+    "scene": "B504_D02_Miracle",
+    "en": "Make Robert well!",
+    "ko": "로버트를 낫게 해 주소서!"
+  },
+  {
+    "key": "K14981",
+    "speaker": "B504CU4 mob e",
+    "scene": "B504_D02_Miracle",
+    "en": "Blessed Mary! Let my daughter conceive!",
+    "ko": "은총이 가득하신 마리아여! 제 딸이 아이를 갖게 해 주소서!"
+  },
+  {
+    "key": "K14982",
+    "speaker": "B504CU4 mob h",
+    "scene": "B504_D02_Miracle",
+    "en": "Give us a good harvest!",
+    "ko": "풍년을 내려 주소서!"
+  },
+  {
+    "key": "K14983",
+    "speaker": "Aliena",
+    "scene": "B504_D02_Miracle",
+    "en": "They're donating to ask for her blessing!",
+    "ko": "성모님의 축복을 빌며 돈을 바치고 있어!"
+  },
+  {
+    "key": "K14984",
+    "speaker": "Jack",
+    "scene": "B504_D02_Miracle",
+    "en": "The Weeping Madonna shall hear your prayer...",
+    "ko": "눈물 흘리는 성모상께서 여러분의 기도를 들으실 것입니다..."
+  },
+  {
+    "key": "K14985",
+    "speaker": "Jack",
+    "scene": "B504_D02_Miracle",
+    "en": "And with your donations...I—",
+    "ko": "그리고 여러분의 헌금으로... 저는—"
+  },
+  {
+    "key": "K14986",
+    "speaker": "Jack",
+    "scene": "B504_D02_Miracle",
+    "en": "I shall build her a new shrine at Kingsbridge! A cathedral!",
+    "ko": "킹스브리지에 성모님을 위한 새 성소를 짓겠습니다! 대성당을 짓겠습니다!"
+  },
+  {
+    "key": "K14987",
+    "speaker": "B504CU6 grandmother",
+    "scene": "B504_D02_Miracle",
+    "en": "It's...it's you!",
+    "ko": "너... 너구나!"
+  },
+  {
+    "key": "K14988",
+    "speaker": "Aliena",
+    "scene": "B504_D03_Grandmother",
+    "en": "Who do you mean?",
+    "ko": "누구 말씀이신가요?"
+  },
+  {
+    "key": "K14989",
+    "speaker": "Grandmother",
+    "scene": "B504_D03_Grandmother",
+    "en": "You! The red-haired ghost!",
+    "ko": "너! 빨간 머리 유령!"
+  },
+  {
+    "key": "K14990",
+    "speaker": "Jack",
+    "scene": "B504_D03_Grandmother",
+    "en": "Me? A ghost?",
+    "ko": "제가요? 유령이라고요?"
+  },
+  {
+    "key": "K14991",
+    "speaker": "Aliena",
+    "scene": "B504_D03_Grandmother",
+    "en": "My husband is very much alive.",
+    "ko": "제 남편은 멀쩡히 살아 있어요."
+  },
+  {
+    "key": "K14992",
+    "speaker": "Aliena",
+    "scene": "B504_D03_Grandmother",
+    "en": "I've known him since he was twelve years old.",
+    "ko": "열두 살 때부터 알고 지냈는걸요."
+  },
+  {
+    "key": "K14993",
+    "speaker": "Grandmother",
+    "scene": "B504_D03_Grandmother",
+    "en": "But he drowned!",
+    "ko": "하지만 익사했잖아!"
+  },
+  {
+    "key": "K14994",
+    "speaker": "Grandmother",
+    "scene": "B504_D03_Grandmother",
+    "en": "By God you drowned!",
+    "ko": "하느님 맹세코 넌 익사했어!"
+  },
+  {
+    "key": "K14995",
+    "speaker": "Grandmother",
+    "scene": "B504_D03_Grandmother",
+    "en": "Twenty-four years ago!",
+    "ko": "스물네 해 전에!"
+  },
+  {
+    "key": "K14996",
+    "speaker": "Grandmother",
+    "scene": "B504_D03_Grandmother",
+    "en": "On the White Ship! ",
+    "ko": "화이트십호에서!"
+  },
+  {
+    "key": "K14997",
+    "speaker": "Grandmother",
+    "scene": "B504_D03_Grandmother",
+    "en": "Oh my poor, poor son. My Jacques...",
+    "ko": "오, 불쌍하고 가여운 내 아들. 내 자크..."
+  },
+  {
+    "key": "K14998",
+    "speaker": "Jack",
+    "scene": "B504_D03_Grandmother",
+    "en": "His name was...Jacques?",
+    "ko": "그분 이름이... 자크였나요?"
+  },
+  {
+    "key": "K14999",
+    "speaker": "Grandmother",
+    "scene": "B504_D03_Grandmother",
+    "en": "Jacques Cherbourg.",
+    "ko": "자크 셰르부르."
+  },
+  {
+    "key": "K15000",
+    "speaker": "Jack",
+    "scene": "B504_D03_Grandmother",
+    "en": "Jack...Shareburg.",
+    "ko": "잭... 셰어버그."
+  },
+  {
+    "key": "K15001",
+    "speaker": "Decision",
+    "scene": "B504_Decisions",
+    "en": "You felt excited on the ship from England to Normandy.",
+    "ko": "잉글랜드에서 노르망디로 가는 배에서 설렘을 느꼈다."
+  },
+  {
+    "key": "K15002",
+    "speaker": "Decision",
+    "scene": "B504_Decisions",
+    "en": "You followed the coachwoman's advice and ran into a dead end in Barfleur.",
+    "ko": "여성 마부의 조언을 따랐다가 바르플뢰르에서 막다른 길에 부딪혔다."
+  },
+  {
+    "key": "K15003",
+    "speaker": "Decision",
+    "scene": "B504_Decisions",
+    "en": "You and your baby fell seriously ill, but you both managed to survive.",
+    "ko": "아기와 함께 심한 병을 앓았지만, 둘 다 무사히 살아남았다."
+  },
+  {
+    "key": "K15004",
+    "speaker": "Decision",
+    "scene": "B504_Decisions",
+    "en": "You helped another pilgrim along the Way of St. James.",
+    "ko": "산티아고 순례길에서 다른 순례자를 도왔다."
+  },
+  {
+    "key": "K15005",
+    "speaker": "Decision",
+    "scene": "B504_Decisions",
+    "en": "You snuck into Raschid's sacred archive.",
+    "ko": "라시드의 신성한 서고에 몰래 들어갔다."
+  },
+  {
+    "key": "K15006",
+    "speaker": "Decision",
+    "scene": "B504_Decisions",
+    "en": "You stole Jack's slingshot from Raschid.",
+    "ko": "라시드에게서 잭의 새총을 훔쳤다."
+  },
+  {
+    "key": "K15007",
+    "speaker": "Decision",
+    "scene": "B504_Decisions",
+    "en": "You found Jack in Paris.",
+    "ko": "파리에서 잭을 찾았다."
+  },
+  {
+    "key": "K15008",
+    "speaker": "Decision",
+    "scene": "B504_Decisions",
+    "en": "You felt hopeful on the ship from England to Normandy.",
+    "ko": "잉글랜드에서 노르망디로 가는 배에서 희망을 품었다."
+  },
+  {
+    "key": "K15009",
+    "speaker": "Decision",
+    "scene": "B504_Decisions",
+    "en": "You felt desperate on the ship from England to Normandy.",
+    "ko": "잉글랜드에서 노르망디로 가는 배에서 절망감을 느꼈다."
+  },
+  {
+    "key": "K15010",
+    "speaker": "Decision",
+    "scene": "B504_Decisions",
+    "en": "You tried not to think about your upcoming journey on the ship to Normandy.",
+    "ko": "노르망디로 가는 배에서 앞으로의 여정을 생각하지 않으려 애썼다."
+  },
+  {
+    "key": "K15011",
+    "speaker": "Decision",
+    "scene": "B504_Decisions",
+    "en": "You asked around in Cherbourg and were told to head to Harfleur first.",
+    "ko": "셰르부르에서 탐문한 끝에 먼저 아르플뢰르로 가라는 말을 들었다."
+  },
+  {
+    "key": "K15012",
+    "speaker": "Decision",
+    "scene": "B504_Decisions",
+    "en": "You listened to the young mason's advice and headed to Lessay first.",
+    "ko": "젊은 석공의 조언을 듣고 먼저 레세로 향했다."
+  },
+  {
+    "key": "K15013",
+    "speaker": "Decision",
+    "scene": "B504_Decisions",
+    "en": "You decided to go back to Kingsbridge.",
+    "ko": "킹스브리지로 돌아가기로 결심했다."
+  },
+  {
+    "key": "K15014",
+    "speaker": "Decision",
+    "scene": "B504_Decisions",
+    "en": "You saved a jongleur from a lynch mob.",
+    "ko": "성난 군중에게서 유랑 예인을 구했다."
+  },
+  {
+    "key": "K15015",
+    "speaker": "Decision",
+    "scene": "B504_Decisions",
+    "en": "You met Jack's grandmother and finally learned about the fate of his father.",
+    "ko": "잭의 할머니를 만나 마침내 잭의 아버지가 겪은 운명을 알게 되었다."
+  },
+  {
+    "key": "K15016",
+    "speaker": "Item",
+    "scene": "B504_Items",
+    "en": "He slept ever since we arrived. He's not nervous at all.",
+    "ko": "도착한 뒤로 계속 자고 있어. 전혀 긴장하지 않네."
+  },
+  {
+    "key": "K15017",
+    "speaker": "Item",
+    "scene": "B504_Items",
+    "en": "The insides of the box kept her warm—and the wood slightly damp.",
+    "ko": "상자 안이 성모상을 따뜻하게 해 줬어—나무도 살짝 눅눅해졌고."
+  },
+  {
+    "key": "K15018",
+    "speaker": "Item",
+    "scene": "B504_Items",
+    "en": "Liquid is forming on her eyes...",
+    "ko": "눈에 물기가 맺히고 있어..."
+  },
+  {
+    "key": "K15019",
+    "speaker": "Item",
+    "scene": "B504_Items",
+    "en": "I think there might be something useful in our luggage...",
+    "ko": "짐 속에 쓸 만한 게 있을지도 몰라..."
+  },
+  {
+    "key": "K15020",
+    "speaker": "Thought",
+    "scene": "B504_Thoughts",
+    "en": "a commotion",
+    "ko": "소동이 벌어졌어"
+  },
+  {
+    "key": "K15021",
+    "speaker": "Thought",
+    "scene": "B504_Thoughts",
+    "en": "about to get violent",
+    "ko": "곧 폭력 사태로 번지겠어"
+  },
+  {
+    "key": "K15022",
+    "speaker": "Thought",
+    "scene": "B504_Thoughts",
+    "en": "impossible to get through",
+    "ko": "도저히 뚫고 갈 수 없어"
+  },
+  {
+    "key": "K15023",
+    "speaker": "Thought",
+    "scene": "B504_Thoughts",
+    "en": "nobody pays attention",
+    "ko": "아무도 신경 쓰지 않아"
+  },
+  {
+    "key": "K15024",
+    "speaker": "Thought",
+    "scene": "B504_Thoughts",
+    "en": "the horse might distract them",
+    "ko": "말로 시선을 끌 수 있을지도 몰라"
+  },
+  {
+    "key": "K15025",
+    "speaker": "Thought",
+    "scene": "B504_Thoughts",
+    "en": "or make it all worse",
+    "ko": "아니면 상황만 더 악화시키거나"
+  },
+  {
+    "key": "K15026",
+    "speaker": "Thought",
+    "scene": "B504_Thoughts",
+    "en": "a priest",
+    "ko": "사제네"
+  },
+  {
+    "key": "K15027",
+    "speaker": "Thought",
+    "scene": "B504_Thoughts",
+    "en": "smells of beer",
+    "ko": "맥주 냄새가 나"
+  },
+  {
+    "key": "K15028",
+    "speaker": "Thought",
+    "scene": "B504_Thoughts",
+    "en": "whole cathedral a construction site",
+    "ko": "대성당 전체가 공사판이야"
+  },
+  {
+    "key": "K15029",
+    "speaker": "Thought",
+    "scene": "B504_Thoughts",
+    "en": "could he really be here?",
+    "ko": "정말 여기 있을까?"
+  },
+  {
+    "key": "K15030",
+    "speaker": "Thought",
+    "scene": "B504_Thoughts",
+    "en": "would he want to see me?",
+    "ko": "나를 보고 싶어 할까?"
+  },
+  {
+    "key": "K15031",
+    "speaker": "Thought",
+    "scene": "B504_Thoughts",
+    "en": "I won't leave",
+    "ko": "떠나지 않을 거야"
+  },
+  {
+    "key": "K15032",
+    "speaker": "Thought",
+    "scene": "B504_Thoughts",
+    "en": "not now",
+    "ko": "지금은 아니야"
+  },
+  {
+    "key": "K15033",
+    "speaker": "Thought",
+    "scene": "B504_Thoughts",
+    "en": "not if there's a chance to see him",
+    "ko": "그를 볼 가능성이 조금이라도 있다면"
+  },
+  {
+    "key": "K15034",
+    "speaker": "Thought",
+    "scene": "B504_Thoughts",
+    "en": "Jack must hate us",
+    "ko": "잭은 우리를 미워할 거야"
+  },
+  {
+    "key": "K15035",
+    "speaker": "Thought",
+    "scene": "B504_Thoughts",
+    "en": "Tom didn't allow him to work on the cathedral",
+    "ko": "톰은 그가 대성당에서 일하는 걸 허락하지 않았고"
+  },
+  {
+    "key": "K15036",
+    "speaker": "Thought",
+    "scene": "B504_Thoughts",
+    "en": "and I left him",
+    "ko": "나는 그를 떠났으니까"
+  },
+  {
+    "key": "K15037",
+    "speaker": "Thought",
+    "scene": "B504_Thoughts",
+    "en": "not him",
+    "ko": "그가 아니야"
+  },
+  {
+    "key": "K15038",
+    "speaker": "Thought",
+    "scene": "B504_Thoughts",
+    "en": "he is not here",
+    "ko": "여기 없어"
+  },
+  {
+    "key": "K15039",
+    "speaker": "Thought",
+    "scene": "B504_Thoughts",
+    "en": "maybe he is not here at all",
+    "ko": "어쩌면 아예 여기 없는 걸지도 몰라"
+  },
+  {
+    "key": "K15040",
+    "speaker": "Thought",
+    "scene": "B504_Thoughts",
+    "en": "a present from Raschid",
+    "ko": "라시드가 준 선물"
+  },
+  {
+    "key": "K15041",
+    "speaker": "Thought",
+    "scene": "B504_Thoughts",
+    "en": "wasn't easy for him to part with it",
+    "ko": "그에게도 떠나보내기 쉽지 않았을 텐데"
+  },
+  {
+    "key": "K15042",
+    "speaker": "Thought",
+    "scene": "B504_Thoughts",
+    "en": "but he insisted I take it",
+    "ko": "그래도 꼭 가져가라고 고집했지"
+  },
+  {
+    "key": "K15043",
+    "speaker": "Thought",
+    "scene": "B504_Thoughts",
+    "en": "would love to rest for a while",
+    "ko": "잠깐 쉬고 싶다"
+  },
+  {
+    "key": "K15044",
+    "speaker": "Thought",
+    "scene": "B504_Thoughts",
+    "en": "sitting in the shade on the beach",
+    "ko": "해변 그늘에 앉아서"
+  },
+  {
+    "key": "K15045",
+    "speaker": "Thought",
+    "scene": "B504_Thoughts",
+    "en": "nice and cool",
+    "ko": "시원하고 좋겠네"
+  }
+]

@@ -1,0 +1,884 @@
+[
+  {
+    "key": "K19292",
+    "speaker": "Object",
+    "scene": "Other_2027CU1_kingsbridge_cathedral_frontCU1",
+    "en": "Curtains",
+    "ko": "휘장"
+  },
+  {
+    "key": "K19293",
+    "speaker": "Object",
+    "scene": "Other_2027CU1_kingsbridge_cathedral_frontCU1",
+    "en": "Palm branches",
+    "ko": "종려나무 가지"
+  },
+  {
+    "key": "K19294",
+    "speaker": "Object",
+    "scene": "Other_2027CU1_kingsbridge_cathedral_frontCU1",
+    "en": "Donations",
+    "ko": "헌금"
+  },
+  {
+    "key": "K19295",
+    "speaker": "Object",
+    "scene": "Other_2027CU1_kingsbridge_cathedral_frontCU1",
+    "en": "Shrine",
+    "ko": "성물함"
+  },
+  {
+    "key": "K19296",
+    "speaker": "",
+    "scene": "Other_2027CU1_kingsbridge_cathedral_frontCU1",
+    "en": "Jongleurs",
+    "ko": "유랑 예인들"
+  },
+  {
+    "key": "K19297",
+    "speaker": "Object",
+    "scene": "Other_2027CU1_kingsbridge_cathedral_frontCU1",
+    "en": "Explore surroundings",
+    "ko": "주변 둘러보기"
+  },
+  {
+    "key": "K19298",
+    "speaker": "",
+    "scene": "Other_2027CU2_kingsbridge_cathedral_frontCU2",
+    "en": "Leave back of the cart",
+    "ko": "수레 뒤쪽에서 나가기"
+  },
+  {
+    "key": "K19299",
+    "speaker": "Object",
+    "scene": "Other_2027CU2_kingsbridge_cathedral_frontCU2",
+    "en": "Side",
+    "ko": "옆면"
+  },
+  {
+    "key": "K19300",
+    "speaker": "Object",
+    "scene": "Other_2027CU2_kingsbridge_cathedral_frontCU2",
+    "en": "Cover",
+    "ko": "덮개"
+  },
+  {
+    "key": "K19301",
+    "speaker": "",
+    "scene": "Other_2027CU5_kingsbridge_cathedral_frontCU5",
+    "en": "Examine front of the cart",
+    "ko": "수레 앞쪽 살펴보기"
+  },
+  {
+    "key": "K19302",
+    "speaker": "",
+    "scene": "Other_2027CU5_kingsbridge_cathedral_frontCU5",
+    "en": "Examine back of the cart",
+    "ko": "수레 뒤쪽 살펴보기"
+  },
+  {
+    "key": "K19303",
+    "speaker": "Object",
+    "scene": "Other_2027CU5_kingsbridge_cathedral_frontCU5",
+    "en": "Strange animals",
+    "ko": "이상한 동물들"
+  },
+  {
+    "key": "K19304",
+    "speaker": "",
+    "scene": "Other_2027CU5_kingsbridge_cathedral_frontCU5",
+    "en": "Audience",
+    "ko": "구경꾼들"
+  },
+  {
+    "key": "K19305",
+    "speaker": "",
+    "scene": "Other_2027CU5_kingsbridge_cathedral_frontCU5",
+    "en": "Foreign monks",
+    "ko": "외국 수도사들"
+  },
+  {
+    "key": "K19306",
+    "speaker": "",
+    "scene": "Other_2151CU1_kingsbridge_cathedral_roof_fire_CU1",
+    "en": "Climb down",
+    "ko": "내려가기"
+  },
+  {
+    "key": "K19307",
+    "speaker": "Object",
+    "scene": "Other_3032CU4_earlscastle_yard2",
+    "en": "Barrel with dead chicken",
+    "ko": "죽은 닭이 든 통"
+  },
+  {
+    "key": "K19308",
+    "speaker": "Object",
+    "scene": "Other_3032CU4_earlscastle_yard2",
+    "en": "Spoiled cabbages",
+    "ko": "상한 양배추"
+  },
+  {
+    "key": "K19309",
+    "speaker": "Object",
+    "scene": "Other_3032CU4_earlscastle_yard2",
+    "en": "Flour",
+    "ko": "밀가루"
+  },
+  {
+    "key": "K19310",
+    "speaker": "Object",
+    "scene": "Other_3032CU4_earlscastle_yard2",
+    "en": "Old onions",
+    "ko": "오래된 양파"
+  },
+  {
+    "key": "K19311",
+    "speaker": "Object",
+    "scene": "Other_3032CU4_earlscastle_yard2",
+    "en": "Bread",
+    "ko": "빵"
+  },
+  {
+    "key": "K19312",
+    "speaker": "Object",
+    "scene": "Other_3032CU4_earlscastle_yard2",
+    "en": "Rotting apples",
+    "ko": "썩어 가는 사과"
+  },
+  {
+    "key": "K19313",
+    "speaker": "Object",
+    "scene": "Other_3032CU4_earlscastle_yard2",
+    "en": "Wasted flour",
+    "ko": "버려진 밀가루"
+  },
+  {
+    "key": "K19314",
+    "speaker": "Object",
+    "scene": "Other_3032CU4_earlscastle_yard2",
+    "en": "Rotten meat",
+    "ko": "썩은 고기"
+  },
+  {
+    "key": "K19315",
+    "speaker": "Object",
+    "scene": "Other_3032CU_earlscastle_yard2",
+    "en": "Hammer",
+    "ko": "망치"
+  },
+  {
+    "key": "K19316",
+    "speaker": "Object",
+    "scene": "Other_3032CU_earlscastle_yard2",
+    "en": "Horseshoe",
+    "ko": "말편자"
+  },
+  {
+    "key": "K19317",
+    "speaker": "Object",
+    "scene": "Other_3032CU_earlscastle_yard2",
+    "en": "Chains",
+    "ko": "쇠사슬"
+  },
+  {
+    "key": "K19318",
+    "speaker": "Object",
+    "scene": "Other_7010_mystery",
+    "en": "Jack's father",
+    "ko": "잭의 아버지"
+  },
+  {
+    "key": "K19319",
+    "speaker": "Object",
+    "scene": "Other_7010_mystery",
+    "en": "Prior James",
+    "ko": "제임스 수도원장"
+  },
+  {
+    "key": "K19320",
+    "speaker": "Object",
+    "scene": "Other_7010_mystery",
+    "en": "The chalice",
+    "ko": "성배"
+  },
+  {
+    "key": "K19321",
+    "speaker": "Object",
+    "scene": "Other_7010_mystery",
+    "en": "The secret chamber",
+    "ko": "비밀의 방"
+  },
+  {
+    "key": "K19322",
+    "speaker": "Object",
+    "scene": "Other_7777_Bonus_Scriptorium",
+    "en": "Leave",
+    "ko": "나가기"
+  },
+  {
+    "key": "K19323",
+    "speaker": "Object",
+    "scene": "Other_7777_Bonus_Scriptorium",
+    "en": "Sketches",
+    "ko": "스케치"
+  },
+  {
+    "key": "K19324",
+    "speaker": "Object",
+    "scene": "Other_7777_Bonus_Scriptorium",
+    "en": "More sketches",
+    "ko": "스케치 더 보기"
+  },
+  {
+    "key": "K19325",
+    "speaker": "Object",
+    "scene": "Other_7777_Bonus_Scriptorium",
+    "en": "Even more sketches",
+    "ko": "스케치 더더 보기"
+  },
+  {
+    "key": "K19326",
+    "speaker": "Object",
+    "scene": "Other_7777_Bonus_Scriptorium",
+    "en": "Parchment with illuminations",
+    "ko": "채색 장식 양피지"
+  },
+  {
+    "key": "K19327",
+    "speaker": "Object",
+    "scene": "Other_7777CU_Bonus_Scriptorium_CU",
+    "en": "THE TEAM",
+    "ko": "제작진"
+  },
+  {
+    "key": "K19328",
+    "speaker": "",
+    "scene": "Other_9999_MG_check",
+    "en": "**Congratulations!",
+    "ko": "**축하합니다!"
+  },
+  {
+    "key": "K19329",
+    "speaker": "",
+    "scene": "Other_9999_MG_set_new_record",
+    "en": "**Turns: <v=9999_current_steps>",
+    "ko": "**횟수: <v=9999_current_steps>"
+  },
+  {
+    "key": "K19330",
+    "speaker": "",
+    "scene": "Other_9999_MG_show_texts",
+    "en": "**Record: -",
+    "ko": "**기록: -"
+  },
+  {
+    "key": "K19331",
+    "speaker": "",
+    "scene": "Other_9999_MG_show_texts",
+    "en": "**Record: <v=9999_current_record>",
+    "ko": "**기록: <v=9999_current_record>"
+  },
+  {
+    "key": "K19332",
+    "speaker": "Object",
+    "scene": "Other_9999_simple_minigame",
+    "en": "**Leave",
+    "ko": "**나가기"
+  },
+  {
+    "key": "K19333",
+    "speaker": "",
+    "scene": "Other_At beginning of scene",
+    "en": "|game_over_accept| Try again",
+    "ko": "|game_over_accept| 다시 하기"
+  },
+  {
+    "key": "K19334",
+    "speaker": "",
+    "scene": "Other_At beginning of scene",
+    "en": "Try again",
+    "ko": "다시 하기"
+  },
+  {
+    "key": "K19335",
+    "speaker": "",
+    "scene": "Other_author",
+    "en": "Ken Follett's",
+    "ko": "켄 폴릿의"
+  },
+  {
+    "key": "K19336",
+    "speaker": "",
+    "scene": "Other_author2",
+    "en": "Ken Follett",
+    "ko": "켄 폴릿"
+  },
+  {
+    "key": "K19337",
+    "speaker": "",
+    "scene": "Other_autosaveMissing",
+    "en": "Unfortunately, we cannot find your decisions from Book I.<br/>This incident was addressed.<br/>It will not occur again in future playthroughs: <br/>When you finish Book I again, your decisions WILL be remembered.<br/>Now you have the following options:",
+    "ko": "죄송하지만 제1권에서 내린 선택을 찾을 수 없어요.<br/>이 문제는 해결되었어요.<br/>앞으로 다시 플레이할 때는 일어나지 않아요: <br/>제1권을 다시 끝내면 선택이 제대로 기억돼요.<br/>지금은 다음 중에서 고를 수 있어요:"
+  },
+  {
+    "key": "K19338",
+    "speaker": "",
+    "scene": "Other_back",
+    "en": "Back to Menu",
+    "ko": "메뉴로 돌아가기"
+  },
+  {
+    "key": "K19339",
+    "speaker": "",
+    "scene": "Other_BTN_DISMISS",
+    "en": "Dismiss",
+    "ko": "닫기"
+  },
+  {
+    "key": "K19340",
+    "speaker": "",
+    "scene": "Other_BTN_OK",
+    "en": "Okay",
+    "ko": "확인"
+  },
+  {
+    "key": "K19341",
+    "speaker": "",
+    "scene": "Other_cbpe",
+    "en": "Vielen Dank für den Kauf der COMPUTER BILD mit Buch 1 von „Ken Folletts Die Säulen der Erde“. <br/><br/><br/>Das Spiel geht in Buch 2 & 3 weiter - beide Teile können Sie als COMPUTER BILD-Leser zum exklusiven Vorteilspreis hier freischalten.",
+    "ko": "Vielen Dank für den Kauf der COMPUTER BILD mit Buch 1 von „Ken Folletts Die Säulen der Erde“. <br/><br/><br/>Das Spiel geht in Buch 2 & 3 weiter - beide Teile können Sie als COMPUTER BILD-Leser zum exklusiven Vorteilspreis hier freischalten."
+  },
+  {
+    "key": "K19342",
+    "speaker": "",
+    "scene": "Other_cbs_promotion_no_client",
+    "en": "Vielen Dank für den Kauf der Computer Bild Spiele mit Buch 1 von „Die Säulen der Erde“. <br/><br/><br/>Das Spiel geht in Buch 2 & 3 weiter - den kompletten Season Pass mit allen 21 Kapiteln finden Sie hier",
+    "ko": "Vielen Dank für den Kauf der Computer Bild Spiele mit Buch 1 von „Die Säulen der Erde“. <br/><br/><br/>Das Spiel geht in Buch 2 & 3 weiter - den kompletten Season Pass mit allen 21 Kapiteln finden Sie hier"
+  },
+  {
+    "key": "K19343",
+    "speaker": "",
+    "scene": "Other_cbspe",
+    "en": "Vielen Dank für den Kauf der Computer Bild Spiele mit Buch 1 von „Die Säulen der Erde“. <br/><br/><br/>Das Spiel geht in Buch 2 & 3 weiter - beide Teile können Sie als Leser der Platin-Heft-Edition zum exklusiven Vorteilspreis hier freischalten.",
+    "ko": "Vielen Dank für den Kauf der Computer Bild Spiele mit Buch 1 von „Die Säulen der Erde“. <br/><br/><br/>Das Spiel geht in Buch 2 & 3 weiter - beide Teile können Sie als Leser der Platin-Heft-Edition zum exklusiven Vorteilspreis hier freischalten."
+  },
+  {
+    "key": "K19344",
+    "speaker": "",
+    "scene": "Other_chapters_1",
+    "en": "(Book One: Chapters 1-7)",
+    "ko": "(제1권: 1~7장)"
+  },
+  {
+    "key": "K19345",
+    "speaker": "",
+    "scene": "Other_chapters_2",
+    "en": "(Book Two: Chapters 8-14)",
+    "ko": "(제2권: 8~14장)"
+  },
+  {
+    "key": "K19346",
+    "speaker": "",
+    "scene": "Other_chapters_3",
+    "en": "(Book Three: Chapters 15-21)",
+    "ko": "(제3권: 15~21장)"
+  },
+  {
+    "key": "K19347",
+    "speaker": "",
+    "scene": "Other_close",
+    "en": "Continue playing here",
+    "ko": "여기서 계속 플레이하기"
+  },
+  {
+    "key": "K19348",
+    "speaker": "",
+    "scene": "Other_confirmbackup",
+    "en": "Understood",
+    "ko": "알겠어요"
+  },
+  {
+    "key": "K19349",
+    "speaker": "",
+    "scene": "Other_currentLocation",
+    "en": "Current Location:",
+    "ko": "현재 위치:"
+  },
+  {
+    "key": "K19350",
+    "speaker": "",
+    "scene": "Other_Cursor enters button area",
+    "en": "Inspect",
+    "ko": "살펴보기"
+  },
+  {
+    "key": "K19351",
+    "speaker": "",
+    "scene": "Other_Cursor enters button area",
+    "en": "Inspect Later",
+    "ko": "나중에 살펴보기"
+  },
+  {
+    "key": "K19352",
+    "speaker": "",
+    "scene": "Other_Cursor enters button area",
+    "en": "Open Map",
+    "ko": "지도 열기"
+  },
+  {
+    "key": "K19353",
+    "speaker": "",
+    "scene": "Other_defaultDecisions",
+    "en": "You're about to start Book II with the decisions you have made up to this point.<br/>Choices you have not made yet in Book I will be set to default.<br/>Are you sure you want to proceed?",
+    "ko": "지금까지 내린 선택으로 제2권을 시작해요.<br/>제1권에서 아직 내리지 않은 선택은 기본값으로 정해져요.<br/>정말 진행할까요?"
+  },
+  {
+    "key": "K19354",
+    "speaker": "",
+    "scene": "Other_description_bible_Mouse",
+    "en": "You can use Philip's Bible on objects to find out what the Bible tells Philip about them. Or use it on people to discuss matters of faith.",
+    "ko": "필립의 성경을 사물에 사용하면 성경이 그 사물에 대해 필립에게 무엇을 알려 주는지 볼 수 있어요. 사람에게 사용하면 신앙에 관한 이야기를 나눌 수 있어요."
+  },
+  {
+    "key": "K19355",
+    "speaker": "Clue/Note",
+    "scene": "Other_description_clue_Mouse",
+    "en": "You just collected a clue. Clues work like items. Use them on characters to talk about them, and use them on objects to ponder how the clue and the object might be connected.",
+    "ko": "단서를 하나 얻었어요. 단서는 아이템처럼 쓸 수 있어요. 인물에게 사용하면 그 단서에 대해 이야기하고, 사물에 사용하면 단서와 사물이 어떻게 이어질지 곰곰이 생각해 봐요."
+  },
+  {
+    "key": "K19356",
+    "speaker": "",
+    "scene": "Other_description_menu_Controller",
+    "en": "Press |tutorial_menu| to open the ingame menu. Here you can find your maps, documents and the game options like save and load.",
+    "ko": "|tutorial_menu|을 누르면 게임 메뉴가 열려요. 지도, 문서, 그리고 저장과 불러오기 같은 게임 옵션이 여기 있어요."
+  },
+  {
+    "key": "K19357",
+    "speaker": "",
+    "scene": "Other_description_menu_Mouse",
+    "en": "Press ESC to open the ingame menu. Here you can find your maps, documents and the game options like save and load.",
+    "ko": "ESC를 누르면 게임 메뉴가 열려요. 지도, 문서, 그리고 저장과 불러오기 같은 게임 옵션이 여기 있어요."
+  },
+  {
+    "key": "K19358",
+    "speaker": "",
+    "scene": "Other_description_travel_Controller",
+    "en": "Select the blue markers on the map using |tutorial_choose_location| and then press |tutorial_interact| to choose your next stop on your voyage. Sometimes you will have to choose between different paths. To see the whole map you can press |tutorial_travel_zoom|. To quit the overview mode press |tutorial_travel_zoom| again.",
+    "ko": "|tutorial_choose_location|로 지도의 파란 표시를 고르고 |tutorial_interact|을 눌러 여정의 다음 목적지를 정하세요. 때로는 여러 길 가운데 하나를 골라야 해요. 지도 전체를 보려면 |tutorial_travel_zoom|을 누르세요. 전체 보기를 끝내려면 |tutorial_travel_zoom|을 다시 누르세요."
+  },
+  {
+    "key": "K19359",
+    "speaker": "",
+    "scene": "Other_description_travel_Mouse",
+    "en": "Click on the blue markers on the map to choose your next stop on your voyage. Sometimes you will have to choose between different paths. To see the whole map you can press on the eagle. To quit the overview mode click again on the eagle or the map.",
+    "ko": "지도의 파란 표시를 클릭해 여정의 다음 목적지를 정하세요. 때로는 여러 길 가운데 하나를 골라야 해요. 지도 전체를 보려면 독수리를 누르세요. 전체 보기를 끝내려면 독수리나 지도를 다시 클릭하세요."
+  },
+  {
+    "key": "K19360",
+    "speaker": "",
+    "scene": "Other_DevMenuShowNumpad",
+    "en": "0",
+    "ko": "0"
+  },
+  {
+    "key": "K19361",
+    "speaker": "",
+    "scene": "Other_DevMenuShowNumpad",
+    "en": "7",
+    "ko": "7"
+  },
+  {
+    "key": "K19362",
+    "speaker": "",
+    "scene": "Other_DevMenuShowNumpad",
+    "en": "8",
+    "ko": "8"
+  },
+  {
+    "key": "K19363",
+    "speaker": "",
+    "scene": "Other_DevMenuShowNumpad",
+    "en": "9",
+    "ko": "9"
+  },
+  {
+    "key": "K19364",
+    "speaker": "",
+    "scene": "Other_DevMenuShowNumpad",
+    "en": "CU",
+    "ko": "CU"
+  },
+  {
+    "key": "K19365",
+    "speaker": "",
+    "scene": "Other_DevMenuShowNumpad",
+    "en": "+",
+    "ko": "+"
+  },
+  {
+    "key": "K19366",
+    "speaker": "",
+    "scene": "Other_DevMenuShowNumpad",
+    "en": "-",
+    "ko": "-"
+  },
+  {
+    "key": "K19367",
+    "speaker": "",
+    "scene": "Other_DevMenuShowNumpad",
+    "en": "SceneId",
+    "ko": "SceneId"
+  },
+  {
+    "key": "K19368",
+    "speaker": "",
+    "scene": "Other_DevMenuShowNumpad",
+    "en": "DevMode",
+    "ko": "DevMode"
+  },
+  {
+    "key": "K19369",
+    "speaker": "",
+    "scene": "Other_dialogue",
+    "en": "Left-click to choose your answer.<br/>(Later in the game you can also skip lines of dialogue by clicking left.)",
+    "ko": "왼쪽 클릭으로 대답을 고르세요.<br/>(게임을 진행하다 보면 왼쪽 클릭으로 대사를 건너뛸 수도 있어요.)"
+  },
+  {
+    "key": "K19370",
+    "speaker": "",
+    "scene": "Other_dialogue",
+    "en": "Use |tutorial_walk| to highlight an answer and press |tutorial_choose_dialogue| to select it.",
+    "ko": "|tutorial_walk|로 대답을 고르고 |tutorial_choose_dialogue|을 눌러 선택하세요."
+  },
+  {
+    "key": "K19371",
+    "speaker": "",
+    "scene": "Other_dialogueTimer",
+    "en": "If you want to stay silent, wait for the timer to run out.",
+    "ko": "아무 말도 하지 않으려면 타이머가 끝날 때까지 기다리세요."
+  },
+  {
+    "key": "K19372",
+    "speaker": "",
+    "scene": "Other_display_button",
+    "en": "Open Options Menu",
+    "ko": "옵션 메뉴 열기"
+  },
+  {
+    "key": "K19373",
+    "speaker": "",
+    "scene": "Other_display_button",
+    "en": "Book <v=sys_episode> progress: Chapter <v=current_chapter_snoopkey_value> of <v=max_chapter_of_episode>",
+    "ko": "제<v=sys_episode>권 진행: <v=max_chapter_of_episode>장 중 <v=current_chapter_snoopkey_value>장"
+  },
+  {
+    "key": "K19374",
+    "speaker": "",
+    "scene": "Other_display_button",
+    "en": "Clue Inventory",
+    "ko": "단서 소지품"
+  },
+  {
+    "key": "K19375",
+    "speaker": "",
+    "scene": "Other_display_button",
+    "en": "You have unread documents",
+    "ko": "읽지 않은 문서가 있어요"
+  },
+  {
+    "key": "K19376",
+    "speaker": "",
+    "scene": "Other_display_button",
+    "en": "Book <v=sys_episode> progress: Prologue",
+    "ko": "제<v=sys_episode>권 진행: 프롤로그"
+  },
+  {
+    "key": "K19377",
+    "speaker": "",
+    "scene": "Other_display_button",
+    "en": "Open Map Menu",
+    "ko": "지도 메뉴 열기"
+  },
+  {
+    "key": "K19378",
+    "speaker": "",
+    "scene": "Other_display_button",
+    "en": "Select Book",
+    "ko": "권 선택"
+  },
+  {
+    "key": "K19379",
+    "speaker": "",
+    "scene": "Other_display_text",
+    "en": "Invalid Savegame",
+    "ko": "잘못된 저장 파일"
+  },
+  {
+    "key": "K19380",
+    "speaker": "",
+    "scene": "Other_display_text",
+    "en": "<t fadeOut duration:5.0 max:1.0>Invalid Savegame</t>",
+    "ko": "<t fadeOut duration:5.0 max:1.0>잘못된 저장 파일</t>"
+  },
+  {
+    "key": "K19381",
+    "speaker": "",
+    "scene": "Other_episode_1",
+    "en": "The Pillars of the Earth \"From the Ashes\"",
+    "ko": "대지의 기둥 “잿더미 속에서”"
+  },
+  {
+    "key": "K19382",
+    "speaker": "",
+    "scene": "Other_episode_1_chapter_0",
+    "en": "Prologue",
+    "ko": "프롤로그"
+  },
+  {
+    "key": "K19383",
+    "speaker": "",
+    "scene": "Other_episode_1_chapter_1",
+    "en": "Chapter One: Philip",
+    "ko": "제1장: 필립"
+  },
+  {
+    "key": "K19384",
+    "speaker": "",
+    "scene": "Other_episode_1_chapter_2",
+    "en": "Chapter Two: Jack",
+    "ko": "제2장: 잭"
+  },
+  {
+    "key": "K19385",
+    "speaker": "",
+    "scene": "Other_episode_1_chapter_3",
+    "en": "Chapter Three: The Conspiracy",
+    "ko": "제3장: 음모"
+  },
+  {
+    "key": "K19386",
+    "speaker": "",
+    "scene": "Other_episode_1_chapter_4",
+    "en": "Chapter Four: The Prior of Kingsbridge",
+    "ko": "제4장: 킹스브리지의 수도원장"
+  },
+  {
+    "key": "K19387",
+    "speaker": "",
+    "scene": "Other_episode_1_chapter_5",
+    "en": "Chapter Five: The Man in the Flames",
+    "ko": "제5장: 불길 속의 남자"
+  },
+  {
+    "key": "K19388",
+    "speaker": "",
+    "scene": "Other_episode_1_chapter_6",
+    "en": "Chapter Six: The Hamleighs",
+    "ko": "제6장: 햄리 가문"
+  },
+  {
+    "key": "K19389",
+    "speaker": "",
+    "scene": "Other_episode_1_chapter_7",
+    "en": "Chapter Seven: The Rise of Kingsbridge",
+    "ko": "제7장: 킹스브리지의 부흥"
+  },
+  {
+    "key": "K19390",
+    "speaker": "",
+    "scene": "Other_episode_2",
+    "en": "The Pillars of the Earth ”Sowing the Wind”",
+    "ko": "대지의 기둥 “바람을 심다”"
+  },
+  {
+    "key": "K19391",
+    "speaker": "",
+    "scene": "Other_episode_2_chapter_1",
+    "en": "Chapter Eight: Aliena",
+    "ko": "제8장: 알리에나"
+  },
+  {
+    "key": "K19392",
+    "speaker": "",
+    "scene": "Other_episode_2_chapter_2",
+    "en": "Chapter Nine: The Oath",
+    "ko": "제9장: 맹세"
+  },
+  {
+    "key": "K19393",
+    "speaker": "",
+    "scene": "Other_episode_2_chapter_3",
+    "en": "Chapter Ten: The Rise of Kingsbridge",
+    "ko": "제10장: 킹스브리지의 부흥"
+  },
+  {
+    "key": "K19394",
+    "speaker": "",
+    "scene": "Other_episode_2_chapter_4",
+    "en": "Chapter Eleven: The New Earl",
+    "ko": "제11장: 새 백작"
+  },
+  {
+    "key": "K19395",
+    "speaker": "",
+    "scene": "Other_episode_2_chapter_5",
+    "en": "Chapter Twelve: The Great Beast",
+    "ko": "제12장: 거대한 짐승"
+  },
+  {
+    "key": "K19396",
+    "speaker": "",
+    "scene": "Other_episode_2_chapter_6",
+    "en": "Chapter Thirteen: The Fleece Fair",
+    "ko": "제13장: 양모 시장"
+  },
+  {
+    "key": "K19397",
+    "speaker": "",
+    "scene": "Other_episode_2_chapter_7",
+    "en": "Chapter Fourteen: Departure",
+    "ko": "제14장: 떠남"
+  },
+  {
+    "key": "K19398",
+    "speaker": "",
+    "scene": "Other_episode_3",
+    "en": "The Pillars of the Earth ”Eye of the Storm”",
+    "ko": "대지의 기둥 “폭풍의 눈”"
+  },
+  {
+    "key": "K19399",
+    "speaker": "",
+    "scene": "Other_episode_3_chapter_1",
+    "en": "Chapter Fifteen: The Journey",
+    "ko": "제15장: 여정"
+  },
+  {
+    "key": "K19400",
+    "speaker": "",
+    "scene": "Other_episode_3_chapter_2",
+    "en": "Chapter Sixteen: Home",
+    "ko": "제16장: 귀향"
+  },
+  {
+    "key": "K19401",
+    "speaker": "",
+    "scene": "Other_episode_3_chapter_3",
+    "en": "Chapter Seventeen: The Storm",
+    "ko": "제17장: 폭풍"
+  },
+  {
+    "key": "K19402",
+    "speaker": "",
+    "scene": "Other_episode_3_chapter_4",
+    "en": "Chapter Eighteen: Outlaws",
+    "ko": "제18장: 무법자들"
+  },
+  {
+    "key": "K19403",
+    "speaker": "",
+    "scene": "Other_episode_3_chapter_5",
+    "en": "Chapter Nineteen: The Return to Earlscastle",
+    "ko": "제19장: 얼스캐슬로의 귀환"
+  },
+  {
+    "key": "K19404",
+    "speaker": "",
+    "scene": "Other_episode_3_chapter_6",
+    "en": "Chapter Twenty: The End",
+    "ko": "제20장: 끝"
+  },
+  {
+    "key": "K19405",
+    "speaker": "",
+    "scene": "Other_episode_3_chapter_7",
+    "en": "Chapter Twenty-One: Epilogue",
+    "ko": "제21장: 에필로그"
+  },
+  {
+    "key": "K19406",
+    "speaker": "",
+    "scene": "Other_episodeTitle_1",
+    "en": "From the Ashes",
+    "ko": "잿더미 속에서"
+  },
+  {
+    "key": "K19407",
+    "speaker": "",
+    "scene": "Other_episodeTitle_2",
+    "en": "Sowing the Wind",
+    "ko": "바람을 심다"
+  },
+  {
+    "key": "K19408",
+    "speaker": "",
+    "scene": "Other_episodeTitle_3",
+    "en": "Eye of the Storm",
+    "ko": "폭풍의 눈"
+  },
+  {
+    "key": "K19409",
+    "speaker": "",
+    "scene": "Other_exits",
+    "en": "When your cursor changes to |tutorial_exit|, click to explore another area. Double-click on an exit to speed things up.",
+    "ko": "커서가 |tutorial_exit| 모양으로 바뀌면 클릭해서 다른 곳으로 이동하세요. 출구를 더블클릭하면 더 빨리 갈 수 있어요."
+  },
+  {
+    "key": "K19410",
+    "speaker": "",
+    "scene": "Other_exits",
+    "en": "When an arrow like this appears, press |tutorial_exit| to explore another area.",
+    "ko": "이런 화살표가 나타나면 |tutorial_exit|을 눌러 다른 곳으로 이동하세요."
+  },
+  {
+    "key": "K19411",
+    "speaker": "",
+    "scene": "Other_headline_bible",
+    "en": "Philip's Bible",
+    "ko": "필립의 성경"
+  },
+  {
+    "key": "K19412",
+    "speaker": "",
+    "scene": "Other_headline_clue",
+    "en": "A Clue",
+    "ko": "단서"
+  },
+  {
+    "key": "K19413",
+    "speaker": "",
+    "scene": "Other_headline_menu",
+    "en": "The in-game menu",
+    "ko": "게임 메뉴"
+  },
+  {
+    "key": "K19414",
+    "speaker": "",
+    "scene": "Other_headline_travel",
+    "en": "The Travel Map",
+    "ko": "여행 지도"
+  },
+  {
+    "key": "K19415",
+    "speaker": "",
+    "scene": "Other_interact",
+    "en": "Move your cursor around the room. When it changes to |tutorial_interact|, left-click to interact.",
+    "ko": "커서를 방 안에서 움직여 보세요. 커서가 |tutorial_interact| 모양으로 바뀌면 왼쪽 클릭으로 상호작용할 수 있어요."
+  },
+  {
+    "key": "K19416",
+    "speaker": "",
+    "scene": "Other_interact",
+    "en": "Press |tutorial_interact| to interact with interesting objects and characters.",
+    "ko": "|tutorial_interact|을 눌러 흥미로운 사물이나 인물과 상호작용하세요."
+  },
+  {
+    "key": "K19417",
+    "speaker": "",
+    "scene": "Other_interactiveNovel",
+    "en": "The Interactive Novel",
+    "ko": "인터랙티브 노블"
+  }
+]

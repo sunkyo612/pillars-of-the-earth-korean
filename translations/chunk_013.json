@@ -1,0 +1,1724 @@
+[
+  {
+    "key": "K02492",
+    "speaker": "Jack",
+    "scene": "B102_1010_Woods_Cave",
+    "en": "My name is Jack. For a long time it was the only name I had known.",
+    "ko": "내 이름은 잭이다. 오랫동안 내가 알던 이름은 그게 전부였다."
+  },
+  {
+    "key": "K02493",
+    "speaker": "Jack",
+    "scene": "B102_1010_Woods_Cave",
+    "en": "I was born and raised in a cave by my mother.",
+    "ko": "나는 동굴에서 태어나 어머니 손에 자랐다."
+  },
+  {
+    "key": "K02494",
+    "speaker": "Jack",
+    "scene": "B102_1010_Woods_Cave",
+    "en": "We were used to getting by, but that year the winter had been harsh.",
+    "ko": "그럭저럭 살아가는 데 익숙했지만, 그해 겨울은 유난히 혹독했다."
+  },
+  {
+    "key": "K02495",
+    "speaker": "Jack",
+    "scene": "B102_1010_Woods_Cave",
+    "en": "I was proud to have killed my first deer that day.",
+    "ko": "그날 난생처음 사슴을 잡아서 무척 자랑스러웠다."
+  },
+  {
+    "key": "K02496",
+    "speaker": "Jack",
+    "scene": "B102_1010_Woods_Cave",
+    "en": "And while waiting for Mother to help me cure it, I decided to practice my reading.",
+    "ko": "어머니가 돌아와 고기 훈제하는 걸 도와주시길 기다리며, 나는 글 읽는 연습을 하기로 했다."
+  },
+  {
+    "key": "K02497",
+    "speaker": "Jack",
+    "scene": "B102_1010_Woods_Cave",
+    "en": "And that day too I had failed to catch food.",
+    "ko": "그날 역시 나는 먹을 것을 하나도 잡지 못했다."
+  },
+  {
+    "key": "K02498",
+    "speaker": "Jack",
+    "scene": "B102_1010_Woods_Cave",
+    "en": "So while waiting for Mother I decided to distract myself with reading.",
+    "ko": "그래서 어머니를 기다리는 동안 책을 읽으며 마음을 달래기로 했다."
+  },
+  {
+    "key": "K02499",
+    "speaker": "Jack",
+    "scene": "B102_1010_Woods_Cave",
+    "en": "Hm? What's that?",
+    "ko": "음? 저건 뭐지?"
+  },
+  {
+    "key": "K02500",
+    "speaker": "Item",
+    "scene": "B102_1010_Woods_Cave",
+    "en": "No! I won't burn my book!",
+    "ko": "안 돼! 내 책은 절대 안 태워!"
+  },
+  {
+    "key": "K02501",
+    "speaker": "Item",
+    "scene": "B102_1010_Woods_Cave",
+    "en": "Good. It's warmer.",
+    "ko": "좋아. 더 따뜻해졌어."
+  },
+  {
+    "key": "K02502",
+    "speaker": "Item",
+    "scene": "B102_1010_Woods_Cave",
+    "en": "Now I need some wet wood to make it smoke properly.",
+    "ko": "이제 연기가 제대로 피어오르게 젖은 나무가 필요해."
+  },
+  {
+    "key": "K02503",
+    "speaker": "Item",
+    "scene": "B102_1010_Woods_Cave",
+    "en": "Mother will be proud.",
+    "ko": "어머니가 자랑스러워하실 거야."
+  },
+  {
+    "key": "K02504",
+    "speaker": "Item",
+    "scene": "B102_1010_Woods_Cave",
+    "en": "Now, what's that noise?",
+    "ko": "그런데 저 소리는 뭐지?"
+  },
+  {
+    "key": "K02505",
+    "speaker": "Clue/Note",
+    "scene": "B102_1010_Woods_Cave",
+    "en": "Smoke... I need it to really smoke.",
+    "ko": "연기... 연기가 아주 자욱하게 나야 해."
+  },
+  {
+    "key": "K02506",
+    "speaker": "Item",
+    "scene": "B102_1010_Woods_Cave",
+    "en": "Hm.",
+    "ko": "음."
+  },
+  {
+    "key": "K02507",
+    "speaker": "Item",
+    "scene": "B102_1010_Woods_Cave",
+    "en": "The fire isn't warm enough.",
+    "ko": "불이 아직 덜 뜨거워."
+  },
+  {
+    "key": "K02508",
+    "speaker": "Item",
+    "scene": "B102_1010_Woods_Cave",
+    "en": "I need dry wood.",
+    "ko": "마른 나무가 필요해."
+  },
+  {
+    "key": "K02509",
+    "speaker": "Item",
+    "scene": "B102_1010_Woods_Cave",
+    "en": "”No town or city wall for him to break...”",
+    "ko": "“이제 부술 마을도 성벽도 남지 않았네...”"
+  },
+  {
+    "key": "K02510",
+    "speaker": "Item",
+    "scene": "B102_1010_Woods_Cave",
+    "en": "”But Saragossa, on a high mountain.”",
+    "ko": "“높은 산 위의 사라고사만 빼고.”"
+  },
+  {
+    "key": "K02511",
+    "speaker": "Jack",
+    "scene": "B102_1010_Woods_Cave",
+    "en": "There he is! Charles the Great! The protector of my town.",
+    "ko": "저기 있네! 샤를 대제! 내 마을의 수호자!"
+  },
+  {
+    "key": "K02512",
+    "speaker": "Jack / Sheriff Eustace",
+    "scene": "B102_1010_Woods_Cave",
+    "en": "You're coming with me.",
+    "ko": "넌 나랑 같이 가."
+  },
+  {
+    "key": "K02513",
+    "speaker": "Item",
+    "scene": "B102_1010_Woods_Cave",
+    "en": "O you Saracens, feel the wrath of Charles the Great!",
+    "ko": "오 사라센인들아, 샤를 대제의 분노를 맛보아라!"
+  },
+  {
+    "key": "K02514",
+    "speaker": "Item",
+    "scene": "B102_1010_Woods_Cave",
+    "en": "They learned their lesson.",
+    "ko": "본때를 보여 줬군."
+  },
+  {
+    "key": "K02515",
+    "speaker": "Jack",
+    "scene": "B102_1010_Woods_Cave",
+    "en": "Blergh.",
+    "ko": "우웩."
+  },
+  {
+    "key": "K02516",
+    "speaker": "Jack",
+    "scene": "B102_1010_Woods_Cave",
+    "en": "Even the good ones are starting to taste bad.",
+    "ko": "멀쩡한 것들까지 맛이 이상해지기 시작했어."
+  },
+  {
+    "key": "K02517",
+    "speaker": "Jack",
+    "scene": "B102_1010_Woods_Cave",
+    "en": "We've collected so many nuts...",
+    "ko": "견과를 그렇게 많이 모아 뒀는데..."
+  },
+  {
+    "key": "K02518",
+    "speaker": "Jack",
+    "scene": "B102_1010_Woods_Cave",
+    "en": "And now they're all turning foul!",
+    "ko": "이제 다 썩어 가잖아!"
+  },
+  {
+    "key": "K02519",
+    "speaker": "Item",
+    "scene": "B102_1010_Woods_Cave",
+    "en": "At least they're still good enough for shooting.",
+    "ko": "적어도 쏘는 데는 아직 쓸 만하네."
+  },
+  {
+    "key": "K02520",
+    "speaker": "Item",
+    "scene": "B102_1010_Woods_Cave",
+    "en": "First I have to master my slingshot!",
+    "ko": "먼저 새총부터 완벽히 다룰 줄 알아야지!"
+  },
+  {
+    "key": "K02521",
+    "speaker": "Clue/Note",
+    "scene": "B102_1010_Woods_Cave",
+    "en": "I caught our food already.",
+    "ko": "먹을 건 이미 잡았어."
+  },
+  {
+    "key": "K02522",
+    "speaker": "Item",
+    "scene": "B102_1010_Woods_Cave",
+    "en": "That wood goes into the fire.",
+    "ko": "저 나무는 불에 넣어야 해."
+  },
+  {
+    "key": "K02523",
+    "speaker": "Jack",
+    "scene": "B102_1010_Woods_Cave",
+    "en": "I can't eat it raw!",
+    "ko": "날걸로 먹을 순 없잖아!"
+  },
+  {
+    "key": "K02524",
+    "speaker": "Jack",
+    "scene": "B102_1010_Woods_Cave",
+    "en": "I need to cure it... Meat goes bad fast.",
+    "ko": "훈제해 둬야 해... 고기는 금방 상하니까."
+  },
+  {
+    "key": "K02525",
+    "speaker": "Clue/Note",
+    "scene": "B102_1010_Woods_Cave",
+    "en": "If I cure it myself, Mother will be even prouder.",
+    "ko": "직접 훈제해 놓으면 어머니가 더 자랑스러워하실 텐데."
+  },
+  {
+    "key": "K02526",
+    "speaker": "Item",
+    "scene": "B102_1010_Woods_Cave",
+    "en": "I can do this later.",
+    "ko": "이건 나중에 해도 돼."
+  },
+  {
+    "key": "K02527",
+    "speaker": "Clue/Note",
+    "scene": "B102_1010_Woods_Cave",
+    "en": "This will work.",
+    "ko": "이거면 되겠어."
+  },
+  {
+    "key": "K02528",
+    "speaker": "Jack",
+    "scene": "B102_1030_Woods_Crossing",
+    "en": "Hm, it was hit by something sharp.",
+    "ko": "음, 날카로운 뭔가로 찍혔군."
+  },
+  {
+    "key": "K02529",
+    "speaker": "Jack",
+    "scene": "B102_1030_Woods_Crossing",
+    "en": "That was no animal.",
+    "ko": "짐승 짓이 아니야."
+  },
+  {
+    "key": "K02530",
+    "speaker": "Jack",
+    "scene": "B102_1040_Woods_Grave",
+    "en": "What was that mound over there?",
+    "ko": "저기 있는 흙더미는 뭐였지?"
+  },
+  {
+    "key": "K02531",
+    "speaker": "Jack",
+    "scene": "B102_1040_Woods_Grave",
+    "en": "I should take a look.",
+    "ko": "가서 살펴봐야겠어."
+  },
+  {
+    "key": "K02532",
+    "speaker": "NPC",
+    "scene": "B102_1040_Woods_Grave",
+    "en": "(yelps)",
+    "ko": "(짧게 비명을 지른다)"
+  },
+  {
+    "key": "K02533",
+    "speaker": "Jack",
+    "scene": "B102_1070_Woods_Dead_End",
+    "en": "Hrm—it's too far up.",
+    "ko": "으음—너무 높이 있어."
+  },
+  {
+    "key": "K02534",
+    "speaker": "Jack",
+    "scene": "B102_1070_Woods_Dead_End",
+    "en": "Heh.",
+    "ko": "헤."
+  },
+  {
+    "key": "K02535",
+    "speaker": "Clue/Note",
+    "scene": "B102_Clues",
+    "en": "I need dry and wet wood to smoke the meat.",
+    "ko": "고기를 훈제하려면 마른 나무와 젖은 나무가 필요해."
+  },
+  {
+    "key": "K02536",
+    "speaker": "Clue/Note",
+    "scene": "B102_Clues",
+    "en": "What's that noise coming from the forest?",
+    "ko": "숲에서 들리는 저 소리는 뭐지?"
+  },
+  {
+    "key": "K02537",
+    "speaker": "Jack",
+    "scene": "B102_Cutscenes",
+    "en": "Mother?",
+    "ko": "어머니?"
+  },
+  {
+    "key": "K02538",
+    "speaker": "Alfred",
+    "scene": "B102_Cutscenes",
+    "en": "He got us lost.",
+    "ko": "저 녀석 때문에 길을 잃었잖아."
+  },
+  {
+    "key": "K02539",
+    "speaker": "Tom",
+    "scene": "B102_Cutscenes",
+    "en": "Did you?",
+    "ko": "정말 길을 잃었니?"
+  },
+  {
+    "key": "K02540",
+    "speaker": "Martha",
+    "scene": "B102_Cutscenes",
+    "en": "Papa, I'm tired.",
+    "ko": "아빠, 나 힘들어."
+  },
+  {
+    "key": "K02541",
+    "speaker": "Tom",
+    "scene": "B102_Cutscenes",
+    "en": "That's all right. Come on, up on my shoulders you go.",
+    "ko": "괜찮아. 이리 와, 아빠 목마 타자."
+  },
+  {
+    "key": "K02542",
+    "speaker": "Martha",
+    "scene": "B102_Cutscenes",
+    "en": "No! I'm too heavy, and you're too tired anyway.",
+    "ko": "싫어! 난 너무 무겁고 아빠도 지쳤잖아."
+  },
+  {
+    "key": "K02543",
+    "speaker": "Martha",
+    "scene": "B102_Cutscenes",
+    "en": "I will remain steadfast.",
+    "ko": "굳건히 버틸게."
+  },
+  {
+    "key": "K02544",
+    "speaker": "Tom",
+    "scene": "B102_Cutscenes",
+    "en": "You should all get some rest.",
+    "ko": "다들 좀 쉬어야겠다."
+  },
+  {
+    "key": "K02545",
+    "speaker": "Tom",
+    "scene": "B102_Cutscenes",
+    "en": "Alfred, stay here with them while I take a look ahead.",
+    "ko": "앨프리드, 내가 앞을 좀 살펴보고 올 테니 애들과 여기 있어."
+  },
+  {
+    "key": "K02546",
+    "speaker": "Martha",
+    "scene": "B102_Cutscenes",
+    "en": "No! Don't go!",
+    "ko": "안 돼! 가지 마!"
+  },
+  {
+    "key": "K02547",
+    "speaker": "Tom",
+    "scene": "B102_Cutscenes",
+    "en": "I won't be far, dear. Besides, you can do me a favour while I'm gone.",
+    "ko": "멀리 안 갈게, 얘야. 게다가 아빠 없는 동안 부탁할 게 있어."
+  },
+  {
+    "key": "K02548",
+    "speaker": "Tom",
+    "scene": "B102_Cutscenes",
+    "en": "Have an eye on the lads and make sure they get some sleep. All right?",
+    "ko": "오빠랑 저 아이가 잘 자는지 지켜봐 줘. 알았지?"
+  },
+  {
+    "key": "K02549",
+    "speaker": "Martha",
+    "scene": "B102_Cutscenes",
+    "en": "(sobs) All right.",
+    "ko": "(흐느낀다) 알았어."
+  },
+  {
+    "key": "K02550",
+    "speaker": "Tom",
+    "scene": "B102_Cutscenes",
+    "en": "See? You ARE steadfast. I won't be long.",
+    "ko": "거 봐. 넌 정말 굳건하잖아. 금방 돌아올게."
+  },
+  {
+    "key": "K02551",
+    "speaker": "Alfred",
+    "scene": "B102_Cutscenes",
+    "en": "You stay where I can see you while my sister rests.",
+    "ko": "내 동생이 쉬는 동안 넌 내 눈앞에 딱 붙어 있어."
+  },
+  {
+    "key": "K02552",
+    "speaker": "Alfred",
+    "scene": "B102_Cutscenes",
+    "en": "And no tricks.",
+    "ko": "딴짓할 생각 마."
+  },
+  {
+    "key": "K02553",
+    "speaker": "Jack",
+    "scene": "B102_Cutscenes",
+    "en": "A deer. It broke through the ice and died.",
+    "ko": "사슴이야. 얼음이 깨져 빠져 죽었어."
+  },
+  {
+    "key": "K02554",
+    "speaker": "Tom",
+    "scene": "B102_Cutscenes",
+    "en": "Martha, wake up, dear.",
+    "ko": "마사, 일어나렴, 얘야."
+  },
+  {
+    "key": "K02555",
+    "speaker": "Martha",
+    "scene": "B102_Cutscenes",
+    "en": "Hm?",
+    "ko": "응?"
+  },
+  {
+    "key": "K02556",
+    "speaker": "Alfred",
+    "scene": "B102_Cutscenes",
+    "en": "Who's she?",
+    "ko": "저 여자는 누구야?"
+  },
+  {
+    "key": "K02557",
+    "speaker": "Ellen",
+    "scene": "B102_Cutscenes",
+    "en": "We met in the forest. I am Jack's mother.",
+    "ko": "숲에서 만났어요. 난 잭의 어머니예요."
+  },
+  {
+    "key": "K02558",
+    "speaker": "Ellen",
+    "scene": "B102_Cutscenes",
+    "en": "Come here, Jack!",
+    "ko": "이리 와, 잭!"
+  },
+  {
+    "key": "K02559",
+    "speaker": "Martha",
+    "scene": "B102_Cutscenes",
+    "en": "Did you find him?",
+    "ko": "아기 찾았어?"
+  },
+  {
+    "key": "K02560",
+    "speaker": "Tom",
+    "scene": "B102_Cutscenes",
+    "en": "Yes, dear, we did.",
+    "ko": "그래, 얘야, 찾았단다."
+  },
+  {
+    "key": "K02561",
+    "speaker": "Ellen",
+    "scene": "B102_Cutscenes",
+    "en": "The baby is safe. The monk brought it to a small cell not far from here.",
+    "ko": "아기는 무사해요. 수도사가 여기서 멀지 않은 작은 부속 수도원으로 데려갔어요."
+  },
+  {
+    "key": "K02562",
+    "speaker": "Tom",
+    "scene": "B102_Cutscenes",
+    "en": "But we won't go there now. Ellen offered us shelter for tonight.",
+    "ko": "하지만 지금은 거기 안 갈 거야. 엘런이 오늘 밤 묵을 곳을 내어 주기로 했어."
+  },
+  {
+    "key": "K02563",
+    "speaker": "Ellen",
+    "scene": "B102_Cutscenes",
+    "en": "I have. Follow me!",
+    "ko": "그래요. 따라오세요!"
+  },
+  {
+    "key": "K02564",
+    "speaker": "Ellen",
+    "scene": "B102_Cutscenes",
+    "en": "Jack!",
+    "ko": "잭!"
+  },
+  {
+    "key": "K02565",
+    "speaker": "Ellen",
+    "scene": "B102_Cutscenes",
+    "en": "We have guests.",
+    "ko": "손님이 오셨어."
+  },
+  {
+    "key": "K02566",
+    "speaker": "Ellen",
+    "scene": "B102_Cutscenes",
+    "en": "I found them in the forest. They, too, are looking for the baby.",
+    "ko": "숲에서 만났단다. 이분들도 아기를 찾고 있더구나."
+  },
+  {
+    "key": "K02567",
+    "speaker": "Ellen",
+    "scene": "B102_Cutscenes",
+    "en": "Tom told me you were helping them earlier.",
+    "ko": "아까 네가 도와줬다고 톰이 그러더라."
+  },
+  {
+    "key": "K02568",
+    "speaker": "Ellen",
+    "scene": "B102_Cutscenes",
+    "en": "It sounded to me like they had taken you hostage, but that won't happen anymore.",
+    "ko": "내 듣기엔 널 붙잡아 둔 것 같던데, 이제 그런 일은 없을 거야."
+  },
+  {
+    "key": "K02569",
+    "speaker": "Ellen",
+    "scene": "B102_Cutscenes",
+    "en": "Oh, don't give me that look, cub.",
+    "ko": "어휴, 그런 눈으로 보지 마, 아가."
+  },
+  {
+    "key": "K02570",
+    "speaker": "Ellen",
+    "scene": "B102_Cutscenes",
+    "en": "Go and get the fire burning. Tonight, we won't be eating alone.",
+    "ko": "가서 불을 지피렴. 오늘 밤은 우리끼리만 먹지 않을 거니까."
+  },
+  {
+    "key": "K02571",
+    "speaker": "Choice",
+    "scene": "B102_D1",
+    "en": "(Think harder)",
+    "ko": "(더 곰곰이 생각하기)"
+  },
+  {
+    "key": "K02572",
+    "speaker": "Choice",
+    "scene": "B102_D1",
+    "en": "(Remember the verse)",
+    "ko": "(구절 떠올리기)"
+  },
+  {
+    "key": "K02573",
+    "speaker": "Choice (Exit)",
+    "scene": "B102_D1",
+    "en": "(Look it up)",
+    "ko": "(책에서 찾아보기)"
+  },
+  {
+    "key": "K02574",
+    "speaker": "Choice",
+    "scene": "B102_D1",
+    "en": "”Before him not a single fort remains.”",
+    "ko": "“그 앞에 남은 요새는 단 하나도 없네.”"
+  },
+  {
+    "key": "K02575",
+    "speaker": "Jack",
+    "scene": "B102_D01_Book",
+    "en": "The lord and king of all France, Charles the Great...",
+    "ko": "온 프랑스의 군주이자 왕, 샤를 대제는..."
+  },
+  {
+    "key": "K02576",
+    "speaker": "Jack",
+    "scene": "B102_D01_Book",
+    "en": "...has spent seven long years fighting in Spain.",
+    "ko": "...기나긴 칠 년을 스페인에서 싸웠네."
+  },
+  {
+    "key": "K02577",
+    "speaker": "Jack",
+    "scene": "B102_D01_Book",
+    "en": "He has conquered the highlands and the plain...",
+    "ko": "고원과 평원을 모두 정복했으니..."
+  },
+  {
+    "key": "K02578",
+    "speaker": "Jack",
+    "scene": "B102_D01_Book",
+    "en": "Er—",
+    "ko": "어—"
+  },
+  {
+    "key": "K02579",
+    "speaker": "Jack",
+    "scene": "B102_D01_Book",
+    "en": "He—",
+    "ko": "그는—"
+  },
+  {
+    "key": "K02580",
+    "speaker": "Jack",
+    "scene": "B102_D01_Book",
+    "en": "Before him not a single fort remains.",
+    "ko": "그 앞에 남은 요새는 단 하나도 없네."
+  },
+  {
+    "key": "K02581",
+    "speaker": "Jack",
+    "scene": "B102_D01_Book",
+    "en": "(takes a deep breath)",
+    "ko": "(깊게 숨을 들이쉰다)"
+  },
+  {
+    "key": "K02582",
+    "speaker": "Jack",
+    "scene": "B102_D01_Book",
+    "en": "Afternoon was approaching fast and Mother still hadn't returned.",
+    "ko": "어느덧 오후가 성큼 다가왔지만 어머니는 아직 돌아오지 않으셨다."
+  },
+  {
+    "key": "K02583",
+    "speaker": "Jack",
+    "scene": "B102_D01_Book",
+    "en": "So, if I wanted to cure the meat, I had to do it on my own. Else it would all go to waste.",
+    "ko": "그래서 고기를 훈제하려면 나 혼자 해야 했다. 안 그러면 다 버리게 될 테니까."
+  },
+  {
+    "key": "K02584",
+    "speaker": "Jack",
+    "scene": "B102_D01_Book",
+    "en": "When I couldn't bear the hunger any longer I decided to go and look for her.",
+    "ko": "배고픔을 더는 참을 수 없게 되자 나는 어머니를 찾아 나서기로 했다."
+  },
+  {
+    "key": "K02585",
+    "speaker": "Choice",
+    "scene": "B102_D2",
+    "en": "”Is he a priest?”",
+    "ko": "“사제야?”"
+  },
+  {
+    "key": "K02586",
+    "speaker": "Choice",
+    "scene": "B102_D2",
+    "en": "”Is he a monk?”",
+    "ko": "“수도사야?”"
+  },
+  {
+    "key": "K02587",
+    "speaker": "Choice",
+    "scene": "B102_D2",
+    "en": "”He's a bailiff!”",
+    "ko": "“집행관이야!”"
+  },
+  {
+    "key": "K02588",
+    "speaker": "Choice",
+    "scene": "B102_D2",
+    "en": "”What's that in his hands?”",
+    "ko": "“손에 들고 있는 게 뭐야?”"
+  },
+  {
+    "key": "K02589",
+    "speaker": "Ellen",
+    "scene": "B102_D02_Ellen",
+    "en": "(two-tone whistle)",
+    "ko": "(두 음으로 휘파람을 분다)"
+  },
+  {
+    "key": "K02590",
+    "speaker": "Jack",
+    "scene": "B102_D02_Ellen",
+    "en": "A whip?",
+    "ko": "채찍?"
+  },
+  {
+    "key": "K02591",
+    "speaker": "Ellen",
+    "scene": "B102_D02_Ellen",
+    "en": "That means he's someone bad. I told you about people like him, remember?",
+    "ko": "나쁜 놈이라는 뜻이야. 저런 사람들에 대해 말해 줬지, 기억나?"
+  },
+  {
+    "key": "K02592",
+    "speaker": "Jack",
+    "scene": "B102_D02_Ellen",
+    "en": "Is he a priest?",
+    "ko": "사제야?"
+  },
+  {
+    "key": "K02593",
+    "speaker": "Ellen",
+    "scene": "B102_D02_Ellen",
+    "en": "Almost. He's a monk.",
+    "ko": "비슷해. 수도사야."
+  },
+  {
+    "key": "K02594",
+    "speaker": "Ellen",
+    "scene": "B102_D02_Ellen",
+    "en": "Although not an ordinary one. Maybe an official for someone important.",
+    "ko": "평범한 수도사는 아니지만. 높은 사람 밑에서 일하는 관리일지도 몰라."
+  },
+  {
+    "key": "K02595",
+    "speaker": "Ellen",
+    "scene": "B102_D02_Ellen",
+    "en": "I don't like this one bit.",
+    "ko": "조금도 마음에 들지 않아."
+  },
+  {
+    "key": "K02596",
+    "speaker": "Jack",
+    "scene": "B102_D02_Ellen",
+    "en": "He looks nice, though. He's smiling.",
+    "ko": "그래도 착해 보이는데. 웃고 있잖아."
+  },
+  {
+    "key": "K02597",
+    "speaker": "Jack",
+    "scene": "B102_D02_Ellen",
+    "en": "Is he a monk?",
+    "ko": "수도사야?"
+  },
+  {
+    "key": "K02598",
+    "speaker": "Ellen",
+    "scene": "B102_D02_Ellen",
+    "en": "He is.",
+    "ko": "맞아."
+  },
+  {
+    "key": "K02599",
+    "speaker": "Jack",
+    "scene": "B102_D02_Ellen",
+    "en": "He's a bailiff!",
+    "ko": "집행관이야!"
+  },
+  {
+    "key": "K02600",
+    "speaker": "Ellen",
+    "scene": "B102_D02_Ellen",
+    "en": "No, but just as ugly. He's a monk.",
+    "ko": "아니, 하지만 못생긴 건 매한가지지. 수도사야."
+  },
+  {
+    "key": "K02601",
+    "speaker": "Jack",
+    "scene": "B102_D02_Ellen",
+    "en": "What's that in his hands?",
+    "ko": "손에 들고 있는 게 뭐야?"
+  },
+  {
+    "key": "K02602",
+    "speaker": "Ellen",
+    "scene": "B102_D02_Ellen",
+    "en": "That's a baby. He must have found it lying next to the road.",
+    "ko": "아기야. 길가에 버려져 있는 걸 주웠나 봐."
+  },
+  {
+    "key": "K02603",
+    "speaker": "Ellen",
+    "scene": "B102_D02_Ellen",
+    "en": "It's so miserable, every mole must have heard its cries.",
+    "ko": "얼마나 서럽게 우는지 땅속 두더지들까지 다 들었겠다."
+  },
+  {
+    "key": "K02604",
+    "speaker": "Jack",
+    "scene": "B102_D02_Ellen",
+    "en": "Will he be taking care of it?",
+    "ko": "저 사람이 아기를 돌봐 줄까?"
+  },
+  {
+    "key": "K02605",
+    "speaker": "Ellen",
+    "scene": "B102_D02_Ellen",
+    "en": "In his way he will.",
+    "ko": "자기 방식대로는 그러겠지."
+  },
+  {
+    "key": "K02606",
+    "speaker": "Ellen",
+    "scene": "B102_D02_Ellen",
+    "en": "That—is a monk.",
+    "ko": "저 자가—수도사야."
+  },
+  {
+    "key": "K02607",
+    "speaker": "Ellen",
+    "scene": "B102_D02_Ellen",
+    "en": "Listen, my cub.",
+    "ko": "잘 들어, 내 아가."
+  },
+  {
+    "key": "K02608",
+    "speaker": "Ellen",
+    "scene": "B102_D02_Ellen",
+    "en": "I'm sorry. I know there's so much you want to know about the world out there...",
+    "ko": "미안해. 네가 바깥세상에 대해 알고 싶은 게 얼마나 많은지 알아..."
+  },
+  {
+    "key": "K02609",
+    "speaker": "Ellen",
+    "scene": "B102_D02_Ellen",
+    "en": "But for now we must stay hidden.",
+    "ko": "하지만 당분간은 숨어 지내야 해."
+  },
+  {
+    "key": "K02610",
+    "speaker": "Ellen",
+    "scene": "B102_D02_Ellen",
+    "en": "And never trust a man of God—least of all his compassion.",
+    "ko": "그리고 하느님의 사람이라는 자들은 절대 믿지 마—그들의 자비심은 더더욱."
+  },
+  {
+    "key": "K02611",
+    "speaker": "Ellen",
+    "scene": "B102_D02_Ellen",
+    "en": "You'll either end up in a monastery or at the gallows.",
+    "ko": "수도원에 갇히거나 교수대에 매달리게 될 뿐이야."
+  },
+  {
+    "key": "K02612",
+    "speaker": "Ellen",
+    "scene": "B102_D02_Ellen",
+    "en": "Get down!",
+    "ko": "숙여!"
+  },
+  {
+    "key": "K02613",
+    "speaker": "Francis holding cry baby",
+    "scene": "B102_D02_Ellen",
+    "en": "Easy now, it's just someone little.",
+    "ko": "워워, 진정해. 그냥 작은 아이일 뿐이야."
+  },
+  {
+    "key": "K02614",
+    "speaker": "Francis holding cry baby",
+    "scene": "B102_D02_Ellen",
+    "en": "No need to be afraid.",
+    "ko": "겁낼 필요 없어."
+  },
+  {
+    "key": "K02615",
+    "speaker": "Choice",
+    "scene": "B102_D3",
+    "en": "(Glare at him)",
+    "ko": "(노려보기)"
+  },
+  {
+    "key": "K02616",
+    "speaker": "Choice",
+    "scene": "B102_D3",
+    "en": "(Growl at him)",
+    "ko": "(으르렁거리기)"
+  },
+  {
+    "key": "K02617",
+    "speaker": "Choice",
+    "scene": "B102_D3",
+    "en": "”I don't have the baby.”",
+    "ko": "“아기는 나한테 없어.”"
+  },
+  {
+    "key": "K02618",
+    "speaker": "Choice",
+    "scene": "B102_D3",
+    "en": "(Bolt)",
+    "ko": "(도망치기)"
+  },
+  {
+    "key": "K02619",
+    "speaker": "Choice",
+    "scene": "B102_D3",
+    "en": "”It was a monk.”",
+    "ko": "“수도사였어.”"
+  },
+  {
+    "key": "K02620",
+    "speaker": "Choice",
+    "scene": "B102_D3",
+    "en": "”Give me my book!”",
+    "ko": "“내 책 내놔!”"
+  },
+  {
+    "key": "K02621",
+    "speaker": "Choice",
+    "scene": "B102_D3",
+    "en": "”Jack.”",
+    "ko": "“잭.”"
+  },
+  {
+    "key": "K02622",
+    "speaker": "Choice",
+    "scene": "B102_D3",
+    "en": "(Grunt)",
+    "ko": "(낮게 으르렁대기)"
+  },
+  {
+    "key": "K02623",
+    "speaker": "Choice",
+    "scene": "B102_D3",
+    "en": "(Nod)",
+    "ko": "(고개 끄덕이기)"
+  },
+  {
+    "key": "K02624",
+    "speaker": "Choice",
+    "scene": "B102_D3",
+    "en": "(Stare)",
+    "ko": "(빤히 쳐다보기)"
+  },
+  {
+    "key": "K02625",
+    "speaker": "Choice",
+    "scene": "B102_D3",
+    "en": "(Show cloak)",
+    "ko": "(망토 보여 주기)"
+  },
+  {
+    "key": "K02626",
+    "speaker": "Alfred",
+    "scene": "B102_D03_Alfred1",
+    "en": "Don't move!",
+    "ko": "움직이지 마!"
+  },
+  {
+    "key": "K02627",
+    "speaker": "Alfred",
+    "scene": "B102_D03_Alfred1",
+    "en": "We killed a pig thief in Salisbury... We can kill you, too.",
+    "ko": "우린 솔즈베리에서 돼지 도둑도 죽였어... 너도 죽일 수 있다고."
+  },
+  {
+    "key": "K02628",
+    "speaker": "Alfred",
+    "scene": "B102_D03_Alfred1",
+    "en": "Bloody outlaw! Where's the baby? Did you eat it?",
+    "ko": "빌어먹을 무법자 놈! 아기는 어디 있어? 잡아먹었냐?"
+  },
+  {
+    "key": "K02629",
+    "speaker": "Alfred",
+    "scene": "B102_D03_Alfred1",
+    "en": "Ey, stop that!",
+    "ko": "야, 그만해!"
+  },
+  {
+    "key": "K02630",
+    "speaker": "NPC",
+    "scene": "B102_D03_Alfred1",
+    "en": "(growls)",
+    "ko": "(으르렁거린다)"
+  },
+  {
+    "key": "K02631",
+    "speaker": "Jack",
+    "scene": "B102_D03_Alfred1",
+    "en": "I don't have the baby!",
+    "ko": "아기는 나한테 없어!"
+  },
+  {
+    "key": "K02632",
+    "speaker": "Alfred",
+    "scene": "B102_D03_Alfred1",
+    "en": "Ey, I'm talking to you!",
+    "ko": "야, 너한테 말하잖아!"
+  },
+  {
+    "key": "K02633",
+    "speaker": "Alfred",
+    "scene": "B102_D03_Alfred1",
+    "en": "What's this?",
+    "ko": "이게 뭐야?"
+  },
+  {
+    "key": "K02634",
+    "speaker": "Jack",
+    "scene": "B102_D03_Alfred1",
+    "en": "Give it back!",
+    "ko": "돌려줘!"
+  },
+  {
+    "key": "K02635",
+    "speaker": "Alfred",
+    "scene": "B102_D03_Alfred1",
+    "en": "What do you want with this? You can't read.",
+    "ko": "이게 뭐에 필요해? 넌 읽지도 못하잖아."
+  },
+  {
+    "key": "K02636",
+    "speaker": "Jack",
+    "scene": "B102_D03_Alfred1",
+    "en": "Give—it—back!",
+    "ko": "그거—돌려—줘!"
+  },
+  {
+    "key": "K02637",
+    "speaker": "Tom",
+    "scene": "B102_D03_Alfred1",
+    "en": "Leave the boy be, Alfred.",
+    "ko": "그 아이 내버려 둬, 앨프리드."
+  },
+  {
+    "key": "K02638",
+    "speaker": "Alfred",
+    "scene": "B102_D03_Alfred1",
+    "en": "He—he took the baby.",
+    "ko": "저—저 녀석이 아기를 데려갔어."
+  },
+  {
+    "key": "K02639",
+    "speaker": "Alfred",
+    "scene": "B102_D03_Alfred1",
+    "en": "I saw him take Mother's cloak.",
+    "ko": "어머니 망토를 가져가는 걸 내가 봤다고."
+  },
+  {
+    "key": "K02640",
+    "speaker": "Alfred",
+    "scene": "B102_D03_Alfred1",
+    "en": "I saw him at Mother's grave.",
+    "ko": "어머니 무덤에 있는 걸 내가 봤어."
+  },
+  {
+    "key": "K02641",
+    "speaker": "Alfred",
+    "scene": "B102_D03_Alfred1",
+    "en": "He's the only one around. Who else would have taken it?",
+    "ko": "주변엔 저 녀석뿐이야. 또 누가 데려갔겠어?"
+  },
+  {
+    "key": "K02642",
+    "speaker": "Tom",
+    "scene": "B102_D03_Alfred1",
+    "en": "Wolves?",
+    "ko": "늑대들?"
+  },
+  {
+    "key": "K02643",
+    "speaker": "Jack",
+    "scene": "B102_D03_Alfred1",
+    "en": "A monk took it.",
+    "ko": "수도사가 데려갔어."
+  },
+  {
+    "key": "K02644",
+    "speaker": "Alfred",
+    "scene": "B102_D03_Alfred1",
+    "en": "A monk?",
+    "ko": "수도사가?"
+  },
+  {
+    "key": "K02645",
+    "speaker": "Jack",
+    "scene": "B102_D03_Alfred1",
+    "en": "Yes, on a horse.",
+    "ko": "응, 말을 타고."
+  },
+  {
+    "key": "K02646",
+    "speaker": "Tom",
+    "scene": "B102_D03_Alfred1",
+    "en": "Is that true?",
+    "ko": "그게 정말이야?"
+  },
+  {
+    "key": "K02647",
+    "speaker": "NPC",
+    "scene": "B102_D03_Alfred1",
+    "en": "(nods)",
+    "ko": "(고개를 끄덕인다)"
+  },
+  {
+    "key": "K02648",
+    "speaker": "Tom",
+    "scene": "B102_D03_Alfred1",
+    "en": "Where did he go?",
+    "ko": "어디로 갔어?"
+  },
+  {
+    "key": "K02649",
+    "speaker": "Alfred",
+    "scene": "B102_D03_Alfred1",
+    "en": "He should take us there.",
+    "ko": "저 녀석한테 길 안내를 시켜야 해."
+  },
+  {
+    "key": "K02650",
+    "speaker": "Martha",
+    "scene": "B102_D03_Alfred1",
+    "en": "Leave him alone! He's just a boy.",
+    "ko": "그만 괴롭혀! 그냥 어린애잖아."
+  },
+  {
+    "key": "K02651",
+    "speaker": "Tom",
+    "scene": "B102_D03_Alfred1",
+    "en": "What is your name, boy?",
+    "ko": "이름이 뭐니, 얘야?"
+  },
+  {
+    "key": "K02652",
+    "speaker": "Jack",
+    "scene": "B102_D03_Alfred1",
+    "en": "Give me my book!",
+    "ko": "내 책 내놔!"
+  },
+  {
+    "key": "K02653",
+    "speaker": "Tom",
+    "scene": "B102_D03_Alfred1",
+    "en": "Go on. Give it to him.",
+    "ko": "어서. 돌려줘라."
+  },
+  {
+    "key": "K02654",
+    "speaker": "Tom",
+    "scene": "B102_D03_Alfred1",
+    "en": "And now come. If we walk steady, we'll be in Shiring by tomorrow.",
+    "ko": "자, 이제 가자. 쉬지 않고 걸으면 내일쯤 샤이어링에 닿을 거야."
+  },
+  {
+    "key": "K02655",
+    "speaker": "Jack",
+    "scene": "B102_D03_Alfred1",
+    "en": "It was a monk.",
+    "ko": "수도사였어."
+  },
+  {
+    "key": "K02656",
+    "speaker": "Tom",
+    "scene": "B102_D03_Alfred1",
+    "en": "Go on! Give it to him!",
+    "ko": "어서! 돌려줘라!"
+  },
+  {
+    "key": "K02657",
+    "speaker": "Tom",
+    "scene": "B102_D03_Alfred1",
+    "en": "Leave it. It wasn't him.",
+    "ko": "그만둬. 저 아이가 아니야."
+  },
+  {
+    "key": "K02658",
+    "speaker": "Jack",
+    "scene": "B102_D03_Alfred1",
+    "en": "I found this.",
+    "ko": "이걸 주웠어."
+  },
+  {
+    "key": "K02659",
+    "speaker": "Alfred",
+    "scene": "B102_D03_Alfred1",
+    "en": "It's Mother's cloak!",
+    "ko": "어머니 망토잖아!"
+  },
+  {
+    "key": "K02660",
+    "speaker": "Alfred",
+    "scene": "B102_D03_Alfred1",
+    "en": "The baby was wrapped in it. So, he must have taken it as well!",
+    "ko": "아기를 이걸로 감싸 뒀었어. 그러니까 아기도 저 녀석이 데려간 게 틀림없어!"
+  },
+  {
+    "key": "K02661",
+    "speaker": "Jack",
+    "scene": "B102_D03_Alfred1",
+    "en": "Jack.",
+    "ko": "잭."
+  },
+  {
+    "key": "K02662",
+    "speaker": "Tom",
+    "scene": "B102_D03_Alfred1",
+    "en": "Do you live in these woods, Jack?",
+    "ko": "이 숲에 살고 있니, 잭?"
+  },
+  {
+    "key": "K02663",
+    "speaker": "Tom",
+    "scene": "B102_D03_Alfred1",
+    "en": "Then you know this place better than us.",
+    "ko": "그럼 우리보다 이 숲을 훨씬 잘 알겠구나."
+  },
+  {
+    "key": "K02664",
+    "speaker": "Tom",
+    "scene": "B102_D03_Alfred1",
+    "en": "Please, I don't know why I left the child.",
+    "ko": "부탁한다. 내가 왜 아이를 두고 갔는지 나도 모르겠어."
+  },
+  {
+    "key": "K02665",
+    "speaker": "Tom",
+    "scene": "B102_D03_Alfred1",
+    "en": "I thought I couldn't take care of him alone.",
+    "ko": "혼자서는 도저히 키울 수 없을 거라고 생각했거든."
+  },
+  {
+    "key": "K02666",
+    "speaker": "Tom",
+    "scene": "B102_D03_Alfred1",
+    "en": "But I cannot leave him to die, either. I have to know if he's all right.",
+    "ko": "하지만 죽게 내버려 둘 수도 없잖니. 무사한지 꼭 확인해야 해."
+  },
+  {
+    "key": "K02667",
+    "speaker": "Tom",
+    "scene": "B102_D03_Alfred1",
+    "en": "Will you help us?",
+    "ko": "우리를 좀 도와줄래?"
+  },
+  {
+    "key": "K02668",
+    "speaker": "Tom",
+    "scene": "B102_D03_Alfred1",
+    "en": "You're a good lad. I owe you.",
+    "ko": "착한 아이구나. 신세를 졌어."
+  },
+  {
+    "key": "K02669",
+    "speaker": "Alfred",
+    "scene": "B102_D03_Alfred1",
+    "en": "If you want your silly book back, you better keep your word.",
+    "ko": "네 그 시시한 책을 돌려받고 싶으면 약속 잘 지키는 게 좋을 거야."
+  },
+  {
+    "key": "K02670",
+    "speaker": "Alfred",
+    "scene": "B102_D03_Alfred1",
+    "en": "You got your toy back, now you better keep your word.",
+    "ko": "장난감 돌려받았으니 이제 약속 잘 지키는 게 좋을 거야."
+  },
+  {
+    "key": "K02671",
+    "speaker": "Martha",
+    "scene": "B102_D03_Alfred1",
+    "en": "He doesn't want to. Can we go now?",
+    "ko": "싫대잖아. 이제 우리 가도 돼?"
+  },
+  {
+    "key": "K02672",
+    "speaker": "Tom",
+    "scene": "B102_D03_Alfred1",
+    "en": "Just give him a moment, dear. We'll be on our way soon.",
+    "ko": "잠깐만 기다려 주자, 얘야. 곧 다시 갈 거야."
+  },
+  {
+    "key": "K02673",
+    "speaker": "Alfred",
+    "scene": "B102_D03_Alfred1",
+    "en": "You WILL help us.",
+    "ko": "넌 우리를 돕게 될 거야."
+  },
+  {
+    "key": "K02674",
+    "speaker": "Alfred",
+    "scene": "B102_D03_Alfred1",
+    "en": "And don't try and run, or you'll feel my hammer.",
+    "ko": "도망칠 생각 마, 안 그러면 내 망치 맛을 보게 될 테니까."
+  },
+  {
+    "key": "K02675",
+    "speaker": "Tom",
+    "scene": "B102_D03_Alfred1",
+    "en": "What did he say?",
+    "ko": "뭐라고 했니?"
+  },
+  {
+    "key": "K02676",
+    "speaker": "Alfred",
+    "scene": "B102_D03_Alfred1",
+    "en": "He said, he's coming with us.",
+    "ko": "우리랑 같이 가겠대."
+  },
+  {
+    "key": "K02677",
+    "speaker": "Choice (Exit)",
+    "scene": "B102_D4",
+    "en": "(Let him sleep)",
+    "ko": "(그냥 자게 두기)"
+  },
+  {
+    "key": "K02678",
+    "speaker": "Choice",
+    "scene": "B102_D4",
+    "en": "(Wake him)",
+    "ko": "(깨우기)"
+  },
+  {
+    "key": "K02679",
+    "speaker": "Choice",
+    "scene": "B102_D4",
+    "en": "(Shake head)",
+    "ko": "(고개 젓기)"
+  },
+  {
+    "key": "K02680",
+    "speaker": "Choice",
+    "scene": "B102_D4",
+    "en": "”Don't be scared.”",
+    "ko": "“겁먹지 마.”"
+  },
+  {
+    "key": "K02681",
+    "speaker": "Choice",
+    "scene": "B102_D4",
+    "en": "”The fog is lifting.”",
+    "ko": "“안개가 걷히고 있어.”"
+  },
+  {
+    "key": "K02682",
+    "speaker": "Choice",
+    "scene": "B102_D4",
+    "en": "”IT'S A BEAR!”",
+    "ko": "“곰이다!”"
+  },
+  {
+    "key": "K02683",
+    "speaker": "Choice",
+    "scene": "B102_D4",
+    "en": "”The lord and king of all France, Charles the Great...”",
+    "ko": "“온 프랑스의 군주이자 왕, 샤를 대제는...”"
+  },
+  {
+    "key": "K02684",
+    "speaker": "Choice",
+    "scene": "B102_D4",
+    "en": "”Can't YOU read?”",
+    "ko": "“너야말로 못 읽는 거 아니야?”"
+  },
+  {
+    "key": "K02685",
+    "speaker": "Choice",
+    "scene": "B102_D4",
+    "en": "”I'm not an animal. I'm a hunter.”",
+    "ko": "“난 짐승이 아니야. 사냥꾼이지.”"
+  },
+  {
+    "key": "K02686",
+    "speaker": "Choice",
+    "scene": "B102_D4",
+    "en": "”Yes, I can kill.”",
+    "ko": "“그래, 난 죽일 줄 알아.”"
+  },
+  {
+    "key": "K02687",
+    "speaker": "Alfred",
+    "scene": "B102_D04_Alfred2",
+    "en": "Ey!",
+    "ko": "야!"
+  },
+  {
+    "key": "K02688",
+    "speaker": "Alfred",
+    "scene": "B102_D04_Alfred2",
+    "en": "Ha! I knew it! There is no monk! You just want to rob us.",
+    "ko": "하! 그럴 줄 알았어! 수도사 따윈 없어! 넌 그냥 우리 걸 털려던 거지."
+  },
+  {
+    "key": "K02689",
+    "speaker": "Jack",
+    "scene": "B102_D04_Alfred2",
+    "en": "But it's mine.",
+    "ko": "하지만 그건 내 거야."
+  },
+  {
+    "key": "K02690",
+    "speaker": "Alfred",
+    "scene": "B102_D04_Alfred2",
+    "en": "It's not. You're a beast. You don't even know what it is.",
+    "ko": "아니야. 넌 짐승이야. 이게 뭔지도 모르잖아."
+  },
+  {
+    "key": "K02691",
+    "speaker": "NPC",
+    "scene": "B102_D04_Alfred2",
+    "en": "(cries out)",
+    "ko": "(비명을 지른다)"
+  },
+  {
+    "key": "K02692",
+    "speaker": "Alfred",
+    "scene": "B102_D04_Alfred2",
+    "en": "You—you little—",
+    "ko": "이—이 자식이—"
+  },
+  {
+    "key": "K02693",
+    "speaker": "Martha",
+    "scene": "B102_D04_Alfred2",
+    "en": "Papa?",
+    "ko": "아빠?"
+  },
+  {
+    "key": "K02694",
+    "speaker": "Martha",
+    "scene": "B102_D04_Alfred2",
+    "en": "What are you doing?",
+    "ko": "뭐 하는 거야?"
+  },
+  {
+    "key": "K02695",
+    "speaker": "Alfred",
+    "scene": "B102_D04_Alfred2",
+    "en": "Nothing. Go back to sleep. Father'll be back soon.",
+    "ko": "아무것도 아니야. 도로 자. 아버지 곧 돌아오실 거야."
+  },
+  {
+    "key": "K02696",
+    "speaker": "Martha",
+    "scene": "B102_D04_Alfred2",
+    "en": "(whimper)",
+    "ko": "(훌쩍인다)"
+  },
+  {
+    "key": "K02697",
+    "speaker": "Alfred",
+    "scene": "B102_D04_Alfred2",
+    "en": "If we were alone, I'd kill you.",
+    "ko": "우리 둘뿐이었다면 넌 내 손에 죽었어."
+  },
+  {
+    "key": "K02698",
+    "speaker": "Alfred",
+    "scene": "B102_D04_Alfred2",
+    "en": "It looks like a head.",
+    "ko": "머리처럼 생겼는데."
+  },
+  {
+    "key": "K02699",
+    "speaker": "Alfred",
+    "scene": "B102_D04_Alfred2",
+    "en": "Huh?",
+    "ko": "응?"
+  },
+  {
+    "key": "K02700",
+    "speaker": "Alfred",
+    "scene": "B102_D04_Alfred2",
+    "en": "What is it? Did you hear something?",
+    "ko": "왜 그래? 무슨 소리 들었어?"
+  },
+  {
+    "key": "K02701",
+    "speaker": "Alfred",
+    "scene": "B102_D04_Alfred2",
+    "en": "What—what are you staring at?",
+    "ko": "뭘—뭘 그렇게 쳐다보는 거야?"
+  },
+  {
+    "key": "K02702",
+    "speaker": "Jack",
+    "scene": "B102_D04_Alfred2",
+    "en": "Don't be scared.",
+    "ko": "겁먹지 마."
+  },
+  {
+    "key": "K02703",
+    "speaker": "Alfred",
+    "scene": "B102_D04_Alfred2",
+    "en": "I'm not!",
+    "ko": "안 먹었거든!"
+  },
+  {
+    "key": "K02704",
+    "speaker": "Jack",
+    "scene": "B102_D04_Alfred2",
+    "en": "The fog is lifting.",
+    "ko": "안개가 걷히고 있어."
+  },
+  {
+    "key": "K02705",
+    "speaker": "Jack",
+    "scene": "B102_D04_Alfred2",
+    "en": "There is a bear hiding behind you.",
+    "ko": "네 뒤에 곰이 숨어 있어."
+  },
+  {
+    "key": "K02706",
+    "speaker": "Alfred",
+    "scene": "B102_D04_Alfred2",
+    "en": "I don't like you.",
+    "ko": "넌 마음에 안 들어."
+  },
+  {
+    "key": "K02707",
+    "speaker": "Alfred",
+    "scene": "B102_D04_Alfred2",
+    "en": "Tell me, why do you care about your book so much?",
+    "ko": "말해 봐, 그 책을 왜 그렇게 아끼는 거야?"
+  },
+  {
+    "key": "K02708",
+    "speaker": "Alfred",
+    "scene": "B102_D04_Alfred2",
+    "en": "Wait, where is it?",
+    "ko": "잠깐, 어디 갔지?"
+  },
+  {
+    "key": "K02709",
+    "speaker": "Alfred",
+    "scene": "B102_D04_Alfred2",
+    "en": "You sneaky thief! I knew it! You just want to rob us!",
+    "ko": "이 교활한 도둑놈! 그럴 줄 알았어! 넌 그냥 우리 걸 털려던 거야!"
+  },
+  {
+    "key": "K02710",
+    "speaker": "Jack",
+    "scene": "B102_D04_Alfred2",
+    "en": "You took it first!",
+    "ko": "네가 먼저 뺏어 갔잖아!"
+  },
+  {
+    "key": "K02711",
+    "speaker": "Alfred",
+    "scene": "B102_D04_Alfred2",
+    "en": "You're an animal. You don't even know what it is.",
+    "ko": "넌 짐승이야. 이게 뭔지도 모르잖아."
+  },
+  {
+    "key": "K02712",
+    "speaker": "Jack",
+    "scene": "B102_D04_Alfred2",
+    "en": "He has conquered the highlands and the plain.",
+    "ko": "고원과 평원을 모두 정복했으니."
+  },
+  {
+    "key": "K02713",
+    "speaker": "Alfred",
+    "scene": "B102_D04_Alfred2",
+    "en": "What are you rambling on about?",
+    "ko": "무슨 헛소리를 지껄이는 거야?"
+  },
+  {
+    "key": "K02714",
+    "speaker": "Jack",
+    "scene": "B102_D04_Alfred2",
+    "en": "It's from the book.",
+    "ko": "책에 나오는 내용이야."
+  },
+  {
+    "key": "K02715",
+    "speaker": "Alfred",
+    "scene": "B102_D04_Alfred2",
+    "en": "How do you know this? You're an animal.",
+    "ko": "그걸 어떻게 알아? 넌 짐승이잖아."
+  },
+  {
+    "key": "K02716",
+    "speaker": "Jack",
+    "scene": "B102_D04_Alfred2",
+    "en": "Can't YOU read?",
+    "ko": "너야말로 못 읽는 거 아니야?"
+  },
+  {
+    "key": "K02717",
+    "speaker": "Jack",
+    "scene": "B102_D04_Alfred2",
+    "en": "I'm not an animal. I'm a hunter.",
+    "ko": "난 짐승이 아니야. 사냥꾼이지."
+  },
+  {
+    "key": "K02718",
+    "speaker": "Alfred",
+    "scene": "B102_D04_Alfred2",
+    "en": "A hunter? What do you hunt?",
+    "ko": "사냥꾼? 뭘 사냥하는데?"
+  },
+  {
+    "key": "K02719",
+    "speaker": "Jack",
+    "scene": "B102_D04_Alfred2",
+    "en": "Boar, duck, deer—",
+    "ko": "멧돼지, 오리, 사슴—"
+  },
+  {
+    "key": "K02720",
+    "speaker": "Alfred",
+    "scene": "B102_D04_Alfred2",
+    "en": "So, you are an outlaw! No one's allowed to hunt deer except for the king.",
+    "ko": "그럼 넌 무법자가 맞잖아! 왕 말고는 누구도 사슴을 사냥할 수 없어."
+  },
+  {
+    "key": "K02721",
+    "speaker": "Jack",
+    "scene": "B102_D04_Alfred2",
+    "en": "The king?",
+    "ko": "왕?"
+  },
+  {
+    "key": "K02722",
+    "speaker": "Alfred",
+    "scene": "B102_D04_Alfred2",
+    "en": "Yes, the king of the English.",
+    "ko": "그래, 잉글랜드의 왕 말이야."
+  },
+  {
+    "key": "K02723",
+    "speaker": "Alfred",
+    "scene": "B102_D04_Alfred2",
+    "en": "You've never even heard about him, have you? You only know how to rob and how to kill!",
+    "ko": "들어 본 적도 없지? 넌 남의 걸 훔치고 죽일 줄밖에 모르잖아!"
+  },
+  {
+    "key": "K02724",
+    "speaker": "Jack",
+    "scene": "B102_D04_Alfred2",
+    "en": "Yes, I can kill.",
+    "ko": "그래, 난 죽일 줄 알아."
+  },
+  {
+    "key": "K02725",
+    "speaker": "Alfred",
+    "scene": "B102_D04_Alfred2",
+    "en": "Stop staring. I'm talking to you!",
+    "ko": "그만 쳐다봐. 너한테 말하잖아!"
+  },
+  {
+    "key": "K02726",
+    "speaker": "Alfred",
+    "scene": "B102_D04_Alfred2",
+    "en": "Ey, you see that?",
+    "ko": "야, 저거 보여?"
+  },
+  {
+    "key": "K02727",
+    "speaker": "Alfred",
+    "scene": "B102_D04_Alfred2",
+    "en": "Over there in the fog?",
+    "ko": "저기 안개 속에?"
+  },
+  {
+    "key": "K02728",
+    "speaker": "Alfred",
+    "scene": "B102_D04_Alfred2",
+    "en": "There is something there...",
+    "ko": "거기 뭐가 있어..."
+  },
+  {
+    "key": "K02729",
+    "speaker": "Choice",
+    "scene": "B102_D5",
+    "en": "(Give soup to MARTHA)",
+    "ko": "(마사에게 수프 주기)"
+  },
+  {
+    "key": "K02730",
+    "speaker": "Choice",
+    "scene": "B102_D5",
+    "en": "(Give soup to ALFRED)",
+    "ko": "(앨프리드에게 수프 주기)"
+  },
+  {
+    "key": "K02731",
+    "speaker": "Choice",
+    "scene": "B102_D5",
+    "en": "(Take soup for YOURSELF)",
+    "ko": "(내 몫 수프 뜨기)"
+  },
+  {
+    "key": "K02732",
+    "speaker": "Choice",
+    "scene": "B102_D5",
+    "en": "”What's a cathedral?”",
+    "ko": "“대성당이 뭐야?”"
+  },
+  {
+    "key": "K02733",
+    "speaker": "Choice",
+    "scene": "B102_D5",
+    "en": "”What have you not told me yet?”",
+    "ko": "“아직 나한테 말 안 한 게 뭐야?”"
+  },
+  {
+    "key": "K02734",
+    "speaker": "Choice",
+    "scene": "B102_D5",
+    "en": "(Take soup and eat)",
+    "ko": "(수프를 떠서 먹기)"
+  },
+  {
+    "key": "K02735",
+    "speaker": "Choice",
+    "scene": "B102_D5",
+    "en": "(Start to eat)",
+    "ko": "(먹기 시작하기)"
+  },
+  {
+    "key": "K02736",
+    "speaker": "Choice",
+    "scene": "B102_D5",
+    "en": "I'm going to see a castle.",
+    "ko": "성을 보게 될 거야."
+  },
+  {
+    "key": "K02737",
+    "speaker": "Choice",
+    "scene": "B102_D5",
+    "en": "I don't want to leave.",
+    "ko": "떠나고 싶지 않아."
+  }
+]

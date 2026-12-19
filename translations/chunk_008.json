@@ -1,0 +1,1717 @@
+[
+  {
+    "key": "K01321",
+    "speaker": "Aliena / Philip",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "It's locked.",
+    "ko": "잠겨 있어."
+  },
+  {
+    "key": "K01322",
+    "speaker": "Philip",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "Locked.",
+    "ko": "잠겼군."
+  },
+  {
+    "key": "K01323",
+    "speaker": "Philip",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "Still locked.",
+    "ko": "여전히 잠겨 있어."
+  },
+  {
+    "key": "K01324",
+    "speaker": "Item",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "”An hour is coming when all who are in the tombs will hear his voice and come out.”",
+    "ko": "“무덤 속 모든 이가 그의 목소리를 듣고 나올 때가 오고 있노라.”"
+  },
+  {
+    "key": "K01325",
+    "speaker": "Item",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "”Those who have done good to the resurrection of life.”",
+    "ko": "“선한 일을 행한 이들은 생명의 부활로.”"
+  },
+  {
+    "key": "K01326",
+    "speaker": "Item",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "”And those who have done evil to the resurrection of judgment.”",
+    "ko": "“그리고 악한 일을 행한 이들은 심판의 부활로.”"
+  },
+  {
+    "key": "K01327",
+    "speaker": "Item",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "May his soul rest in peace.",
+    "ko": "그의 영혼이 평안히 잠들기를."
+  },
+  {
+    "key": "K01328",
+    "speaker": "Clue/Note",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "It's him. He can rest now.",
+    "ko": "이 사람이야. 이제 편히 쉴 수 있겠군."
+  },
+  {
+    "key": "K01329",
+    "speaker": "Clue/Note",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "Maybe his letter will bring peace for England. Maybe...",
+    "ko": "어쩌면 그의 편지가 잉글랜드에 평화를 가져올지도 몰라. 어쩌면..."
+  },
+  {
+    "key": "K01330",
+    "speaker": "FishingNovice",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "My father gave the priory a good deal of land to keep me fed.",
+    "ko": "내 아버지가 나 밥 굶기지 말라고 수도원에 땅을 꽤나 바쳤거든."
+  },
+  {
+    "key": "K01331",
+    "speaker": "FishingNovice",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "I won't eat salted fish all day.",
+    "ko": "하루 종일 소금에 절인 생선만 먹을 순 없지."
+  },
+  {
+    "key": "K01332",
+    "speaker": "William",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "Me neither.",
+    "ko": "나도 마찬가지야."
+  },
+  {
+    "key": "K01333",
+    "speaker": "FishingNovice",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "Shall we go into the cellar again tonight?",
+    "ko": "오늘 밤에 또 지하 저장고에 갈까?"
+  },
+  {
+    "key": "K01334",
+    "speaker": "MischievousNovice",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "Yes, Brother Marcus!",
+    "ko": "물론이지, 마커스 수사!"
+  },
+  {
+    "key": "K01335",
+    "speaker": "MischievousNovice",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "You still have old Cuthbert's keys?",
+    "ko": "늙은 커스버트의 열쇠는 아직 갖고 있지?"
+  },
+  {
+    "key": "K01336",
+    "speaker": "FishingNovice",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "Indeed I do! I hid them right in the church.",
+    "ko": "당연하지! 바로 성당 안에 숨겨 뒀어."
+  },
+  {
+    "key": "K01337",
+    "speaker": "FishingNovice",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "Stuffed them in the large crack in the wall.",
+    "ko": "벽에 난 커다란 틈에 쑤셔 넣어 뒀지."
+  },
+  {
+    "key": "K01338",
+    "speaker": "MischievousNovice",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "I could do some crack-stuffing myself!",
+    "ko": "나도 틈에다 뭔가 좀 쑤셔 넣고 싶은걸!"
+  },
+  {
+    "key": "K01339",
+    "speaker": "FishingNovice",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "I bet you could.",
+    "ko": "그러고 싶겠지."
+  },
+  {
+    "key": "K01340",
+    "speaker": "FishingNovice",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "We should go to Shiring sometime.",
+    "ko": "언제 샤이어링에 한번 가야겠어."
+  },
+  {
+    "key": "K01341",
+    "speaker": "FishingNovice",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "Heard they have a big-titted harlot there...",
+    "ko": "거기 젖가슴 큰 창녀가 있다던데..."
+  },
+  {
+    "key": "K01342",
+    "speaker": "FishingNovice",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "One that would even do you.",
+    "ko": "네 녀석까지 상대해 줄 만한 여자로."
+  },
+  {
+    "key": "K01343",
+    "speaker": "MischievousNovice",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "What's that supposed to mean?",
+    "ko": "그게 무슨 소리야?"
+  },
+  {
+    "key": "K01344",
+    "speaker": "Item",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "”Do not rebuke an older man but encourage him...”",
+    "ko": "“나이 든 이를 꾸짖지 말고 권면하되...”"
+  },
+  {
+    "key": "K01345",
+    "speaker": "Item",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "”As you would a father.”",
+    "ko": "“아버지 대하듯 하라.”"
+  },
+  {
+    "key": "K01346",
+    "speaker": "Item",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "Scripture, Brother Arnaldus.",
+    "ko": "성경 말씀이에요, 아르날두스 수사."
+  },
+  {
+    "key": "K01347",
+    "speaker": "Item",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "All is well!! Do not mind me!",
+    "ko": "아무 일도 아니에요!! 신경 쓰지 마세요!"
+  },
+  {
+    "key": "K01348",
+    "speaker": "Clue/Note",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "Brother Arnaldus.",
+    "ko": "아르날두스 수사."
+  },
+  {
+    "key": "K01349",
+    "speaker": "Clue/Note",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "There's a chapter meeting today.",
+    "ko": "오늘 수도사 총회가 있어요."
+  },
+  {
+    "key": "K01350",
+    "speaker": "Clue/Note",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "Today?",
+    "ko": "오늘이요?"
+  },
+  {
+    "key": "K01351",
+    "speaker": "Clue/Note",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "I'll be there.",
+    "ko": "갈게요."
+  },
+  {
+    "key": "K01352",
+    "speaker": "Clue/Note",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "Wouldn't miss that.",
+    "ko": "놓칠 수 없죠."
+  },
+  {
+    "key": "K01353",
+    "speaker": "Item",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "What's that smell?!",
+    "ko": "무슨 냄새예요?!"
+  },
+  {
+    "key": "K01354",
+    "speaker": "Item",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "It is cheese. Do you want some?",
+    "ko": "치즈예요. 좀 드시겠어요?"
+  },
+  {
+    "key": "K01355",
+    "speaker": "Item",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "Meat?",
+    "ko": "고기요?"
+  },
+  {
+    "key": "K01356",
+    "speaker": "Item",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "No. Cheese!",
+    "ko": "아니요. 치즈요!"
+  },
+  {
+    "key": "K01357",
+    "speaker": "Item",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "No, no cheese for me, please!",
+    "ko": "아니요, 치즈는 사양할게요!"
+  },
+  {
+    "key": "K01358",
+    "speaker": "Item",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "I don't like cheese. No.",
+    "ko": "치즈는 싫어해요. 싫어요."
+  },
+  {
+    "key": "K01359",
+    "speaker": "Clue/Note",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "Say, has there been a knight to Kingsbridge?",
+    "ko": "저기, 혹시 킹스브리지에 기사가 다녀간 적 있나요?"
+  },
+  {
+    "key": "K01360",
+    "speaker": "Clue/Note",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "A knight?",
+    "ko": "기사요?"
+  },
+  {
+    "key": "K01361",
+    "speaker": "Clue/Note",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "A knight, yes.",
+    "ko": "네, 기사요."
+  },
+  {
+    "key": "K01362",
+    "speaker": "Clue/Note",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "He's here.",
+    "ko": "여기 있어요."
+  },
+  {
+    "key": "K01363",
+    "speaker": "Clue/Note",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "Right here.",
+    "ko": "바로 여기요."
+  },
+  {
+    "key": "K01364",
+    "speaker": "Clue/Note",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "Do you know who he was? How did he die?",
+    "ko": "누군지 아세요? 어떻게 죽었나요?"
+  },
+  {
+    "key": "K01365",
+    "speaker": "Clue/Note",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "Brother Paul found him!",
+    "ko": "폴 수사가 발견했어요!"
+  },
+  {
+    "key": "K01366",
+    "speaker": "Clue/Note",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "I only put him in the ground.",
+    "ko": "전 그저 땅에 묻었을 뿐이에요."
+  },
+  {
+    "key": "K01367",
+    "speaker": "Clue/Note",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "That's all I ever do!",
+    "ko": "제가 늘 하는 일이 그것뿐이니까요!"
+  },
+  {
+    "key": "K01368",
+    "speaker": "Clue/Note",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "Do you have any idea what the knight was doing here?",
+    "ko": "그 기사가 여기서 뭘 하려 했는지 짐작 가는 게 있나요?"
+  },
+  {
+    "key": "K01369",
+    "speaker": "Clue/Note",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "Probably tried to jump off the end of the world.",
+    "ko": "아마 세상 끝에서 뛰어내리려고 왔겠죠."
+  },
+  {
+    "key": "K01370",
+    "speaker": "Clue/Note",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "What do you mean?",
+    "ko": "무슨 뜻이죠?"
+  },
+  {
+    "key": "K01371",
+    "speaker": "Clue/Note",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "There is nothing here.",
+    "ko": "여기엔 아무것도 없어요."
+  },
+  {
+    "key": "K01372",
+    "speaker": "Clue/Note",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "Kingsbridge lies at the end of the road.",
+    "ko": "킹스브리지는 길의 끝에 놓여 있거든요."
+  },
+  {
+    "key": "K01373",
+    "speaker": "Clue/Note",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "Nobody comes here.",
+    "ko": "여긴 아무도 안 와요."
+  },
+  {
+    "key": "K01374",
+    "speaker": "Clue/Note",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "He talked to him.",
+    "ko": "그와 이야기를 나눴어요."
+  },
+  {
+    "key": "K01375",
+    "speaker": "Clue/Note",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "Again, about the knight...",
+    "ko": "다시 그 기사 얘긴데요..."
+  },
+  {
+    "key": "K01376",
+    "speaker": "Clue/Note",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "Brother Paul found him! Talked to him.",
+    "ko": "폴 수사가 발견했어요! 얘기도 나눴고요."
+  },
+  {
+    "key": "K01377",
+    "speaker": "Clue/Note",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "Where is Paul?",
+    "ko": "폴은 어디 있나요?"
+  },
+  {
+    "key": "K01378",
+    "speaker": "Clue/Note",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "Down at the bridge.",
+    "ko": "다리 아래쪽에 있어요."
+  },
+  {
+    "key": "K01379",
+    "speaker": "Clue/Note",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "Freezing his walnuts off, I reckon.",
+    "ko": "아마 알이 얼어 떨어지게 떨고 있겠죠."
+  },
+  {
+    "key": "K01380",
+    "speaker": "Item",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "Would you like a hot stone to keep warm?",
+    "ko": "몸 좀 녹이게 뜨거운 돌 하나 드릴까요?"
+  },
+  {
+    "key": "K01381",
+    "speaker": "Item",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "Thanks but no!",
+    "ko": "고맙지만 괜찮아요!"
+  },
+  {
+    "key": "K01382",
+    "speaker": "Item",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "I haven't felt cold this whole winter.",
+    "ko": "올겨울 내내 추위를 느껴 본 적이 없어요."
+  },
+  {
+    "key": "K01383",
+    "speaker": "Item",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "Maybe I got used to it.",
+    "ko": "아마 익숙해졌나 보죠."
+  },
+  {
+    "key": "K01384",
+    "speaker": "2040cu Philip head UPA",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "Brother Arnaldus, how are you?",
+    "ko": "아르날두스 수사, 잘 지내시나요?"
+  },
+  {
+    "key": "K01385",
+    "speaker": "2040cu ShovelMonk head UPA",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "Huh? What?",
+    "ko": "어? 뭐라고요?"
+  },
+  {
+    "key": "K01386",
+    "speaker": "2040cu Philip head UPA",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "How are you? Are you well?",
+    "ko": "잘 지내시냐고요? 괜찮으신가요?"
+  },
+  {
+    "key": "K01387",
+    "speaker": "2040cu ShovelMonk head UPA",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "Brother Philip. Yes, I'm well.",
+    "ko": "필립 수사. 네, 잘 지내요."
+  },
+  {
+    "key": "K01388",
+    "speaker": "2040cu ShovelMonk head UPA",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "It's just that the dead won't stay in the ground.",
+    "ko": "다만 죽은 자들이 땅속에 가만히 있질 않네요."
+  },
+  {
+    "key": "K01389",
+    "speaker": "2040cu ShovelMonk head UPA",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "The dead!",
+    "ko": "죽은 자들이요!"
+  },
+  {
+    "key": "K01390",
+    "speaker": "2040cu ShovelMonk head UPA",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "It's probably those badgers.",
+    "ko": "아마 그 오소리 놈들 짓일 거예요."
+  },
+  {
+    "key": "K01391",
+    "speaker": "2040cu ShovelMonk head UPA",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "Always digging up the graves...",
+    "ko": "맨날 무덤을 파헤쳐 놓으니..."
+  },
+  {
+    "key": "K01392",
+    "speaker": "ShovelMonk 2040 UPA",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "Rotten badgers...",
+    "ko": "빌어먹을 오소리들..."
+  },
+  {
+    "key": "K01393",
+    "speaker": "ShovelMonk 2040 UPA",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "We used to eat them!",
+    "ko": "옛날엔 우리가 저놈들을 잡아먹었는데!"
+  },
+  {
+    "key": "K01394",
+    "speaker": "ShovelMonk 2040 UPA",
+    "scene": "B101_2040_Kingsbridge_Cemetery",
+    "en": "Now they're eating us!",
+    "ko": "이젠 저놈들이 우릴 잡아먹네요!"
+  },
+  {
+    "key": "K01395",
+    "speaker": "Item",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "”Enter by the narrow gate.”",
+    "ko": "“좁은 문으로 들어가라.”"
+  },
+  {
+    "key": "K01396",
+    "speaker": "Item",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "”For the gate is narrow and the way is hard that leads to life.”",
+    "ko": "“생명으로 이끄는 문은 좁고 그 길은 험하니.”"
+  },
+  {
+    "key": "K01397",
+    "speaker": "Item",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "”And those who find it are few.”",
+    "ko": "“그것을 찾는 이는 적도다.”"
+  },
+  {
+    "key": "K01398",
+    "speaker": "Item",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "I do hope that scripture guides my brothers in all their decisions.",
+    "ko": "성경 말씀이 형제들의 모든 결정을 이끌어 주었으면 좋겠군."
+  },
+  {
+    "key": "K01399",
+    "speaker": "Item",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "”The earth brought forth vegetation, plants yielding seed according to their own kinds.”",
+    "ko": "“땅이 풀과 제 종류대로 씨를 맺는 식물을 싹트게 하니.”"
+  },
+  {
+    "key": "K01400",
+    "speaker": "Item",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "”And God saw that it was good.”",
+    "ko": "“하느님께서 보시기에 좋았더라.”"
+  },
+  {
+    "key": "K01401",
+    "speaker": "PhilipFan1",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "So, what do you think it means?",
+    "ko": "그래서, 그게 무슨 뜻인 것 같아?"
+  },
+  {
+    "key": "K01402",
+    "speaker": "Tom",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "I don't know.",
+    "ko": "모르겠어."
+  },
+  {
+    "key": "K01403",
+    "speaker": "PhilipFan2",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "There is no reason to punish us for asking.",
+    "ko": "물어봤다고 우리한테 벌을 줄 이유는 없잖아."
+  },
+  {
+    "key": "K01404",
+    "speaker": "PhilipFan1",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "At least it wasn't Remigius who punished us.",
+    "ko": "적어도 우리한테 벌 준 게 레미기우스가 아니라서 다행이지."
+  },
+  {
+    "key": "K01405",
+    "speaker": "PhilipFan1",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "Brother Marcus said he's taking a beating now once a week.",
+    "ko": "마커스 수사가 그러는데, 요즘 일주일에 한 번씩 매를 맞고 있대."
+  },
+  {
+    "key": "K01406",
+    "speaker": "PhilipFan2",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "I saw him crying yesterday.",
+    "ko": "어제 우는 걸 봤어."
+  },
+  {
+    "key": "K01407",
+    "speaker": "PhilipFan1",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "He cried?",
+    "ko": "울었다고?"
+  },
+  {
+    "key": "K01408",
+    "speaker": "PhilipFan1",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "One more beating by Remigius and he'll run.",
+    "ko": "레미기우스한테 한 번만 더 맞으면 도망칠걸."
+  },
+  {
+    "key": "K01409",
+    "speaker": "PhilipFan1",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "I don't think so.",
+    "ko": "아닌 것 같아."
+  },
+  {
+    "key": "K01410",
+    "speaker": "PhilipFan2",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "Do you...do you ever think of running?",
+    "ko": "너는... 너는 도망칠 생각 해 본 적 있어?"
+  },
+  {
+    "key": "K01411",
+    "speaker": "PhilipFan1",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "I did. Everyone did. But I don't get beaten up.",
+    "ko": "있지. 다들 한 번쯤은 해 봤을걸. 그래도 난 매는 안 맞으니까."
+  },
+  {
+    "key": "K01412",
+    "speaker": "PhilipFan1",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "Saying prayers a hundred times isn't that bad of a punishment.",
+    "ko": "기도를 백 번 외우는 정도는 그리 심한 벌은 아니잖아."
+  },
+  {
+    "key": "K01413",
+    "speaker": "PhilipFan2",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "But it is unjust...",
+    "ko": "그래도 부당하잖아..."
+  },
+  {
+    "key": "K01414",
+    "speaker": "PhilipFan2",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "Yet I'll stay. Will you stay?",
+    "ko": "그래도 난 남을 거야. 너도 남을 거지?"
+  },
+  {
+    "key": "K01415",
+    "speaker": "PhilipFan1",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "I'll stay too. We're brothers, after all.",
+    "ko": "나도 남을 거야. 우린 어쨌든 형제잖아."
+  },
+  {
+    "key": "K01416",
+    "speaker": "PhilipFan2",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "Marcus is our brother too.",
+    "ko": "마커스도 우리 형제야."
+  },
+  {
+    "key": "K01417",
+    "speaker": "PhilipFan1",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "I know. That's why I feel sorry for him.",
+    "ko": "알아. 그래서 마커스가 안쓰러운 거지."
+  },
+  {
+    "key": "K01418",
+    "speaker": "PhilipFan2",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "Remigius is our brother as well.",
+    "ko": "레미기우스도 우리 형제고."
+  },
+  {
+    "key": "K01419",
+    "speaker": "PhilipFan1",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "He's the sub-prior. We're novices.",
+    "ko": "그 사람은 부수도원장이고, 우린 수련 수사잖아."
+  },
+  {
+    "key": "K01420",
+    "speaker": "PhilipFan2",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "I think we should all be equals.",
+    "ko": "난 우리 모두가 평등해야 한다고 생각해."
+  },
+  {
+    "key": "K01421",
+    "speaker": "PhilipFan1",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "Let us stay equals, no matter what.",
+    "ko": "무슨 일이 있어도 우린 평등하게 지내자."
+  },
+  {
+    "key": "K01422",
+    "speaker": "PhilipFan2",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "No matter what.",
+    "ko": "무슨 일이 있어도."
+  },
+  {
+    "key": "K01423",
+    "speaker": "PhilipFan2",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "Now, what about God's temple...",
+    "ko": "자, 하느님의 성전 이야기로 돌아가서..."
+  },
+  {
+    "key": "K01424",
+    "speaker": "PhilipFan1",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "Is that him?",
+    "ko": "저분이 그분이야?"
+  },
+  {
+    "key": "K01425",
+    "speaker": "PhilipFan2",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "It must be.",
+    "ko": "틀림없어."
+  },
+  {
+    "key": "K01426",
+    "speaker": "PhilipFan1",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "Ask him... he should know.",
+    "ko": "여쭤봐... 저분은 아실 거야."
+  },
+  {
+    "key": "K01427",
+    "speaker": "PhilipFan2",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "Why don't you?",
+    "ko": "네가 여쭤보지 그래?"
+  },
+  {
+    "key": "K01428",
+    "speaker": "PhilipFan1",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "You could have asked him.",
+    "ko": "네가 여쭤볼 수도 있었잖아."
+  },
+  {
+    "key": "K01429",
+    "speaker": "PhilipFan2",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "Why didn't you?",
+    "ko": "넌 왜 안 여쭤봤는데?"
+  },
+  {
+    "key": "K01430",
+    "speaker": "PhilipFan1",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "Next time, ask him!",
+    "ko": "다음엔 꼭 여쭤봐!"
+  },
+  {
+    "key": "K01431",
+    "speaker": "PhilipFan2",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "No! You said you know him!",
+    "ko": "싫어! 네가 저분을 안다고 했잖아!"
+  },
+  {
+    "key": "K01432",
+    "speaker": "PhilipFan2",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "So, again...we are all God's temple.",
+    "ko": "자, 다시... 우리 모두가 하느님의 성전이야."
+  },
+  {
+    "key": "K01433",
+    "speaker": "PhilipFan1",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "All of us.",
+    "ko": "우리 모두가."
+  },
+  {
+    "key": "K01434",
+    "speaker": "PhilipFan2",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "Because...",
+    "ko": "왜냐하면..."
+  },
+  {
+    "key": "K01435",
+    "speaker": "PhilipFan1",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "Because God created us in his image.",
+    "ko": "하느님께서 당신의 형상대로 우리를 창조하셨으니까."
+  },
+  {
+    "key": "K01436",
+    "speaker": "PhilipFan1",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "That's why we can all pray to him.",
+    "ko": "그래서 우리 모두 그분께 기도할 수 있는 거야."
+  },
+  {
+    "key": "K01437",
+    "speaker": "PhilipFan2",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "We don't need to go to church for that.",
+    "ko": "그걸 위해 꼭 성당에 갈 필요는 없어."
+  },
+  {
+    "key": "K01438",
+    "speaker": "PhilipFan1",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "No, we are the temple.",
+    "ko": "맞아, 우리가 바로 성전이야."
+  },
+  {
+    "key": "K01439",
+    "speaker": "PhilipFan2",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "But why a church then?",
+    "ko": "그럼 성당은 왜 있는 거야?"
+  },
+  {
+    "key": "K01440",
+    "speaker": "PhilipFan2",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "Why cathedrals?",
+    "ko": "대성당은 왜?"
+  },
+  {
+    "key": "K01441",
+    "speaker": "PhilipFan2",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "Why do we create temples, if we are the temple?",
+    "ko": "우리가 성전인데 왜 또 성전을 짓는 걸까?"
+  },
+  {
+    "key": "K01442",
+    "speaker": "PhilipFan2",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "Isn't it almost arrogant, to try and build a greater temple?",
+    "ko": "더 큰 성전을 지으려 하는 건 거의 오만한 일 아닌가?"
+  },
+  {
+    "key": "K01443",
+    "speaker": "Aliena",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "Don't say that.",
+    "ko": "그런 말 하지 마."
+  },
+  {
+    "key": "K01444",
+    "speaker": "Aliena",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "Why not?",
+    "ko": "왜 안 돼?"
+  },
+  {
+    "key": "K01445",
+    "speaker": "PhilipFan1",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "We wouldn't be here if it weren't for the cathedral.",
+    "ko": "대성당이 없었다면 우리도 여기 없었을 거야."
+  },
+  {
+    "key": "K01446",
+    "speaker": "PhilipFan1",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "It feeds us.",
+    "ko": "대성당이 우리를 먹여 살려 주잖아."
+  },
+  {
+    "key": "K01447",
+    "speaker": "PhilipFan2",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "We are people of God.",
+    "ko": "우린 하느님의 사람들이야."
+  },
+  {
+    "key": "K01448",
+    "speaker": "PhilipFan2",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "Yet, we need to eat, too.",
+    "ko": "그래도 우리 역시 먹어야 살지."
+  },
+  {
+    "key": "K01449",
+    "speaker": "PhilipFan1",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "We come together here. The pilgrims donate. So do the nobles.",
+    "ko": "우리가 여기 모이고, 순례자들이 기부해. 귀족들도 마찬가지고."
+  },
+  {
+    "key": "K01450",
+    "speaker": "PhilipFan2",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "I see. A temple to feed the temple.",
+    "ko": "알겠어. 성전을 먹여 살리기 위한 성전이로군."
+  },
+  {
+    "key": "K01451",
+    "speaker": "PhilipFan2",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "We must take good care of us. And of our cathedral.",
+    "ko": "우린 우리 자신을 잘 돌봐야 해. 그리고 우리 대성당도."
+  },
+  {
+    "key": "K01452",
+    "speaker": "Philip",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "We must.",
+    "ko": "그래야지."
+  },
+  {
+    "key": "K01453",
+    "speaker": "Item",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "I believe they have enough to discuss.",
+    "ko": "지금도 나눌 이야기가 충분해 보이는군."
+  },
+  {
+    "key": "K01454",
+    "speaker": "Philip",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "There will be a chapter meeting in a few minutes.",
+    "ko": "잠시 뒤에 수도사 총회가 열릴 거예요."
+  },
+  {
+    "key": "K01455",
+    "speaker": "PhilipFan1",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "Oh, yes? We will be there.",
+    "ko": "아, 정말요? 꼭 갈게요."
+  },
+  {
+    "key": "K01456",
+    "speaker": "PhilipFan2",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "Thank you for letting us know!",
+    "ko": "알려 주셔서 감사해요!"
+  },
+  {
+    "key": "K01457",
+    "speaker": "Item",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "No. I would not want to tempt them with cheese right now.",
+    "ko": "아니야. 지금 치즈로 유혹하고 싶진 않아."
+  },
+  {
+    "key": "K01458",
+    "speaker": "Item",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "They are having a conversation.",
+    "ko": "이야기를 나누고 있군."
+  },
+  {
+    "key": "K01459",
+    "speaker": "Philip",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "Have you seen my brother Francis?",
+    "ko": "제 동생 프랜시스를 보셨나요?"
+  },
+  {
+    "key": "K01460",
+    "speaker": "PhilipFan1",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "The priest working for Robert of Gloucester?",
+    "ko": "글로스터의 로버트 밑에서 일하는 그 사제 말씀이세요?"
+  },
+  {
+    "key": "K01461",
+    "speaker": "PhilipFan1",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "He's your brother? Your family?",
+    "ko": "동생분이세요? 친가족이요?"
+  },
+  {
+    "key": "K01462",
+    "speaker": "Philip",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "Yes. He is.",
+    "ko": "네, 맞아요."
+  },
+  {
+    "key": "K01463",
+    "speaker": "PhilipFan1",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "Oh, he went into the cathedral, I believe.",
+    "ko": "아, 아까 대성당 안으로 들어간 것 같아요."
+  },
+  {
+    "key": "K01464",
+    "speaker": "PhilipFan2",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "He did, I saw him!",
+    "ko": "맞아요, 제가 봤어요!"
+  },
+  {
+    "key": "K01465",
+    "speaker": "Philip",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "Thank you. You are very helpful.",
+    "ko": "고마워요. 큰 도움이 되었어요."
+  },
+  {
+    "key": "K01466",
+    "speaker": "Philip",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "Brothers. Have you two heard about a knight visiting Kingsbridge?",
+    "ko": "형제들. 혹시 킹스브리지에 기사가 찾아왔다는 얘기 들은 적 있나요?"
+  },
+  {
+    "key": "K01467",
+    "speaker": "PhilipFan2",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "The earl of Shiring was here. And some of his knights.",
+    "ko": "샤이어링 백작이 왔었어요. 휘하 기사 몇 명이랑요."
+  },
+  {
+    "key": "K01468",
+    "speaker": "PhilipFan1",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "And many other nobles. At Christmas.",
+    "ko": "다른 귀족들도 많이 왔었어요. 성탄절에."
+  },
+  {
+    "key": "K01469",
+    "speaker": "Philip",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "It would have been a lone rider. A messenger.",
+    "ko": "혼자 말을 타고 온 사람이었을 거예요. 전령이요."
+  },
+  {
+    "key": "K01470",
+    "speaker": "PhilipFan2",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "If someone had come to Kingsbridge Brother Paul would have seen him.",
+    "ko": "누군가 킹스브리지에 왔다면 폴 수사가 분명 봤을 거예요."
+  },
+  {
+    "key": "K01471",
+    "speaker": "Philip",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "I see. Thank you.",
+    "ko": "알겠어요. 고마워요."
+  },
+  {
+    "key": "K01472",
+    "speaker": "PhilipFan1",
+    "scene": "B101_2050_Kingsbridge_Cloister",
+    "en": "Brother Paul went back out to his toll hut.",
+    "ko": "폴 수사는 통행료 오두막으로 다시 나갔어요."
+  },
+  {
+    "key": "K01473",
+    "speaker": "Milius 2060",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "Philip!",
+    "ko": "필립!"
+  },
+  {
+    "key": "K01474",
+    "speaker": "Philip",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "Brother Milius.",
+    "ko": "밀리우스 수사."
+  },
+  {
+    "key": "K01475",
+    "speaker": "Milius 2060",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "Come.",
+    "ko": "이리 와요."
+  },
+  {
+    "key": "K01476",
+    "speaker": "Milius 2060",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "Warm yourself by the oven.",
+    "ko": "화덕 옆에서 몸 좀 녹여요."
+  },
+  {
+    "key": "K01477",
+    "speaker": "Cuthbert",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "Is that Philip?",
+    "ko": "필립인가요?"
+  },
+  {
+    "key": "K01478",
+    "speaker": "Cuthbert",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "Tell him to warm himself by the oven!",
+    "ko": "화덕 옆에서 몸 좀 녹이라고 해요!"
+  },
+  {
+    "key": "K01479",
+    "speaker": "Philip",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "Thank you, Brother Cuthbert.",
+    "ko": "고마워요, 커스버트 수사."
+  },
+  {
+    "key": "K01480",
+    "speaker": "Cuthbert",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "It's getting cold!",
+    "ko": "추워지잖아요!"
+  },
+  {
+    "key": "K01481",
+    "speaker": "Cuthbert",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "When will these novices learn to close the door?!",
+    "ko": "이 수련 수사들은 언제쯤 문 닫는 법을 배울까요?!"
+  },
+  {
+    "key": "K01482",
+    "speaker": "Item",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "”The glory of young men is their strength...”",
+    "ko": "“젊은이들의 영광은 그들의 힘이요...”"
+  },
+  {
+    "key": "K01483",
+    "speaker": "Item",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "”But the splendour of old men is their grey hair.”",
+    "ko": "“노인들의 영예는 그 백발이라.”"
+  },
+  {
+    "key": "K01484",
+    "speaker": "Item",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "Matthew?",
+    "ko": "마태복음인가요?"
+  },
+  {
+    "key": "K01485",
+    "speaker": "Item",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "Proverbs.",
+    "ko": "잠언이에요."
+  },
+  {
+    "key": "K01486",
+    "speaker": "Item",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "I'm afraid I won't have much chance to improve my reading at my age.",
+    "ko": "제 나이에 글을 더 익힐 기회는 별로 없을 것 같네요."
+  },
+  {
+    "key": "K01487",
+    "speaker": "Item",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "But I'll take your word for it. Proverbs it is.",
+    "ko": "그래도 필립 말대로 잠언이 맞겠죠."
+  },
+  {
+    "key": "K01488",
+    "speaker": "Clue/Note",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "Remigius suggested that I convince the sacrist to organise a chapter meeting today.",
+    "ko": "레미기우스가 오늘 수도사 총회를 열도록 성물 담당 수사를 설득해 보라고 했어요."
+  },
+  {
+    "key": "K01489",
+    "speaker": "Clue/Note",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "In order to save the books and ledgers?",
+    "ko": "책과 장부를 지키려고요?"
+  },
+  {
+    "key": "K01490",
+    "speaker": "Clue/Note",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "I knew you would do it. And you should.",
+    "ko": "그럴 줄 알았어요. 당연히 그래야죠."
+  },
+  {
+    "key": "K01491",
+    "speaker": "Clue/Note",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "But when it comes to the cellar and my stores... I have all the numbers in my head.",
+    "ko": "하지만 지하 저장고와 제 식료품이라면... 숫자는 전부 머릿속에 있어요."
+  },
+  {
+    "key": "K01492",
+    "speaker": "Clue/Note",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "It's a shame to waste parchment and ink.",
+    "ko": "양피지와 잉크를 낭비하는 건 아깝죠."
+  },
+  {
+    "key": "K01493",
+    "speaker": "Clue/Note",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "There will be a chapter meeting today.",
+    "ko": "오늘 수도사 총회가 열릴 거예요."
+  },
+  {
+    "key": "K01494",
+    "speaker": "Clue/Note",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "Excellent. I can't wait to see you and Remigius quarrel.",
+    "ko": "아주 좋네요. 필립과 레미기우스가 언쟁하는 걸 빨리 보고 싶군요."
+  },
+  {
+    "key": "K01495",
+    "speaker": "Clue/Note",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "Brother Cuthbert...",
+    "ko": "커스버트 수사..."
+  },
+  {
+    "key": "K01496",
+    "speaker": "Clue/Note",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "Do not worry. We are on your side. Hehe.",
+    "ko": "걱정 마세요. 우리는 필립 편이니까요. 허허."
+  },
+  {
+    "key": "K01497",
+    "speaker": "Clue/Note",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "Have you seen Francis?",
+    "ko": "프랜시스를 보셨나요?"
+  },
+  {
+    "key": "K01498",
+    "speaker": "Clue/Note",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "No. I'm sorry.",
+    "ko": "아니요. 미안해요."
+  },
+  {
+    "key": "K01499",
+    "speaker": "Clue/Note",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "But I'm sure he didn't leave without letting you know.",
+    "ko": "하지만 필립한테 알리지 않고 떠나진 않았을 거예요."
+  },
+  {
+    "key": "K01500",
+    "speaker": "Philip",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "Brother Cuthbert.",
+    "ko": "커스버트 수사."
+  },
+  {
+    "key": "K01501",
+    "speaker": "Waleran",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "Philip.",
+    "ko": "필립."
+  },
+  {
+    "key": "K01502",
+    "speaker": "Cuthbert",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "Ah, Philip. It's you.",
+    "ko": "아, 필립이었군요."
+  },
+  {
+    "key": "K01503",
+    "speaker": "Philip",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "”Is not my word like fire, declares the Lord.”",
+    "ko": "“주님께서 이르시기를, 내 말이 불과 같지 아니하냐.”"
+  },
+  {
+    "key": "K01504",
+    "speaker": "Philip",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "”And like a hammer that breaks the rock in pieces?”",
+    "ko": "“바위를 산산이 부수는 망치와 같지 아니하냐?”"
+  },
+  {
+    "key": "K01505",
+    "speaker": "Milius 2060",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "Praise the Lord.",
+    "ko": "주님을 찬미합니다."
+  },
+  {
+    "key": "K01506",
+    "speaker": "Philip",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "Nice and warm. And I didn't burn my hands, Milius.",
+    "ko": "따뜻하고 좋네요. 손도 안 데었어요, 밀리우스."
+  },
+  {
+    "key": "K01507",
+    "speaker": "Milius 2060",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "I knew you could do it.",
+    "ko": "해낼 줄 알았어요."
+  },
+  {
+    "key": "K01508",
+    "speaker": "Item",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "It's still warm enough.",
+    "ko": "아직 충분히 따뜻해."
+  },
+  {
+    "key": "K01509",
+    "speaker": "Philip",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "Ah...wonderful.",
+    "ko": "아... 정말 좋네요."
+  },
+  {
+    "key": "K01510",
+    "speaker": "Milius 2060",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "I always put some extra stones on the stove to warm up water.",
+    "ko": "물을 데우려고 화덕 위에 늘 여분의 돌을 올려 둬요."
+  },
+  {
+    "key": "K01511",
+    "speaker": "Milius 2060",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "Put one in your pocket and you'll keep warm!",
+    "ko": "주머니에 하나 넣어 두면 따뜻할 거예요!"
+  },
+  {
+    "key": "K01512",
+    "speaker": "Philip",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "Oh?",
+    "ko": "오?"
+  },
+  {
+    "key": "K01513",
+    "speaker": "NPC",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "Ouch!",
+    "ko": "아야!"
+  },
+  {
+    "key": "K01514",
+    "speaker": "Milius 2060",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "Careful! They're hot.",
+    "ko": "조심해요! 뜨거워요."
+  },
+  {
+    "key": "K01515",
+    "speaker": "Milius 2060",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "Don't do that. You'll burn your fingers off.",
+    "ko": "그러지 마세요. 손가락 다 데어요."
+  },
+  {
+    "key": "K01516",
+    "speaker": "Philip",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "The son of God died on a wooden cross.",
+    "ko": "하느님의 아드님은 나무 십자가에서 돌아가셨죠."
+  },
+  {
+    "key": "K01517",
+    "speaker": "Philip",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "The martyrs were burned on wood.",
+    "ko": "순교자들은 나무 장작 위에서 불탔고요."
+  },
+  {
+    "key": "K01518",
+    "speaker": "Philip",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "Even something as innocent as a tree becomes a weapon in the hands of man.",
+    "ko": "나무처럼 순수한 것조차 인간의 손에 들어가면 무기가 되어 버려요."
+  },
+  {
+    "key": "K01519",
+    "speaker": "Milius 2060",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "That is very true, Philip.",
+    "ko": "참 옳은 말이에요, 필립."
+  },
+  {
+    "key": "K01520",
+    "speaker": "Milius 2060",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "Very true.",
+    "ko": "정말 그래요."
+  },
+  {
+    "key": "K01521",
+    "speaker": "Milius 2060",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "But my ladles are also made of wood.",
+    "ko": "하지만 제 국자도 나무로 만들어졌는걸요."
+  },
+  {
+    "key": "K01522",
+    "speaker": "Philip",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "Not all hope is lost then.",
+    "ko": "그렇다면 아직 희망이 다 사라진 건 아니네요."
+  },
+  {
+    "key": "K01523",
+    "speaker": "Philip",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "You keep everything nice and tidy around here, Milius.",
+    "ko": "여긴 늘 깔끔하게 정돈해 두시네요, 밀리우스."
+  },
+  {
+    "key": "K01524",
+    "speaker": "Milius 2060",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "It's not easy.",
+    "ko": "쉬운 일이 아니에요."
+  },
+  {
+    "key": "K01525",
+    "speaker": "Milius 2060",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "This morning one of my ladles broke. That's never a good sign.",
+    "ko": "오늘 아침엔 국자 하나가 부러졌어요. 결코 좋은 징조가 아니죠."
+  },
+  {
+    "key": "K01526",
+    "speaker": "Milius 2060",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "Everything is falling apart.",
+    "ko": "모든 게 무너져 내리고 있어요."
+  },
+  {
+    "key": "K01527",
+    "speaker": "Philip",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "I found some beech nuts.",
+    "ko": "너도밤나무 열매를 좀 찾았어요."
+  },
+  {
+    "key": "K01528",
+    "speaker": "Milius 2060",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "We will grow a beech tree then!",
+    "ko": "그럼 너도밤나무를 키워야겠네요!"
+  },
+  {
+    "key": "K01529",
+    "speaker": "Cuthbert",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "Wonderful!",
+    "ko": "멋지네요!"
+  },
+  {
+    "key": "K01530",
+    "speaker": "Milius 2060",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "If we ever get around to starting the garden.",
+    "ko": "언젠가 정원을 가꾸기 시작할 수 있다면요."
+  },
+  {
+    "key": "K01531",
+    "speaker": "Philip",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "I'm sure you will.",
+    "ko": "분명 그러실 수 있을 거예요."
+  },
+  {
+    "key": "K01532",
+    "speaker": "Philip",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "I am sure the Lord will forgive you for being attached to such a beautiful little pot.",
+    "ko": "이렇게 예쁜 작은 단지에 애착을 갖는 정도는 주님께서도 용서해 주실 거예요."
+  },
+  {
+    "key": "K01533",
+    "speaker": "Milius 2060",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "I hope he will!",
+    "ko": "그러시길 바라요!"
+  },
+  {
+    "key": "K01534",
+    "speaker": "Philip",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "Milius. Why do you keep a beautiful pot like this around?",
+    "ko": "밀리우스, 왜 이렇게 예쁜 단지를 곁에 두고 계세요?"
+  },
+  {
+    "key": "K01535",
+    "speaker": "Milius 2060",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "Oh, it reminds me that we should strive for order and beauty.",
+    "ko": "아, 우리가 질서와 아름다움을 추구해야 한다는 걸 떠올리게 해 주거든요."
+  },
+  {
+    "key": "K01536",
+    "speaker": "Milius 2060",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "I started collecting some seeds and nuts, because I wanted to start a new garden.",
+    "ko": "새 정원을 가꾸고 싶어서 씨앗과 나무 열매를 좀 모으기 시작했어요."
+  },
+  {
+    "key": "K01537",
+    "speaker": "Philip",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "A good idea.",
+    "ko": "좋은 생각이네요."
+  },
+  {
+    "key": "K01538",
+    "speaker": "Milius 2060",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "I never got around to collecting more, though. If you find some, let me know.",
+    "ko": "하지만 더 모을 틈이 없었어요. 혹시 찾으시면 알려 주세요."
+  },
+  {
+    "key": "K01539",
+    "speaker": "Philip",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "Are you looking for special seeds?",
+    "ko": "특별히 찾는 씨앗이 있나요?"
+  },
+  {
+    "key": "K01540",
+    "speaker": "Milius 2060",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "Well, I think we should grow a tree. Chestnut maybe? There are a lot of them by the bridge.",
+    "ko": "글쎄요, 나무를 한 그루 키우면 좋겠어요. 밤나무 어떨까요? 다리 근처에 아주 많거든요."
+  },
+  {
+    "key": "K01541",
+    "speaker": "Item",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "If there's one man I don't need to preach to, it's Milius.",
+    "ko": "설교할 필요가 없는 사람이 딱 한 명 있다면 그건 밀리우스지."
+  },
+  {
+    "key": "K01542",
+    "speaker": "Item",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "What was that?",
+    "ko": "방금 뭐라고 했어요?"
+  },
+  {
+    "key": "K01543",
+    "speaker": "Item",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "Nothing. It's just, I thought I'd love for you to have more of a say around here.",
+    "ko": "아무것도 아니에요. 그저 밀리우스가 이곳에서 좀 더 큰 목소리를 냈으면 좋겠다고 생각했을 뿐이에요."
+  },
+  {
+    "key": "K01544",
+    "speaker": "Item",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "I'm just the kitchener.",
+    "ko": "전 그저 주방 담당 수사일 뿐인걸요."
+  },
+  {
+    "key": "K01545",
+    "speaker": "Item",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "And a friend. If you think I underestimate myself, then you do, too.",
+    "ko": "그리고 친구이기도 하죠. 제가 제 자신을 과소평가한다고 생각하신다면, 밀리우스도 마찬가지예요."
+  },
+  {
+    "key": "K01546",
+    "speaker": "Item",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "Maybe that's why we get along so well!",
+    "ko": "아마 그래서 우리가 이렇게 잘 맞는 건지도 모르죠!"
+  },
+  {
+    "key": "K01547",
+    "speaker": "Clue/Note",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "Remigius told me to have Andrew arrange a chapter meeting.",
+    "ko": "레미기우스가 앤드루에게 수도사 총회를 열게 하라고 했어요."
+  },
+  {
+    "key": "K01548",
+    "speaker": "Clue/Note",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "That's the only way to save James' documents.",
+    "ko": "그게 제임스의 문서들을 지킬 유일한 방법이에요."
+  },
+  {
+    "key": "K01549",
+    "speaker": "Clue/Note",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "Then there's hope. But Brother Andrew is stubborn.",
+    "ko": "그럼 희망이 있네요. 하지만 앤드루 수사는 고집이 세요."
+  },
+  {
+    "key": "K01550",
+    "speaker": "Clue/Note",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "You'll have to be stubborn too, when you talk to him.",
+    "ko": "얘기할 때 필립도 만만치 않게 고집을 부려야 할 거예요."
+  },
+  {
+    "key": "K01551",
+    "speaker": "Clue/Note",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "There will be a chapter meeting today!",
+    "ko": "오늘 수도사 총회가 열릴 거예요!"
+  },
+  {
+    "key": "K01552",
+    "speaker": "Clue/Note",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "You convinced Andrew? Miracles do happen.",
+    "ko": "앤드루를 설득했다고요? 기적은 정말 일어나네요."
+  },
+  {
+    "key": "K01553",
+    "speaker": "Clue/Note",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "We will be there.",
+    "ko": "우리도 갈게요."
+  },
+  {
+    "key": "K01554",
+    "speaker": "Clue/Note",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "You have our support.",
+    "ko": "우리가 필립을 지지할게요."
+  },
+  {
+    "key": "K01555",
+    "speaker": "Item",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "I brought some cheese from St-John's.",
+    "ko": "성 요한 수도원에서 치즈를 좀 가져왔어요."
+  },
+  {
+    "key": "K01556",
+    "speaker": "Item",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "Thank you! Could you give it to Cuthbert, please?",
+    "ko": "고마워요! 커스버트에게 전해 주시겠어요?"
+  },
+  {
+    "key": "K01557",
+    "speaker": "Item",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "The cold cellar will be a better place to store it.",
+    "ko": "서늘한 지하 저장고에 보관하는 게 더 나을 거예요."
+  },
+  {
+    "key": "K01558",
+    "speaker": "Item",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "The brothers will be delighted.",
+    "ko": "형제들이 아주 기뻐할 거예요."
+  },
+  {
+    "key": "K01559",
+    "speaker": "Clue/Note",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "Your brother? He went back into the cathedral. To pray.",
+    "ko": "동생분 말인가요? 다시 대성당으로 들어갔어요. 기도하러요."
+  },
+  {
+    "key": "K01560",
+    "speaker": "Item",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "These belong to Brother Cuthbert, right?",
+    "ko": "이거 커스버트 수사 것 맞죠?"
+  },
+  {
+    "key": "K01561",
+    "speaker": "Item",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "They do! He'll be glad you found them!",
+    "ko": "맞아요! 찾으셨다니 정말 기뻐할 거예요!"
+  },
+  {
+    "key": "K01562",
+    "speaker": "Philip",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "Milius. May I have a word with you?",
+    "ko": "밀리우스, 잠깐 이야기 좀 나눌 수 있을까요?"
+  },
+  {
+    "key": "K01563",
+    "speaker": "Milius 2060",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "What can I do for you, Brother Philip?",
+    "ko": "무엇을 도와드릴까요, 필립 수사?"
+  },
+  {
+    "key": "K01564",
+    "speaker": "Milius 2060",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "You look like you want to say something.",
+    "ko": "무슨 할 말이 있는 얼굴이네요."
+  },
+  {
+    "key": "K01565",
+    "speaker": "Philip",
+    "scene": "B101_2060_Kingsbridge_Kitchen",
+    "en": "What is it?",
+    "ko": "무슨 일이죠?"
+  }
+]

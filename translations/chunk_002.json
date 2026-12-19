@@ -1,0 +1,975 @@
+[
+  {
+    "key": "K00215",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Look for Aunt Edith's home village, Huntleigh.",
+    "ko": "이디스 숙모의 고향 마을, 헌틀리 찾기"
+  },
+  {
+    "key": "K00216",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Continue on the road with damaged and cold feet.",
+    "ko": "다치고 시린 발로 계속 길 가기"
+  },
+  {
+    "key": "K00217",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Ignore the burning pain and continue to walk till sunset.",
+    "ko": "타는 듯한 고통을 참고 해 질 녘까지 계속 걷기"
+  },
+  {
+    "key": "K00218",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Ask for directions to Huntleigh.",
+    "ko": "헌틀리로 가는 길 묻기"
+  },
+  {
+    "key": "K00219",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Look for Aunt Edith and Uncle Simon.",
+    "ko": "이디스 숙모와 사이먼 삼촌 찾기"
+  },
+  {
+    "key": "K00220",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Continue walking till sunset.",
+    "ko": "해 질 녘까지 계속 걷기"
+  },
+  {
+    "key": "K00221",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Go to Haystead and buy some boots.",
+    "ko": "헤이스테드에 가서 장화 사기"
+  },
+  {
+    "key": "K00222",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Set up camp and get some rest.",
+    "ko": "야영지를 차리고 쉬기"
+  },
+  {
+    "key": "K00223",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Catching up with William.",
+    "ko": "윌리엄 따라잡기"
+  },
+  {
+    "key": "K00224",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "I rode on and said nothing.",
+    "ko": "아무 말 없이 그대로 말을 달렸다."
+  },
+  {
+    "key": "K00225",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "I told William to get on his horse.",
+    "ko": "윌리엄에게 말에 오르라고 말했다."
+  },
+  {
+    "key": "K00226",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Making a stop.",
+    "ko": "잠시 멈추기"
+  },
+  {
+    "key": "K00227",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Keep a distance.",
+    "ko": "거리 두기"
+  },
+  {
+    "key": "K00228",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Get closer to hear more.",
+    "ko": "더 자세히 들으러 가까이 가기"
+  },
+  {
+    "key": "K00229",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Follow the monk's trail.",
+    "ko": "수도사의 흔적 따라가기"
+  },
+  {
+    "key": "K00230",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Cross the river.",
+    "ko": "강 건너기"
+  },
+  {
+    "key": "K00231",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Follow the river.",
+    "ko": "강 따라가기"
+  },
+  {
+    "key": "K00232",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Keep on walking.",
+    "ko": "계속 걷기"
+  },
+  {
+    "key": "K00233",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Travel with knights.",
+    "ko": "기사들과 동행하기"
+  },
+  {
+    "key": "K00234",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Walk through camp.",
+    "ko": "야영지 지나가기"
+  },
+  {
+    "key": "K00235",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Go to sleep.",
+    "ko": "잠자리에 들기"
+  },
+  {
+    "key": "K00236",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Ride to Lincoln.",
+    "ko": "말을 타고 링컨으로 가기"
+  },
+  {
+    "key": "K00237",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "I left the forest.",
+    "ko": "숲을 떠났다."
+  },
+  {
+    "key": "K00238",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "We headed toward town.",
+    "ko": "마을 쪽으로 향했다."
+  },
+  {
+    "key": "K00239",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "We went to see the bishop.",
+    "ko": "주교를 만나러 갔다."
+  },
+  {
+    "key": "K00240",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "We turned toward the palace.",
+    "ko": "주교궁 쪽으로 방향을 틀었다."
+  },
+  {
+    "key": "K00241",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "We kept on walking toward the palace.",
+    "ko": "주교궁 쪽으로 계속 걸어갔다."
+  },
+  {
+    "key": "K00242",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "We kept on walking toward town.",
+    "ko": "마을 쪽으로 계속 걸어갔다."
+  },
+  {
+    "key": "K00243",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "We turned toward town.",
+    "ko": "마을 쪽으로 방향을 틀었다."
+  },
+  {
+    "key": "K00244",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "We went straight to Earlscastle.",
+    "ko": "곧장 얼스캐슬로 갔다."
+  },
+  {
+    "key": "K00245",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Arrival at Bishop Waleran's palace.",
+    "ko": "월러런 주교의 궁전 도착"
+  },
+  {
+    "key": "K00246",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "SHIRING",
+    "ko": "샤이어링"
+  },
+  {
+    "key": "K00247",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "KINGSBRIDGE",
+    "ko": "킹스브리지"
+  },
+  {
+    "key": "K00248",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "EARLSCASTLE",
+    "ko": "얼스캐슬"
+  },
+  {
+    "key": "K00249",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "ELLEN'S CAVE",
+    "ko": "엘런의 동굴"
+  },
+  {
+    "key": "K00250",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "St-John-in-the-Forest",
+    "ko": "숲속의 성 요한 수도원"
+  },
+  {
+    "key": "K00251",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Wigleigh",
+    "ko": "위글리"
+  },
+  {
+    "key": "K00252",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Quarry",
+    "ko": "채석장"
+  },
+  {
+    "key": "K00253",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Cowford",
+    "ko": "카우퍼드"
+  },
+  {
+    "key": "K00254",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "BISHOP'S PALACE",
+    "ko": "주교궁"
+  },
+  {
+    "key": "K00255",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Hamleigh",
+    "ko": "햄리"
+  },
+  {
+    "key": "K00256",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Haystead",
+    "ko": "헤이스테드"
+  },
+  {
+    "key": "K00257",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Huntleigh",
+    "ko": "헌틀리"
+  },
+  {
+    "key": "K00258",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Stapleforde",
+    "ko": "스테이플퍼드"
+  },
+  {
+    "key": "K00259",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Holewell",
+    "ko": "홀웰"
+  },
+  {
+    "key": "K00260",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Dunstable",
+    "ko": "던스터블"
+  },
+  {
+    "key": "K00261",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Kingsbury",
+    "ko": "킹즈베리"
+  },
+  {
+    "key": "K00262",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Westmill",
+    "ko": "웨스트밀"
+  },
+  {
+    "key": "K00263",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Sandridge",
+    "ko": "샌드리지"
+  },
+  {
+    "key": "K00264",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Harlow",
+    "ko": "할로"
+  },
+  {
+    "key": "K00265",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Wareham",
+    "ko": "웨어럼"
+  },
+  {
+    "key": "K00266",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "England",
+    "ko": "잉글랜드"
+  },
+  {
+    "key": "K00267",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Lorraine",
+    "ko": "로렌"
+  },
+  {
+    "key": "K00268",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Normandy",
+    "ko": "노르망디"
+  },
+  {
+    "key": "K00269",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "France",
+    "ko": "프랑스"
+  },
+  {
+    "key": "K00270",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Bretagne",
+    "ko": "브르타뉴"
+  },
+  {
+    "key": "K00271",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Anjou",
+    "ko": "앙주"
+  },
+  {
+    "key": "K00272",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Poitu",
+    "ko": "푸아투"
+  },
+  {
+    "key": "K00273",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Aquitaine",
+    "ko": "아키텐"
+  },
+  {
+    "key": "K00274",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Cherbourg",
+    "ko": "셰르부르"
+  },
+  {
+    "key": "K00275",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Barfleur",
+    "ko": "바르플뢰르"
+  },
+  {
+    "key": "K00276",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Amiens",
+    "ko": "아미앵"
+  },
+  {
+    "key": "K00277",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Lessay",
+    "ko": "레세"
+  },
+  {
+    "key": "K00278",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Honfleur",
+    "ko": "옹플뢰르"
+  },
+  {
+    "key": "K00279",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Harfleur",
+    "ko": "아르플뢰르"
+  },
+  {
+    "key": "K00280",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Rouen",
+    "ko": "루앙"
+  },
+  {
+    "key": "K00281",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Saint-Denis",
+    "ko": "생드니"
+  },
+  {
+    "key": "K00282",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Paris",
+    "ko": "파리"
+  },
+  {
+    "key": "K00283",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Brest",
+    "ko": "브레스트"
+  },
+  {
+    "key": "K00284",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Le Mont-Saint-Michel",
+    "ko": "몽생미셸"
+  },
+  {
+    "key": "K00285",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Rennes",
+    "ko": "렌"
+  },
+  {
+    "key": "K00286",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Le Mans",
+    "ko": "르망"
+  },
+  {
+    "key": "K00287",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Orléans",
+    "ko": "오를레앙"
+  },
+  {
+    "key": "K00288",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Nantes",
+    "ko": "낭트"
+  },
+  {
+    "key": "K00289",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Tours",
+    "ko": "투르"
+  },
+  {
+    "key": "K00290",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Bourges",
+    "ko": "부르주"
+  },
+  {
+    "key": "K00291",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Poitiers",
+    "ko": "푸아티에"
+  },
+  {
+    "key": "K00292",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "La Rochelle",
+    "ko": "라로셸"
+  },
+  {
+    "key": "K00293",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Limoges",
+    "ko": "리모주"
+  },
+  {
+    "key": "K00294",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Angoulême",
+    "ko": "앙굴렘"
+  },
+  {
+    "key": "K00295",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Leon",
+    "ko": "레온"
+  },
+  {
+    "key": "K00296",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Portugal",
+    "ko": "포르투갈"
+  },
+  {
+    "key": "K00297",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Castilla",
+    "ko": "카스티야"
+  },
+  {
+    "key": "K00298",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Navarre",
+    "ko": "나바라"
+  },
+  {
+    "key": "K00299",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Aragon",
+    "ko": "아라곤"
+  },
+  {
+    "key": "K00300",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Bordeaux",
+    "ko": "보르도"
+  },
+  {
+    "key": "K00301",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Toulouse",
+    "ko": "툴루즈"
+  },
+  {
+    "key": "K00302",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Santiago de Compostella",
+    "ko": "산티아고 데 콤포스텔라"
+  },
+  {
+    "key": "K00303",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Ponferrada",
+    "ko": "폰페라다"
+  },
+  {
+    "key": "K00304",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Burgos",
+    "ko": "부르고스"
+  },
+  {
+    "key": "K00305",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Bilbao",
+    "ko": "빌바오"
+  },
+  {
+    "key": "K00306",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Logrono",
+    "ko": "로그로뇨"
+  },
+  {
+    "key": "K00307",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Puente la Reina",
+    "ko": "푸엔테 라 레이나"
+  },
+  {
+    "key": "K00308",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Pamplona",
+    "ko": "팜플로나"
+  },
+  {
+    "key": "K00309",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Porto",
+    "ko": "포르투"
+  },
+  {
+    "key": "K00310",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Madrid",
+    "ko": "마드리드"
+  },
+  {
+    "key": "K00311",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Saragossa",
+    "ko": "사라고사"
+  },
+  {
+    "key": "K00312",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Barcelona",
+    "ko": "바르셀로나"
+  },
+  {
+    "key": "K00313",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Go to Barfleur—the main port into France.",
+    "ko": "바르플뢰르로 가기—프랑스로 통하는 주요 항구"
+  },
+  {
+    "key": "K00314",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "A flourishing artistic centre.",
+    "ko": "번성하는 예술의 중심지"
+  },
+  {
+    "key": "K00315",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Make a stop in Le Mans.",
+    "ko": "르망에 들르기"
+  },
+  {
+    "key": "K00316",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "The great cathedral of Saint-Denis.",
+    "ko": "생드니의 웅장한 대성당"
+  },
+  {
+    "key": "K00317",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Try the port of Harfleur.",
+    "ko": "아르플뢰르 항구로 가 보기"
+  },
+  {
+    "key": "K00318",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Follow the pilgrims to Mont-Saint-Michel.",
+    "ko": "순례자들을 따라 몽생미셸로 가기"
+  },
+  {
+    "key": "K00319",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Maybe Jack went to Tours?",
+    "ko": "잭이 투르로 갔을까?"
+  },
+  {
+    "key": "K00320",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Visit the abbey in Lessay.",
+    "ko": "레세 대수도원 방문하기"
+  },
+  {
+    "key": "K00321",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Continue to Winchester.",
+    "ko": "윈체스터로 계속 가기"
+  },
+  {
+    "key": "K00322",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Ride into the forest.",
+    "ko": "말을 타고 숲속으로 들어가기"
+  },
+  {
+    "key": "K00323",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Ride to Winchester.",
+    "ko": "말을 타고 윈체스터로 가기"
+  },
+  {
+    "key": "K00324",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "I went with her.",
+    "ko": "그녀와 함께 갔다."
+  },
+  {
+    "key": "K00325",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "I didn't trust her.",
+    "ko": "그녀를 믿지 않았다."
+  },
+  {
+    "key": "K00326",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Follow road to Shiring.",
+    "ko": "길을 따라 샤이어링으로 가기"
+  },
+  {
+    "key": "K00327",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Talk to peasants.",
+    "ko": "농민들과 대화하기"
+  },
+  {
+    "key": "K00328",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Head on to Shiring.",
+    "ko": "샤이어링으로 계속 가기"
+  },
+  {
+    "key": "K00329",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Stop and talk to the old woman.",
+    "ko": "멈춰서 나이 든 여인과 대화하기"
+  },
+  {
+    "key": "K00330",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Way to Shiring.",
+    "ko": "샤이어링으로 가는 길"
+  },
+  {
+    "key": "K00331",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Travel back to Paris",
+    "ko": "파리로 돌아가기"
+  },
+  {
+    "key": "K00332",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Travel to Toledo",
+    "ko": "톨레도로 떠나기"
+  },
+  {
+    "key": "K00333",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Ride south.",
+    "ko": "말을 타고 남쪽으로 가기"
+  },
+  {
+    "key": "K00334",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Ask about the raiders in Wigleigh.",
+    "ko": "위글리에서 약탈자들에 대해 묻기"
+  },
+  {
+    "key": "K00335",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Try to find allies in Cowford.",
+    "ko": "카우퍼드에서 협력자 찾아보기"
+  },
+  {
+    "key": "K00336",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Ride to Huntleigh.",
+    "ko": "말을 타고 헌틀리로 가기"
+  },
+  {
+    "key": "K00337",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Investigate the abandoned quarry.",
+    "ko": "버려진 채석장 조사하기"
+  },
+  {
+    "key": "K00338",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Ride to Shiring.",
+    "ko": "말을 타고 샤이어링으로 가기"
+  },
+  {
+    "key": "K00339",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Ride to Monksfield.",
+    "ko": "말을 타고 멍크스필드로 가기"
+  },
+  {
+    "key": "K00340",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Return to Monksfield to ask about \"The Butcher\".",
+    "ko": "멍크스필드로 돌아가 “도살자”에 대해 묻기"
+  },
+  {
+    "key": "K00341",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Another site with another cathedral.",
+    "ko": "또 다른 대성당이 있는 곳"
+  },
+  {
+    "key": "K00342",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "An important and free port town.",
+    "ko": "중요한 자유 항구 도시"
+  },
+  {
+    "key": "K00343",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Make it to Poitiers.",
+    "ko": "푸아티에까지 가기"
+  },
+  {
+    "key": "K00344",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Head back and rest.",
+    "ko": "돌아가서 쉬기"
+  },
+  {
+    "key": "K00345",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Greece",
+    "ko": "그리스"
+  },
+  {
+    "key": "K00346",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Arabia",
+    "ko": "아라비아"
+  },
+  {
+    "key": "K00347",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "The birthplace of philosophy.",
+    "ko": "철학의 발상지"
+  },
+  {
+    "key": "K00348",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "The cradle of civilisation.",
+    "ko": "문명의 요람"
+  },
+  {
+    "key": "K00349",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "A site of great failure.",
+    "ko": "큰 실패의 현장"
+  },
+  {
+    "key": "K00350",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Walk the Camino.",
+    "ko": "순례길 걷기"
+  },
+  {
+    "key": "K00351",
+    "speaker": "UI",
+    "scene": "UI_Maps",
+    "en": "Head on to Santiago de Compostela.",
+    "ko": "산티아고 데 콤포스텔라로 계속 가기"
+  },
+  {
+    "key": "K00352",
+    "speaker": "UI",
+    "scene": "UI_SharedItems_Docs",
+    "en": "Father's dagger. Matthew hid it for us.",
+    "ko": "아버지의 단검. 매슈가 우리를 위해 숨겨 두었다."
+  },
+  {
+    "key": "K00353",
+    "speaker": "UI",
+    "scene": "UI_SharedItems_Docs",
+    "en": "Not before we get our money...",
+    "ko": "우리 돈을 받기 전에는 안 돼..."
+  }
+]
